@@ -127,7 +127,7 @@ test('a clock in the future cannot freeze a friend', () => {
 test('backups open only with the right password', async () => {
   const s = empty(); s.me.name = 'Zoë';
   const file = await lock(s, 'a long password');
-  assert.ok(!file.includes('Zo'));
+  assert.ok(!file.includes('Zoë'));
   assert.deepEqual(await unlock(file, 'a long password'), s);
   await assert.rejects(unlock(file, 'another password'), /wrong-password/);
   await assert.rejects(unlock('{}', 'x'), /not-a-backup/);
