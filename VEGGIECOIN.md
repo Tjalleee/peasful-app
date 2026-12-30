@@ -4,7 +4,7 @@
 
 ## In one minute
 
-A veggie coin is a thank-you you can hold. You get one when you do something real for others, and someone who was there confirms it. You can give coins to people who help you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
+A veggie coin is a thank-you you can hold. Everyone who comes to the Big Table gets the same number each season. You give them to people who do something good for you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
 
 This draft describes a coin that is given away for free and not sold. Don't expect it to be worth money. Anything beyond this draft needs legal advice and a vote by the members first, in the open. It is a symbol, like a pressed flower in a letter. What you do with your own coins is up to you.
 
@@ -27,8 +27,8 @@ People see "3 veggie coins from Sam, for the soup". The word blockchain is on th
 | --- | --- |
 | Never sold, no investors, no share set aside for the founder | Nobody gets in early to profit from those who come later |
 | You can send your coins to anyone, inside or outside Peasful | They are yours. We don't organise, promote or help with selling |
-| Every coin starts with a real deed, confirmed by another person | Bots can't cook. A coin means that something good happened |
-| One coin per person per week from the same friend, five a week in total | Friends can't hand each other piles of coins |
+| New coins only at the Big Table, the same number for everyone | Bots can't sit at a table, and nobody has to prove a good deed |
+| Thanking someone costs you a coin | A false thank-you gains nothing |
 | No fixed maximum | Someone who joins in ten years has the same chance |
 | Fresh for one year, then compost | Giving beats saving |
 | No influence on votes, roles or features | See [POINTS.md](POINTS.md) and the core values in [GOVERNANCE.md](GOVERNANCE.md) |
@@ -47,9 +47,10 @@ Because coins can move freely, someone may sell them one day. We neither forbid 
 
 A signature proves which phone said yes. It doesn't prove that the phone belongs to someone else. So one person with several phones can still cheat in the test season. Before coins can be sent, we need more:
 
-1. **The Big Table.** Once a season people eat together at the same hour, and get a stamp. Nobody can be at two tables at once, so a second phone gets no stamp, and its yes doesn't count.
-2. **Circles.** A group that only confirms each other earns less and less.
-3. **Trusted places.** A community kitchen, garden or cooking class can confirm deeds for everyone who was there.
+So the real coin will work differently from the test:
+
+1. **New coins only come from being there.** At the Big Table, everyone gets the same number, whatever they did. There is no story to invent.
+2. **A thank-you costs you your own coin.** So two friends who thank each other for nothing gain nothing.
 
 The whole idea, with the ways to cheat, is in [TRUST.md](TRUST.md).
 

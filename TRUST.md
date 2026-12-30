@@ -1,77 +1,94 @@
-# One person, one place at the table
+# Nothing to gain from a lie
 
-How do we know that a coin or a vote comes from a real person, and not from someone with two phones? A proposal.
+How do we keep coins and votes honest, without ID? Second version of the plan.
 
-## Why phones can't prove it
+## The principle
 
-A signature shows which **phone** said yes. Two phones give two honest signatures, whoever holds them. Phone numbers, email addresses and device checks only make cheating a little more expensive. Passports and face scans work better, but they shut people out and break our promise of privacy.
+No app can check whether someone really cooked soup. If a coin depends on a story, people can invent the story. So we turn it around: **we never pay for a story.** Only two things count, and neither is a claim that people have to believe:
 
-There is one thing nobody can fake: **you can't eat at two tables at the same time.**
+1. **You were there.** New coins and votes come only from being in a room, at one shared moment.
+2. **You gave something up.** Thanking someone costs you your own coin.
 
-## The Big Table
+## 1. New coins: everyone the same, no story needed
 
-Once a season, everyone who wants to takes part in a shared meal. All tables in a region sit down **at the same hour**.
+Once a season there is a Big Table. Everyone who is there gets a stamp and **the same number of new coins**, for example 10. Not for what they did, just because they are a person. There is no form to fill in, so there is nothing to lie on.
 
-1. **Sign up.** You say roughly where you live. A day before, you hear which table you are at.
-2. **Mixed company.** 5 to 12 people per table. At least a third don't know the others, and at least two already have a stamp from an earlier season. You can bring one friend.
-3. **The count.** Before eating, each person types in how many **people** they see. Then every phone shows a code that changes every few seconds, and everyone scans everyone.
-4. **It must add up.** Everyone's number of people has to match the number of phones. One phone too many, and nobody at that table gets a stamp until it is solved. So everyone has a reason to look, and a second phone stands out.
-5. **You get a stamp**, valid for two seasons. So missing one is fine.
+There can never be more stamps than people in the room. So there can never be more coins than that, however many phones somebody owns.
 
-Then you eat. That is still the point.
+## 2. Thank-yous: they cost the giver
 
-**What a stamp does:** only the yes of someone with a stamp can turn a deed into a coin. Later, only people with a stamp can cast a binding vote. Without a stamp you can use everything else in Peasful, and coins you earn wait for you.
+Did someone cook for you? Give them one of **your** coins. That is how helpful people end up with more.
 
-So a second phone has no stamp, and its yes is worth nothing.
+- Lying gains nothing. If two friends "thank" each other for soup that never existed, they have exactly as many coins as before.
+- One person with five phones can send coins around all day. The total stays the same.
+- So a thank-you means something: someone gave up a coin for you.
 
-## A second lock: circles
+## How the count works
 
-Friends can still confirm each other's made-up deeds. So the app also looks at how groups are connected:
+1. **Sign up** before a deadline. After that, a public draw that nobody can predict or steer puts everyone at a table of eight **strangers**. All tables count at the same moment.
+2. **Phones up.** Everyone holds up their phone at the same time. Each person types in how many people they see, and scans all the others.
+3. **Everyone must agree.** People, phones and answers have to match. **One honest person is enough to stop a false count.**
+4. **Ten minutes, then dinner.** After the count you sit down with whoever you like.
 
-- One coin per person per week from the same friend, five a week in total.
-- A group that only confirms each other earns less and less. What a group can earn depends on how many **different people outside it** confirm its deeds, not on how many accounts it has.
-- When you vouch for someone who turns out to be fake, your own yes counts for nothing until your next Big Table.
+No agreement? Then all eight are drawn again and count at other tables. People who end up in failed counts again and again get a visit from a helper. So one spoilsport can't take away your stamp.
 
-## Trying to cheat
+## How hard is it to cheat the count?
 
-| Attempt | What happens |
+A false count only works when all eight at a table are in on it. The draw decides who sits where, so cheaters can't choose each other:
+
+| If this share of everyone works together | Chance that a table has only cheaters |
 | --- | --- |
-| Two phones, both mine | Only one can get a stamp. The other one's yes doesn't count |
-| Two phones at one Big Table | More phones than people. No stamps for the table until it is solved |
-| Two tables on one evening | They are at the same hour |
-| A made-up table with ten phones | Tables are mixed by the app and need people with a stamp from elsewhere |
-| Someone goes in my place with my other phone | Possible. It costs a real person their own place, every two seasons |
-| Buying or renting stamps | Possible, but slow, and a person can only sell their own single one |
-| A club that confirms nonsense | Earns little, because few people outside it confirm anything |
-| Stealing a phone | The key opens only with fingerprint, face or code |
+| 10% | 1 in 100,000,000 |
+| 20% | 1 in about 390,000 |
+| 30% | 1 in about 15,000 |
+| 50% | 1 in 256 |
 
-**What we can't promise.** Real people who work together can always lie together. No system stops that, with or without a passport. We can make it slow, visible and hardly worth it. The coins must stay small enough for that to be true: the higher the value, the harder people will try.
+Calculated for eight strangers, and checked by drawing 300,000 tables at random. That is why friends sit apart during the count: with four pairs of friends and 10% cheaters, it would be 1 in 10,000.
+
+This only holds when there are many tables. With a handful of people, a group can take over. So nothing counts for real below a few hundred people in a region, and coins and votes from small regions stay "in trial".
+
+## The two phones
+
+| Attempt | Result |
+| --- | --- |
+| Two phones at one table | More phones than people. One honest person sees it |
+| Two tables | They count at the same moment |
+| Inventing good deeds | Gains nothing, because deeds don't make coins |
+| Ten accounts at home | No stamps, no coins, no votes |
+| Someone else goes with my second phone | They give up their own stamp. Never more stamps than people |
+| Hacking the app to change my balance | The shared logbook doesn't accept it |
+
+## What stays possible
+
+Someone can hand over their own place, coins or vote to another person, for money or under pressure. That is not lying to the system, and no system in the world prevents it. We make it harder: votes are secret, and you can change yours until the end, so a buyer never knows what they get.
+
+And people can still tell each other tall stories about their soup. They just don't get paid for it.
 
 ## For everyone
 
-A meal somewhere else is not possible for everyone. So there is always another way, with the same stamp:
+Someone who can't come gets the same stamp another way, at the same moment:
 
-- **A visit:** two people with a stamp, who don't know each other, come to you at the same hour.
-- **A place you know:** a care home, shelter or community kitchen can be a table.
-- **Safe and private:** public places by default, no photos, no ID, and a nickname is enough. Nobody has to share an address or say why they need another way.
-- **Few people nearby:** stamps stay valid longer until there are enough tables.
+- **A table at your place:** a care home, shelter or hospital can hold its own count, with strangers drawn to join.
+- **A visit** by three strangers from the draw. That is weaker than a table (1 in 1,000 with 10% cheaters), so there is a limit on how many stamps in a region can come from visits.
+- No ID, no photos, no face scans, and nobody has to explain why they need it.
 
-## Others who do this
+A stamp lasts two seasons, so you can miss one.
 
-Encointer, with a community currency in Zurich, uses the same idea: people meet at the same time in small, random groups to show that they are one person. Researchers have also shown that fake accounts can be limited by looking at the few links they have to real people. We want to learn from both before we build.
+## Who else does this
 
-## Steps
+Encointer uses gatherings at the same moment in random groups for community currencies, among others in Zurich. We build on that idea and want to learn from them first.
 
-| Step | What | Needs |
-| --- | --- | --- |
-| Now | Test coins, where a second phone can still cheat. They have no value, and end with the test | Nothing |
-| 1 | The count at an ordinary open table: do numbers and phones match, and is it fun? | Two phones and a meal |
-| 2 | One Big Table in one city, at least three tables at the same hour | A server for mixing tables, 20 people |
-| 3 | Friendly attack: people get a prize for finding a way to cheat | Step 2 |
-| 4 | Coins and votes that count | Steps 1 to 3 went well, privacy and safety checked |
+## What it needs
+
+- A server that draws the tables with a public, checkable lottery
+- A shared logbook in which a coin can't be spent twice. This is where a blockchain is useful
+- Hundreds of people in one region, and someone who organises the evening
+- A friendly attack: a prize for anyone who can cheat, before it counts
+
+The test coins in the app today work the old way, with a confirmed deed. They are for play, and this plan replaces them.
 
 ## Open questions
 
-- [ ] How often: every three or every six months?
-- [ ] What if a table can't agree on the count?
-- [ ] How do we mix tables without learning who knows whom?
+- [ ] How many coins per season, and how many seasons a year?
+- [ ] How do we draw tables without learning who knows whom?
+- [ ] Does this feel like a feast, or like a border check? Only trying will tell

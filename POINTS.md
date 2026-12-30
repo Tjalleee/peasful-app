@@ -6,7 +6,7 @@ Three things stay apart, because one kind of point can't be a thank-you, a role 
 
 | | How you get it | Can you give it away? | What it does |
 | --- | --- | --- | --- |
-| **Veggie points**, later perhaps a real coin | By helping, cooking, teaching, welcoming | Yes | Say thank you, and share in the Potluck |
+| **Veggie points**, later perhaps a real coin | The same for everyone at the Big Table, and as a thank-you from others. See [TRUST.md](TRUST.md) | Yes | Say thank you, and share in the Potluck |
 | **Track record** | It grows when different people thank you or confirm your work | No | Opens roles, such as ambassador or host of a country |
 | **Strategy points** | Everyone gets the same 100 each season | No | Decide what we build next |
 
