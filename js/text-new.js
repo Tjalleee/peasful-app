@@ -4,10 +4,6 @@ Dinners
 Etentjes
 Essen
 
-Dinner
-Etentje
-Essen
-
 Give and ask
 Geven en vragen
 Geben und suchen
@@ -15,10 +11,6 @@ Geben und suchen
 Following
 Volgend
 Gefolgt
-
-Dinner, {}
-Etentje, {}
-Essen, {}
 
 Give and ask, {}
 Geven en vragen, {}
@@ -56,10 +48,6 @@ We can't use this photo. Try another one.
 We kunnen deze foto niet gebruiken. Probeer een andere.
 Dieses Foto können wir nicht verwenden. Versuch ein anderes.
 
-Dinners here are only in public places.
-Etentjes zijn hier alleen op openbare plekken.
-Essen gibt es hier nur an öffentlichen Orten.
-
 Pick a date and time within a year from now.
 Kies een datum en tijd binnen een jaar.
 Wähl Datum und Uhrzeit innerhalb eines Jahres.
@@ -71,10 +59,6 @@ Bitte gib den Ort, die Plätze und die Zutaten an.
 There are not enough seats left.
 Er zijn niet genoeg plaatsen over.
 Es sind nicht genug Plätze frei.
-
-This dinner is over.
-Dit etentje is voorbij.
-Dieses Essen ist vorbei.
 
 Please fill in your neighbourhood or town.
 Vul je buurt of plaats in.
@@ -284,10 +268,6 @@ Team: take the badge back
 Team: neem de badge terug
 Team: Abzeichen zurücknehmen
 
-A guest for your dinner, {}
-Een gast voor je etentje, {}
-Ein Gast für dein Essen, {}
-
 A new answer, {}
 Een nieuw antwoord, {}
 Eine neue Antwort, {}
@@ -400,9 +380,9 @@ Photos: your phone takes out where and when they were made. Everyone can see the
 Foto's: je telefoon haalt eruit waar en wanneer ze zijn gemaakt. Iedereen kan ze zien.
 Fotos: Dein Handy entfernt, wo und wann sie gemacht wurden. Alle können sie sehen.
 
-If you say you come to a dinner, the host and the other guests see your name.
-Als je zegt dat je naar een etentje komt, zien de gastheer of gastvrouw en de andere gasten je naam.
-Wenn du bei einem Essen zusagst, sehen die Gastgeber und die anderen Gäste deinen Namen.
+If you say you come to an event, the host and the other guests see your name.
+Zeg je dat je naar een evenement komt, dan zien de gastheer of gastvrouw en de andere gasten je naam.
+Wenn du bei einem Event zusagst, sehen die Gastgebenden und die anderen Gäste deinen Namen.
 
 You can download all of it, and delete your account at any time. Your posts, photos, votes and copies go with it. Backups of the server can keep them for up to # days.
 Je kunt alles downloaden en je account altijd wissen. Je berichten, foto's, stemmen en kopieën verdwijnen mee. In back-ups van de server kunnen ze nog tot # dagen staan.
@@ -804,10 +784,6 @@ Answers to my posts
 Antwoorden op mijn berichten
 Antworten auf meine Beiträge
 
-Guests at my dinners
-Gasten bij mijn etentjes
-Gäste bei meinen Essen
-
 Someone wants to be friends
 Iemand wil vrienden worden
 Jemand möchte befreundet sein
@@ -1059,4 +1035,248 @@ Linsen, Suppe, Schokolade
 The newsletter is separate from your account. If you sign up on our website, we keep your email address in a locked list until you leave it.
 De nieuwsbrief staat los van je account. Meld je je aan op onze website, dan bewaren we je e-mailadres in een lijst op slot, tot je je afmeldt.
 Der Newsletter ist von deinem Konto getrennt. Wenn du dich auf unserer Website anmeldest, bewahren wir deine E-Mail-Adresse in einer verschlossenen Liste auf, bis du dich abmeldest.
+
+Events
+Evenementen
+Events
+
+Event
+Evenement
+Event
+
+Events: come, or start one
+Evenementen: kom langs, of begin er een
+Events: komm vorbei oder starte eins
+
+Guests at my events
+Gasten bij mijn evenementen
+Gäste bei meinen Events
+
+Events here are only in public places.
+Evenementen zijn hier alleen op openbare plekken.
+Events sind hier nur an öffentlichen Orten.
+
+This event is over.
+Dit evenement is voorbij.
+Dieses Event ist vorbei.
+
+Eating together
+Samen eten
+Zusammen essen
+
+Cooking together
+Samen koken
+Zusammen kochen
+
+Garden or harvest
+Tuin of oogst
+Garten oder Ernte
+
+A walk
+Een wandeling
+Ein Spaziergang
+
+Market or swap
+Markt of ruilen
+Markt oder Tausch
+
+Film or talk
+Film of gesprek
+Film oder Gespräch
+
+Helping out
+Een handje helpen
+Mithelfen
+
+Peaceful action
+Vreedzame actie
+Friedliche Aktion
+
+# coming, room for everyone
+# komen, plek voor iedereen
+# kommen, Platz für alle
+
+Tags I follow
+Tags die ik volg
+Tags, denen ich folge
+
+Follow this tag
+Volg deze tag
+Diesem Tag folgen
+
+Show everything
+Laat alles zien
+Alles zeigen
+
+Town or city
+Stad of dorp
+Stadt oder Dorf
+
+Leave it empty to see events everywhere. Everyone is welcome at every event.
+Laat het leeg en zie evenementen overal. Iedereen is welkom bij elk evenement.
+Lass es leer, um Events überall zu sehen. Alle sind bei jedem Event willkommen.
+
+Open to everyone, in any town. A community kitchen, a park, a library or another public place. Cooking at home? <0>Set a table</0> and invite people you know.
+Open voor iedereen, in elke stad. Een buurtkeuken, park, bibliotheek of andere openbare plek. Kook je thuis? <0>Dek een tafel</0> en nodig mensen uit die je kent.
+Offen für alle, in jeder Stadt. Eine Nachbarschaftsküche, ein Park, eine Bücherei oder ein anderer öffentlicher Ort. Du kochst zu Hause? <0>Deck einen Tisch</0> und lade Menschen ein, die du kennst.
+
+What kind of event?
+Wat voor evenement?
+Was für ein Event?
+
+How many people can come? 0 means no limit
+Hoeveel mensen kunnen er komen? 0 is zonder grens
+Wie viele können kommen? 0 heißt ohne Grenze
+
+If there is food: what is in it that people can be allergic to?
+Is er eten? Wat zit erin waar mensen allergisch voor kunnen zijn?
+Gibt es Essen? Was ist drin, worauf man allergisch sein kann?
+
+Tags (optional)
+Tags (als je wilt)
+Tags (freiwillig)
+
+Up to five words that help people find it. Others can follow a tag.
+Hoogstens vijf woorden waarmee mensen het vinden. Anderen kunnen een tag volgen.
+Höchstens fünf Wörter, mit denen man es findet. Andere können einem Tag folgen.
+
+amsterdam soup beginners
+amsterdam soep beginners
+berlin suppe anfänger
+
+The food guide
+De eetgids
+Der Essensführer
+
+Ingredients, meal ideas, dishes from around the world and phrases for eating out
+Ingrediënten, ideeën voor een maaltijd, gerechten van over de wereld en zinnen voor uit eten
+Zutaten, Ideen für Mahlzeiten, Gerichte aus aller Welt und Sätze fürs Restaurant
+
+Made to be corrected by everyone. Works offline.
+Gemaakt om door iedereen te verbeteren. Werkt offline.
+Gemacht, um von allen verbessert zu werden. Funktioniert offline.
+
+Made with AI help. Cooks and native speakers still need to check it, so tell us what is wrong.
+Gemaakt met hulp van AI. Koks en moedertaalsprekers moeten het nog nakijken, dus vertel ons wat niet klopt.
+Mit KI-Hilfe gemacht. Köche und Muttersprachler müssen es noch prüfen, also sag uns, was nicht stimmt.
+
+Ingredients from A to Z
+Ingrediënten van A tot Z
+Zutaten von A bis Z
+
+What to do with them, and what they taste good with
+Wat je ermee doet, en waar ze lekker bij zijn
+Was man damit macht, und wozu sie schmecken
+
+What shall we eat?
+Wat zullen we eten?
+Was essen wir?
+
+Hundreds of ideas you can filter by what you have
+Honderden ideeën, te filteren op wat je in huis hebt
+Hunderte Ideen, filterbar nach dem, was du hast
+
+Dishes from around the world
+Gerechten van over de hele wereld
+Gerichte aus aller Welt
+
+Plant-based by tradition, or almost
+Van oudsher plantaardig, of bijna
+Traditionell pflanzlich, oder fast
+
+What to use for milk, eggs, cheese, meat and fish
+Wat je neemt voor melk, ei, kaas, vlees en vis
+Was du für Milch, Eier, Käse, Fleisch und Fisch nimmst
+
+Say it when you eat out
+Zeg het als je uit eten gaat
+Sag es, wenn du essen gehst
+
+What you eat, in many languages
+Wat je eet, in veel talen
+Was du isst, in vielen Sprachen
+
+Search an ingredient
+Zoek een ingrediënt
+Eine Zutat suchen
+
+We don't have that one yet.
+Die hebben we nog niet.
+Die haben wir noch nicht.
+
+Tastes good with
+Lekker met
+Schmeckt gut mit
+
+Recipes with it
+Recepten ermee
+Rezepte damit
+
+Meal ideas with it
+Maaltijdideeën ermee
+Essensideen damit
+
+Ideas, not recipes. Take the words as a start and make it yours.
+Ideeën, geen recepten. Begin met de woorden en maak er iets van jezelf van.
+Ideen, keine Rezepte. Nimm die Wörter als Anfang und mach etwas Eigenes daraus.
+
+No nuts
+Geen noten
+Keine Nüsse
+
+No soy
+Geen soja
+Kein Soja
+
+No gluten
+Geen gluten
+Kein Gluten
+
+No sesame
+Geen sesam
+Kein Sesam
+
+1 idea. Always check the packets.
+1 idee. Kijk altijd op de verpakking.
+1 Idee. Schau immer auf die Packung.
+
+# ideas. Always check the packets.
+# ideeën. Kijk altijd op de verpakking.
+# Ideen. Schau immer auf die Packung.
+
+Every home makes them differently. When you eat out, always ask about butter, stock, egg and fish sauce.
+Elk huis maakt ze anders. Eet je buiten de deur, vraag dan altijd naar boter, bouillon, ei en vissaus.
+Jedes Zuhause macht sie anders. Frag auswärts immer nach Butter, Brühe, Ei und Fischsauce.
+
+A country, a dish or an ingredient
+Een land, gerecht of ingrediënt
+Ein Land, ein Gericht oder eine Zutat
+
+What do you want to replace?
+Wat wil je vervangen?
+Was möchtest du ersetzen?
+
+Pick a language and show the screen to the cook.
+Kies een taal en laat het scherm aan de kok zien.
+Wähl eine Sprache und zeig der Küche den Bildschirm.
+
+Read it out
+Lees het voor
+Vorlesen
+
+<0>An allergy? Don't rely on this.</0> No native speaker has checked these lines yet.
+<0>Een allergie? Vertrouw hier niet op.</0> Nog geen moedertaalspreker heeft deze zinnen nagekeken.
+<0>Eine Allergie? Verlass dich nicht darauf.</0> Noch hat kein Muttersprachler diese Sätze geprüft.
+
+A guest for your event, {}
+Een gast voor je evenement, {}
+Ein Gast für dein Event, {}
+
+Event, {}
+Evenement, {}
+Event, {}
+
+Tags people use now
+Tags die mensen nu gebruiken
+Tags, die gerade benutzt werden
 `;

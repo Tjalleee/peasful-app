@@ -183,12 +183,12 @@ test('guessing codes stops after ten tries', async () => {
   try { for (let i = 0; i < 12; i++) last.push((await fetch(at, { headers: { authorization: `Bearer ${String(i).padStart(64, '0')}` } })).status); assert.deepEqual(last.slice(8), [401, 401, 429, 429]); } finally { web.closeAllConnections(); web.close(); }
 });
 test('dinners: public places only, seats never run over, names stay with the table', () => {
-  const { ask, person, later } = setup(), h = person('Mira'), a = person('Jonas'), b = person('Ada'), good = { kind: 'dinner', title: 'Lentil curry', area: 'Huis van de Wijk', public: true, data: { date: '2027-01-20', time: '19:00', contains: 'mustard', seats: 4 } };
+  const { ask, person, later } = setup(), h = person('Mira'), a = person('Jonas'), b = person('Ada'), good = { kind: 'event', title: 'Lentil curry', area: 'Huis van de Wijk', town: 'Amsterdam', public: true, data: { date: '2027-01-20', time: '19:00', contains: 'mustard', seats: 4 } };
   refuses(() => ask(h, 'POST', '/posts', { ...good, public: false }), 'public-place'); refuses(() => ask(h, 'POST', '/posts', { ...good, title: 'Cheese fondue' }), 'animals'); refuses(() => ask(h, 'POST', '/posts', { ...good, data: { ...good.data, date: '2026-01-01' } }), 'bad-dinner-date');
   const p = ask(h, 'POST', '/posts', good); ask(a, 'POST', `/seats/${p.id}`, { n: 3 }); later(1000); refuses(() => ask(b, 'POST', `/seats/${p.id}`, { n: 2 }), 'full'); assert.equal(ask(b, 'POST', `/seats/${p.id}`, { n: 1 }).taken, 4); refuses(() => ask(h, 'POST', `/seats/${p.id}`, { n: 1 }), 'yourself');
   assert.equal(ask(null, 'GET', `/posts/${p.id}`).post.going, null); assert.deepEqual(ask(h, 'GET', `/posts/${p.id}`).post.going.map((x) => x.name), ['Jonas', 'Ada']);
-  assert.equal(ask(null, 'GET', '/posts', {}, 'kind=dinner').posts.length, 1); assert.equal(ask(h, 'GET', '/news').fresh, 2); ask(h, 'POST', '/news'); assert.equal(ask(h, 'GET', '/news').fresh, 0);
-  later(11 * DAY); assert.equal(ask(null, 'GET', '/posts', {}, 'kind=dinner').posts.length, 0); refuses(() => ask(b, 'POST', `/seats/${p.id}`, { n: 0 }), 'over');
+  assert.equal(ask(null, 'GET', '/posts', {}, 'kind=event').posts.length, 1); assert.equal(ask(h, 'GET', '/news').fresh, 2); ask(h, 'POST', '/news'); assert.equal(ask(h, 'GET', '/news').fresh, 0);
+  later(11 * DAY); assert.equal(ask(null, 'GET', '/posts', {}, 'kind=event').posts.length, 0); refuses(() => ask(b, 'POST', `/seats/${p.id}`, { n: 0 }), 'over');
 });
 test('sharing is without money', () => {
   const { ask, person } = setup(), u = person('Mira'), p = { kind: 'share', title: 'Sourdough starter', body: 'Bring a jar.', area: 'Amsterdam Noord', data: { way: 'offer' } };
@@ -297,4 +297,13 @@ test('anyone can ask a small poll, and people see the result after they choose',
   refuses(() => ask(v, 'POST', `/ballots/${p.id}`, { choice: '2' }), 'bad-choice'); refuses(() => ask(v, 'POST', `/ballots/${p.id}`, { choice: 'yes' }), 'bad-choice');
   assert.deepEqual(ask(v, 'POST', `/ballots/${p.id}`, { choice: '0' }).result, [1, 0]); assert.deepEqual(ask(v, 'POST', `/ballots/${p.id}`, { choice: '1' }).result, [0, 1]); assert.equal(ask(u, 'GET', `/posts/${p.id}`).post.result, null);
   later(8 * DAY); refuses(() => ask(u, 'POST', `/ballots/${p.id}`, { choice: '0' }), 'vote-closed'); assert.deepEqual(ask(null, 'GET', `/posts/${p.id}`).post.result, [0, 1]);
+});
+test('events: any town, any kind, and tags people can follow', async () => {
+  const { cleanTags } = await import('../server/api.mjs'); assert.deepEqual(cleanTags('#Amsterdam, zero-waste  Größe <b> a #amsterdam'), ['amsterdam', 'zero-waste', 'größe']); assert.equal(cleanTags('aa bb cc dd ee ff').length, 5); assert.deepEqual(cleanTags("' OR 1=1 --"), ['or', '11']);
+  const { ask, person } = setup(), h = person('Mira'), a = person('Jonas'), base = { kind: 'event', public: true, tags: '#walk Utrecht', area: 'Central station', town: 'Utrecht', title: 'Walk to the chicken sanctuary', data: { what: 'walk', date: '2027-01-20', time: '11:00', seats: 0 } };
+  const p = ask(h, 'POST', '/posts', base); assert.equal(p.data.what, 'walk'); assert.deepEqual(p.tags, ['walk', 'utrecht']); assert.equal(ask(a, 'POST', `/seats/${p.id}`, { n: 6 }).taken, 6); // no limit
+  refuses(() => ask(h, 'POST', '/posts', { ...base, town: '' }), 'bad-dinner'); refuses(() => ask(h, 'POST', '/posts', { ...base, data: { ...base.data, what: 'eat' } }), 'bad-dinner'); refuses(() => ask(h, 'POST', '/posts', { ...base, data: { ...base.data, what: 'eat', contains: 'soy' } }), 'animals');
+  const list = (q) => ask(null, 'GET', '/posts', {}, q).posts.length;
+  assert.equal(list('kind=event&town=utrecht'), 1); assert.equal(list('kind=event&town=Gouda'), 0); assert.equal(list('tags=walk'), 1); assert.equal(list('tags=wal'), 0); assert.equal(list('tags=%25'), 1); assert.equal(list('q=Utrecht'), 1); assert.equal(list(`by=&tags=utrecht`), 1); assert.equal(list('by='), 0); assert.equal(list(`by=${h.id}&tags=nothing`), 1);
+  assert.deepEqual(ask(null, 'GET', '/tags').tags.map((t) => t.tag), ['utrecht', 'walk']);
 });

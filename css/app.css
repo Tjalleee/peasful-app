@@ -104,3 +104,6 @@ html.airy #view{letter-spacing:.045em;word-spacing:.14em;line-height:1.75}html.a
 .paper{display:none}
 @media print{nav,.toast,button,.back,.chips,form,details,.door,.recipe{display:none!important}body,html,.card,.deep,.good{background:#fff!important;color:#000!important}#app{max-width:none;padding:0}.card{padding:0}.deep h1,.deep h2,.small{color:#000}
 body.key-only #view>*{display:none!important}body.key-only #view>.paper{display:block!important}}
+.link-chip{display:inline-flex;align-items:center;text-decoration:none}
+.card .title a{display:inline-block;padding:4px 0}
+details>div{margin-top:14px}

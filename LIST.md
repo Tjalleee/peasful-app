@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 30 December 2026: **135 done, 83 an AI tool can do, 46 that need a person.**
+What we want to do, in one list. Status on 30 December 2026: **147 done, 84 an AI tool can do, 48 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -55,7 +55,7 @@ What we want to do, in one list. Status on 30 December 2026: **135 done, 83 an A
 - [x] 40. Correct your own post
 - [ ] 41. A way to disagree with a decision of the team
 - [ ] 42. Posts in your own language first
-- [ ] 43. Follow a topic
+- [x] 43. Follow a topic, with tags
 - [ ] 44. Translate a post on request, without sending it to an ad company
 - [ ] 45. **Person:** Two people who read reports every day
 - [ ] 46. **Person:** Write down what the team does in an emergency
@@ -71,7 +71,7 @@ What we want to do, in one list. Status on 30 December 2026: **135 done, 83 an A
 - [x] 56. Friends: ask, say yes, and share posts only friends can read
 - [x] 57. Choose per post: only me, friends or everyone
 - [ ] 58. Choose per post whether others may use your photo
-- [ ] 59. Groups per town or kitchen
+- [x] 59. Open events per town instead of closed groups
 - [x] 60. Look back at what you did, only for you
 - [x] 61. Polls by anyone
 - [ ] 62. Copies of people you follow, to read offline
@@ -315,3 +315,23 @@ What we want to do, in one list. Status on 30 December 2026: **135 done, 83 an A
 - [x] 261. Print a recipe
 - [ ] 262. **Person:** Test-cook the 26 new recipes
 - [ ] 263. Lists that people add to and vote on
+
+## Added in version 0.26.0
+
+The food guide, made to be corrected by everyone. It is written with AI help and not yet checked by cooks or native speakers.
+
+- [x] 264. 272 ingredients with a tip each, in three languages
+- [x] 265. 282 combinations that taste good together
+- [x] 266. 420 meal ideas, to filter by what you have, by kind and by allergy
+- [x] 267. 162 dishes from around the world
+- [x] 268. 103 things to use instead of milk, eggs, cheese, meat and fish
+- [x] 269. 124 phrases for eating out, in 31 languages
+- [x] 270. 71 more fun challenges and 50 more ideas
+- [x] 271. Events in any town, in eight kinds, open to everyone
+- [x] 272. Tags on posts, and following a tag
+- [x] 273. An event in your own calendar
+- [ ] 274. People add and correct lines in the food guide themselves, with votes
+- [ ] 275. **Person:** Native speakers check the phrases
+- [ ] 276. **Person:** Cooks from each region check the dishes
+- [ ] 277. Events that repeat every week or month
+- [ ] 278. Ask people whether they want groups

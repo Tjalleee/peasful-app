@@ -120,3 +120,17 @@ test('every recipe, fact and answer can be read in Dutch and German', async () =
   for (const lang of ['nl', 'de']) { setLanguage(lang); for (const x of all) { const said = tr(x, false); assert.ok(BLOCKS.some((b) => b[0] === x), `not translated: ${x}`); assert.equal(digits(said), digits(x), `other numbers: ${said}`); } }
   setLanguage('nl'); assert.equal(findAnswers('hoe krijg ik genoeg ijzer')[0].id, GUIDE.find((g) => /iron/.test(g.q)).id); assert.equal(tr('1 tin chickpeas'), '1 blik kikkererwten'); setLanguage('en');
 });
+test('the food guide is whole: every word leads somewhere, in three languages', async () => {
+  const f = await import('../js/food.js'), full = (row, n) => assert.ok(row.length === n && row.every((x) => x.trim()), JSON.stringify(row));
+  assert.equal(new Set(f.ALL.map((x) => x.id)).size, f.ALL.length); for (const x of f.ALL) { full(x.name, 3); full(x.tip, 3); }
+  for (const c of [...f.COMBOS, ...f.IDEAS.map((m) => m.list)]) for (const x of c) assert.ok(!x.missing, x.missing);
+  assert.equal(new Set(f.IDEAS.map((m) => m.list.map((x) => x.id).sort().join())).size, f.IDEAS.length, 'every meal once'); assert.equal(new Set(f.COMBOS.map((c) => c.map((x) => x.id).sort().join())).size, f.COMBOS.length, 'every pair once');
+  for (const g of f.WORLD) for (const d of g.list) { assert.match(d.land, /^[A-Z]{2}$/); full(d.what, 3); } for (const g of f.SWAPS) for (const s of g.list) { full(s.from, 3); full(s.to, 3); }
+  for (const s of f.SAY) full(s.list, 4); for (const l of ['en', 'nl', 'de']) assert.ok(f.SAY.some((s) => s.lang === l));
+});
+test('meal ideas leave out what someone is allergic to', async () => {
+  const { mealsFor, holds, food } = await import('../js/food.js');
+  for (const k of ['nuts', 'soy', 'gluten', 'sesame']) { const l = mealsFor({ avoid: [k] }); assert.ok(l.length > 40, k); for (const m of l) assert.ok(!holds(m.list).includes(k)); }
+  const is = (id, ...want) => assert.deepEqual(holds([food(id)]).sort(), want.sort(), id); is('peanut-butter', 'nuts'); is('soy-sauce', 'soy', 'gluten'); is('hummus', 'sesame'); is('tamarind'); is('nutmeg'); is('coconut-milk'); is('chickpea-flour'); is('rice-noodles');
+  assert.ok(mealsFor({ words: 'kikkererwten spinazie' }).length > 2); assert.ok(mealsFor({ with: 'pumpkin' }).every((m) => m.list.some((x) => x.id === 'pumpkin')));
+});
