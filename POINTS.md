@@ -6,7 +6,7 @@ Three things stay apart, because one kind of point can't be a thank-you, a role 
 
 | | How you get it | Can you give it away? | What it does |
 | --- | --- | --- | --- |
-| **Veggie points** | By helping, cooking, teaching, welcoming | Yes | Say thank you, and share in the Potluck |
+| **Veggie points**, later perhaps a real coin | By helping, cooking, teaching, welcoming | Yes | Say thank you, and share in the Potluck |
 | **Track record** | It grows when different people thank you or confirm your work | No | Opens roles, such as ambassador or host of a country |
 | **Strategy points** | Everyone gets the same 100 each season | No | Decide what we build next |
 
@@ -48,7 +48,7 @@ Surplus goes back into the project. Income and spending are public.
 
 It is a tool, not a goal. We would use it where it removes the need to trust us: for anonymous votes that anyone can count again. That comes with binding votes, after an outside security check.
 
-Veggie points stay in a normal, open logbook. Points that people can send on a blockchain fall under stricter rules, and a mistake there can't be undone. A lawyer looks at it before that changes.
+Veggie points start in a normal, open logbook. After that they may become a **symbolic coin**: real crypto, by choice, without a price. The draft is in [VEGGIECOIN.md](VEGGIECOIN.md).
 
 ## Earning real money: open question
 
@@ -68,7 +68,7 @@ We suggest the second way:
 - **Earn with your craft.** People may one day offer paid cooking lessons, dinners or produce in ordinary money, with ordinary rules.
 - **Buy together.** A group that orders beans and oats together saves money from day one.
 
-No blockchain has been chosen. A coin for sale would need a separate decision by the users, a separate organisation and advice from a lawyer.
+No blockchain has been chosen. The symbolic veggie coin is not a way to earn money. A coin for sale would need a separate decision by the users, a separate organisation and advice from a lawyer.
 
 ## When the founder can't go on
 

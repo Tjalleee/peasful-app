@@ -231,6 +231,7 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 | Agree on the seven core values, see [GOVERNANCE.md](GOVERNANCE.md) | Founder, then the first users | Next |
 | Ask the first 20 testers and publish the result | Founder, AI counts | With Phase 2 |
 | Collect ideas inside the app, with an answer to each | AI, needs a server | To do |
+| Symbolic veggie coin, see [VEGGIECOIN.md](VEGGIECOIN.md) | AI builds, Founder and Others check | After 1.0, in six steps |
 | Fair voting, one vote per active profile | AI, needs profiles from Phase 8 | Later |
 | Panel of 15 users drawn by lot | Founder, Others | Later |
 | Open the code, with a guide for helpers | AI, Founder | Ready to publish |

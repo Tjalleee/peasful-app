@@ -1,0 +1,89 @@
+# Veggie coin: a playful experiment
+
+**First draft of a white paper, 30 December 2026.** No coin exists yet. This is not an offer, and there is nothing to buy. It is written to be read by anyone. If the law asks for an official white paper, that is a separate document with a fixed form.
+
+## In one minute
+
+A veggie coin is a thank-you you can hold. You get some when you help, and you give them to people who help you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
+
+It has no price. You can't buy it from us, we never sell it, and we won't bring it to an exchange. It is a symbol, like a pressed flower in a letter.
+
+## Like vegetables, coins don't keep forever
+
+A coin stays fresh for one year. After that it goes on the **compost heap**: a shared pot that feeds the welcome gifts for newcomers. So saving them up makes no sense, and giving them away does.
+
+## How it feels to use
+
+1. You make an account, if you want one. The app also works fully without.
+2. We ask: "Would you like veggie coins too?" Yes or no are both fine, and you can start later.
+3. If you say yes, a wallet is made in the background. You open it with your fingerprint, face or device code. No list of secret words, and no costs.
+4. You get a small welcome gift, and your first task is to give one away.
+
+People see "3 veggie coins from Sam, for the soup". The word blockchain is on the page "How it works", for those who like that.
+
+## The rules inside the coin
+
+| Rule | Why |
+| --- | --- |
+| Never sold, no investors, no share set aside for the founder | Nobody gets in early to profit from those who come later |
+| Can only be sent to other members who chose coins | It is a circle of people, not a market |
+| Fresh for one year, then compost | Giving beats saving |
+| A limit on how many you can receive per week | Fake accounts are less useful |
+| No influence on votes, roles or features | See [POINTS.md](POINTS.md) and the core values in [GOVERNANCE.md](GOVERNANCE.md) |
+| The rules are public, and changing them takes a vote | It belongs to everyone |
+
+"Can only be sent to members" also means that it can't be traded elsewhere. That is on purpose. People can always make deals outside the app, and we can't stop that completely.
+
+## Technology
+
+- An existing public network, not our own. We look for an Ethereum layer 2: low costs, low energy use, open tools and wallets that work with a fingerprint. **Not chosen yet.**
+- We pay the small network costs, up to a monthly limit that we publish.
+- Someone who loses their phone can recover the wallet with a second device or with friends they chose.
+- First on a test network, where everything is pretend. Then an outside security check. Only then for real.
+
+## Privacy
+
+What is written on a blockchain can't be erased. So:
+
+- No names, messages, places, recipes or health details go on it. Only a random wallet number, amounts and times.
+- The link between you and your wallet number is kept off the chain and can be deleted.
+- Patterns can still give people away. We say so before you choose, and you can use the app without coins.
+- A privacy expert checks this before we start.
+
+## What the law seems to say
+
+Our reading of public sources, not legal advice.
+
+- **EU crypto rules (MiCA)** don't ask for an official white paper when a coin is offered for free. A coin is not "free" if people must give personal data or another benefit for it. Whether helping in the community counts as a benefit is the first question for a lawyer.
+- That exception is lost when someone announces plans to bring the coin to a trading platform. So we don't have such plans, and won't hint at them.
+- **App Store.** Apple only allows wallets from developers enrolled as an organisation, and crypto apps may not pay people in coins for tasks. So veggie coins start in the web version only. The app in the stores works without them.
+- **Tax.** A gift without a price is probably simple. An accountant checks it.
+
+## What could go wrong
+
+- People may start trading anyway, or believe that the coin will be worth money. We keep saying that it won't.
+- Mistakes in the code can't always be undone.
+- Some people distrust crypto, for good reasons. For them, coins stay out of sight.
+- It can take time and money away from recipes and cooking. If it does, we stop.
+
+## Others who went before us
+
+Circles in Berlin and the Sarafu network in Kenya use blockchain for community currencies, and researchers have studied both. We want to talk to them before we build, and learn what didn't work.
+
+## Steps
+
+| Step | What | We go on only if |
+| --- | --- | --- |
+| 1. Paper | People read this draft and shoot holes in it | At least 20 testers think it adds something |
+| 2. Play | Coins inside the app, without a blockchain | People really give them away |
+| 3. Test network | The real technology with pretend coins | It is easy for someone who knows nothing about crypto |
+| 4. Checks | Lawyer, privacy expert, security check | All three say yes |
+| 5. Small start | 100 members, one season | It brings people together |
+| 6. Everyone | Open to all who want it | The members vote for it |
+
+## Open questions
+
+- [ ] The name: veggie coin, pea, sprout?
+- [ ] Which organisation issues it?
+- [ ] Which network?
+- [ ] What happens to coins of members who leave?
