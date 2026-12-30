@@ -68,7 +68,7 @@ We suggest the second way:
 - **Earn with your craft.** People may one day offer paid cooking lessons, dinners or produce in ordinary money, with ordinary rules.
 - **Buy together.** A group that orders beans and oats together saves money from day one.
 
-No blockchain has been chosen. The symbolic veggie coin is not a way to earn money. A coin for sale would need a separate decision by the users, a separate organisation and advice from a lawyer.
+No blockchain has been chosen. The symbolic veggie coin is not meant as a way to earn money, even though people are free to do what they like with their own coins. A coin for sale would need a separate decision by the users, a separate organisation and advice from a lawyer.
 
 ## When the founder can't go on
 

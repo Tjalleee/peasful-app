@@ -6,7 +6,7 @@
 
 A veggie coin is a thank-you you can hold. You get some when you help, and you give them to people who help you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
 
-It has no price. You can't buy it from us, we never sell it, and we won't bring it to an exchange. It is a symbol, like a pressed flower in a letter.
+You can't buy it from us, we never sell it, and we won't bring it to an exchange. We expect it to be worth nothing in money. It is a symbol, like a pressed flower in a letter. What you do with your own coins is up to you.
 
 ## Like vegetables, coins don't keep forever
 
@@ -26,13 +26,14 @@ People see "3 veggie coins from Sam, for the soup". The word blockchain is on th
 | Rule | Why |
 | --- | --- |
 | Never sold, no investors, no share set aside for the founder | Nobody gets in early to profit from those who come later |
-| Can only be sent to other members who chose coins | It is a circle of people, not a market |
+| You can send your coins to anyone, inside or outside Peasful | They are yours. We don't organise, promote or help with selling |
+| No limit to how many can exist, and always easy to earn | Everyone can join in, today or in ten years. It also means scarcity won't push up a price |
 | Fresh for one year, then compost | Giving beats saving |
 | A limit on how many you can receive per week | Fake accounts are less useful |
 | No influence on votes, roles or features | See [POINTS.md](POINTS.md) and the core values in [GOVERNANCE.md](GOVERNANCE.md) |
 | The rules are public, and changing them takes a vote | It belongs to everyone |
 
-"Can only be sent to members" also means that it can't be traded elsewhere. That is on purpose. People can always make deals outside the app, and we can't stop that completely.
+Because coins can move freely, someone may sell them one day. We neither forbid nor encourage it. If coins ever get a price, fake accounts will come to collect them. So there is a plan for that: a lower weekly limit, and a pause on new coins when earning is clearly being abused. The members decide about anything that lasts longer than a month.
 
 ## Technology
 
@@ -55,13 +56,15 @@ What is written on a blockchain can't be erased. So:
 Our reading of public sources, not legal advice.
 
 - **EU crypto rules (MiCA)** don't ask for an official white paper when a coin is offered for free. A coin is not "free" if people must give personal data or another benefit for it. Whether helping in the community counts as a benefit is the first question for a lawyer.
-- That exception is lost when someone announces plans to bring the coin to a trading platform. So we don't have such plans, and won't hint at them.
+- That exception is lost when someone announces plans to bring the coin to a trading platform. We have no such plans.
+- Coins that can be sent to anyone fall under more rules than coins that stay between members. The lawyer looks at this first.
 - **App Store.** Apple only allows wallets from developers enrolled as an organisation, and crypto apps may not pay people in coins for tasks. So veggie coins start in the web version only. The app in the stores works without them.
-- **Tax.** A gift without a price is probably simple. An accountant checks it.
+- **Tax.** A gift without a price is probably simple. If coins get a price, people may owe tax on what they receive or sell. An accountant checks it.
 
 ## What could go wrong
 
-- People may start trading anyway, or believe that the coin will be worth money. We keep saying that it won't.
+- The coin may get a price for a while. Then some people gain, and whoever bought last can lose. We never advise anyone to buy or to wait for a price.
+- Fake accounts may collect coins. See the plan above.
 - Mistakes in the code can't always be undone.
 - Some people distrust crypto, for good reasons. For them, coins stay out of sight.
 - It can take time and money away from recipes and cooking. If it does, we stop.
@@ -83,6 +86,7 @@ Circles in Berlin and the Sarafu network in Kenya use blockchain for community c
 
 ## Open questions
 
+- [ ] Free to send to anyone, as written here, or only between members? The first is simpler and freer, the second is safer
 - [ ] The name: veggie coin, pea, sprout?
 - [ ] Which organisation issues it?
 - [ ] Which network?
