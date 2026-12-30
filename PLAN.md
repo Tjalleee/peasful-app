@@ -58,6 +58,9 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Test-cook the 12 recipes | Founder, Others | Next |
 | Grow to 50 recipes, with dishes that were always vegan | AI drafts, Others cooks | To do |
 | Full recipes for every dish swap | AI drafts, Others cooks | To do |
+| What is in season by region, and tips based on what you like | AI | Done |
+| Check the season guide with growers, and add more regions | Others | To do |
+| Suggestions from your own and friends' recipes too | AI | To do |
 | Breakfast, lunch and snacks in the planner | AI | Next |
 | "Use up what I have" in the planner | AI | Next |
 | Real prices per portion, with a budget in the planner | AI, needs a price source | To do |
@@ -116,6 +119,8 @@ The design is in [SOCIAL.md](SOCIAL.md).
 | Two people to read reports | Founder, Others | Before any public post |
 | Legal check of platform duties | Others, needs money | Before launch |
 | "I made this", topics and action posts | AI | Later |
+| Discover page: suggestions chosen on the phone, each with a reason | AI | Later, after following works |
+| Notifications, off by default, with one weekly summary | AI, needs a server | Later |
 | Private profiles, follow requests and groups | AI, Others checks security | Later |
 
 ## Phase 9: The open cookbook

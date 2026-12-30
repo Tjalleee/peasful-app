@@ -7,7 +7,7 @@ It is an installable web app. It has no account, no server, no trackers and no d
 ## What works now
 
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
-- **Cook:** 12 recipes with filters for season, cost and time, for any number of people
+- **Cook:** 13 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
 - **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list
 - **My cookbook:** write your own recipes and send them to friends as a link, with a friendly check for animal products. Amounts scale, and you can make your own version of any recipe
 - **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
@@ -41,6 +41,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/backup.js` | Locked backup files |
 | `js/config.js` | Maker, source link and donation link |
 | `sw.js` | Offline use. Change `VERSION` with every release |
+| `js/season.js` | What grows when and where, and suggestions |
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
 | `GOVERNANCE.md` | How users decide together |

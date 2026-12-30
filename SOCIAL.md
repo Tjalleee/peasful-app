@@ -55,12 +55,40 @@ These are estimates to design with, not measurements.
 
 ## Simple, like Instagram
 
-- **Home:** posts from people you follow, newest first, with an end. No endless feed, no algorithm.
+- **Home:** posts from people you follow, newest first, with an end. No endless feed, no hidden algorithm.
+- **Discover:** a separate page with suggestions. See below.
 - **Post:** a photo, a recipe, or an action, with a few words.
 - **"I made this":** the heart of the app. You cook someone's recipe and answer with your photo. It says more than a like, and tells us which recipes work.
 - **Profile:** your recipes, your posts, your actions. No follower count on display.
 - **Following and requests:** follow public profiles, or ask to follow private ones.
 - **Topics instead of groups at first:** follow #budget, #baking or #berlin. Real groups can come later, once people look after them.
+
+## Suggestions without tricks
+
+Your home feed stays in order of time, and only shows people and topics you follow. Suggestions live on their own page, so you always know which is which.
+
+**What Discover shows**
+
+| Row | Based on |
+| --- | --- |
+| In season near you | The region you chose |
+| Because you liked this | What you would cook again |
+| Loved right now | Dishes many people would cook again |
+| Low cost this week | Season and price data |
+| New voices | Good recipes from people with few followers |
+| Something different | A dish unlike your usual, on purpose |
+
+**Rules**
+
+- Every suggestion says why you see it.
+- Your phone does the choosing. It downloads a public list of recipes and sorts it itself, so nobody else learns your taste.
+- You can say "less of this", clear what it learned, or turn suggestions off.
+- We never sort by what keeps people scrolling, and nobody can pay to be shown.
+- We don't rank dishes as "healthiest". That depends on the person and the rest of the day. We do say what is in a dish, such as beans or whole grains.
+
+**Notifications** are off until you turn them on, per kind: someone made your recipe, a new recipe from someone you follow closely, an action near you, or one weekly summary. Never "we miss you".
+
+Season, "because you liked this" and low cost already work in the app, for Peasful's own recipes.
 
 ## Activism
 

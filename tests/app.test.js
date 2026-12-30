@@ -4,11 +4,12 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
 import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
 import { animalWords, cleanDish, decodeDish, encodeDish } from '../js/cookbook.js';
+import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
-import { FACTS, IDEAS, GROWING, RECIPES, SWAPS } from '../js/content.js';
+import { FACTS, IDEAS, REGIONS, RECIPES, SWAPS } from '../js/content.js';
 import { amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
 
 const me = { id: 'aaaaaaaa11111111', name: 'Mira' }, friend = { id: 'bbbbbbbb22222222', name: 'Jonas 🌱' };
@@ -44,6 +45,22 @@ test('typed amounts scale, other numbers stay', () => {
 test('nobody gets more than three votes', () => {
   assert.deepEqual(clean({ votes: ['photos', 'photos', 'sync', 'prices', 'recipes'] }).votes, ['photos', 'sync', 'prices']);
   assert.equal(new Set(IDEAS.map(([k]) => k)).size, IDEAS.length);
+});
+test('seasons follow the place', () => {
+  const pumpkin = RECIPES.find((r) => r.id === 'pumpkin-dal');
+  assert.deepEqual(['nw', 'sh', 'other'].map((region) => inSeason(pumpkin, { month: 10, region })), [true, false, null]);
+  assert.deepEqual(['Europe/Copenhagen', 'Europe/Rome', 'Pacific/Auckland', 'America/New_York', ''].map(guessRegion), ['nw', 'south', 'sh', 'other', 'other']);
+  assert.equal(clean({ region: '<b>' }).region, '');
+});
+test('suggestions fit the person', () => {
+  const when = { month: 1, region: 'nw' }, ask = (x) => suggest({ made: {}, saved: [], ...when, ...x });
+  assert.equal(ask({}).length, 3);
+  const [first] = ask({ made: { 'pumpkin-dal': 'yes' } });
+  assert.match(first.why, /Because you like Pumpkin dal/);
+  for (const avoid of [['soy'], ['gluten'], ['nuts']]) for (const t of ask({ avoid, made: { 'lentil-bolognese': 'yes', 'tofu-noodles': 'no' } })) {
+    assert.ok(!t.r.has.includes(avoid[0])); assert.ok(!['lentil-bolognese', 'tofu-noodles'].includes(t.r.id)); assert.notEqual(inSeason(t.r, when), false);
+  }
+  assert.deepEqual(ask({ made: Object.fromEntries(RECIPES.map((r) => [r.id, 'yes'])) }), []);
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};
@@ -82,9 +99,9 @@ test('letters hold the person’s words and only what they ask for', () => {
 });
 test('plans keep allergies out, for every choice', () => {
   for (let month = 1; month <= 12; month++) for (const avoid of [['nuts'], ['soy'], ['gluten'], ['nuts', 'soy', 'gluten']]) for (let days = 1; days <= 7; days++) {
-    const p = makePlan({ days, people: 4, wants: ['pasta', 'tofu'], avoid, twice: days % 2 === 0, month });
+    const p = makePlan({ days, people: 4, wants: ['pasta', 'tofu'], avoid, twice: days % 2 === 0, month, region: 'nw' });
     assert.equal(p.meals.reduce((n, m) => n + m.days, 0), days);
-    for (const m of [...p.meals, ...changeMeal(p, 0, month).meals]) assert.ok(!RECIPES.find((r) => r.id === m.id).has.some((x) => avoid.includes(x)));
+    for (const m of [...p.meals, ...changeMeal(p, 0, { month, region: 'nw' }).meals]) assert.ok(!RECIPES.find((r) => r.id === m.id).has.some((x) => avoid.includes(x)));
   }
 });
 test('shopping list adds up the same thing once', () => {
@@ -95,7 +112,11 @@ test('shopping list adds up the same thing once', () => {
   assert.equal(amount(1, 'tin'), '1 tin'); assert.equal(amount(0, ''), '');
 });
 test('content is complete and honest', () => {
-  for (let m = 1; m <= 12; m++) { assert.ok(GROWING[m]); assert.ok(RECIPES.filter((r) => r.season.includes(m)).length >= 5); }
+  for (const [region, { months }] of Object.entries(REGIONS)) for (let month = 1; month <= 12; month++) {
+    assert.ok(!months || months[month - 1].length >= 4);
+    assert.ok(RECIPES.filter((r) => inSeason(r, { month, region }) !== false).length >= 6, `${region} ${month}`);
+  }
+  for (const r of RECIPES) for (const n of r.needs) assert.ok(REGIONS.nw.months.flat().includes(n), n);
   const animal = /\b(milk|butter|cheese|cream|egg|eggs|honey|chicken|beef|pork|fish|yoghurt)\b/i, fine = /(soy|oat|coconut) milk|peanut butter|without egg/gi;
   for (const r of RECIPES) {
     const all = [...r.items.map((i) => i[2]), ...r.steps].join(' ');

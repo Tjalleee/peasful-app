@@ -1,23 +1,24 @@
 // Picks meals for a few days and adds everything up into one shopping list.
 import { RECIPES } from './content.js';
+import { inSeason } from './season.js';
 
 export const WANTS = [['quick', 'Under 30 min'], ['season', 'In season'], ['pulses', 'Beans and lentils'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['soup', 'Soup and stew'], ['tofu', 'Tofu']];
 export const AVOID = [['nuts', 'Nuts and peanuts'], ['soy', 'Soy'], ['gluten', 'Gluten']];
 
 export const byId = (id) => RECIPES.find((r) => r.id === id);
-export const inSeason = (r, month) => r.season.includes(month);
 
-const fits = (r, want, month) => (want === 'quick' ? r.min <= 30 : want === 'season' ? inSeason(r, month) : r.tags.includes(want));
+const fits = (r, want, when) => (want === 'quick' ? r.min <= 30 : want === 'season' ? inSeason(r, when) === true : r.tags.includes(want));
 
 // Best matches first. Allergies are strict, wishes are not. Off-season dishes go last.
-export function rank({ wants, avoid, month }, random = Math.random) {
+export function rank({ wants, avoid, month, region }, random = Math.random) {
+  const when = { month, region };
   return RECIPES.filter((r) => !r.tags.includes('breakfast') && !r.has.some((h) => avoid.includes(h)))
-    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, month)).length + (inSeason(r, month) ? 0.5 : -2) + random() * 0.4 }))
+    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, when)).length + (inSeason(r, when) === false ? -2 : 0.5) + random() * 0.4 }))
     .sort((a, b) => b.score - a.score).map((x) => x.r);
 }
 
-export function makePlan({ days, people, wants, avoid, twice, month }, random = Math.random) {
-  const pool = rank({ wants, avoid, month }, random);
+export function makePlan({ days, people, wants, avoid, twice, month, region }, random = Math.random) {
+  const pool = rank({ wants, avoid, month, region }, random);
   const meals = [];
   for (let left = days, i = 0; left > 0 && pool.length; i++) {
     const d = twice ? Math.min(2, left) : 1;
@@ -27,9 +28,9 @@ export function makePlan({ days, people, wants, avoid, twice, month }, random = 
   return { people, wants, avoid, twice, meals, ticked: [] };
 }
 
-export function changeMeal(plan, index, month, random = Math.random) {
+export function changeMeal(plan, index, when, random = Math.random) {
   const used = plan.meals.map((m) => m.id);
-  const next = rank({ ...plan, month }, random).find((r) => !used.includes(r.id));
+  const next = rank({ ...plan, ...when }, random).find((r) => !used.includes(r.id));
   return next ? { ...plan, meals: plan.meals.map((m, i) => (i === index ? { ...m, id: next.id } : m)) } : plan;
 }
 

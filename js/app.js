@@ -3,11 +3,12 @@ import { createPod, encodePod, decodePod, mergePods, joinPod, podTotal } from '.
 import { lock, unlock } from './backup.js';
 import { findPlaces } from './places.js';
 import { writeLetter, ASKS, LANGUAGES } from './letter.js';
-import { RECIPES, SWAPS, FACTS, MONTHS, GROWING, IDEAS } from './content.js';
+import { RECIPES, SWAPS, FACTS, MONTHS, REGIONS, IDEAS } from './content.js';
 import { cleanDish, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
 import { MAKER, SOURCE_URL, DONATE_URL } from './config.js';
+import { growing, guessRegion, inSeason, suggest } from './season.js';
 import { scaleLine } from './scale.js';
-import { WANTS, AVOID, byId, inSeason, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
+import { WANTS, AVOID, byId, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
 
 let storage;
 try { storage = window.localStorage; } catch { storage = { getItem: () => null, setItem() { throw new Error('off'); }, removeItem() {} }; }
@@ -20,7 +21,7 @@ const ui = {
 const LOOKS = ['orange', 'green', 'gold', 'pink', 'red'];
 const $ = (s, root = document) => root.querySelector(s);
 const h = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const month = () => new Date().getMonth() + 1;
+const now = () => ({ month: new Date().getMonth() + 1, region: store.get().region || guessRegion() });
 const press = (act, v, label, on, cls = 'chip') => `<button class="${cls}" data-act="${act}" data-v="${h(v)}" aria-pressed="${!!on}">${h(label)}</button>`;
 const flip = (list, v) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
 const plate = (look) => `<svg class="${h(look)}" viewBox="0 0 72 72" aria-hidden="true"><circle class="p" cx="36" cy="36" r="35"/><circle class="f" cx="36" cy="36" r="25"/><circle class="b" cx="28" cy="31" r="6"/><circle class="b" cx="43" cy="29" r="5"/><circle class="b" cx="38" cy="45" r="7"/></svg>`;
@@ -29,7 +30,7 @@ const made = (id) => {
   return `<section class="card"><h2>I made this</h2><p>Would you cook it again?</p><div class="three">${press('made', `${id}:yes`, 'Yes', v === 'yes', 'pick')}${press('made', `${id}:tweak`, 'With changes', v === 'tweak', 'pick')}${press('made', `${id}:no`, 'No', v === 'no', 'pick')}</div><p class="small" aria-live="polite">${{ yes: 'Lovely. You can find it under "Cook again".', tweak: 'Tell others what you changed: make your own version.', no: 'Good to know. Not every dish is for everyone.' }[v] ?? 'Only saved on this phone for now.'}</p><a class="back" href="#version-${id}">Make my own version</a></section>`;
 };
 const servings = (n) => `<div class="person"><h2>For ${n} ${n === 1 ? 'person' : 'people'}</h2><div class="chips"><button class="chip" data-act="fewer" aria-label="Fewer people">−</button><button class="chip" data-act="more" aria-label="More people">+</button></div></div>`;
-const effort = (r) => [r.cost === 1 ? 'Low cost' : 'Medium cost', inSeason(r, month()) ? 'in season' : 'not in season', `${r.min} min`, r.pots === 1 ? 'one pot' : ''].filter(Boolean).join(', ');
+const effort = (r) => [r.cost === 1 ? 'Low cost' : 'Medium cost', r.needs.length ? { true: 'in season', false: 'not in season' }[inSeason(r, now())] : 'all year', `${r.min} min`, r.pots === 1 ? 'one pot' : ''].filter(Boolean).join(', ');
 const recipeCard = (r, extra = '') => `<a class="recipe" href="#recipe-${r.id}">${plate(r.look)}<div><h3>${h(r.name)}</h3><p class="small">${h(extra || effort(r))}</p></div></a>`;
 
 function podPicture(pod, meId) {
@@ -53,12 +54,14 @@ const views = {
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
-    const m = month(), saved = store.get().saved, on = ui.filters;
-    const tests = { cheap: (r) => r.cost === 1, season: (r) => inSeason(r, m), quick: (r) => r.min <= 30, pot: (r) => r.pots <= 1, saved: (r) => saved.includes(r.id), again: (r) => store.get().made[r.id] === 'yes' };
+    const { month, region } = now(), s = store.get(), saved = s.saved, on = ui.filters, fresh = growing({ month, region });
+    const tips = suggest({ made: s.made, saved, avoid: s.plan?.avoid ?? ui.form.avoid, month, region });
+    const tests = { cheap: (r) => r.cost === 1, season: (r) => inSeason(r, now()) !== false, quick: (r) => r.min <= 30, pot: (r) => r.pots <= 1, saved: (r) => saved.includes(r.id), again: (r) => store.get().made[r.id] === 'yes' };
     const list = RECIPES.filter((r) => on.every((k) => tests[k](r)));
     const names = [['cheap', 'Low cost'], ['season', 'In season'], ['quick', 'Under 30 min'], ['pot', 'One pot'], ['saved', 'Saved'], ['again', 'Cook again']];
-    return ['Cook', `<h1 tabindex="-1">What's growing now</h1><p>${MONTHS[m - 1]} in Germany: ${GROWING[m]}.</p>
+    return ['Cook', `<h1 tabindex="-1">What's growing now</h1><p>${fresh ? `${MONTHS[month - 1]}: ${fresh.join(', ')}.` : "We don't know yet what grows where you live. Your local market does."}</p><details><summary>${h(REGIONS[region].name)}. Change this</summary><div class="field"><label for="region">Where do you live?</label><select id="region" data-in="region">${Object.entries(REGIONS).map(([k, r]) => `<option value="${k}" ${k === region ? 'selected' : ''}>${h(r.name)}</option>`).join('')}</select></div><p class="small">${s.region ? '' : "We guessed this from your phone's clock. "}A rough guide. It stays on this phone.</p></details>
       <a class="main" href="#plan">Plan my cooking and shopping</a><div class="two"><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#eat-out">Eat out for less</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#new-dish">Share my recipe</a></div>
+      ${tips.length ? `<h2>Tips for you</h2><div class="list">${tips.map((t) => recipeCard(t.r, t.why)).join('')}</div><p class="small">Worked out on this phone, from what you saved and would cook again.</p><h2>All recipes</h2>` : ''}
       <div class="chips" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
       <p class="small" aria-live="polite">${list.length === 1 ? '1 recipe' : `${list.length} recipes`}</p><div class="list">${list.map((r) => recipeCard(r)).join('') || '<p>Nothing fits all of that. Try fewer filters.</p>'}</div>`, 'cook'];
   },
@@ -204,7 +207,7 @@ const views = {
       <section class="card"><h2>Open to everyone</h2><p>Started by ${h(MAKER)}. The code is open source under the AGPL, and the recipes and texts are free to share under CC BY-SA 4.0, like Wikipedia.</p><a href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
   },
   privacy() {
-    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds your pod's nicknames and meal counts.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your picks and idea.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
+    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds your pod's nicknames and meal counts.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your picks and idea.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
   },
 };
 
@@ -267,8 +270,8 @@ const acts = {
   days: (v) => step(ui.form, 'days', v, 7), eaters: (v) => step(ui.form, 'people', v, 12),
   twice: () => { ui.form.twice = !ui.form.twice; },
   want: (v) => { ui.form.wants = flip(ui.form.wants, v); }, avoid: (v) => { ui.form.avoid = flip(ui.form.avoid, v); },
-  make: () => { store.update((s) => { s.plan = makePlan({ ...ui.form, month: month() }); }); ui.people = ui.form.people; render(true); },
-  other: (v) => { const old = store.get().plan, next = changeMeal(old, Number(v), month()); if (next === old) toast('No other dish fits. Try a new plan with fewer things left out.'); else store.update((s) => { s.plan = next; }); },
+  make: () => { store.update((s) => { s.plan = makePlan({ ...ui.form, ...now() }); }); ui.people = ui.form.people; render(true); },
+  other: (v) => { const old = store.get().plan, next = changeMeal(old, Number(v), now()); if (next === old) toast('No other dish fits. Try a new plan with fewer things left out.'); else store.update((s) => { s.plan = next; }); },
   tick: (v) => store.update((s) => { s.plan.ticked = flip(s.plan.ticked, v); }),
   'copy-list': () => copy(listAsText(shoppingList(store.get().plan)), 'Shopping list copied.'),
   'new-plan': () => { store.update((s) => { s.plan = null; }); render(true); },
@@ -361,6 +364,7 @@ document.addEventListener('submit', async (e) => {
 document.addEventListener('input', (e) => {
   const k = e.target.dataset.in;
   if (!k) return;
+  if (k === 'region') { store.update((s) => { s.region = e.target.value; }); render(); return; }
   if (k === 'body') ui.letter.body = e.target.value; else ui[k] = e.target.value;
   if (k === 'swapText') { const at = e.target.selectionStart; render(); $('#dish').setSelectionRange(at, at); }
 });
