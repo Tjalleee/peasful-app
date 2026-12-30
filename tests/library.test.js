@@ -5,6 +5,8 @@ import { findRecipes, openRecipe, plainText, readRecipe } from '../js/library.js
 import { animalWords, cleanDish, cleanWiki } from '../js/cookbook.js';
 import { clean } from '../js/store.js';
 import { FIRST, wordsIn } from '../js/learn.js';
+import { REWARDS, isOpen, justOpened, nextReward } from '../js/rewards.js';
+import { writeLetter } from '../js/letter.js';
 import { deviceOf } from '../js/install.js';
 import { judge, linksIn } from '../tools/check-links.mjs';
 
@@ -68,4 +70,11 @@ test('every device gets its own steps, and every file works offline', () => {
   assert.equal(deviceOf('Mozilla/5.0 (Linux; Android 16)'), 'android'); assert.equal(deviceOf('Windows NT 10.0'), 'windows'); assert.equal(deviceOf('X11; Linux'), 'linux');
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   for (const f of readdirSync(new URL('../js/', import.meta.url))) assert.ok(sw.includes(`'${f.replace('.js', '')}'`), `${f} is missing in sw.js`);
+});
+test('peas open rewards, and older saved data keeps its days', () => {
+  assert.equal(nextReward(0).id, 'play'); assert.equal(nextReward(99), null); assert.equal(justOpened(3).id, 'animals'); assert.equal(justOpened(4), null);
+  assert.ok(isOpen(REWARDS[1], 3) && !isOpen(REWARDS[1], 2) && isOpen(REWARDS[1], 0, ['animals']));
+  const old = { me: { id: 'aaaaaaaa', name: 'M' }, pod: { id: 'bbbbbbbb', name: 'P', challenge: { kind: 'compost', days: 7, start: '2026-12-30' }, members: { aaaaaaaa: { name: 'M', done: [0, 1] } } } };
+  assert.equal(clean(old).peas, 2); assert.equal(clean({ ...old, peas: 9 }).peas, 9); assert.equal(clean({ peas: -4 }).peas, 0); assert.equal(clean(old).pod.challenge.kind, 'compost');
+  for (const lang of ['en', 'de', 'nl']) { const l = writeLetter({ lang, why: '', asks: ['veg', 'cages'], name: '', topic: 'animals' }); assert.match(l.body, /2026/); assert.doesNotMatch(l.body, /VAT|Mehrwertsteuer|btw/); }
 });

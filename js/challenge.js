@@ -1,7 +1,7 @@
 // A challenge you take on with someone: what, for how many days, from when.
 import { dayKey, text } from './store.js';
 
-export const KINDS = { meal: 'One plant-based meal a day', dinner: 'Plant-based dinners', day: 'Fully plant-based days', own: 'Our own goal' };
+export const KINDS = { meal: 'One plant-based meal a day', dinner: 'Plant-based dinners', day: 'Fully plant-based days', waste: 'Throw away no food', compost: 'Compost our kitchen scraps', local: 'Cook something local and in season', own: 'Our own goal' };
 export const LENGTHS = [3, 7, 14, 30];
 const utc = (d) => { const [y, m, n] = d.split('-').map(Number); return Date.UTC(y, m - 1, n); };
 

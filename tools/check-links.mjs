@@ -20,6 +20,8 @@ export function judge(url, status, finalUrl) {
   if (new URL(url).pathname.length > 1 && new URL(finalUrl).pathname === '/') return ['broken', 'the page is gone, it goes to the front page'];
   return ['ok', ''];
 }
+// On GitHub, problems also show up as notes that everyone can read.
+const say = (state, line) => { console.log(`${state.padEnd(7)} ${line}`); if (process.env.GITHUB_ACTIONS) console.log(`::${{ ok: 'notice', unsure: 'warning', broken: 'error' }[state]}::${line}`); };
 async function visit(url) {
   for (let i = 0; i < 2; i++) {
     try {
@@ -35,12 +37,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const folder = new URL('../js/', import.meta.url);
   const all = [...new Set(readdirSync(folder).filter((f) => f.endsWith('.js')).flatMap((f) => linksIn(readFileSync(new URL(f, folder), 'utf8'))))].sort();
   let broken = 0;
-  for (const url of all) { const [state, why] = await visit(url); if (state === 'broken') broken++; console.log(`${state.padEnd(7)} ${url}${why ? `  (${why})` : ''}`); }
+  for (const url of all) { const [state, why] = await visit(url); if (state === 'broken') broken++; say(state, `${url}${why ? `  (${why})` : ''}`); }
   try {
     const list = await findRecipes(), beans = await findRecipes('beans'), one = await openRecipe('Red Lentil Soup');
     if (list.length < 100 || !beans.length || beans.length >= list.length) throw new Error(`only ${list.length} recipes, ${beans.length} with beans`);
-    console.log(`ok      free library: ${list.length} recipes, ${beans.length} with beans, "${one.name}" opens with ${one.steps.length} steps`);
-  } catch (e) { broken++; console.log(`broken  free library (${e.message})`); }
+    say('ok', `free library: ${list.length} recipes, ${beans.length} with beans, "${one.name}" opens with ${one.steps.length} steps`);
+  } catch (e) { broken++; say('broken', `free library (${e.message})`); }
   console.log(`\n${all.length} links checked, ${broken} broken.`);
   process.exitCode = broken ? 1 : 0;
 }

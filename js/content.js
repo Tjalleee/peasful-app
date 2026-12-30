@@ -100,6 +100,7 @@ export const FACTS = [
   { t: 'About three in four farmed land animals live on factory farms.', s: 'Our World in Data', u: 'https://ourworldindata.org/how-many-animals-are-factory-farmed', k: 'Estimate, because few countries count this' },
   { t: 'Farmed animals cause about 12% of the greenhouse gas that comes from people.', s: 'Food and Agriculture Organization, 2023', u: 'https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/', k: 'UN estimate for 2015. Other studies come out higher' },
   { t: 'Farming threatens 24,000 of the 28,000 species that are at risk of extinction.', s: 'UN Environment Programme, 2021', u: 'https://www.unep.org/en/news-and-stories/press-release/our-global-food-system-primary-driver-biodiversity-loss', k: 'All farming together, not only animals' },
+  { t: 'Six in ten kilos of wasted food come from homes. On average, that is 79 kg per person every year.', s: 'UN Environment Programme, 2024', u: 'https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report', k: 'Estimate for 2022' },
   { t: 'At least 1.3 billion people earn a living with farmed animals. A fair change includes them.', s: 'Food and Agriculture Organization', u: 'https://www.fao.org/animal-production', k: 'UN estimate' },
 ];
 

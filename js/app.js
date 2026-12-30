@@ -2,7 +2,7 @@ import { createStore, dayKey, text, newId, FEELINGS, lowForTwoWeeks, clean } fro
 import { createPod, encodePod, decodePod, mergePods, joinPod, podTotal } from './pod.js';
 import { lock, unlock } from './backup.js';
 import { findPlaces } from './places.js';
-import { writeLetter, ASKS, LANGUAGES } from './letter.js';
+import { writeLetter, ASKS, ANIMAL_ASKS, LANGUAGES } from './letter.js';
 import { RECIPES, SWAPS, FACTS, MONTHS, REGIONS, IDEAS, CHALLENGES } from './content.js';
 import { cleanTable, encodeTable, decodeTable, encodeRequest, decodeRequest, addRequest, decide, free, MAX_GROUP } from './table.js';
 import { cleanDish, cleanWiki, cleanVideo, sayPlant, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
@@ -13,6 +13,7 @@ import { growing, guessRegion, inSeason, suggest } from './season.js';
 import { scaleLine } from './scale.js';
 import { findRecipes, openRecipe } from './library.js';
 import { FIRST, HELP, ART, wordsIn } from './learn.js';
+import { REWARDS, isOpen, nextReward, justOpened, ECONOMY, CANTEEN, HOST, COMPOST } from './rewards.js';
 import { LINKS } from './links.js';
 import { DEVICES, deviceOf } from './install.js';
 import { WANTS, AVOID, byId, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
@@ -23,7 +24,7 @@ const store = createStore(storage);
 const ui = {
   filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
-  why: '', asks: ['veg'], lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
+  why: '', asks: ['veg', 'switch', 'meals'], topic: '', canteen: CANTEEN, lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
   free: { list: null, search: '', note: '', name: '', dish: null }, installer: null, steps: null, question: '', art: Math.floor(Math.random() * ART.length),
 };
 const PLANT_NOTE = (steps) => { const odd = animalWords(steps).filter((w) => w !== 'mince'); return odd.length ? `<p class="small">The steps mention ${odd.map(h).join(', ')}. Use the plant version, or leave it out.</p>` : ''; };
@@ -40,8 +41,9 @@ function challengeCard(s) {
   const who = others.length ? `With ${others.map(h).join(', ')}` : 'Just you, for now';
   if (d < 0) return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>${h(goalText(c))}</b>, ${c.days} days. ${who}.</p><p>You start on ${shortDate(c.start)}. Time to plan something tasty.</p></section>`;
   const done = me.done.includes(d);
-  return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>Day ${d + 1} of ${c.days}.</b> ${h(goalText(c))}. ${who}.</p><button class="pea-button" data-act="done" aria-pressed="${done}">${done ? 'Done today' : 'Mark today as done'}</button><p aria-live="polite">${done ? (others.length ? 'Easy peasy. Let the others know?' : 'Lovely. What was the best bite?') : 'Skipping a day is fine. Tomorrow is a new one.'}</p></section>`;
+  return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>Day ${d + 1} of ${c.days}.</b> ${h(goalText(c))}. ${who}.</p><button class="pea-button" data-act="done" aria-pressed="${done}">${done ? 'Done today' : 'Mark today as done'}</button><p aria-live="polite">${done ? (others.length ? 'Easy peasy. Let the others know?' : 'Lovely. What was the best bite?') : 'Skipping a day is fine. Tomorrow is a new one.'}</p>${c.kind === 'compost' ? '<p><a href="#compost">How composting works</a></p>' : c.kind === 'local' ? '<p><a href="#cook">See what is in season</a></p>' : ''}<p class="small"><a href="#rewards">${rewardLine(s.peas)}</a></p></section>`;
 }
+const rewardLine = (peas) => { const n = nextReward(peas); return n ? `${n.need - peas} more ${n.need - peas === 1 ? 'pea opens' : 'peas open'}: ${n.name}` : 'You opened everything. See your rewards'; };
 const canGive = /^https:\/\//.test(DONATE_URL);
 const LOOKS = ['orange', 'green', 'gold', 'pink', 'red'];
 const $ = (s, root = document) => root.querySelector(s);
@@ -140,6 +142,27 @@ const views = {
     if (odd.length) return [d.name, `${back}<h1 tabindex="-1">${h(d.name)}</h1><section class="good"><p><b>We leave this one out.</b> It is listed as vegan, but it mentions ${odd.map(h).join(', ')}. That can be a plant version, or a mistake on the page.</p></section>${page}<p class="small">Anyone can improve a page on Wikibooks, you too.</p>`, 'cook'];
     return [d.name, `${back}<h1 tabindex="-1">${h(d.name)}</h1>${d.info ? `<p>${h(d.info)}</p>` : ''}${recipeBody(d)}
       ${kept ? `<a class="main" href="#my-${kept.id}">In my cookbook</a>` : '<button class="main" data-act="keep-free">Keep for offline</button>'}<button class="plain" data-act="share-free" data-v="${h(d.wiki)}">Send to friends</button>${credit(d)}`, 'cook'];
+  },
+  rewards() {
+    const { peas, early } = store.get();
+    return ['Rewards', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What your peas open</h1><p>You filled ${peas} ${peas === 1 ? 'pea' : 'peas'} so far. Each one is a day you did what you planned. A missed day takes nothing away.</p>
+      ${REWARDS.map((r) => (isOpen(r, peas, early) ? `<a class="door" href="#${r.to}"><b>${h(r.name)}</b><span>${h(r.what)}</span></a>` : `<section class="card"><h2>${h(r.name)}</h2><p>${h(r.what)}</p><p class="small">Opens at ${r.need} peas.</p><button class="link" data-act="early" data-v="${r.id}" aria-label="Open ${h(r.name)} now">Can't wait? Open it now</button></section>`)).join('')}
+      <p class="small">Nothing here is really locked. The peas are for the fun of it.</p>`, 'together'];
+  },
+  compost() {
+    return ['Composting', `<a class="back" href="#together">Together</a><h1 tabindex="-1">From peel to soil</h1><p>Your onion skins can feed next year's herbs. It is easier than it sounds, and more fun when you compare heaps with a friend.</p>
+      <section class="card"><h2>What goes in</h2><p><b>Greens:</b> ${COMPOST.green}.</p><p><b>Browns:</b> ${COMPOST.brown}.</p><p><b>Leave out:</b> ${COMPOST.out}.</p><p class="small">For a heap or bin outside. Bokashi, worm bins and public collections have their own lists.</p></section>
+      <section class="card"><h2>How it works</h2><ol class="steps">${COMPOST.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>
+      ${store.get().pod ? '' : '<button class="main" data-act="try-compost">Do it with someone</button>'}<p class="small">Based on <a href="${COMPOST.url}" target="_blank" rel="noreferrer">home composting advice from the US environment agency</a>. Rules for collections differ per town.</p>`, 'together'];
+  },
+  economy() {
+    return ['A fairer food economy', `<a class="back" href="#rewards">Rewards</a><h1 tabindex="-1">Seven ways to a fairer food economy</h1><p>Pick one that sounds like fun. Food tastes different when you know who grew it.</p>${ECONOMY.map(([t, x]) => `<section class="card"><h2>${h(t)}</h2><p>${h(x)}</p></section>`).join('')}`, 'together'];
+  },
+  canteen() {
+    return ['A message to your canteen', `<a class="back" href="#rewards">Rewards</a><h1 tabindex="-1">Ask your canteen</h1><p>A friendly question from someone who eats there works better than a complaint. Two or three people asking works even better.</p><section class="card"><div class="field"><label for="canteen">Change anything you like</label><textarea id="canteen" data-in="canteen" rows="14">${h(ui.canteen)}</textarea></div><button class="main" data-act="copy-canteen">Copy the message</button><p class="small">You send it yourself. The app keeps no copy.</p></section>`, 'together'];
+  },
+  host() {
+    return ['Start something', `<a class="back" href="#rewards">Rewards</a><h1 tabindex="-1">Start something where you live</h1><p>One dinner a month. That is how a lot of good things began.</p><section class="card"><ol class="steps">${HOST.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section><a class="main" href="#new-table">Set the first table</a>`, 'together'];
   },
   learn() {
     return ['Start from scratch', `<a class="back" href="#cook">Cook</a><h1 tabindex="-1">You can cook. Let's start.</h1><p>Never held a proper knife? Lived on snacks and takeaway? Good, then there is a lot of fun ahead. Take one dish, take your time, and ask anything.</p>
@@ -258,7 +281,7 @@ const views = {
         ${alone && d < c.days ? `<section class="good"><h2>Who will you ask?</h2><p>Someone you eat with, see at work or call often. You only need one person who says "sure, why not".</p><button class="dark" data-act="share">Send the invitation</button><p>No one in mind yet? Start on your own and ask someone along the way. Or meet people at an <a href="#tables">open table</a>.</p></section>` : ''}
         <section class="card">${Object.entries(pod.members).map(([id, m]) => `<div class="stack"><div class="person"><b>${h(m.name)}${id === s.me.id ? ' (you)' : ''}</b><span>${m.done.length} of ${c.days}</span></div><div class="peas" aria-hidden="true">${Array.from({ length: c.days }, (_, i) => `<i class="${m.done.includes(i) ? 'full' : i === d ? 'now' : ''}"></i>`).join('')}</div></div>`).join('')}</section>
         ${alone ? '' : `<button class="main" data-act="share">Send my update</button><button class="plain" data-act="help">Ask for a hand</button><p class="small">Your friends see your progress when you send an update. The message holds nicknames, the goal and which days are done.</p>`}${paste}
-        <a class="dark" href="#tables">Eat together: open tables</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
+        <a class="dark" href="#tables">Eat together: open tables</a><a class="back" href="#rewards">What your peas open</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
     }
     const total = podTotal(pod), mine = pod.members[s.me.id]?.meals ?? 0, done = total >= pod.goal;
     return ['Together', `<h1 tabindex="-1">${h(pod.name)}</h1><a class="dark" href="#tables">Eat together: open tables</a><section class="deep"><p>Our goal: ${pod.goal} plant-based meals</p><p class="big">${total} so far</p><progress max="${pod.goal}" value="${Math.min(total, pod.goal)}" aria-label="Meals shared"></progress><p>${done ? 'You did it. Pick your reward: cook a big meal together, give one to a food bank, or <a href="#change">write a letter</a>.' : 'When you get there, you choose what to do with it.'}</p></section>
@@ -302,13 +325,14 @@ const views = {
       <div class="field"><label for="gn">How many people?</label><input id="gn" name="n" type="number" inputmode="numeric" min="1" max="${MAX_GROUP}" value="1" required></div><div class="field"><label for="gdiet">Allergies the host must know about (optional)</label><input id="gdiet" name="diet" maxlength="120"></div>
       ${t.kind === 'home' ? '<label class="check"><input type="checkbox" name="adult" required>Everyone in my group is 18 or older</label>' : ''}<button class="main">Make my request</button><p class="small">This makes a message for you to send back to the host. Only they get it.</p></form>${SAFE}`, 'together'];
   },
-  change() {
-    const l = ui.letter;
-    return ['Change', `<h1 tabindex="-1">Make vegetables cheaper</h1><p>Write to your representative in your own words. Personal letters carry more weight than copied ones.</p>
-      <form class="card" data-form="letter"><div class="field"><label for="why">Why does this matter to you?</label><textarea id="why" data-in="why" rows="4" required maxlength="1500" placeholder="For example, what your weekly shop costs">${h(ui.why)}</textarea></div>
-      <fieldset><legend>What would you like to ask for?</legend>${ASKS.map(([k, t]) => `<label class="check"><input type="checkbox" id="ask-${k}" data-act="ask" data-v="${k}" ${ui.asks.includes(k) ? 'checked' : ''}>${t}</label>`).join('')}</fieldset>
+  change(topic = '') {
+    if (ui.topic !== topic) { ui.topic = topic; ui.letter = null; }
+    const l = ui.letter, animals = topic === 'animals', asks = animals ? ANIMAL_ASKS : ASKS;
+    return ['Change', `${animals ? '<a class="back" href="#rewards">Rewards</a>' : ''}<h1 tabindex="-1">${animals ? 'A letter for the animals' : 'Make vegetables cheaper'}</h1>${animals ? '<p>In December 2026, the European Commission <a href="https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en" target="_blank" rel="noreferrer">proposed a ban on cages for poultry</a>. The European Parliament and the member states decide what becomes of it.</p>' : ''}<p>Write to your representative in your own words. Personal letters carry more weight than copied ones.</p>
+      <form class="card" data-form="letter"><div class="field"><label for="why">Why does this matter to you?</label><textarea id="why" data-in="why" rows="4" required maxlength="1500" placeholder="${animals ? 'For example, an animal you knew' : 'For example, what your weekly shop costs'}">${h(ui.why)}</textarea></div>
+      <fieldset><legend>What would you like to ask for?</legend>${asks.map(([k, t]) => `<label class="check"><input type="checkbox" id="ask-${k}" data-act="ask" data-v="${k}" ${ui.asks.includes(k) ? 'checked' : ''}>${t}</label>`).join('')}</fieldset>
       <div class="field"><label for="lang">Language of the letter</label><select id="lang" data-in="lang">${LANGUAGES.map(([c, n]) => `<option value="${c}" ${c === ui.lang ? 'selected' : ''}>${n}</option>`).join('')}</select></div><button class="main">Write my letter</button></form>
-      <details><summary>See the arguments on both sides</summary><p>For: studies expect better diets and lower emissions when vegetables get cheaper and meat gets dearer. Against: food taxes weigh more on people with low incomes, can hurt farmers, and some feel the state shouldn't steer what we eat.</p></details>
+      <details><summary>See the arguments on both sides</summary><p>${animals ? 'For: animals can suffer, and many people want them to have better lives. Against: better housing costs farmers money, food may get dearer, and imports from places with weaker rules could take over.</p></details>' : `For: studies expect better diets and lower emissions when vegetables get cheaper and meat gets dearer. Against: food taxes weigh more on people with low incomes, can hurt farmers, and some feel the state shouldn't steer what we eat.</p></details>`}
       ${l ? `<section class="card"><h2>Your letter</h2><div class="field"><label for="body">Change anything you like</label><textarea id="body" data-in="body" rows="14">${h(l.body)}</textarea></div><button class="main" data-act="copy-letter">Copy the letter</button><button class="plain" data-act="mail">Open in my email app</button>
       <p>Find who represents you: <a href="https://www.bundestag.de/abgeordnete" target="_blank" rel="noreferrer">Bundestag</a>, <a href="https://www.tweedekamer.nl/kamerleden_en_commissies/alle_kamerleden" target="_blank" rel="noreferrer">Tweede Kamer</a>, <a href="https://www.europarl.europa.eu/meps/en/home" target="_blank" rel="noreferrer">European Parliament</a>.</p><p class="small">You send it yourself. The app keeps no copy once you close it.</p></section>` : ''}`, 'change'];
   },
@@ -386,6 +410,7 @@ function route() {
   if (hash.startsWith('dinner-') || hash.startsWith('guest-')) { const to = openTable(location.hash); return to ? ['table', to.slice(6)] : ['tables']; }
   if (hash.startsWith('table-')) return ['table', hash.slice(6)];
   if (hash.startsWith('free-') && cleanWiki(hash.slice(5))) return ['free-recipe', cleanWiki(hash.slice(5))];
+  if (hash === 'for-animals') return ['change', 'animals'];
   if (hash.startsWith('first-')) return ['first', hash.slice(6)];
   if (hash.startsWith('my-')) return ['dish', hash.slice(3)];
   if (hash.startsWith('version-')) return ['new-dish', '', hash.slice(8)];
@@ -527,7 +552,15 @@ const acts = {
   tell: (v) => { const [tid, gid] = v.split(':'), t = store.get().tables.find((x) => x.id === tid), g = t.guests.find((x) => x.id === gid); return send(`Hi ${g.name}, you're welcome${g.n > 1 ? ` with your group of ${g.n}` : ''}! ${t.dish}, ${when(t)}. The address is: `, '', 'Copied. Add the address and send it to your guest.'); },
   'table-yes': (v) => { store.update((s) => { s.tables = s.tables.filter((t) => t.id !== v); }); ui.drop = ''; go('tables'); },
   kind: (v) => { ui.buddy.kind = v; }, length: (v) => { ui.buddy.days = Number(v); },
-  done: () => store.update((s) => { const m = s.pod.members[s.me.id]; m.done = toggleDay(m.done, dayOf(s.pod.challenge)); m.at = Date.now(); }),
+  done: () => {
+    const before = store.get().peas;
+    store.update((s) => { const m = s.pod.members[s.me.id], n = m.done.length; m.done = toggleDay(m.done, dayOf(s.pod.challenge)); s.peas = Math.max(0, s.peas + m.done.length - n); m.at = Date.now(); });
+    const { peas } = store.get(), r = peas > before ? justOpened(peas) : null;
+    if (r) toast(`You opened something: ${r.name}.`);
+  },
+  early: (v) => { store.update((s) => { s.early = [...new Set([...s.early, v])]; }); },
+  'try-compost': () => { ui.buddy.kind = 'compost'; go('buddy'); },
+  'copy-canteen': () => copy(ui.canteen, 'Message copied.'),
   help: () => send('I could use a hand with our challenge today. Do you have a tip, or shall we eat together?', '', 'Copied. Send it to your buddy.'),
   again: () => { store.update((s) => { s.pod = null; }); ui.buddy.start = ''; go('buddy'); },
   leave: () => { store.update((s) => { s.pod = null; }); render(true); }, 'no-join': () => { ui.invite = null; render(true); },
@@ -589,7 +622,7 @@ const forms = {
     store.update((s) => { s.me.name ||= dish.by; const i = s.dishes.findIndex((x) => x.id === dish.id && x.own); if (i < 0) s.dishes.push(dish); else s.dishes[i] = dish; });
     ui.hint = null; ui.draft = null; toast('Saved in your cookbook.'); go(`my-${dish.id}`);
   },
-  letter() { if (!ui.asks.length) { toast('Pick at least one thing to ask for.'); return; } ui.letter = writeLetter({ lang: ui.lang, why: ui.why, asks: ui.asks, name: store.get().me.name }); render(); $('#body').focus(); },
+  letter() { if (!(ui.topic === 'animals' ? ANIMAL_ASKS : ASKS).some(([k]) => ui.asks.includes(k))) { toast('Pick at least one thing to ask for.'); return; } ui.letter = writeLetter({ lang: ui.lang, why: ui.why, asks: ui.asks, name: store.get().me.name, topic: ui.topic }); render(); $('#body').focus(); },
   name(d) { store.update((s) => { s.me.name = text(d.get('name'), 24); const m = s.pod?.members[s.me.id]; if (m && s.me.name) { m.name = s.me.name; m.at = Date.now(); } }); toast('Saved.'); },
   async backup(d) {
     const file = new Blob([await lock(store.get(), d.get('pw'))], { type: 'application/json' }), a = document.createElement('a');
