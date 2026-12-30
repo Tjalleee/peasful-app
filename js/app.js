@@ -17,6 +17,7 @@ import { REWARDS, isOpen, nextReward, justOpened, ECONOMY, CANTEEN, HOST, COMPOS
 import { calendarFile, decodeIdea, encodeIdea } from './invite.js';
 import { GUIDE, TOPICS, findAnswers } from './guide.js';
 import { change, left } from './strategy.js';
+import { DEEDS, WEEK_MAX, makeKey, newAsk, encodeAsk, decodeAsk, confirmDeed, encodeProof, decodeProof, accept } from './coin.js';
 import { LINKS } from './links.js';
 import { DEVICES, deviceOf } from './install.js';
 import { WANTS, AVOID, byId, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
@@ -28,7 +29,7 @@ const ui = {
   filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
   why: '', asks: ['veg', 'switch', 'meals'], topic: '', canteen: CANTEEN, lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
-  free: { list: null, search: '', note: '', name: '', dish: null }, guideText: '', tag: '', installer: null, steps: null, question: '', art: Math.floor(Math.random() * ART.length),
+  free: { list: null, search: '', note: '', name: '', dish: null }, deed: null, guideText: '', tag: '', installer: null, steps: null, question: '', art: Math.floor(Math.random() * ART.length),
 };
 const PLANT_NOTE = (steps) => { const odd = animalWords(steps).filter((w) => w !== 'mince'); return odd.length ? `<p class="small">The steps mention ${odd.map(h).join(', ')}. Use the plant version, or leave it out.</p>` : ''; };
 const wordList = (lines) => { const w = wordsIn(lines); return w.length ? `<details class="card"><summary>Kitchen words in this recipe</summary><dl>${w.map(([k, v]) => `<dt><b>${h(k)}</b></dt><dd>${h(v)}</dd>`).join('')}</dl></details>` : ''; };
@@ -167,6 +168,24 @@ const views = {
       <section class="card"><h2>What a country host does</h2><ul class="steps"><li>Translate, or check a translation</li><li>Tell us which dishes and ingredients belong</li><li>Find cooks, a dietitian and community kitchens</li><li>Point out what we get wrong</li></ul><p>Do what you like, for as long as you like. You are not a legal representative. That is a separate job, with a contract.</p></section>
       <form class="card" data-form="country"><div class="field"><label for="cland">Which country?</label><input id="cland" name="land" required maxlength="60" autocomplete="country-name"></div><div class="field"><label for="clang">Which languages do you speak well?</label><input id="clang" name="langs" maxlength="100"></div><div class="field"><label for="chelp">What would you enjoy doing?</label><textarea id="chelp" name="help" rows="3" maxlength="400"></textarea></div><button class="main">Make my message</button><p class="small">This makes a message that you send yourself, to whoever told you about Peasful. The app keeps no copy.</p></form>`, 'today'];
   },
+  coins() {
+    const { key, asks, coins } = store.get().purse, n = coins.length;
+    const intro = '<p>A veggie coin is a thank-you for something real. You only get one when another person confirms that it happened.</p>';
+    const test = '<section class="good"><p><b>Test season.</b> These are play coins, to find out if this is fun. They have no value, you can\'t send them on yet, and they end with the test.</p></section>';
+    const how = `<details class="card"><summary>How it works</summary><p>Your phone makes a secret key. When you confirm something for a friend, your phone signs it with that key. A changed or made-up confirmation doesn't pass the check.</p><p>Everything stays on your phones. There is no blockchain behind it yet.</p><p>One coin per person per week, and at most ${WEEK_MAX} a week in total. Someone with several phones could still cheat, which is one reason these coins have no value.</p><p><a href="${h(SOURCE_URL)}/blob/main/VEGGIECOIN.md" target="_blank" rel="noreferrer">Read the plan</a></p></details>`;
+    const back = '<a class="back" href="#together">Together</a><h1 tabindex="-1">Veggie coins</h1>';
+    if (!key) return ['Veggie coins', `${back}${intro}${test}<button class="main" data-act="coins-on">Yes, I want to try it</button><p class="small">You can use everything else in Peasful without coins.</p>${how}`, 'together'];
+    return ['Veggie coins', `${back}<section class="deep"><p class="big" role="status">${n} ${n === 1 ? 'coin' : 'coins'}</p><p>${n ? `Thanks from ${new Set(coins.map((c) => c.from)).size === 1 ? 'one person' : `${new Set(coins.map((c) => c.from)).size} different people`}.` : 'Your first one starts with something small for someone else.'}</p></section>${test}
+      <form class="card" data-form="deed"><h2>What did you do?</h2><div class="field"><label for="deed">Something in the real world</label><select id="deed" name="deed">${Object.entries(DEEDS).map(([k, l]) => `<option value="${k}">${h(l)}</option>`).join('')}</select></div><div class="field"><label for="dday">When?</label><input id="dday" name="date" type="date" required max="${dayKey()}" value="${dayKey()}"></div><div class="field"><label for="dme">Your first name or nickname</label><input id="dme" name="me" required maxlength="24" value="${h(store.get().me.name)}" autocomplete="given-name"></div><button class="main">Ask them to confirm</button><p class="small">Send it to someone who was there.</p></form>
+      ${asks.length ? `<section class="card"><h2>Waiting for a yes</h2>${asks.map((a) => `<div class="person"><p>${h(DEEDS[a.deed])}, ${shortDate(a.date)}</p><button class="link" data-act="drop-ask" data-v="${a.id}" aria-label="Remove: ${h(DEEDS[a.deed])}">Remove</button></div>`).join('')}</section>` : ''}
+      <form class="card" data-form="paste-coin"><h2>Got a message about a coin?</h2><div class="field"><label for="ccode">Paste it here</label><textarea id="ccode" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>
+      ${n ? `<section class="card"><h2>Your thank-yous</h2>${[...coins].reverse().slice(0, 50).map((c) => `<p>${h(DEEDS[c.deed])}. <span class="small">${c.by ? `Confirmed by ${h(c.by)}, ` : ''}${shortDate(c.date)}</span></p>`).join('')}</section>` : ''}${how}`, 'together'];
+  },
+  confirm() {
+    const a = ui.deed;
+    return ['Is this true?', `<a class="back" href="#together">Together</a><h1 tabindex="-1">Is this true?</h1><section class="deep"><p><b>${h(a.name)}</b> says:</p><p class="now">${h(DEEDS[a.deed])}</p><p>${shortDate(a.date)}</p></section>
+      <form class="card" data-form="confirm"><p>Were you there, or did you taste the result? Then your yes gives them a veggie coin.</p><div class="field"><label for="cme">Your first name or nickname</label><input id="cme" name="me" required maxlength="24" value="${h(store.get().me.name)}" autocomplete="given-name"></div><button class="main">Yes, it happened</button></form><button class="link" data-act="not-true">No, or I don't know</button><p class="small">Your phone signs your yes with its own key, and you send it back. Your name and the key's public number are in the message. The coin is a test and has no value.</p>`, 'together'];
+  },
   rewards() {
     const { peas, early } = store.get();
     return ['Rewards', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What your peas open</h1><p>You filled ${peas} ${peas === 1 ? 'pea' : 'peas'} so far. Each one is a day you did what you planned. A missed day takes nothing away.</p>
@@ -300,7 +319,7 @@ const views = {
     const who = `<div class="field"><label for="me">Your first name or nickname</label><input id="me" name="me" required maxlength="24" value="${h(s.me.name)}" autocomplete="given-name"></div>`;
     const paste = `<form class="card" data-form="paste"><h2>${pod ? 'Got an update from a friend?' : 'Got an invite?'}</h2><div class="field"><label for="code">Paste their message</label><textarea id="code" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>`;
     if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. ${ui.invite.challenge ? `<b>${h(goalText(ui.invite.challenge))}</b>, ${ui.invite.challenge.days} days, from ${shortDate(ui.invite.challenge.start)}.` : `The goal is ${ui.invite.goal} plant-based meals together.`}</p>${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
-    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1><a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
+    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1><a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#tables">Eat together: open tables</a><a class="back" href="#coins">Veggie coins, a test</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
       <form class="card" data-form="pod"><h2>Or collect meals with a group</h2>${who}<div class="field"><label for="podname">Name of your pod</label><input id="podname" name="name" required maxlength="40" placeholder="Sunday Soup Club"></div><div class="field"><label for="goal">Plant-based meals to reach together</label><input id="goal" name="goal" type="number" inputmode="numeric" min="1" max="9999" value="50" required></div><button class="main">Start</button></form>${paste}<a class="back" href="#statement">See our statement</a>`, 'together'];
     if (pod.challenge) {
       const c = pod.challenge, d = dayOf(c), alone = Object.keys(pod.members).length === 1, all = Object.values(pod.members).reduce((n, m) => n + m.done.length, 0);
@@ -308,7 +327,7 @@ const views = {
         ${alone && d < c.days ? `<section class="good"><h2>Who will you ask?</h2><p>Someone you eat with, see at work or call often. You only need one person who says "sure, why not".</p><button class="dark" data-act="share">Send the invitation</button><p>No one in mind yet? Start on your own and ask someone along the way. Or meet people at an <a href="#tables">open table</a>.</p></section>` : ''}
         <section class="card">${Object.entries(pod.members).map(([id, m]) => `<div class="stack"><div class="person"><b>${h(m.name)}${id === s.me.id ? ' (you)' : ''}</b><span>${m.done.length} of ${c.days}</span></div><div class="peas" aria-hidden="true">${Array.from({ length: c.days }, (_, i) => `<i class="${m.done.includes(i) ? 'full' : i === d ? 'now' : ''}"></i>`).join('')}</div></div>`).join('')}</section>
         ${alone ? '' : `<button class="main" data-act="share">Send my update</button><button class="plain" data-act="help">Ask for a hand</button><p class="small">Your friends see your progress when you send an update. The message holds nicknames, the goal and which days are done.</p>`}${paste}
-        <a class="dark" href="#tables">Eat together: open tables</a><a class="back" href="#rewards">What your peas open</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
+        <a class="dark" href="#tables">Eat together: open tables</a><a class="back" href="#rewards">What your peas open</a><a class="back" href="#coins">Veggie coins, a test</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
     }
     const total = podTotal(pod), mine = pod.members[s.me.id]?.meals ?? 0, done = total >= pod.goal;
     return ['Together', `<h1 tabindex="-1">${h(pod.name)}</h1><a class="dark" href="#tables">Eat together: open tables</a><section class="deep"><p>Our goal: ${pod.goal} plant-based meals</p><p class="big">${total} so far</p><progress max="${pod.goal}" value="${Math.min(total, pod.goal)}" aria-label="Meals shared"></progress><p>${done ? 'You did it. Pick your reward: cook a big meal together, give one to a food bank, or <a href="#change">write a letter</a>.' : 'When you get there, you choose what to do with it.'}</p></section>
@@ -401,7 +420,7 @@ const views = {
       <section class="card"><h2>Open to everyone</h2><p>Started by ${h(MAKER)}. The code is open source under the AGPL, and the recipes and texts are free to share under CC BY-SA 4.0, like Wikipedia. They belong to everyone, not to us.</p><a class="back" href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
   },
   privacy() {
-    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you search or open a recipe in the free library, also from a friend's link: your search or the recipe name goes to Wikibooks, a sister of Wikipedia.</li><li>When you ask a cooking question: the message holds the dish, the step and your question, and goes to the person you choose.</li><li>When you share a pod update: the message you send holds nicknames, your goal, meal counts and which days are done.</li><li>When you send a challenge as a tip: the link holds the goal and the number of days.</li><li>When you set a table: the invitation holds what you filled in, and anyone with the link can read it. A request to join holds a name, group size and allergies, and goes to the host. Tables are deleted from the phone a week after the date.</li><li>When you open a recipe video: YouTube or Vimeo opens, with its own rules.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your votes and idea.</li><li>When you offer to help in your country: the message holds what you filled in, and goes to the person you choose.</li><li>When you send a question or feedback about the help guide: it goes to the person you choose. What you type while searching stays here.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
+    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you search or open a recipe in the free library, also from a friend's link: your search or the recipe name goes to Wikibooks, a sister of Wikipedia.</li><li>When you ask a cooking question: the message holds the dish, the step and your question, and goes to the person you choose.</li><li>When you share a pod update: the message you send holds nicknames, your goal, meal counts and which days are done.</li><li>When you ask for or confirm a veggie coin: the message holds a first name, what was done, the day, and the public number of your key. The secret key stays on your phone, and in your locked backup.</li><li>When you send a challenge as a tip: the link holds the goal and the number of days.</li><li>When you set a table: the invitation holds what you filled in, and anyone with the link can read it. A request to join holds a name, group size and allergies, and goes to the host. Tables are deleted from the phone a week after the date.</li><li>When you open a recipe video: YouTube or Vimeo opens, with its own rules.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your votes and idea.</li><li>When you offer to help in your country: the message holds what you filled in, and goes to the person you choose.</li><li>When you send a question or feedback about the help guide: it goes to the person you choose. What you type while searching stays here.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
   },
 };
 
@@ -435,6 +454,7 @@ function route() {
   try { hash = decodeURIComponent(location.hash.slice(1)); } catch { /* a damaged link opens Today */ }
   if (hash.startsWith('pod-')) { openCode(location.hash); return ['together']; }
   if (hash.startsWith('dish-')) { openDish(location.hash); return ui.dish ? ['dish'] : ['cookbook']; }
+  if (hash.startsWith('deed-') || hash.startsWith('proof-')) return [openCoin(location.hash)];
   if (hash.startsWith('dinner-') || hash.startsWith('guest-')) { const to = openTable(location.hash); return to ? ['table', to.slice(6)] : ['tables']; }
   if (hash.startsWith('table-')) return ['table', hash.slice(6)];
   if (hash.startsWith('free-') && cleanWiki(hash.slice(5))) return ['free-recipe', cleanWiki(hash.slice(5))];
@@ -448,7 +468,7 @@ function route() {
   if (hash.startsWith('edit-')) return ['new-dish', hash.slice(5)];
   if (hash.startsWith('recipe-')) return ['recipe', hash.slice(7)];
   if ((!hash || hash === 'today') && !store.get().start) return ['welcome'];
-  return [Object.hasOwn(views, hash) && hash !== 'recipe' && hash !== 'free-recipe' && hash !== 'first' && hash !== 'answer' && (hash !== 'steps' || ui.steps) && hash !== 'table' && (hash !== 'dish' || ui.dish) ? hash : 'today'];
+  return [Object.hasOwn(views, hash) && hash !== 'recipe' && hash !== 'free-recipe' && hash !== 'first' && hash !== 'answer' && (hash !== 'confirm' || ui.deed) && (hash !== 'steps' || ui.steps) && hash !== 'table' && (hash !== 'dish' || ui.dish) ? hash : 'today'];
 }
 let here = '';
 function render(moved = false) {
@@ -472,6 +492,19 @@ function openCode(value) {
   if (location.hash.startsWith('#pod-')) history.replaceState(null, '', '#together');
   if (!theirs) { toast("That code doesn't look complete. Ask your friend to send it again."); return; }
   if (s.pod?.id === theirs.id) { store.update((x) => { x.pod = mergePods(x.pod, theirs, x.me.id); }); toast('Your pod is up to date.'); } else ui.invite = theirs;
+}
+const COIN_WORDS = { twice: 'You already have this one.', other: "This coin isn't for a request on this phone.", fake: "This confirmation was changed or isn't real.", 'same-person': 'You already had a coin from this person that week. Ask someone else too.', 'week-full': `${WEEK_MAX} coins a week is the maximum. That was a good week.` };
+function openCoin(value) {
+  const ask = decodeAsk(value), proof = ask ? null : decodeProof(value), at = /^#(deed|proof)-/.test(location.hash), to = ask ? 'confirm' : 'coins';
+  if (at) history.replaceState(null, '', `#${to}`);
+  if (ask) ui.deed = ask;
+  else if (!proof) toast("That message doesn't look complete. Ask them to send it again.");
+  else accept(store.get().purse, proof).then((purse) => { store.update((s) => { s.purse = purse; }); toast(`A veggie coin${proof.by ? ` from ${proof.by}` : ''}. Well done.`); render(); }, (e) => toast(COIN_WORDS[e.message] ?? 'That did not work. Try again.'));
+  return to;
+}
+async function myKey() {
+  if (!store.get().purse.key) { const key = await makeKey(); store.update((s) => { s.purse.key ??= key; }); }
+  return store.get().purse.key;
 }
 function openIdea(hash) {
   const idea = decodeIdea(hash);
@@ -613,6 +646,9 @@ const acts = {
   // Returns true: the form is only changed by hand, so what people typed stays.
   'add-tag': (v) => { const el = $('#dtags'); el.value = cleanTags(`${el.value},${v}`).join(', '); return true; },
   'free-tag': (v) => { const d = new FormData(); d.set('q', v); return forms.free(d); },
+  'coins-on': async () => { await myKey(); toast('Ready. What did you do for someone?'); },
+  'drop-ask': (v) => store.update((s) => { s.purse.asks = s.purse.asks.filter((a) => a.id !== v); }),
+  'not-true': () => { ui.deed = null; toast('Fine. Nothing was sent.'); go('together'); },
   early: (v) => { store.update((s) => { s.early = [...new Set([...s.early, v])]; }); },
   'try-compost': () => { ui.buddy.kind = 'compost'; go('buddy'); },
   'copy-canteen': () => copy(ui.canteen, 'Message copied.'),
@@ -637,6 +673,23 @@ const forms = {
     if (!v('land', 60)) return;
     await send(`I'd like to help bring Peasful to ${v('land', 60)}.\nLanguages: ${v('langs', 100) || '-'}\nI would enjoy: ${v('help', 400) || '-'}`, '', 'Message copied. Paste it to whoever told you about Peasful.');
   },
+  async deed(d) {
+    const name = text(d.get('me'), 24), ask = newAsk(d.get('deed'), String(d.get('date')));
+    if (!name || !ask || ask.date > dayKey()) { toast('Please fill in your name and a day that has been.'); return; }
+    if (store.get().purse.asks.length >= 20) { toast('Twenty are waiting already. Remove one first.'); return; }
+    store.update((s) => { s.me.name ||= name; s.purse.asks.push(ask); });
+    await send(`Can you confirm this for me? ${DEEDS[ask.deed]}.`, `${page()}#deed-${encodeAsk(ask, store.get().purse.key, name)}`, 'Request copied. Paste it to someone who was there.');
+  },
+  async confirm(d) {
+    const name = text(d.get('me'), 24), ask = ui.deed;
+    if (!name || !ask) return;
+    try {
+      const proof = await confirmDeed(ask, await myKey(), name);
+      store.update((s) => { s.me.name ||= name; });
+      await send(`Yes, it happened. Here is your veggie coin, ${ask.name}.`, `${page()}#proof-${encodeProof(proof)}`, 'Your yes is copied. Paste it back to them.');
+    } catch (e) { toast(e.message === 'self' ? 'Someone else has to confirm this one.' : 'That did not work. Check the date and try again.'); }
+  },
+  'paste-coin'(d) { go(openCoin(String(d.get('code')))); },
   async question(d) {
     const q = text(d.get('q'), 300), c = ui.steps;
     if (!q) { toast('Write your question first.'); return; }

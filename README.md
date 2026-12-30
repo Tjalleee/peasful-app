@@ -24,6 +24,7 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Composting, food waste and local food:** challenges beyond the plate, also as a tip for others
 - **Change:** a letter in your own words, in English, German or Dutch
 - **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
+- **Veggie coins, a test:** a play coin for something real you did for others, confirmed and signed by someone who was there. By choice, and without value
 - **Help decide:** spread 100 strategy points over what we should build next. Everyone gets the same
 - **Support:** what gifts pay for, ready for a donation link
 - **Your data:** password-locked backups, and delete everything
@@ -57,6 +58,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/learn.js` | First dishes, kitchen words, quick help and creative ideas |
 | `js/links.js` | Other websites, checked weekly |
 | `js/install.js` | How to install the app on each device |
+| `js/coin.js` | Test coins, signed by the person who confirms a deed |
 | `js/strategy.js` | Equal strategy points |
 | `js/guide.js` | The help guide and its search |
 | `js/rewards.js` | What filled days open, and composting |

@@ -1,10 +1,10 @@
 # Veggie coin: a playful experiment
 
-**First draft of a white paper, 30 December 2026.** No coin exists yet. This is not an offer, and there is nothing to buy. It is written to be read by anyone. If the law asks for an official white paper, that is a separate document with a fixed form.
+**First draft of a white paper, 30 December 2026.** The app has a test season with play coins. No coin on a blockchain exists yet. This is not an offer, and there is nothing to buy. It is written to be read by anyone. If the law asks for an official white paper, that is a separate document with a fixed form.
 
 ## In one minute
 
-A veggie coin is a thank-you you can hold. You get some when you help, and you give them to people who help you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
+A veggie coin is a thank-you you can hold. You get one when you do something real for others, and someone who was there confirms it. You can give coins to people who help you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
 
 You can't buy it from us, we never sell it, and we won't bring it to an exchange. We expect it to be worth nothing in money. It is a symbol, like a pressed flower in a letter. What you do with your own coins is up to you.
 
@@ -27,9 +27,10 @@ People see "3 veggie coins from Sam, for the soup". The word blockchain is on th
 | --- | --- |
 | Never sold, no investors, no share set aside for the founder | Nobody gets in early to profit from those who come later |
 | You can send your coins to anyone, inside or outside Peasful | They are yours. We don't organise, promote or help with selling |
-| No limit to how many can exist, and always easy to earn | Everyone can join in, today or in ten years. It also means scarcity won't push up a price |
+| Every coin starts with a real deed, confirmed by another person | Bots can't cook. A coin means that something good happened |
+| One coin per person per week from the same friend, five a week in total | Friends can't hand each other piles of coins |
+| No fixed maximum | Someone who joins in ten years has the same chance |
 | Fresh for one year, then compost | Giving beats saving |
-| A limit on how many you can receive per week | Fake accounts are less useful |
 | No influence on votes, roles or features | See [POINTS.md](POINTS.md) and the core values in [GOVERNANCE.md](GOVERNANCE.md) |
 | The rules are public, and changing them takes a vote | It belongs to everyone |
 
@@ -41,6 +42,17 @@ Because coins can move freely, someone may sell them one day. We neither forbid 
 - We pay the small network costs, up to a monthly limit that we publish.
 - Someone who loses their phone can recover the wallet with a second device or with friends they chose.
 - First on a test network, where everything is pretend. Then an outside security check. Only then for real.
+
+## Keeping it real
+
+A signature proves which phone said yes. It doesn't prove that the phone belongs to someone else. So one person with several phones can still cheat in the test season. Before coins can be sent, we need more:
+
+1. **People vouch for people.** New members are confirmed by a few members who met them in person.
+2. **Trusted places.** A community kitchen, shared garden or cooking class can confirm deeds for everyone who was there, with a code that changes.
+3. **Spot checks.** Unusual circles of accounts that only confirm each other earn nothing until someone has looked.
+4. **Identity by choice.** Where it exists, an official digital identity can prove "one person" without sharing a name. Never required.
+
+Gifts of money don't bring coins. That would be selling them.
 
 ## Privacy
 
@@ -78,7 +90,7 @@ Circles in Berlin and the Sarafu network in Kenya use blockchain for community c
 | Step | What | We go on only if |
 | --- | --- | --- |
 | 1. Paper | People read this draft and shoot holes in it | At least 20 testers think it adds something |
-| 2. Play | Coins inside the app, without a blockchain | People really give them away |
+| 2. Play, **running now** | Test coins inside the app, signed by the phone of the person who confirms. No blockchain, no value, not sendable | People enjoy it, and it brings them together |
 | 3. Test network | The real technology with pretend coins | It is easy for someone who knows nothing about crypto |
 | 4. Checks | Lawyer, privacy expert, security check | All three say yes |
 | 5. Small start | 100 members, one season | It brings people together |

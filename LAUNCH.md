@@ -47,6 +47,7 @@ These need a server, and people who read reports every day. Apple also asks for 
 | "This is only a website" (guideline 4.2) | It works offline, with reminders, sharing and calendar. The recipes are part of the app |
 | The question for €5 | Apple lets most apps collect gifts only outside the app. In the iPhone version we leave the question out at first |
 | Rewards | They are free and never sold, so Apple's payment rules should not apply |
+| Veggie coins | Left out of the store version. Apple allows wallets only from organisations, and no coins for tasks |
 | Health claims | Sources on the screen, no medical advice, a dietitian's check |
 | The name | Check trademarks and existing app names before we submit |
 

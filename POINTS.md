@@ -37,7 +37,7 @@ Rules: plant-based only, no sale for money, and points can't be exchanged for mo
 
 A gift may bring a thank-you, but never influence.
 
-- Everyone who gives gets the same small thank-you in veggie points, whether it is €1 or €500.
+- Everyone who gives gets the same thank-you, whether it is €1 or €500: a name on the wall if they like, and a letter about what it made possible. No veggie points or coins, because then we would be selling them.
 - A gift never brings strategy points, a role or a longer track record.
 - Only on the web version. In a store app it could count as selling points, and Apple and Google have rules for that.
 - An accountant checks first whether a thank-you turns the gift into a sale.
