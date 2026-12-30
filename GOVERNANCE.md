@@ -14,7 +14,7 @@ The people who use Peasful decide where it goes. This is a proposal, and the fir
 | Health texts and allergens | Dietitians and evidence, not votes |
 | Safety, privacy and the law | The responsible team. Decisions are explained afterwards |
 
-Peasful was started by Gala-apps.
+Peasful was started by Gala Apps.
 
 ## What a vote can't change easily
 

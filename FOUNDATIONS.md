@@ -66,4 +66,4 @@ For Peasful, fair source protects less in the long run and shuts the door on the
 - **Quick answers** to suggestions, so nobody has to copy the app to fix something.
 - **The cookbook stays open**, so if someone does leave, the recipes remain useful for everyone.
 
-This choice is easiest to change before the repository is public. After that, versions already published under the AGPL stay that way.
+This is the same licence as Mastodon and Pixelfed. Versions published under the AGPL stay under it.

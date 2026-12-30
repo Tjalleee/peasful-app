@@ -1,6 +1,6 @@
 # Licences
 
-Copyright © 2026 Gala-apps and the Peasful contributors.
+Copyright © 2026 Gala Apps and the Peasful contributors.
 
 | What | Licence | In short |
 | --- | --- | --- |
@@ -31,6 +31,6 @@ A recipe you write in the app is yours. Sending it to a friend changes nothing. 
 
 ## Your contributions
 
-You keep your copyright and share your work under the licences above. We don't ask you to sign your rights away. That also means nobody, including Gala-apps, can later close the work of others.
+You keep your copyright and share your work under the licences above. We don't ask you to sign your rights away. That also means nobody, including Gala Apps, can later close the work of others.
 
 This is a plain summary and not legal advice. The licence texts decide.

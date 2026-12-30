@@ -1,6 +1,6 @@
 # Action plan
 
-Status on 30 December 2026. **AI** = an AI tool can do it, and a person checks. **Founder** = Gala-apps, until there are more maintainers. **Others** = cooks, dietitians, translators, lawyers or volunteers.
+Status on 30 December 2026. **AI** = an AI tool can do it, and a person checks. **Founder** = Gala Apps, until there are more maintainers. **Others** = cooks, dietitians, translators, lawyers or volunteers.
 
 The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn that into real change.
 
@@ -10,9 +10,9 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 2. Cook three recipes and write down what to change.
 3. Contact Way to Vegan about working together. They already do part of this.
 4. Choose where the app is hosted, so friends can open it.
-5. Go through "Before the repository is public" below.
+5. Finish the last steps under "Opening the repository" below.
 
-## Before the repository is public
+## Opening the repository
 
 | Task | Who | Status |
 | --- | --- | --- |
@@ -20,11 +20,11 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | House rules, contribution guide and security page | AI | Done |
 | Instructions for any AI tool | AI | Done |
 | Check the full history for private data and secrets | AI | Done, none found |
-| Check the spelling and legal details of Gala-apps | Founder | Next |
-| Final choice for the AGPL, see [FOUNDATIONS.md](FOUNDATIONS.md) | Founder | Next |
+| Check the legal details of Gala Apps, for the legal notice | Founder | Before launch |
+| Final choice for the AGPL, see [FOUNDATIONS.md](FOUNDATIONS.md) | Founder | Done |
 | Read the public texts once | Founder | Next |
-| Set the repository to public | Founder | Next |
-| Turn on private vulnerability reporting and protect the main branch | Founder | Right after |
+| Make the repository public | Founder | Done |
+| Turn on private vulnerability reporting and protect the main branch | Founder | Next |
 | Run the tests automatically on every change | AI | Done |
 
 ## Phase 1: First working version

@@ -55,7 +55,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 
 ## Join in
 
-Peasful was started by Gala-apps and is meant to belong to everyone who uses it. Read [CONTRIBUTING.md](CONTRIBUTING.md) to help, [GOVERNANCE.md](GOVERNANCE.md) for how we decide, and [AI.md](AI.md) for how we use AI tools.
+Peasful was started by Gala Apps and is meant to belong to everyone who uses it. Read [CONTRIBUTING.md](CONTRIBUTING.md) to help, [GOVERNANCE.md](GOVERNANCE.md) for how we decide, and [AI.md](AI.md) for how we use AI tools.
 
 The code is open source under the AGPL 3.0 or later. Recipes and texts are under CC BY-SA 4.0. Details are in [LICENSING.md](LICENSING.md).
 
