@@ -6,7 +6,8 @@ import { writeLetter, ASKS, LANGUAGES } from './letter.js';
 import { RECIPES, SWAPS, FACTS, MONTHS, REGIONS, IDEAS, CHALLENGES } from './content.js';
 import { cleanTable, encodeTable, decodeTable, encodeRequest, decodeRequest, addRequest, decide, free, MAX_GROUP } from './table.js';
 import { cleanDish, cleanVideo, sayPlant, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
-import { MAKER, SOURCE_URL, DONATE_URL } from './config.js';
+import { MAKER, SOURCE_URL, DONATE_URL, AMOUNT } from './config.js';
+import { timeToAsk } from './support.js';
 import { growing, guessRegion, inSeason, suggest } from './season.js';
 import { scaleLine } from './scale.js';
 import { WANTS, AVOID, byId, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
@@ -19,6 +20,7 @@ const ui = {
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
   why: '', asks: ['veg'], lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', table: null, asked: '',
 };
+const canGive = /^https:\/\//.test(DONATE_URL);
 const LOOKS = ['orange', 'green', 'gold', 'pink', 'red'];
 const $ = (s, root = document) => root.querySelector(s);
 const h = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -64,6 +66,7 @@ const views = {
     return ['Today', `<div class="top"><h1 tabindex="-1">Hello${s.me.name ? ` ${h(s.me.name)}` : ''}, good to see you</h1><a class="round" href="#saving" aria-label="Your data and backup"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a></div>
       ${quiet ? suggest({ made: s.made, saved: s.saved, avoid: s.plan?.avoid, ...now() }).slice(0, 1).map((t) => recipeCard(t.r, t.why)).join('') : `<section class="deep"><p><b>${s.pod ? `Your pod: ${h(s.pod.name)}` : 'Your pod is just you, for now'}</b></p>${podPicture(s.pod, s.me.id)}${s.pod ? '' : '<p><a href="#together">Start a pod with a friend</a></p>'}</section>`}
       <section class="card"><h2>How did you eat today?</h2><div class="three">${press('eat', 'all', 'All plants', c === 'all', 'pick')}${press('eat', 'some', 'Partly', c === 'some', 'pick')}${press('eat', 'no', 'Not today', c === 'no', 'pick')}</div><p aria-live="polite">${reply}</p><a class="back" href="#feel">And how do you feel?</a></section>
+      ${timeToAsk(s, canGive) ? `<section class="card" aria-label="A question about supporting Peasful"><h2>Enjoying Peasful?</h2><p>You can support it once with ${AMOUNT}. It keeps the app free for everyone, without ads. If you'd rather not, nothing changes.</p><a class="plain" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Yes, give ${AMOUNT} once</a><button class="plain" data-act="not-now">No, continue for free</button><button class="link" data-act="gave">I already gave, don't ask again</button></section>` : ''}
       ${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. ${h(f.k)}.</p><button class="link" data-act="fact">Another one</button></section>
       <a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>
@@ -252,9 +255,9 @@ const views = {
       <section class="card"><h2>What a vote can't easily change</h2><ul class="steps"><li>Free for everyone, no ads</li><li>No animal ingredients in recipes, and a welcome for everyone</li><li>No tracking, and no account needed</li><li>Nobody is shamed for how they eat</li><li>The open cookbook belongs to everyone</li></ul></section>`, 'today'];
   },
   support() {
-    const open = /^https:\/\//.test(DONATE_URL);
-    return ['Support Peasful', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Keep it free for everyone</h1><p>Peasful has no ads and sells nothing. Everything in the app stays free, whether you give or not.</p>
-      <section class="card"><h2>What gifts pay for</h2><ul class="steps"><li>AI tools and people that help build the app</li><li>Hosting and a web address</li><li>A dietitian to check the health texts</li><li>A security check, before we add accounts</li></ul><p>We'll publish what comes in and where it goes.</p>${open ? `<a class="main" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Give what you like</a><p class="small">This opens another website, with its own privacy rules. The app doesn't see what you give.</p>` : '<p><b>Giving isn\'t open yet.</b> We are setting up a page where everyone can see the income and spending.</p>'}</section>
+    const { gave } = store.get();
+    return ['Support Peasful', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Keep it free for everyone</h1><p>No ads, and nothing locked away. Everything in the app stays free, whether you give or not.</p>
+      <section class="card"><h2>What gifts pay for</h2><ul class="steps"><li>AI tools and people that help build the app</li><li>Hosting and a web address</li><li>A dietitian to check the health texts</li><li>A security check, before we add accounts</li></ul><p>We'll publish what comes in and where it goes.</p>${canGive ? `${gave ? '<p><b>Thank you for giving.</b> We won\'t ask again.</p>' : ''}<a class="main" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Give ${AMOUNT} once</a>${gave ? '' : '<button class="link" data-act="gave">I already gave, don\'t ask again</button>'}<p class="small">After 30 days, the app may ask this once on the Today screen. If you say no, it waits at least 30 days. This opens another website, with its own privacy rules. The app doesn't see what you give.</p>` : '<p><b>Giving isn\'t open yet.</b> We are setting up a page where everyone can see the income and spending.</p>'}</section>
       <section class="card"><h2>Help without money</h2><p>Cook a recipe and tell us what to improve, translate, check facts, or invite a friend.</p></section>
       <section class="card"><h2>Open to everyone</h2><p>Started by ${h(MAKER)}. The code is open source under the AGPL, and the recipes and texts are free to share under CC BY-SA 4.0, like Wikipedia. They belong to everyone, not to us.</p><a href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
   },
@@ -346,6 +349,8 @@ const acts = {
     const items = sayPlant($('#ditems').value.split('\n'));
     $('#ditems').value = items.join('\n'); ui.draft = Object.fromEntries(new FormData($('[data-form=dish]'))); ui.hint = null; toast('Done. Have a look and press Save.');
   },
+  'not-now': () => { store.update((s) => { s.askedOn = dayKey(); }); toast('No problem. Enjoy your food.'); },
+  gave: () => { store.update((s) => { s.gave = true; }); toast('Thank you. We will not ask again.'); },
   eat: (v) => store.update((s) => { s.checkins[dayKey()] = v; }),
   fact: () => { ui.fact = (ui.fact + 1) % FACTS.length; },
   filter: (v) => { ui.filters = flip(ui.filters, v); },

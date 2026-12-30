@@ -6,6 +6,7 @@ import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '.
 import { animalWords, sayPlant, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
 import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
+import { timeToAsk } from '../js/support.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
@@ -100,6 +101,16 @@ test('video links are known sites without tracking', () => {
   for (const u of ['https://youtu.be/dQw4w9WgXcQ?si=track', 'https://m.youtube.com/watch?v=dQw4w9WgXcQ&t=3', 'https://www.youtube.com/shorts/dQw4w9WgXcQ']) assert.equal(cleanVideo(u), 'https://www.youtube.com/watch?v=dQw4w9WgXcQ');
   assert.equal(cleanVideo('https://vimeo.com/12345'), 'https://vimeo.com/12345');
   for (const u of ['javascript:alert(1)', 'https://evil.org/watch?v=dQw4w9WgXcQ', 'https://youtube.com.evil.org/watch?v=dQw4w9WgXcQ', 'x', null]) assert.equal(cleanVideo(u), '');
+});
+test('the money question is rare, and no means no for 30 days', () => {
+  const s = { ...empty(), since: '2027-01-01' };
+  assert.equal(timeToAsk(s, true, '2027-01-30'), false); assert.equal(timeToAsk(s, true, '2027-01-31'), true);
+  assert.equal(timeToAsk(s, false, '2027-01-31'), false, 'never without a payment page');
+  const no = { ...s, askedOn: '2027-01-31' };
+  assert.equal(timeToAsk(no, true, '2027-03-01'), false); assert.equal(timeToAsk(no, true, '2027-03-02'), true);
+  assert.equal(timeToAsk({ ...s, gave: true }, true, '2028-01-01'), false);
+  assert.equal(timeToAsk({ ...s, feel: { '2027-01-31': { Mood: 'Low' } } }, true, '2027-01-31'), false);
+  assert.equal(clean({ since: '2999-01-01' }).since, dayKey()); assert.equal(clean({ askedOn: '2999-01-01' }).askedOn, ''); assert.equal(clean({ since: '2026-01-01' }).since, '2026-01-01');
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};

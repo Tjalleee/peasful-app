@@ -177,7 +177,8 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 
 | Task | Who | Status |
 | --- | --- | --- |
-| Donation screen in the app | AI | Done, waits for a link |
+| Support screen, and a friendly question for a one-time €5 after 30 days | AI | Done, waits for a payment link |
+| Check tax and consumer rules for the €5 contribution | Founder, Others | Before the link goes in |
 | Apply for a donation page at Open Source Europe on Open Collective | Founder | Once the code is public |
 | Publish income and spending, with a monthly limit for AI tools | Founder | From the first gift |
 | Two-page summary and six-month budget | AI drafts, Founder decides | Next |

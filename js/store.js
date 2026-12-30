@@ -23,7 +23,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, votes: [], region: '', tables: [], start: '', tried: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, votes: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false,
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -75,6 +75,10 @@ export function clean(raw) {
   s.dishes = cleanDishes(r.dishes);
   s.tables = cleanTables(r.tables);
   s.tried = slugs(r.tried, 100);
+  // A date in the future would silence or repeat the question forever.
+  if (typeof r.since === 'string' && DATE.test(r.since) && r.since <= s.since) s.since = r.since;
+  if (typeof r.askedOn === 'string' && DATE.test(r.askedOn) && r.askedOn <= dayKey()) s.askedOn = r.askedOn;
+  s.gave = r.gave === true;
   // People who used the app before the welcome screen existed don't need it.
   const used = Object.keys(s.checkins).length || s.saved.length || s.dishes.length || s.pod || s.plan || s.tables.length || s.me.name;
   s.start = ['recipes', 'try', 'people'].includes(r.start) ? r.start : used ? 'try' : '';

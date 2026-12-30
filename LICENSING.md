@@ -32,7 +32,7 @@ This is only about what you choose to add to the open cookbook, after a clear qu
 
 ## Why not something else?
 
-- **Fair source** licences forbid competing use for a time, so they are not open source. That protects a company's sales. Peasful has nothing to sell, and some funders and donation hosts only support open source. It would also rule out building on AGPL projects. The full comparison is in [FOUNDATIONS.md](FOUNDATIONS.md).
+- **Fair source** licences forbid competing use for a time, so they are not open source. That protects a company's sales. Peasful locks nothing behind a payment, and some funders and donation hosts only support open source. It would also rule out building on AGPL projects. The full comparison is in [FOUNDATIONS.md](FOUNDATIONS.md).
 - **MIT** would let a company take the app, close it and add tracking. The AGPL prevents that.
 - **Creative Commons for the code** is advised against by Creative Commons itself.
 

@@ -18,7 +18,7 @@ Peasful was started by Gala Apps.
 
 ## What a vote can't change easily
 
-1. Free for everyone, without ads or selling data
+1. Every feature is free for everyone, without ads or selling data. The app may ask for a voluntary one-time contribution, at most once every 30 days
 2. No animal ingredients in recipes. People are welcome whatever they eat
 3. No tracking, and an account is never required, with open source code and freely shared recipes
 4. Nobody is shamed for how they eat
