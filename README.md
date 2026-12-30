@@ -13,6 +13,7 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
 - **Eat out for less:** vegan options and community kitchens near an area, from OpenStreetMap
 - **Together:** pods with a shared goal, without a server. Friends send each other updates
+- **Open tables:** invite people to eat with you at home or in a community kitchen. You approve every guest
 - **Change:** a letter in your own words, in English, German or Dutch
 - **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
 - **Help decide:** pick the three things we should build next
@@ -42,8 +43,10 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/config.js` | Maker, source link and donation link |
 | `sw.js` | Offline use. Change `VERSION` with every release |
 | `js/season.js` | What grows when and where, and suggestions |
+| `js/table.js` | Open tables, requests and seats |
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
+| `TABLES.md` | Design of open tables, safety and video |
 | `GOVERNANCE.md` | How users decide together |
 | `SOCIAL.md` | Design of the social platform |
 | `PLAN.md` | What is done, what is next and who does it |

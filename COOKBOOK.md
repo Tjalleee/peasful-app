@@ -54,6 +54,7 @@ Rules: only totals, no trend from fewer than 50 people, and no region with fewer
 - Start with **events**, not a list of people: a shared dinner, a cooking evening, a stall, a letter-writing night.
 - First meetings are in public places. The app says so, and shows how to report someone.
 - Under 18s don't see or join local meetings.
+- Open tables work in the app today, by invitation link. See [TABLES.md](TABLES.md).
 - An event needs an organiser who has been active for a while.
 
 ## Tools on top of the cookbook

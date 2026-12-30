@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
 import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
-import { animalWords, cleanDish, decodeDish, encodeDish } from '../js/cookbook.js';
+import { animalWords, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
 import { guessRegion, inSeason, suggest } from '../js/season.js';
+import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
@@ -61,6 +62,35 @@ test('suggestions fit the person', () => {
     assert.ok(!t.r.has.includes(avoid[0])); assert.ok(!['lentil-bolognese', 'tofu-noodles'].includes(t.r.id)); assert.notEqual(inSeason(t.r, when), false);
   }
   assert.deepEqual(ask({ made: Object.fromEntries(RECIPES.map((r) => [r.id, 'yes'])) }), []);
+});
+const table = () => cleanTable({ dish: 'Snert', by: 'Mira', kind: 'home', date: '2026-12-31', time: '19:00', area: 'Nørrebro', seats: 5, online: 4, contains: 'celery', own: true });
+test('an invitation never carries guests', () => {
+  const t = addRequest(table(), { id: friend.id, name: 'Jonas', n: 2, diet: 'nut allergy', ok: false });
+  const got = decodeTable(`Come! https://x.org/#dinner-${encodeTable(t)}`);
+  assert.deepEqual([got.guests, got.own, got.dish], [[], false, 'Snert']);
+  assert.ok(!atob(encodeTable(t).replaceAll('-', '+').replaceAll('_', '/')).includes('allergy'));
+  for (const bad of ['', '#dinner-abc', `#dinner-${'a'.repeat(7000)}`]) assert.equal(decodeTable(bad), null);
+  assert.equal(cleanTable({ ...table(), time: '25:00' }), null);
+  assert.equal(cleanTable({ ...table(), contains: '' }), null, 'allergens are required');
+});
+test('the host decides, and seats never run over', () => {
+  const ask = (id, n) => decodeRequest(`#guest-${encodeRequest(table().id, { id, name: 'G', n, diet: '', ok: true })}`).guest;
+  let t = addRequest(addRequest(table(), ask(friend.id, 3)), ask('cccccccc33333333', 2));
+  assert.ok(t.guests.every((g) => !g.ok), 'nobody can approve themselves');
+  t = decide(t, friend.id, true); assert.equal(free(t), 1);
+  assert.equal(decide(t, 'cccccccc33333333', true), t, 'a group of two does not fit in one seat');
+  assert.equal(addRequest(t, ask(friend.id, 3)), t, 'opening the same request twice changes nothing');
+  assert.equal(addRequest(t, ask(friend.id, 4)).guests.find((g) => g.id === friend.id).ok, false, 'a bigger group must ask again');
+  assert.equal(decide(t, friend.id, false).guests.length, 1);
+});
+test('old tables and their guests disappear', () => {
+  assert.equal(cleanTables([table()], '2027-01-07').length, 1);
+  assert.equal(cleanTables([table()], '2027-01-08').length, 0);
+});
+test('video links are known sites without tracking', () => {
+  for (const u of ['https://youtu.be/dQw4w9WgXcQ?si=track', 'https://m.youtube.com/watch?v=dQw4w9WgXcQ&t=3', 'https://www.youtube.com/shorts/dQw4w9WgXcQ']) assert.equal(cleanVideo(u), 'https://www.youtube.com/watch?v=dQw4w9WgXcQ');
+  assert.equal(cleanVideo('https://vimeo.com/12345'), 'https://vimeo.com/12345');
+  for (const u of ['javascript:alert(1)', 'https://evil.org/watch?v=dQw4w9WgXcQ', 'https://youtube.com.evil.org/watch?v=dQw4w9WgXcQ', 'x', null]) assert.equal(cleanVideo(u), '');
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};

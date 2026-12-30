@@ -138,6 +138,21 @@ The design is in [COOKBOOK.md](COOKBOOK.md).
 | Local events in one city | AI, Founder | Later |
 | Food trends as open data | AI | Later |
 
+### Open tables and video
+
+The design is in [TABLES.md](TABLES.md).
+
+| Task | Who | Status |
+| --- | --- | --- |
+| Set a table, send the invitation, approve guests, split seats | AI | Done |
+| Video links to YouTube and Vimeo with your own recipes | AI | Done, opens outside the app |
+| Legal check: cooking at home for others, per country | Others | Before we promote home dinners |
+| First open table in a community kitchen | Founder, Others | To do |
+| Public list of tables per area, with reporting | AI, needs a server | Later |
+| "Over 18" check with the European wallet | AI, others check | Later, once wallets work |
+| Trust built by shared meals | AI, design with users | Later |
+| Own videos on a PeerTube channel, without ads | Founder, AI | To do |
+
 ## Phase 10: Deciding together
 
 The proposal is in [GOVERNANCE.md](GOVERNANCE.md).

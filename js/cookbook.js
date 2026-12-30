@@ -6,12 +6,23 @@ export const LIMITS = { items: 30, item: 80, steps: 12, step: 300, dishes: 1000 
 const lines = (v, count, max) => (Array.isArray(v) ? v : String(v ?? '').split('\n')).map((x) => text(x, max)).filter(Boolean).slice(0, count);
 const num = (v, min, max, or) => { const n = Math.round(Number(v)); return n >= min && n <= max ? n : or; };
 
+// Only video sites we know, rebuilt from the video number so no tracking comes along.
+export function cleanVideo(v) {
+  let u;
+  try { u = new URL(String(v ?? '').trim()); } catch { return ''; }
+  const host = u.hostname.replace(/^(www|m)\./, '');
+  const yt = host === 'youtu.be' ? u.pathname.slice(1) : host === 'youtube.com' ? u.searchParams.get('v') ?? /^\/shorts\/([\w-]+)/.exec(u.pathname)?.[1] : '';
+  if (/^[\w-]{11}$/.test(yt ?? '')) return `https://www.youtube.com/watch?v=${yt}`;
+  const vimeo = host === 'vimeo.com' ? /^\/(\d+)$/.exec(u.pathname)?.[1] : '';
+  return vimeo ? `https://vimeo.com/${vimeo}` : '';
+}
+
 export function cleanDish(raw) {
   if (!raw || typeof raw !== 'object') return null;
   const d = {
     id: isId(raw.id) ? raw.id : newId(), name: text(raw.name, 60), by: text(raw.by, 24), from: text(raw.from, 120),
     min: num(raw.min, 1, 1440, 30), serves: num(raw.serves, 1, 50, 2),
-    items: lines(raw.items, LIMITS.items, LIMITS.item), steps: lines(raw.steps, LIMITS.steps, LIMITS.step), own: raw.own === true,
+    items: lines(raw.items, LIMITS.items, LIMITS.item), steps: lines(raw.steps, LIMITS.steps, LIMITS.step), video: cleanVideo(raw.video), own: raw.own === true,
   };
   return d.name && d.items.length && d.steps.length ? d : null;
 }
