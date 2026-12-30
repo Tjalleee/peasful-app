@@ -708,21 +708,9 @@ Discuss and vote in the community
 Praat en stem mee in de community
 In der Community mitreden und abstimmen
 
-This app belongs to the people who use it. Everyone gets the same # strategy points.
-Deze app is van de mensen die hem gebruiken. Iedereen krijgt dezelfde # strategiepunten.
-Diese App gehört den Menschen, die sie nutzen. Alle bekommen dieselben # Strategiepunkte.
-
 We are looking for hosts all over the world.
 We zoeken gastheren en gastvrouwen over de hele wereld.
 Wir suchen Gastgeber auf der ganzen Welt.
-
-# points left
-Nog # punten
-Noch # Punkte
-
-One vote for an idea costs # point, two cost #, three cost #. So you can push for what you love, and still nobody decides alone.
-Eén stem voor een idee kost # punt, twee kosten er #, drie kosten er #. Zo kun je opkomen voor wat je belangrijk vindt, en beslist toch niemand alleen.
-Eine Stimme für eine Idee kostet # Punkt, zwei kosten #, drei kosten #. So kannst du dich für etwas starkmachen, und trotzdem entscheidet niemand allein.
 
 Ideas
 Ideeën
@@ -776,10 +764,6 @@ The same data on all my devices
 Dezelfde gegevens op al mijn apparaten
 Dieselben Daten auf all meinen Geräten
 
-No votes yet
-Nog geen stemmen
-Noch keine Stimmen
-
 # vote
 # stem
 # Stimme
@@ -787,30 +771,6 @@ Noch keine Stimmen
 # votes
 # stemmen
 # Stimmen
-
-# vote, # point
-# stem, # punt
-# Stimme, # Punkt
-
-# votes, # points
-# stemmen, # punten
-# Stimmen, # Punkte
-
-One vote less
-Een stem minder
-Eine Stimme weniger
-
-One vote more
-Een stem meer
-Eine Stimme mehr
-
-One vote less for {}
-Een stem minder voor {}
-Eine Stimme weniger für {}
-
-One vote more for {}
-Een stem meer voor {}
-Eine Stimme mehr für {}
 
 Something we haven't thought of?
 Iets waar we niet aan dachten?
@@ -940,10 +900,6 @@ If you make an account
 Als je een account maakt
 Wenn du ein Konto machst
 
-No email, password or phone number. You get a key that is made on your device.
-Geen e-mail, wachtwoord of telefoonnummer. Je krijgt een sleutel die op je apparaat wordt gemaakt.
-Keine E-Mail, kein Passwort, keine Telefonnummer. Du bekommst einen Schlüssel, der auf deinem Gerät entsteht.
-
 Your data is locked on your device first. The server keeps a copy it can't read, and so does the shared progress of your pod.
 Je gegevens worden eerst op je apparaat vergrendeld. De server bewaart een kopie die hij niet kan lezen. Dat geldt ook voor de gedeelde voortgang van je peul.
 Deine Daten werden zuerst auf deinem Gerät verschlüsselt. Der Server behält eine Kopie, die er nicht lesen kann. Das gilt auch für den gemeinsamen Fortschritt deiner Schote.
@@ -951,14 +907,6 @@ Deine Daten werden zuerst auf deinem Gerät verschlüsselt. Der Server behält e
 The server knows when your account was made and roughly when you last used it, and when a copy changed.
 De server weet wanneer je account is gemaakt, ongeveer wanneer je het voor het laatst gebruikte en wanneer een kopie veranderde.
 Der Server weiß, wann dein Konto entstanden ist, ungefähr wann du es zuletzt genutzt hast und wann sich eine Kopie geändert hat.
-
-What you post in the community is public, with the name you chose. Your votes, thank-yous and reports are stored with your account number. Others only see totals, but whoever runs the server could look them up.
-Wat je in de community plaatst is openbaar, met de naam die je koos. Je stemmen, bedankjes en meldingen worden bewaard bij je accountnummer. Anderen zien alleen totalen, maar wie de server beheert zou ze kunnen opzoeken.
-Was du in der Community schreibst, ist öffentlich, mit deinem gewählten Namen. Deine Stimmen, Dankeschöns und Meldungen werden mit deiner Kontonummer gespeichert. Andere sehen nur Summen, aber wer den Server betreibt, könnte sie nachsehen.
-
-You can download all of it, and delete your account at any time. Your posts, votes and copies go with it. Backups of the server can keep them for up to # days.
-Je kunt alles downloaden en je account altijd wissen. Je berichten, stemmen en kopieën verdwijnen mee. In back-ups van de server kunnen ze nog tot # dagen staan.
-Du kannst alles herunterladen und dein Konto jederzeit löschen. Deine Beiträge, Stimmen und Kopien verschwinden mit. In Sicherungen des Servers können sie noch bis zu # Tage liegen.
 
 What leaves your phone
 Wat je telefoon verlaat
@@ -1136,14 +1084,6 @@ Write something
 Schrijf iets
 Etwas schreiben
 
-Everyone gets the same # points every three months. One vote for an idea costs # point, two cost #, three cost #.
-Iedereen krijgt elke drie maanden dezelfde # punten. Eén stem voor een idee kost # punt, twee kosten er #, drie kosten er #.
-Alle bekommen alle drei Monate dieselben # Punkte. Eine Stimme für eine Idee kostet # Punkt, zwei kosten #, drei kosten #.
-
-Votes are advice for now. They become binding once we can be sure that one person has one account.
-Stemmen zijn nu een advies. Ze worden bindend zodra we zeker weten dat één mens één account heeft.
-Stimmen sind vorerst ein Rat. Sie werden bindend, sobald wir sicher sind, dass ein Mensch nur ein Konto hat.
-
 Find
 Zoek
 Suchen
@@ -1188,22 +1128,6 @@ Open until {}. You can change your choice until then.
 Open tot en met {}. Tot dan kun je je keuze veranderen.
 Offen bis {}. Bis dahin kannst du deine Wahl ändern.
 
-Your votes
-Jouw stemmen
-Deine Stimmen
-
-You gave # vote
-Je gaf # stem
-Du hast # Stimme gegeben
-
-You gave # votes
-Je gaf # stemmen
-Du hast # Stimmen gegeben
-
-You gave no votes yet
-Je hebt nog niet gestemd
-Du hast noch keine Stimmen gegeben
-
 # answer
 # antwoord
 # Antwort
@@ -1219,22 +1143,6 @@ Du hast noch keine Stimmen gegeben
 # answers, {}
 # antwoorden, {}
 # Antworten, {}
-
-# thank-you
-# bedankje
-# Dankeschön
-
-# thank-yous
-# bedankjes
-# Dankeschöns
-
-You said thanks
-Je hebt bedankt
-Du hast dich bedankt
-
-Say thanks
-Zeg dank je wel
-Danke sagen
 
 Report or block
 Melden of blokkeren
@@ -1488,10 +1396,6 @@ New here?
 Nieuw hier?
 Neu hier?
 
-No email, no password, no phone number. You get a key. Whoever has the key has the account, so keep it safe.
-Geen e-mail, geen wachtwoord, geen telefoonnummer. Je krijgt een sleutel. Wie de sleutel heeft, heeft het account, dus bewaar hem goed.
-Keine E-Mail, kein Passwort, keine Telefonnummer. Du bekommst einen Schlüssel. Wer den Schlüssel hat, hat das Konto, also pass gut darauf auf.
-
 Make my account
 Maak mijn account
 Mein Konto erstellen
@@ -1520,14 +1424,6 @@ Your Ripe
 Jouw Ripe
 Dein Ripe
 
-# from days you did what you planned, # from people who thanked you.
-# van dagen waarop je deed wat je van plan was, # van mensen die je bedankten.
-# von Tagen, an denen du gemacht hast, was du vorhattest, # von Leuten, die sich bedankt haben.
-
-Ripe never fades. Come and go as you like. It is a thank-you, so it can't be bought and gives no extra votes.
-Ripe vervaagt nooit. Kom en ga zoals je wilt. Het is een bedankje, dus je kunt het niet kopen en het geeft geen extra stemmen.
-Ripe verblasst nie. Komm und geh, wie du magst. Es ist ein Dankeschön, also kann man es nicht kaufen, und es gibt keine Extrastimmen.
-
 Syncing
 Synchroniseren
 Synchronisieren
@@ -1547,10 +1443,6 @@ Meinen Schlüssel zeigen
 Copy the key
 Kopieer de sleutel
 Schlüssel kopieren
-
-<0>Write it down or keep it in your password manager.</0> You need it for a new device. If you lose it, nobody can bring your account back, not even we.
-<0>Schrijf hem op of bewaar hem in je wachtwoordbeheerder.</0> Je hebt hem nodig voor een nieuw apparaat. Raak je hem kwijt, dan kan niemand je account terughalen, ook wij niet.
-<0>Schreib ihn auf oder speichere ihn in deinem Passwortmanager.</0> Du brauchst ihn für ein neues Gerät. Wenn du ihn verlierst, kann niemand dein Konto zurückholen, auch wir nicht.
 
 In the community
 In de community
@@ -1624,10 +1516,6 @@ That key isn't complete. Check every letter and number.
 Die sleutel klopt niet helemaal. Controleer elke letter en elk cijfer.
 Dieser Schlüssel ist nicht vollständig. Prüf jeden Buchstaben und jede Zahl.
 
-We know no account with that key.
-We kennen geen account met die sleutel.
-Wir kennen kein Konto mit diesem Schlüssel.
-
 This account no longer exists.
 Dit account bestaat niet meer.
 Dieses Konto gibt es nicht mehr.
@@ -1659,18 +1547,6 @@ Neue Konten können nach einem Tag Links teilen.
 Recipes here are fully plant-based. Please check the ingredients.
 Recepten zijn hier helemaal plantaardig. Kijk de ingrediënten na.
 Rezepte sind hier rein pflanzlich. Bitte prüf die Zutaten.
-
-You have no points left for that. Take some back from another idea.
-Daar heb je geen punten meer voor. Haal er een paar terug bij een ander idee.
-Dafür hast du keine Punkte mehr. Nimm welche von einer anderen Idee zurück.
-
-You already thanked this person today. Lovely.
-Je hebt deze persoon vandaag al bedankt. Lief van je.
-Du hast dich heute schon bei dieser Person bedankt. Schön.
-
-You gave five thank-yous today. More tomorrow.
-Je gaf vandaag vijf bedankjes. Morgen weer.
-Du hast dich heute fünfmal bedankt. Morgen wieder.
 
 That one is yours.
 Die is van jezelf.
@@ -1707,10 +1583,6 @@ Etwas ist schiefgegangen. Bitte versuch es noch mal.
 Thank you. Your vote counts.
 Dank je. Je stem telt.
 Danke. Deine Stimme zählt.
-
-That gave them one Ripe.
-Dat gaf diegene één Ripe.
-Das gab der Person einen Ripe.
 
 Thank you for telling us. Someone will look.
 Dank je voor het melden. Er gaat iemand naar kijken.
@@ -2031,4 +1903,68 @@ Ja, abmelden
 Stay signed in
 Ingelogd blijven
 Angemeldet bleiben
+
+This app belongs to the people who use it. Vote for everything you would like.
+Deze app is van de mensen die hem gebruiken. Stem op alles wat je graag zou willen.
+Diese App gehört den Menschen, die sie nutzen. Stimm für alles, was du dir wünschst.
+
+Vote for this, {}
+Stem hierop, {}
+Dafür stimmen, {}
+
+Take back my vote, {}
+Neem mijn stem terug, {}
+Meine Stimme zurücknehmen, {}
+
+What you post in the community is public, with the name you chose. Your votes and reports are stored with your account number. Others only see totals, but whoever runs the server could look them up.
+Wat je in de community plaatst is openbaar, met de naam die je koos. Je stemmen en meldingen worden bewaard bij je accountnummer. Anderen zien alleen totalen, maar wie de server beheert zou ze kunnen opzoeken.
+Was du in der Community schreibst, ist öffentlich, mit deinem gewählten Namen. Deine Stimmen und Meldungen werden mit deiner Kontonummer gespeichert. Andere sehen nur Summen, aber wer den Server betreibt, könnte sie nachsehen.
+
+The ideas with the most votes come first when we choose what to build. Votes are advice for now, because someone could still make several accounts.
+De ideeën met de meeste stemmen komen het eerst aan bod als we kiezen wat we bouwen. Stemmen zijn nu een advies, omdat iemand nog meerdere accounts kan maken.
+Die Ideen mit den meisten Stimmen kommen zuerst dran, wenn wir entscheiden, was wir bauen. Stimmen sind vorerst ein Rat, weil jemand noch mehrere Konten anlegen könnte.
+
+Order
+Volgorde
+Reihenfolge
+
+New
+Nieuw
+Neu
+
+Most votes
+Meeste stemmen
+Meiste Stimmen
+
+# from days you did what you planned, # from votes for what you wrote.
+# van dagen waarop je deed wat je van plan was, # van stemmen op wat je schreef.
+# von Tagen, an denen du gemacht hast, was du vorhattest, # von Stimmen für das, was du geschrieben hast.
+
+Ripe never fades. Come and go as you like. It can't be bought and gives no extra votes.
+Ripe vervaagt nooit. Kom en ga zoals je wilt. Je kunt het niet kopen en het geeft geen extra stemmen.
+Ripe verblasst nie. Komm und geh, wie du magst. Man kann es nicht kaufen, und es gibt keine Extrastimmen.
+
+One for every vote on what they wrote. Here since {}.
+Eén voor elke stem op wat deze persoon schreef. Hier sinds {}.
+Einer für jede Stimme für das, was diese Person geschrieben hat. Hier seit {}.
+
+Posts
+Berichten
+Beiträge
+
+Nothing here yet.
+Hier staat nog niets.
+Noch nichts hier.
+
+See my profile
+Bekijk mijn profiel
+Mein Profil ansehen
+
+Show my Supporter badge
+Toon mijn badge als steuner
+Mein Unterstützer-Abzeichen zeigen
+
+Supporter
+Steuner
+Unterstützer
 `;

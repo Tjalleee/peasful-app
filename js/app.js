@@ -16,9 +16,12 @@ import { FIRST, HELP, ART, wordsIn } from './learn.js';
 import { REWARDS, isOpen, nextReward, justOpened, ECONOMY, CANTEEN, HOST, COMPOST } from './rewards.js';
 import { calendarFile, decodeIdea, encodeIdea } from './invite.js';
 import { GUIDE, TOPICS, findAnswers } from './guide.js';
-import { change, left } from './strategy.js';
+import { FRIENDS, FRIEND_KINDS } from './friends.js';
+import { FUN, goalOf, nameOf } from './fun.js';
 import { LINKS } from './links.js';
 import { DEVICES, deviceOf } from './install.js';
+import { galleryPage, plateArt } from './gallery.js';
+import { shareCard } from './picture.js';
 import { createNet } from './net.js';
 import { createCommunity } from './community.js';
 import { locale, setLanguage, translate, tr, NAMES } from './words.js';
@@ -32,7 +35,7 @@ let soon;
 const syncSoon = (ms = 3000) => { if (!net.on()) return; clearTimeout(soon); soon = setTimeout(() => net.sync(), ms); };
 store.watch(() => syncSoon());
 const ui = {
-  have: [], filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
+  gallery: { name: '', words: '', out: [] }, timer: null, have: [], filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
   why: '', asks: ['veg', 'switch', 'meals'], topic: '', canteen: CANTEEN, lang: store.get().lang || 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
   free: { list: null, search: '', note: '', name: '', dish: null }, guideText: '', tag: '', installer: null, steps: null, question: '', art: Math.floor(Math.random() * ART.length),
@@ -127,12 +130,18 @@ const views = {
       <section class="card">${servings(ui.people)}
       <ul class="items">${r.items.map(([n, u, name]) => `<li><b>${h(amount((n * ui.people) / 2, u))}</b> ${h(name)}</li>`).join('')}</ul></section>
       <section class="card"><h2>How to make it</h2><ol class="steps">${r.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${cookButton(`recipe:${id}`)}${wordList([...r.items.map((x) => `${x[1]} ${x[2]}`), ...r.steps])}
-      <p><b>Allergens:</b> ${h(r.allergens)} Always check the packets.</p><button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button>
+      <p><b>Allergens:</b> ${h(r.allergens)} Always check the packets.</p><button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button><button class="plain" data-act="share-card" data-v="recipe:${id}">Make a picture to post</button>
       ${made(id)}<p class="small">Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.</p>`, 'cook'];
+  },
+  gallery() {
+    const s = store.get(), own = s.dishes.filter((d) => d.own && !animalWords(d.items).length), g = ui.gallery, chosen = own.filter((d) => !g.out.includes(d.id));
+    return ['My gallery', `<a class="back" href="#cookbook">My cookbook</a><h1 tabindex="-1">Your food as a gallery</h1><p>One web page with your own recipes, each with a picture drawn from its ingredients. It is a file on your phone, and it is yours. Send it, keep it, or put it on any website.</p>
+      ${own.length ? `<form class="card" data-form="gallery"><div class="field"><label for="gname">Name of your gallery</label><input id="gname" name="name" required maxlength="60" value="${h(g.name || (s.me.name ? `${s.me.name}` : ''))}"></div><div class="field"><label for="gwords">A few words about it (optional)</label><textarea id="gwords" name="words" rows="3" maxlength="600">${h(g.words)}</textarea></div>
+      <fieldset><legend>What do you want to show?</legend>${own.map((d) => `<label class="check"><input type="checkbox" id="g-${d.id}" data-act="show-dish" data-v="${d.id}" ${g.out.includes(d.id) ? '' : 'checked'}><span class="mini" aria-hidden="true">${plateArt(d)}</span><span translate="no">${h(d.name)}</span></label>`).join('')}</fieldset><button class="main" ${chosen.length ? '' : 'disabled'}>Make my gallery</button><p class="small">Everyone who gets the page may use the recipes under CC BY-SA 4.0, with your name. Your notes, check-ins and friends are not in it.</p></form>` : '<p>First write a recipe of your own. Then it can hang here.</p><a class="main" href="#new-dish">Add my recipe</a>'}`, 'cook'];
   },
   cookbook() {
     const all = [...store.get().dishes].reverse(), tags = [...new Set(all.flatMap((d) => d.tags))].sort(), tag = tags.includes(ui.tag) ? ui.tag : '', list = tag ? all.filter((d) => d.tags.includes(tag)) : all;
-    return ['My cookbook', `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1">My cookbook</h1><p>Your own recipes, and the ones friends sent you.</p><a class="main" href="#new-dish">Add my recipe</a>${tags.length ? `<div class="chips" role="group" aria-label="Show one tag">${tags.map((t) => press('tag', t, t, t === tag)).join('')}</div>` : ''}
+    return ['My cookbook', `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1">My cookbook</h1><p>Your own recipes, and the ones friends sent you.</p><a class="main" href="#new-dish">Add my recipe</a><a class="dark" href="#gallery">Make a gallery of my food</a>${tags.length ? `<div class="chips" role="group" aria-label="Show one tag">${tags.map((t) => press('tag', t, t, t === tag)).join('')}</div>` : ''}
       <div class="list">${list.map((d) => `<a class="recipe" href="#my-${d.id}">${plate(LOOKS[parseInt(d.id.slice(-2), 36) % LOOKS.length])}<div><h3>${h(d.name)}</h3><p class="small">${d.wiki ? 'Free recipe, from Wikibooks' : `${d.min} min, ${d.own ? 'by you' : d.by ? `from ${h(d.by)}` : 'from a friend'}`}</p></div></a>`).join('') || '<p>Nothing here yet. What dish do people always ask you for?</p>'}</div>
       <form class="card" data-form="paste-dish"><h2>Got a recipe from a friend?</h2><div class="field"><label for="dcode">Paste their message</label><textarea id="dcode" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>`, 'cook'];
   },
@@ -210,7 +219,7 @@ const views = {
   },
   steps() {
     const c = ui.steps, n = c.steps.length, last = c.i === n - 1, w = wordsIn([c.steps[c.i]]);
-    return [c.name, `<a class="back" href="#${h(c.back)}">Stop cooking</a><h1 tabindex="-1">${h(c.name)}</h1><section class="deep"><p class="small">Step ${c.i + 1} of ${n}</p><p class="now" aria-live="polite">${h(c.steps[c.i])}</p><button class="main" data-act="step" data-v="1">${last ? 'Done, let\'s eat' : 'Next step'}</button></section>${c.i ? '<button class="plain" data-act="step" data-v="-1">Back one step</button>' : ''}
+    return [c.name, `<a class="back" href="#${h(c.back)}">Stop cooking</a><h1 tabindex="-1">${h(c.name)}</h1><section class="deep"><p class="small">Step ${c.i + 1} of ${n}</p><p class="now" aria-live="polite">${h(c.steps[c.i])}</p>${ui.timer ? '<p class="big" id="clock" role="timer"></p><button class="chip light" data-act="timer" data-v="0">Stop the timer</button>' : `<div class="chips">${minutesIn(c.steps[c.i]).map((m) => `<button class="chip light" data-act="timer" data-v="${m}">Timer: ${m} min</button>`).join('')}${'speechSynthesis' in window ? '<button class="chip light" data-act="read">Read it to me</button>' : ''}</div>`}<button class="main" data-act="step" data-v="1">${last ? 'Done, let\'s eat' : 'Next step'}</button></section>${c.i ? '<button class="plain" data-act="step" data-v="-1">Back one step</button>' : ''}
       ${w.length ? `<section class="card"><dl>${w.map(([k, v]) => `<dt><b>${h(k)}</b></dt><dd>${h(v)}</dd>`).join('')}</dl></section>` : ''}
       <details class="card"><summary>What you need</summary><ul class="items">${c.items.map((x) => `<li>${h(x)}</li>`).join('')}</ul></details>
       <form class="card" data-form="question"><div class="field"><label for="ask">Not sure? Ask someone</label><textarea id="ask" name="q" rows="2" maxlength="300" data-in="question" placeholder="Is it supposed to look like this?">${h(ui.question)}</textarea></div><button class="plain">Send my question</button><p class="small">No question is too small. It goes to someone you choose, with this step added. <a href="#learn">Quick help</a></p></form>`, 'cook'];
@@ -249,7 +258,7 @@ const views = {
     return [d.name, `<a class="back" href="#cookbook">My cookbook</a><h1 tabindex="-1">${h(d.name)}</h1><p>${d.by ? `By ${h(d.by)}. ` : ''}${d.min} min, for ${d.serves} ${d.serves === 1 ? 'person' : 'people'}.${d.from ? ` Inspired by ${h(d.from)}.` : ''}</p>
       ${odd.length ? `<section class="good"><p><b>Not plant-based yet:</b> it mentions ${odd.map(h).join(', ')}. ${kept?.own ? 'Change that before you share it.' : 'Give it a plant-based twist and it can go in your cookbook.'}</p><a class="dark" href="#${kept?.own ? 'edit' : 'version'}-${d.id}">${kept?.own ? 'Change it' : 'Make a plant-based version'}</a></section>` : ''}
       <section class="card">${servings(ui.eaters)}<ul class="items">${d.items.map((x) => `<li>${h(scaleLine(x, ui.eaters / (d.serves || ui.eaters)))}</li>`).join('')}</ul></section>${d.video ? `<a class="plain" href="${h(d.video)}" target="_blank" rel="noreferrer">Watch the video on ${d.video.includes('vimeo') ? 'Vimeo' : 'YouTube'}</a><p class="small">Opens another website, with its own ads and rules. Nothing loads from there until you tap.</p>` : ''}<section class="card"><h2>How to make it</h2><ol class="steps">${d.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${odd.length ? '' : cookButton(`dish:${d.id}`)}${wordList([...d.items, ...d.steps])}
-      ${kept ? made(d.id) : ''}${kept ? `${odd.length ? '' : `<button class="main" data-act="share-dish" data-v="${d.id}">Send to friends</button>`}${d.own ? `<a class="plain" href="#edit-${d.id}">Change it</a>` : ''}${ui.drop === d.id ? `<section class="card"><p><b>Remove this recipe?</b></p><button class="main" data-act="drop-yes" data-v="${d.id}">Yes, remove it</button><button class="plain" data-act="drop-no">Keep it</button></section>` : `<button class="link" data-act="drop" data-v="${d.id}">Remove</button>`}` : `${odd.length ? '' : '<button class="main" data-act="keep-dish">Keep in my cookbook</button>'}<button class="link" data-act="no-dish">No thanks</button>`}
+      ${kept ? made(d.id) : ''}${kept ? `${odd.length ? '' : `<button class="main" data-act="share-dish" data-v="${d.id}">Send to friends</button><button class="plain" data-act="share-card" data-v="dish:${d.id}">Make a picture to post</button>`}${d.own ? `<a class="plain" href="#edit-${d.id}">Change it</a>` : ''}${ui.drop === d.id ? `<section class="card"><p><b>Remove this recipe?</b></p><button class="main" data-act="drop-yes" data-v="${d.id}">Yes, remove it</button><button class="plain" data-act="drop-no">Keep it</button></section>` : `<button class="link" data-act="drop" data-v="${d.id}">Remove</button>`}` : `${odd.length ? '' : '<button class="main" data-act="keep-dish">Keep in my cookbook</button>'}<button class="link" data-act="no-dish">No thanks</button>`}
       ${d.tags.length ? `<p class="small">Tags: ${d.tags.map(h).join(', ')}</p>` : ''}<p class="small">Written by a person, not checked by us. Check allergens yourself.</p>`, 'cook'];
   },
   plan() {
@@ -297,10 +306,17 @@ const views = {
       <section class="card"><h2>My own places</h2>${own.map((p) => `<div class="person"><div><b>${h(p.name)}</b>${p.note ? `<p class="small">${h(p.note)}</p>` : ''}</div><button class="link" data-act="drop-place" data-v="${p.id}" aria-label="Remove ${h(p.name)}">Remove</button></div>`).join('')}
       <form class="list" data-form="place"><div class="field"><label for="pname">Name</label><input id="pname" name="name" required maxlength="60"></div><div class="field"><label for="pnote">What's good there?</label><input id="pnote" name="note" maxlength="160"></div><button class="plain">Keep this place</button></form><p class="small">Only you can see these.</p></section>`, 'cook'];
   },
+  fun() {
+    const l = store.get().lang || 'en', groups = FUN.filter((g) => !ui.funKind || g.id === ui.funKind);
+    return ['Fun challenges', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What sounds like fun?</h1><p>Pick one and ask someone to do it with you. They can join from your link, without an account.</p>
+      <button class="main" data-act="fun-any">Surprise me</button><div class="chips" role="group" aria-label="Kinds">${press('fun-kind', '', 'All of them', !ui.funKind)}${FUN.map((g) => press('fun-kind', g.id, nameOf(g, l), ui.funKind === g.id)).join('')}</div>
+      ${groups.map((g) => `<h2 translate="no">${h(nameOf(g, l))}</h2><div class="list">${g.list.map((x, i) => `<button class="door" data-act="fun" data-v="${g.id}:${i}"><b translate="no">${h(goalOf(x, l))}</b><span>${x[0]} days</span></button>`).join('')}</div>`).join('')}
+      <a class="back" href="#buddy">Make up your own</a>`, 'together'];
+  },
   buddy() {
     const f = ui.buddy;
     if (store.get().pod) return views.together();
-    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
+    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><a class="dark" href="#fun">Show me fun challenges</a><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
       <form class="card" data-form="buddy"><fieldset><legend>Our goal</legend>${Object.entries(KINDS).map(([k, l]) => `<label class="check"><input type="radio" name="kind" id="kind-${k}" value="${k}" data-act="kind" data-v="${k}" ${f.kind === k ? 'checked' : ''}>${l}</label>`).join('')}</fieldset>
       ${f.kind === 'own' ? `<div class="field"><label for="own">What is it?</label><input id="own" name="own" required maxlength="60" value="${h(f.own)}" data-in="buddyOwn" placeholder="For example no alcohol, or ten minutes of quiet"></div>` : ''}
       <div class="stack" role="group" aria-label="For how long?"><b>For how long?</b><div class="chips">${LENGTHS.map((n) => press('length', n, `${n} days`, f.days === n)).join('')}</div></div>
@@ -313,8 +329,8 @@ const views = {
     const s = store.get(), pod = s.pod;
     const who = `<div class="field"><label for="me">Your first name or nickname</label><input id="me" name="me" required maxlength="24" value="${h(s.me.name)}" autocomplete="given-name"></div>`;
     const paste = `<form class="card" data-form="paste"><h2>${pod ? 'Got an update from a friend?' : 'Got an invite?'}</h2><div class="field"><label for="code">Paste their message</label><textarea id="code" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>`;
-    if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. ${ui.invite.challenge ? `<b>${h(goalText(ui.invite.challenge))}</b>, ${ui.invite.challenge.days} days, from ${shortDate(ui.invite.challenge.start)}.` : `The goal is ${ui.invite.goal} plant-based meals together.`}</p>${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
-    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1><a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
+    if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. ${ui.invite.challenge ? `<b>${h(goalText(ui.invite.challenge))}</b>, ${ui.invite.challenge.days} days, from ${shortDate(ui.invite.challenge.start)}.` : `The goal is ${ui.invite.goal} plant-based meals together.`}</p>${store.get().start || pod ? '' : '<section class="good"><p><b>New here?</b> Peasful is a free app for eating more plants together. No account needed, and you can skip any day.</p></section>'}${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
+    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1><a class="door" href="#fun"><b>Fun challenges</b><span>Around the world, make it yourself, play with colour, and more</span></a><a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
       <form class="card" data-form="pod"><h2>Or collect meals with a group</h2>${who}<div class="field"><label for="podname">Name of your pod</label><input id="podname" name="name" required maxlength="40" placeholder="Sunday Soup Club"></div><div class="field"><label for="goal">Plant-based meals to reach together</label><input id="goal" name="goal" type="number" inputmode="numeric" min="1" max="9999" value="50" required></div><button class="main">Start</button></form>${paste}<a class="back" href="#statement">See our statement</a>`, 'together'];
     if (pod.challenge) {
       const c = pod.challenge, d = dayOf(c), alone = Object.keys(pod.members).length === 1, all = Object.values(pod.members).reduce((n, m) => n + m.done.length, 0);
@@ -393,6 +409,7 @@ const views = {
   saving() {
     const s = store.get();
     return ['Your data', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Your data, your way</h1><p>${net.on() ? 'Your data is on this device, and a locked copy is in your account.' : 'Everything is on this phone only. There is no tracking.'}</p>${languageForm()}${store.works() ? '' : '<p class="alert">This browser won\'t let us save. Your progress disappears when you close the page.</p>'}
+      <section class="card"><h2>Light or dark</h2><div class="three">${[['', 'As my phone'], ['light', 'Light'], ['dark', 'Dark']].map(([k, l]) => press('look', k, l, s.look === k, 'pick')).join('')}</div></section>
       <form class="card" data-form="name"><div class="field"><label for="myname">What should we call you?</label><input id="myname" name="name" maxlength="24" value="${h(s.me.name)}"></div><button class="plain">Save name</button></form>
       <form class="card" data-form="backup"><h2>Make a backup</h2><p>You get a locked file for a new phone, or in case you lose this one.</p><div class="field"><label for="pw">Choose a password, at least 10 characters</label><input id="pw" name="pw" type="password" minlength="10" required autocomplete="new-password"></div><button class="main">Make my backup</button><p class="small">We can't recover this password. Please write it down.</p></form>
       <form class="card" data-form="restore"><h2>Open a backup</h2><div class="field"><label for="file">Backup file</label><input id="file" name="file" type="file" accept=".peasful,application/json" required></div><div class="field"><label for="pw2">Its password</label><input id="pw2" name="pw" type="password" required autocomplete="off"></div><button class="plain">Open it</button><p class="small">This replaces what is on this phone now.</p></form>
@@ -400,10 +417,9 @@ const views = {
       <section class="card"><h2>Delete everything</h2>${ui.wipe ? `<p><b>This can't be undone.</b></p>${net.on() ? '<p>This empties this device. To delete your account too, do that first under My account.</p>' : ''}<button class="main" data-act="wipe-yes">Yes, delete it all</button><button class="plain" data-act="wipe-no">Keep it</button>` : '<button class="plain" data-act="wipe">Delete my data</button>'}</section><a class="back" href="#privacy">Privacy, in plain words</a>`, 'today'];
   },
   decide() {
-    const c = store.get().strategy, rest = left(c);
-    return ['Help decide', `<a class="back" href="#today">Today</a><h1 tabindex="-1">What should we build next?</h1>${net.open() ? '<a class="main" href="#ideas">Discuss and vote in the community</a>' : ''}<p>This app belongs to the people who use it. Everyone gets the same 100 strategy points.</p><a class="door" href="#my-country"><b>Bring Peasful to your country</b><span>We are looking for hosts all over the world.</span></a>
-      <section class="deep"><p class="big" role="status">${rest} points left</p><p>One vote for an idea costs 1 point, two cost 4, three cost 9. So you can push for what you love, and still nobody decides alone.</p></section>
-      <section class="card"><h2>Ideas</h2>${IDEAS.map(([k, l]) => { const n = c[k] ?? 0; return `<div class="person" role="group" aria-label="${h(l)}"><div><b>${h(l)}</b><p class="small">${n ? `${n} ${n === 1 ? 'vote' : 'votes'}, ${n * n} ${n === 1 ? 'point' : 'points'}` : 'No votes yet'}</p></div><div class="votes"><button class="chip" data-act="less" data-v="${k}" aria-label="One vote less for ${h(l)}" ${n ? '' : 'disabled'}>−</button><button class="chip" data-act="more-votes" data-v="${k}" aria-label="One vote more for ${h(l)}" ${2 * n + 1 > rest ? 'disabled' : ''}>+</button></div></div>`; }).join('')}</section>
+    const picks = store.get().picks;
+    return ['Help decide', `<a class="back" href="#today">Today</a><h1 tabindex="-1">What should we build next?</h1>${net.open() ? '<a class="main" href="#ideas">Discuss and vote in the community</a>' : ''}<p>This app belongs to the people who use it. Vote for everything you would like.</p><a class="door" href="#my-country"><b>Bring Peasful to your country</b><span>We are looking for hosts all over the world.</span></a>
+      <section class="card"><h2>Ideas</h2>${IDEAS.map(([k, l]) => `<div class="person"><b id="idea-${k}">${h(l)}</b>${press('pick', k, 'I want this', picks.includes(k)).replace('<button', `<button aria-describedby="idea-${k}"`)}</div>`).join('')}</section>
       <section class="card"><div class="field"><label for="idea">Something we haven't thought of?</label><textarea id="idea" data-in="idea" rows="3" maxlength="500">${h(ui.idea)}</textarea></div><button class="main" data-act="send-votes">Share my votes</button><p class="small">There is no voting server yet. This makes a message you can send to whoever invited you to test the app. Your choices are advice for now, not a binding vote.</p></section>
       <section class="card"><h2>Our core values</h2><p>All of us eat. That is where we start. Almost everything is open to change, except the heart of it.</p><ol class="steps"><li><b>Everyone who eats belongs.</b> We don't ask what you eat, where you come from or what you can do. If someone can't take part, because of money, a disability, a language or an old phone, that is ours to fix.</li><li><b>Plants on the plate.</b> Every recipe is free of animal ingredients. We work, cheerfully, towards a world where nobody uses animals for food.</li><li><b>Together, and kindly.</b> Change starts with people who know each other. Nobody is shamed, ranked or pushed.</li><li><b>Free and private.</b> Every feature is free. No ads, no tracking, no selling of data, and never an account you must have.</li><li><b>Shared by all.</b> The open recipes and the code belong to everyone, never to one company. Anyone may use them and build on them.</li><li><b>Honest.</b> We say what we know, how sure we are, and what speaks against us. Evidence decides about health and safety, not votes.</li><li><b>Decided together.</b> One person, one vote. Money, followers and early membership give nobody extra say.</li></ol><p class="small">Changing what one of these means takes two thirds of the votes, twice, three months apart. That goes for the founder too. They are a proposal until the first users have had their say.</p></section>`, 'today'];
   },
@@ -411,11 +427,17 @@ const views = {
     const { gave } = store.get();
     return ['Support Peasful', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Keep it free for everyone</h1><p>No ads, and nothing locked away. Everything in the app stays free, whether you give or not.</p>
       <section class="card"><h2>What gifts pay for</h2><ul class="steps"><li>AI tools and people that help build the app</li><li>Hosting and a web address</li><li>A dietitian to check the health texts</li><li>A security check, before we add accounts</li></ul><p>We'll publish what comes in and where it goes.</p>${canGive ? `${gave ? '<p><b>Thank you for giving.</b> We won\'t ask again.</p>' : ''}<a class="main" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Give ${AMOUNT} once</a>${gave ? '' : '<button class="link" data-act="gave">I already gave, don\'t ask again</button>'}<p class="small">After 30 days, the app may ask this once on the Today screen. If you say no, it waits at least 30 days. This opens another website, with its own privacy rules. The app doesn't see what you give.</p>` : '<p><b>Giving isn\'t open yet.</b> We are setting up a page where everyone can see the income and spending.</p>'}</section>
-      <section class="card"><h2>Help without money</h2><p>Cook a recipe and tell us what to improve, translate, check facts, or invite a friend.</p><p>Do you build with an AI agent? Whatever the brand, there is a list of tasks waiting.</p><a class="back" href="${h(SOURCE_URL)}/blob/main/HELP-WANTED.md" target="_blank" rel="noreferrer">See the tasks</a></section>
+      <a class="door" href="#friends"><b>Who stands behind us</b><span>Organisations that promised to help</span></a><section class="card"><h2>Help without money</h2><p>Cook a recipe and tell us what to improve, translate, check facts, or invite a friend.</p><p>Do you build with an AI agent? Whatever the brand, there is a list of tasks waiting.</p><a class="back" href="${h(SOURCE_URL)}/blob/main/HELP-WANTED.md" target="_blank" rel="noreferrer">See the tasks</a></section>
       <section class="card"><h2>Open to everyone</h2><p>Started by ${h(MAKER)}. The code is open source under the AGPL, and the recipes and texts are free to share under CC BY-SA 4.0, like Wikipedia. They belong to everyone, not to us.</p><a class="back" href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
   },
+  friends() {
+    return ['Who stands behind us', `<a class="back" href="#support">Support Peasful</a><h1 tabindex="-1">Who stands behind us</h1><p>Groups, institutes, companies and parties that promised to help. We say what each of them does, so you can judge for yourself.</p>
+      ${FRIENDS.length ? Object.entries(FRIEND_KINDS).map(([k, l]) => { const list = FRIENDS.filter((f) => f.kind === k); return list.length ? `<h2>${l}</h2><div class="list">${list.map((f) => `<section class="card" translate="no"><h3><a href="${h(f.url)}" target="_blank" rel="noreferrer">${h(f.name)}</a></h3><p>${h(f.what)}</p><p class="small">${h(f.since)}</p></section>`).join('')}</div>` : ''; }).join('') : '<section class="card"><p><b>Nobody yet.</b> We only show names after a real promise, never as decoration.</p></section>'}
+      <section class="card"><h2>What helpers get, and what not</h2><ul class="steps"><li>A thank-you on this page, with what they give</li><li>No say in the app, the recipes or the facts</li><li>No data about anyone, not even totals that others can't see</li><li>No ads and no better place in a list</li></ul><p class="small">We don't take money from companies that sell animal products, or from political parties. Parties can agree with our statement, whatever their colour.</p></section>
+      <section class="card"><h2>Does your group want to help?</h2><p>Tell the person who showed you Peasful, or write to us through the project page.</p><a class="back" href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
+  },
   privacy() {
-    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Without an account: nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>If you make an account</h2><ul class="steps"><li>No email, password or phone number. You get a key that is made on your device.</li><li>Your data is locked on your device first. The server keeps a copy it can't read, and so does the shared progress of your pod.</li><li>The server knows when your account was made and roughly when you last used it, and when a copy changed.</li><li>What you post in the community is public, with the name you chose. Your votes, thank-yous and reports are stored with your account number. Others only see totals, but whoever runs the server could look them up.</li><li>You can download all of it, and delete your account at any time. Your posts, votes and copies go with it. Backups of the server can keep them for up to 30 days.</li></ul><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you search or open a recipe in the free library, also from a friend's link: your search or the recipe name goes to Wikibooks, a sister of Wikipedia.</li><li>When you ask a cooking question: the message holds the dish, the step and your question, and goes to the person you choose.</li><li>When you share a pod update: the message you send holds nicknames, your goal, meal counts and which days are done.</li><li>When you send a challenge as a tip: the link holds the goal and the number of days.</li><li>When you set a table: the invitation holds what you filled in, and anyone with the link can read it. A request to join holds a name, group size and allergies, and goes to the host. Tables are deleted from the phone a week after the date.</li><li>When you open a recipe video: YouTube or Vimeo opens, with its own rules.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your votes and idea.</li><li>When you offer to help in your country: the message holds what you filled in, and goes to the person you choose.</li><li>When you send a question or feedback about the help guide: it goes to the person you choose. What you type while searching stays here.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app. We count it for a day in a scrambled form, to stop abuse, and don't write it down.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
+    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Without an account: nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>If you make an account</h2><ul class="steps"><li>No email or phone number. You get a key that is made on your device, and you choose a code. We never see either of them.</li><li>Your data is locked on your device first. The server keeps a copy it can't read, and so does the shared progress of your pod.</li><li>The server knows when your account was made and roughly when you last used it, and when a copy changed.</li><li>What you post in the community is public, with the name you chose. Your votes and reports are stored with your account number. Others only see totals, but whoever runs the server could look them up.</li><li>Photos: your phone takes out where and when they were made. Everyone can see them.</li><li>If you say you come to a dinner, the host and the other guests see your name.</li><li>You can download all of it, and delete your account at any time. Your posts, photos, votes and copies go with it. Backups of the server can keep them for up to 31 days.</li></ul><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you search or open a recipe in the free library, also from a friend's link: your search or the recipe name goes to Wikibooks, a sister of Wikipedia.</li><li>When you ask a cooking question: the message holds the dish, the step and your question, and goes to the person you choose.</li><li>When you share a pod update: the message you send holds nicknames, your goal, meal counts and which days are done.</li><li>When you send a challenge as a tip: the link holds the goal and the number of days.</li><li>When you set a table: the invitation holds what you filled in, and anyone with the link can read it. A request to join holds a name, group size and allergies, and goes to the host. Tables are deleted from the phone a week after the date.</li><li>When you open a recipe video: YouTube or Vimeo opens, with its own rules.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your votes and idea.</li><li>When you offer to help in your country: the message holds what you filled in, and goes to the person you choose.</li><li>When you send a question or feedback about the help guide: it goes to the person you choose. What you type while searching stays here.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app. We count it for a day in a scrambled form, to stop abuse, and don't write it down.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
   },
 };
 
@@ -457,7 +479,8 @@ function route() {
   if (hash.startsWith('table-')) return ['table', hash.slice(6)];
   if (hash.startsWith('free-') && cleanWiki(hash.slice(5))) return ['free-recipe', cleanWiki(hash.slice(5))];
   if (hash.startsWith('post-')) return ['post', hash.slice(5)];
-  if (hash === 'ideas') { ui.club.kind = 'idea'; ui.club.list = null; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
+  if (hash === 'ideas') { ui.club.kind = 'idea'; ui.club.sort = 'top'; ui.club.list = null; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
+  if (hash.startsWith('person-')) return ['person', hash.slice(7)];
   if (hash === 'for-animals') return ['change', 'animals'];
   if (hash === 'my-country') return ['host_country'];
   if (hash.startsWith('guide-')) return ['answer', hash.slice(6)];
@@ -468,7 +491,7 @@ function route() {
   if (hash.startsWith('edit-')) return ['new-dish', hash.slice(5)];
   if (hash.startsWith('recipe-')) return ['recipe', hash.slice(7)];
   if ((!hash || hash === 'today') && !store.get().start) return ['welcome'];
-  return [Object.hasOwn(views, hash) && hash !== 'recipe' && hash !== 'free-recipe' && hash !== 'first' && hash !== 'post' && hash !== 'answer' && (hash !== 'steps' || ui.steps) && hash !== 'table' && (hash !== 'dish' || ui.dish) ? hash : 'today'];
+  return [Object.hasOwn(views, hash) && hash !== 'recipe' && hash !== 'free-recipe' && hash !== 'first' && hash !== 'post' && hash !== 'person' && hash !== 'answer' && (hash !== 'steps' || ui.steps) && hash !== 'table' && (hash !== 'dish' || ui.dish) ? hash : 'today'];
 }
 let here = '';
 function render(moved = false) {
@@ -480,12 +503,25 @@ function render(moved = false) {
   setLanguage(store.get().lang || 'en');
   document.title = `${tr(title)} | Peasful`;
   $('#view').innerHTML = html;
+  document.documentElement.dataset.look = store.get().look; tick();
   translate($('#view')); translate($('nav')); stayAwake(name === 'steps');
   for (const a of document.querySelectorAll('nav a')) if (a.hash === `#${tab}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   if (fresh) { scrollTo(0, 0); if (!first) $('h1')?.focus({ preventScroll: true }); } else if (back) $(`#view ${back}`)?.focus({ preventScroll: true });
 }
 let timer;
 function toast(msg) { const t = $('#toast'); t.textContent = tr(msg); t.hidden = false; clearTimeout(timer); timer = setTimeout(() => { t.hidden = true; }, 4000); }
+function tick() {
+  const t = ui.timer, left = t ? Math.max(0, Math.ceil((t.end - Date.now()) / 1000)) : 0, el = $('#clock');
+  if (el) el.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+  if (t && !left) {
+    ui.timer = null; toast('Time is up. Have a look at the pan.'); navigator.vibrate?.([300, 150, 300]);
+    try { const a = ui.sound; for (const at of [0, 0.4, 0.8]) { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.value = 0.15; o.connect(g).connect(a.destination); o.start(a.currentTime + at); o.stop(a.currentTime + at + 0.2); } } catch { /* no sound here */ }
+    if (here.startsWith('steps/')) render();
+  }
+}
+setInterval(() => { if (ui.timer) tick(); }, 500);
+// Times in a step, such as "Simmer for 15 to 20 minutes": the shortest one, so you look in time.
+const minutesIn = (step) => [...new Set([...step.matchAll(/(\d+)(?: to \d+| ?[-–] ?\d+)? ?(?:more )?min(?:ute)?s?\b/gi)].map((m) => Number(m[1])).filter((n) => n > 0 && n <= 240))].slice(0, 3);
 const go = (name) => { if (location.hash === `#${name}`) render(true); else location.hash = name; };
 async function copy(value, done) { try { await navigator.clipboard.writeText(value); toast(done); } catch { toast("Copying didn't work here. Select the text and copy it by hand."); } }
 
@@ -550,6 +586,16 @@ const acts = {
   want: (v) => { ui.form.wants = flip(ui.form.wants, v); }, avoid: (v) => { ui.form.avoid = flip(ui.form.avoid, v); },
   make: () => { store.update((s) => { s.plan = makePlan({ ...ui.form, ...now() }); }); ui.people = ui.form.people; render(true); },
   other: (v) => { const old = store.get().plan, next = changeMeal(old, Number(v), now()); if (next === old) toast('No other dish fits. Try a new plan with fewer things left out.'); else store.update((s) => { s.plan = next; }); },
+  'show-dish': (v) => { const f = $('[data-form=gallery]'); Object.assign(ui.gallery, { name: $('#gname', f).value, words: $('#gwords', f).value, out: flip(ui.gallery.out, v) }); },
+  async 'share-card'(v) {
+    const [kind, id] = v.split(':'), d = kind === 'recipe' ? byId(id) : store.get().dishes.find((x) => x.id === id);
+    const blob = await shareCard({ title: d.name, small: `${d.min} min. ${tr('All plants. Who wants a taste?')}`, foot: 'Peasful' }), file = new File([blob], 'peasful.png', { type: 'image/png' });
+    if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    download('peasful.png', 'image/png', blob); toast('Picture saved. You can post it anywhere.');
+  },
+  timer: (v) => { const min = Number(v); ui.timer = min ? { end: Date.now() + min * 60000, name: ui.steps.name } : null; if (min) ui.sound ??= new (window.AudioContext ?? window.webkitAudioContext)(); tick(); },
+  read: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(ui.steps.steps[ui.steps.i]); u.rate = 0.95; speechSynthesis.speak(u); },
+  look: (v) => { store.update((s) => { s.look = v; }); },
   have: (v) => { ui.have = flip(ui.have, v); }, 'have-none': () => { ui.have = []; },
   tick: (v) => store.update((s) => { s.plan.ticked = flip(s.plan.ticked, v); }),
   'copy-list': () => copy(listAsText(shoppingList(store.get().plan)), 'Shopping list copied.'),
@@ -598,9 +644,9 @@ const acts = {
   'no-dish': () => { ui.dish = null; go('cookbook'); },
   drop: (v) => { ui.drop = v; }, 'drop-no': () => { ui.drop = ''; },
   'drop-yes': (v) => { store.update((s) => { s.dishes = s.dishes.filter((x) => x.id !== v); }); ui.drop = ''; go('cookbook'); },
-  less: (v) => store.update((s) => { s.strategy = change(s.strategy, v, -1); }), 'more-votes': (v) => store.update((s) => { s.strategy = change(s.strategy, v, 1); }),
+  pick: (v) => store.update((s) => { s.picks = flip(s.picks, v); }),
   async 'send-votes'() {
-    const picks = IDEAS.filter(([k]) => store.get().strategy[k]).sort((a, b) => store.get().strategy[b[0]] - store.get().strategy[a[0]]).map(([k, l]) => `- ${l}: ${store.get().strategy[k]}`).join('\n'), idea = ui.idea.trim();
+    const picks = IDEAS.filter(([k]) => store.get().picks.includes(k)).map(([, l]) => `- ${l}`).join('\n'), idea = ui.idea.trim();
     if (!picks && !idea) { toast('Give a vote or write an idea first.'); return; }
     const msg = `My votes for Peasful:\n${picks}${idea ? `\n\nMy idea: ${idea}` : ''}`;
     if (navigator.share) { try { await navigator.share({ text: msg }); return; } catch (e) { if (e.name === 'AbortError') return; } }
@@ -611,6 +657,9 @@ const acts = {
   'guest-no': (v) => onTable(v, (t, id) => decide(t, id, false)),
   tell: (v) => { const [tid, gid] = v.split(':'), t = store.get().tables.find((x) => x.id === tid), g = t.guests.find((x) => x.id === gid); return send(`Hi ${g.name}, you're welcome${g.n > 1 ? ` with your group of ${g.n}` : ''}! ${t.dish}, ${when(t)}. The address is: `, '', 'Copied. Add the address and send it to your guest.'); },
   'table-yes': (v) => { store.update((s) => { s.tables = s.tables.filter((t) => t.id !== v); }); ui.drop = ''; go('tables'); },
+  fun: (v) => { const [g, i] = v.split(':'), x = FUN.find((a) => a.id === g).list[i]; Object.assign(ui.buddy, { kind: 'own', own: goalOf(x, store.get().lang || 'en'), days: x[0] }); if (store.get().pod) { toast('Nice idea. You can start it when this challenge is done.'); return; } go('buddy'); },
+  'fun-any': () => { const g = FUN[Math.floor(Math.random() * FUN.length)]; return acts.fun(`${g.id}:${Math.floor(Math.random() * g.list.length)}`); },
+  'fun-kind': (v) => { ui.funKind = v; },
   kind: (v) => { ui.buddy.kind = v; }, length: (v) => { ui.buddy.days = Number(v); },
   done: () => {
     const before = store.get().peas;
@@ -647,6 +696,10 @@ const acts = {
 };
 
 const forms = {
+  gallery(d) {
+    const g = Object.assign(ui.gallery, { name: text(d.get('name'), 60), words: text(d.get('words'), 600) }), dishes = store.get().dishes.filter((x) => x.own && !g.out.includes(x.id) && !animalWords(x.items).length);
+    download('peasful-gallery.html', 'text/html', galleryPage({ name: g.name, words: g.words, dishes, lang: store.get().lang || 'en', labels: { need: tr('What you need'), make: tr('How to make it'), free: tr('Free to share under CC BY-SA 4.0, with my name.') } })); toast('Your gallery is saved. Open the file to see it.');
+  },
   async area(d) {
     ui.area = text(d.get('area'), 80); ui.places = null; ui.placeNote = 'Looking around…'; render();
     try { ui.places = await findPlaces(ui.area); ui.placeNote = ui.places.length ? `${ui.places.length} places within 2.5 km` : 'Nobody has mapped vegan places here yet. You could add one on OpenStreetMap.'; } catch (e) { ui.placeNote = e.message === 'unknown-area' ? "We couldn't find that area. Try a town or postcode." : "The map service didn't answer. Check your connection and try again."; }
@@ -668,7 +721,7 @@ const forms = {
   },
   place(d) { store.update((s) => { s.places.push({ id: newId(), name: text(d.get('name'), 60), note: text(d.get('note'), 160) }); }); },
   pod(d) { const name = text(d.get('me'), 24); if (!name || !text(d.get('name'), 40)) return; store.update((s) => { s.me.name = name; s.pod = createPod(d.get('name'), Number(d.get('goal')), s.me); }); render(true); },
-  join(d) { const name = text(d.get('me'), 24); if (!name) return; store.update((s) => { s.me.name = name; s.pod = joinPod(ui.invite, s.me); }); ui.invite = null; toast('Welcome. Send your friends an update so they see you.'); render(true); },
+  join(d) { const name = text(d.get('me'), 24); if (!name) return; store.update((s) => { s.me.name = name; s.pod = joinPod(ui.invite, s.me); s.start ||= 'people'; }); ui.invite = null; toast('Welcome. Send your friends an update so they see you.'); render(true); },
   paste(d) { openCode(String(d.get('code'))); render(!!ui.invite); },
   'paste-table'(d) { const to = openTable(String(d.get('code'))); if (to) go(to); },
   table(d) {

@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { openDb } from '../server/db.mjs';
-import { createApi, seasonOf } from '../server/api.mjs';
+import { createApi } from '../server/api.mjs';
 import { createWeb } from '../server/http.mjs';
-import { createNet, newKey, readKey, showKey, tokenOf } from '../js/net.js';
+import { createNet, newKey, readKey, showKey } from '../js/net.js';
 import { mergeStates } from '../js/merge.js';
 import { clean, createStore, empty } from '../js/store.js';
+import { lockFile, openFile, sendBackup } from '../server/backup.mjs';
 import { createPod, joinPod } from '../js/pod.js';
 
 const DAY = 86400000;
@@ -31,7 +32,7 @@ test('the server never keeps the token, and nobody gets in without it', () => {
   const { db, ask, person } = setup(), u = person('Mira');
   assert.ok(!JSON.stringify(db.all('SELECT * FROM users')).includes(u.token));
   refuses(() => ask({ token: 'f'.repeat(64) }, 'GET', '/copy'), 'sign-in');
-  for (const [m, p] of [['GET', '/copy'], ['PUT', '/copy'], ['GET', '/account'], ['DELETE', '/account'], ['POST', '/posts'], ['GET', '/votes'], ['GET', '/team/reports'], ['GET', `/room/${'a'.repeat(64)}`]]) refuses(() => ask(null, m, p, {}), 'sign-in');
+  for (const [m, p] of [['GET', '/copy'], ['PUT', '/copy'], ['GET', '/account'], ['DELETE', '/account'], ['POST', '/posts'], ['GET', '/team/reports'], ['GET', `/room/${'a'.repeat(64)}`]]) refuses(() => ask(null, m, p, {}), 'sign-in');
 });
 
 test('two devices never overwrite each other', () => {
@@ -76,15 +77,19 @@ test('shared recipes are plant-based and freely licensed', () => {
   const p = ask(u, 'POST', '/posts', { kind: 'recipe', share: true, data }); assert.equal(p.data.by, 'Mira'); assert.equal(p.title, 'Dal');
 });
 
-test('everyone has the same 100 points, whatever they send', () => {
-  const { ask, person, later, api } = setup(), u = person('Mira'), v = person('Jonas'), idea = () => ask(person('Someone'), 'POST', '/posts', { kind: 'idea', title: 'x', body: 'y' }).id, a = idea(), b = idea();
-  assert.deepEqual(ask(u, 'POST', `/votes/${a}`, { n: 8 }), { left: 36, myVotes: 8, votes: 8 });
-  refuses(() => ask(u, 'POST', `/votes/${b}`, { n: 7 }), 'points'); assert.equal(ask(u, 'GET', '/votes').left, 36);
-  for (const n of [-1, 1.5, 11, '3', null]) refuses(() => ask(u, 'POST', `/votes/${b}`, { n }), 'bad-number');
-  ask(u, 'POST', `/votes/${b}`, { n: 6 }); assert.equal(ask(v, 'POST', `/votes/${a}`, { n: 1 }).votes, 9);
-  assert.deepEqual(ask(null, 'GET', '/posts', {}, 'kind=idea&sort=votes').posts.map((p) => p.votes), [9, 6]);
-  assert.ok(!JSON.stringify(ask(v, 'GET', `/posts/${b}`)).includes(u.id));
-  later(90 * DAY); api.tidy(); assert.equal(ask(u, 'GET', '/votes').left, 100); assert.equal(ask(null, 'GET', `/posts/${a}`).post.votes, 0);
+test('one vote per person, for posts and answers, and the writer gets one Ripe', () => {
+  const { ask, person, later } = setup(), u = person('Mira'), v = person('Jonas'), w = person(), a = ask(u, 'POST', '/posts', { kind: 'idea', title: 'a', body: 'b' }).id, b = ask(v, 'POST', '/posts', { kind: 'talk', title: 'c', body: 'd' }).id;
+  for (let i = 0; i < 3; i++) assert.deepEqual(ask(v, 'POST', `/votes/${a}`, { on: true }), { votes: 1, voted: true }); // pressing often changes nothing
+  assert.equal(ask(w, 'POST', `/votes/${a}`, { on: true }).votes, 2); refuses(() => ask(u, 'POST', `/votes/${a}`, { on: true }), 'yourself'); refuses(() => ask(null, 'POST', `/votes/${a}`, { on: true }), 'sign-in');
+  const r = ask(u, 'POST', `/posts/${b}/replies`, { body: 'yes' }).id; ask(v, 'POST', `/votes/${r}`, { on: true }); assert.equal(ask(u, 'GET', '/account').points, 3); assert.equal(ask(null, 'GET', `/posts/${b}`).replies[0].votes, 1);
+  assert.deepEqual(ask(null, 'GET', '/posts', {}, 'sort=top').posts.map((p) => p.id), [a, b]); assert.deepEqual(ask(null, 'GET', '/posts').posts.map((p) => p.id), [b, a]);
+  assert.deepEqual(ask(w, 'POST', `/votes/${a}`, { on: false }), { votes: 1, voted: false }); ask(w, 'POST', `/votes/${a}`, { on: false }); assert.equal(ask(u, 'GET', '/account').points, 2);
+  later(700 * DAY); ask(v, 'DELETE', '/account'); assert.equal(ask(u, 'GET', '/account').points, 2, 'points never fade'); assert.equal(ask(null, 'GET', `/posts/${a}`).post.votes, 0);
+});
+test('a profile shows points and a badge people can hide, and nothing private', () => {
+  const { db, ask, person } = setup(), u = person('Mira'), quiet = person();
+  db.run('UPDATE users SET supporter = 1 WHERE id = ?', u.id); assert.equal(ask(null, 'GET', `/people/${u.id}`).supporter, true); ask(u, 'POST', '/account/badge', { on: false }); const p = ask(null, 'GET', `/people/${u.id}`); assert.equal(p.supporter, false);
+  assert.deepEqual(Object.keys(p).sort(), ['created', 'id', 'name', 'points', 'posts', 'show', 'supporter', 'team', 'words']); refuses(() => ask(null, 'GET', `/people/${quiet.id}`), 'not-found');
 });
 
 test('a plain vote: one person, one vote, and no peeking', () => {
@@ -95,14 +100,6 @@ test('a plain vote: one person, one vote, and no peeking', () => {
   ask(u, 'POST', `/ballots/${p.id}`, { choice: 'yes' }); ask(u, 'POST', `/ballots/${p.id}`, { choice: 'no' }); const now = ask(v, 'POST', `/ballots/${p.id}`, { choice: 'no' });
   assert.equal(now.voters, 2); assert.equal(now.result, null);
   later(11 * DAY); refuses(() => ask(v, 'POST', `/ballots/${p.id}`, { choice: 'yes' }), 'vote-closed'); assert.deepEqual(ask(null, 'GET', `/posts/${p.id}`).post.result, { yes: 0, no: 2, blank: 0 });
-});
-
-test('Ripe: a thank-you never costs, never fades and can’t be farmed', () => {
-  const { ask, person, later } = setup(), u = person('Mira'), v = person('Jonas');
-  const a = ask(u, 'POST', '/posts', { kind: 'talk', title: 'a', body: 'b' }).id, b = ask(u, 'POST', '/posts', { kind: 'talk', title: 'c', body: 'd' }).id;
-  refuses(() => ask(u, 'POST', `/thanks/${a}`), 'yourself');
-  assert.deepEqual(ask(v, 'POST', `/thanks/${a}`), { thanks: 1, thanked: true }); refuses(() => ask(v, 'POST', `/thanks/${b}`), 'same-person');
-  later(700 * DAY); assert.equal(ask(u, 'GET', '/account').thanks, 1);
 });
 
 test('reports hide until a person has looked, and that look is final', () => {
@@ -120,14 +117,12 @@ test('reports hide until a person has looked, and that look is final', () => {
 test('leaving removes every trace of a person', () => {
   const { db, ask, person } = setup(), u = person('Mira'), v = person('Jonas'), secret = 'only mine';
   const p = ask(u, 'POST', '/posts', { kind: 'idea', title: secret, body: secret }), q = ask(v, 'POST', '/posts', { kind: 'idea', title: 'q', body: 'q' });
-  ask(v, 'POST', `/posts/${p.id}/replies`, { body: 'nice' }); ask(u, 'POST', `/posts/${q.id}/replies`, { body: secret }); ask(u, 'POST', `/votes/${q.id}`, { n: 3 }); ask(u, 'PUT', '/copy', { v: 0, data: 'x' }); ask(u, 'POST', `/thanks/${q.id}`);
+  ask(v, 'POST', `/posts/${p.id}/replies`, { body: 'nice' }); ask(u, 'POST', `/posts/${q.id}/replies`, { body: secret }); ask(u, 'POST', `/votes/${q.id}`, { on: true }); ask(u, 'PUT', '/copy', { v: 0, data: 'x' });
   assert.ok(JSON.stringify(ask(u, 'GET', '/account/all')).includes(secret));
   ask(u, 'DELETE', '/account');
-  const all = JSON.stringify(['users', 'copies', 'posts', 'replies', 'votes', 'thanks'].map((t) => db.all(`SELECT * FROM ${t}`)));
+  const all = JSON.stringify(['users', 'copies', 'posts', 'replies', 'votes'].map((t) => db.all(`SELECT * FROM ${t}`)));
   assert.ok(!all.includes(secret) && !all.includes(u.id)); const left = ask(null, 'GET', `/posts/${q.id}`).post; assert.equal(left.votes, 0); assert.equal(left.replies, 0); assert.equal(ask(null, 'GET', `/posts/${p.id}`).replies.length, 1);
 });
-
-test('seasons are quarters', () => { assert.equal(seasonOf(Date.UTC(2027, 0, 1)), '2027-1'); assert.equal(seasonOf(Date.UTC(2026, 11, 31)), '2026-4'); });
 
 test('merging keeps what both devices did, and what one removed stays removed', () => {
   const base = clean({ ...empty(), saved: ['a', 'b'], checkins: { '2026-12-01': 'all' }, peas: 4, places: [{ id: 'aaaaaaaa1', name: 'Old', note: '' }] }), one = structuredClone(base), two = structuredClone(base);
@@ -144,17 +139,20 @@ test('phone, tablet and a friend stay in step over a real connection, and the se
   try {
     const phone = device(), tablet = device(), friend = device();
     phone.store.update((s) => { s.me.name = 'Mira'; s.feel['2026-12-01'] = { Mood: 'Low' }; s.pod = createPod('Soup club', 50, s.me, { kind: 'meal', days: 7, start: '2026-12-30' }); });
-    await phone.net.create(); await phone.net.sync(); assert.equal(phone.net.state().error, '');
-    tablet.store.update((s) => { s.saved.push('lentil-soup'); }); await tablet.net.enter(showKey(phone.net.key())); await tablet.net.sync();
+    await phone.net.create('soup-1234'); await phone.net.sync(); assert.equal(phone.net.state().error, '');
+    tablet.store.update((s) => { s.saved.push('lentil-soup'); }); await assert.rejects(tablet.net.enter(showKey(phone.net.key()), 'soup-1235'), /unknown-key/); await tablet.net.enter(showKey(phone.net.key()), ' soup-1234 '); await tablet.net.sync();
     assert.equal(tablet.store.get().me.name, 'Mira'); assert.equal(tablet.store.get().me.id, phone.store.get().me.id); assert.deepEqual(tablet.store.get().saved, ['lentil-soup']);
-    friend.store.update((s) => { s.me.name = 'Jonas'; s.pod = joinPod(phone.store.get().pod, s.me); s.pod.members[s.me.id].done = [0]; }); await friend.net.create(); await friend.net.sync();
+    friend.store.update((s) => { s.me.name = 'Jonas'; s.pod = joinPod(phone.store.get().pod, s.me); s.pod.members[s.me.id].done = [0]; }); await friend.net.create('beans-99'); await friend.net.sync();
     // Both own devices change something before they meet again.
     phone.store.update((s) => { s.peas = 1; const m = s.pod.members[s.me.id]; m.done = [0]; m.at++; }); tablet.store.update((s) => { s.peas = 1; const m = s.pod.members[s.me.id]; m.done = [0]; m.at++; s.saved = []; });
     await phone.net.sync(); await tablet.net.sync(); await phone.net.sync(); await friend.net.sync();
     assert.equal(phone.store.get().peas, 1); assert.deepEqual(phone.store.get().saved, []); assert.deepEqual(phone.store.get().pod.members[friend.store.get().me.id].done, [0]); assert.deepEqual(friend.store.get().pod.members[phone.store.get().me.id].done, [0]);
+    // A new code: the tablet has to sign in again, and keeps its own data.
+    await assert.rejects(phone.net.change('wrong!', 'lentils-77'), /wrong-code/); await assert.rejects(phone.net.change('soup-1234', 'kort'), /short-code/); const old = phone.net.key(); await phone.net.change('soup-1234', 'lentils-77', true); assert.notEqual(phone.net.key(), old);
+    await tablet.net.sync(); assert.equal(tablet.net.on(), false); assert.equal(tablet.net.state().error, 'signed-out'); assert.equal(tablet.store.get().me.name, 'Mira'); await tablet.net.enter(phone.net.key(), 'lentils-77'); await tablet.net.sync(); assert.equal(tablet.net.state().error, '');
     const kept = JSON.stringify([db.all('SELECT * FROM copies'), db.all('SELECT * FROM rooms'), db.all('SELECT * FROM users')]);
-    for (const word of ['Mira', 'Jonas', 'Soup', 'Mood', phone.net.key(), await tokenOf(phone.net.key())]) assert.ok(!kept.includes(word), word);
-    await assert.rejects(device().net.enter(newKey()), /unknown-key/); await phone.net.erase(); assert.equal(db.all('SELECT * FROM users').length, 1); assert.equal(phone.store.get().me.name, 'Mira');
+    for (const word of ['Mira', 'Jonas', 'Soup', 'Mood', phone.net.key(), 'lentils-77']) assert.ok(!kept.includes(word), word);
+    await assert.rejects(device().net.enter(newKey(), 'soup-1234'), /unknown-key/); await phone.net.erase(); assert.equal(db.all('SELECT * FROM users').length, 1); assert.equal(phone.store.get().me.name, 'Mira');
   } finally { web.closeAllConnections(); web.close(); }
 });
 
@@ -173,4 +171,42 @@ test('leaving a pod on one device holds on the other', () => {
   const base = clean({ ...empty() }); base.pod = createPod('A', 5, { ...base.me, name: 'Mira' }); const m = structuredClone(base), t = structuredClone(base);
   t.pod = null; m.pod.members[m.me.id].meals = 3; assert.equal(mergeStates(base, m, t).pod, null); assert.equal(mergeStates(base, t, m).pod, null);
   t.pod = createPod('B', 5, { ...base.me, name: 'Mira' }); assert.equal(mergeStates(base, { ...m, pod: null }, t).pod, null); assert.equal(mergeStates(base, m, t).pod.name, 'B');
+});
+
+test('guessing codes stops after ten tries', async () => {
+  const web = createWeb(createApi(openDb())); await new Promise((ok) => web.listen(0, '127.0.0.1', ok)); const at = `http://127.0.0.1:${web.address().port}/api/account`, last = [];
+  try { for (let i = 0; i < 12; i++) last.push((await fetch(at, { headers: { authorization: `Bearer ${String(i).padStart(64, '0')}` } })).status); assert.deepEqual(last.slice(8), [401, 401, 429, 429]); } finally { web.closeAllConnections(); web.close(); }
+});
+test('dinners: public places only, seats never run over, names stay with the table', () => {
+  const { ask, person, later } = setup(), h = person('Mira'), a = person('Jonas'), b = person('Ada'), good = { kind: 'dinner', title: 'Lentil curry', area: 'Huis van de Wijk', public: true, data: { date: '2027-01-20', time: '19:00', contains: 'mustard', seats: 4 } };
+  refuses(() => ask(h, 'POST', '/posts', { ...good, public: false }), 'public-place'); refuses(() => ask(h, 'POST', '/posts', { ...good, title: 'Cheese fondue' }), 'animals'); refuses(() => ask(h, 'POST', '/posts', { ...good, data: { ...good.data, date: '2026-01-01' } }), 'bad-dinner-date');
+  const p = ask(h, 'POST', '/posts', good); ask(a, 'POST', `/seats/${p.id}`, { n: 3 }); later(1000); refuses(() => ask(b, 'POST', `/seats/${p.id}`, { n: 2 }), 'full'); assert.equal(ask(b, 'POST', `/seats/${p.id}`, { n: 1 }).taken, 4); refuses(() => ask(h, 'POST', `/seats/${p.id}`, { n: 1 }), 'yourself');
+  assert.equal(ask(null, 'GET', `/posts/${p.id}`).post.going, null); assert.deepEqual(ask(h, 'GET', `/posts/${p.id}`).post.going.map((x) => x.name), ['Jonas', 'Ada']);
+  assert.equal(ask(null, 'GET', '/posts', {}, 'kind=dinner').posts.length, 1); assert.equal(ask(h, 'GET', '/news').fresh, 2); ask(h, 'POST', '/news'); assert.equal(ask(h, 'GET', '/news').fresh, 0);
+  later(11 * DAY); assert.equal(ask(null, 'GET', '/posts', {}, 'kind=dinner').posts.length, 0); refuses(() => ask(b, 'POST', `/seats/${p.id}`, { n: 0 }), 'over');
+});
+test('sharing is without money', () => {
+  const { ask, person } = setup(), u = person('Mira'), p = { kind: 'share', title: 'Sourdough starter', body: 'Bring a jar.', area: 'Amsterdam Noord', data: { way: 'offer' } };
+  refuses(() => ask(u, 'POST', '/posts', { ...p, body: 'Only €5' }), 'no-money'); refuses(() => ask(u, 'POST', '/posts', { ...p, area: '' }), 'no-area'); ask(u, 'POST', '/posts', p); assert.equal(ask(null, 'GET', '/posts', {}, 'q=noord').posts.length, 1);
+});
+test('photos: described, clean, and gone with the post', () => {
+  const { ask, api, person } = setup(), u = person('Mira'), v = person('Jonas'), jpg = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff]), Buffer.alloc(200)]), send = (data, alt = 'A bowl') => ask(u, 'POST', '/photos', { alt, data: data.toString('base64') });
+  refuses(() => send(jpg, ''), 'no-alt'); refuses(() => send(Buffer.concat([jpg, Buffer.from('Exif\0\0')])), 'bad-photo'); refuses(() => send(Buffer.from('<svg onload=alert(1)>'.repeat(9))), 'bad-photo'); refuses(() => send(Buffer.concat([jpg, Buffer.alloc(400000)])), 'photo-big');
+  const { id } = send(jpg), post = { kind: 'talk', title: 'Dinner', body: 'Look', photo: id }; assert.equal(api.photo(id), undefined); refuses(() => ask(v, 'POST', '/posts', post), 'bad-photo');
+  const p = ask(u, 'POST', '/posts', post); assert.equal(p.photo.alt, 'A bowl'); assert.equal(api.photo(id).type, 'image/jpeg'); refuses(() => ask(u, 'POST', '/posts', post), 'bad-photo'); ask(u, 'DELETE', `/posts/${p.id}`); assert.equal(api.photo(id), undefined);
+});
+test('people correct their own words, choose the answer that helped, and follow others', () => {
+  const { ask, person } = setup(), u = person('Mira'), v = person('Jonas'), p = ask(u, 'POST', '/posts', { kind: 'question', title: 'Beens?', body: 'x' }), r = ask(v, 'POST', `/posts/${p.id}/replies`, { body: 'Soak' }).id;
+  refuses(() => ask(v, 'PUT', `/posts/${p.id}`, { title: 'x', body: 'y' }), 'not-yours'); const e = ask(u, 'PUT', `/posts/${p.id}`, { title: 'Beans?', body: 'x' }); assert.equal(e.title, 'Beans?'); assert.equal(e.edited, true);
+  refuses(() => ask(v, 'POST', `/best/${r}`), 'not-yours'); assert.equal(ask(u, 'POST', `/best/${r}`).best, r); ask(v, 'DELETE', `/posts/${r}`); assert.equal(ask(u, 'GET', `/posts/${p.id}`).post.best, '');
+  assert.equal(ask(null, 'GET', '/posts', {}, `by=${u.id}`).posts.length, 1); assert.equal(ask(null, 'GET', '/posts', {}, `by=${v.id}`).posts.length, 0); assert.equal(ask(null, 'GET', '/posts', {}, 'by=').posts.length, 0);
+});
+test('a server backup is locked, and opens again', async () => {
+  const { db, person } = setup(); person('Mira'); let sent; await sendBackup(db, { url: 'https://storage.example/zone/', key: 'k', password: 'a long password' }, { now: new Date('2027-01-05'), fetcher: async (url, o) => { sent = { url, ...o }; return { ok: true }; } });
+  assert.equal(sent.url, 'https://storage.example/zone/peasful-05.backup'); assert.ok(!sent.body.includes('Mira')); assert.ok(openFile(sent.body, 'a long password').includes('Mira')); assert.throws(() => openFile(sent.body, 'something else')); assert.throws(() => openFile(Buffer.from('x'), 'y')); assert.ok(lockFile(Buffer.from('a'), 'b').length);
+});
+
+test('a thought needs no title, and people choose how their profile looks', () => {
+  const { ask, person } = setup(), u = person('Mira'); assert.equal(ask(u, 'POST', '/posts', { kind: 'talk', body: 'Soup again today.\nNo regrets.' }).title, 'Soup again today.'); refuses(() => ask(u, 'POST', '/posts', { kind: 'question', body: 'x' }), 'empty');
+  ask(u, 'POST', '/account/profile', { words: 'I like soup', show: 'grid' }); const p = ask(null, 'GET', `/people/${u.id}`); assert.equal(p.show, 'grid'); assert.equal(p.words, 'I like soup'); refuses(() => ask(u, 'POST', '/account/profile', { show: 'loud' }), 'bad-choice');
 });

@@ -85,6 +85,9 @@ export const SWAPS = [
 
 // strength: how sure we can be. Facts that don't flatter vegan diets belong here too.
 export const FACTS = [
+  { t: 'Eating plants is kind to plants too. Of all the calories in the food crops we feed to animals, only about 12% come back to people as meat, milk and eggs.', s: 'University of Minnesota, 2013', u: 'https://iopscience.iop.org/article/10.1088/1748-9326/8/3/034015', k: 'Study of the world\'s most important crops. Grass is not included' },
+  { t: 'If crops went straight to people instead of to animals and fuel, the same fields could give up to 70% more food calories.', s: 'University of Minnesota, 2013', u: 'https://iopscience.iop.org/article/10.1088/1748-9326/8/3/034015', k: 'A calculation of what is possible, not a prediction' },
+  { t: 'Not all animal feed competes with our food. About 86% of it is grass, leaves, leftovers of crops and other things people don\'t eat.', s: 'Mottet and others, FAO, 2017', u: 'https://research.wur.nl/en/publications/livestock-on-our-plates-or-eating-at-our-table-a-new-analysis-of-', k: 'Measured by weight. A third of the world\'s grain still goes to animals' },
   { t: 'In high-income countries, a vegan diet can cut food costs by up to a third.', s: 'University of Oxford, 2021', u: 'https://www.ox.ac.uk/news/2021-11-11-sustainable-eating-cheaper-and-healthier-oxford-study', k: 'Modelling study of 150 countries' },
   { t: 'In lower-income countries, healthier diets tend to cost more than what people usually eat now.', s: 'World Economic Forum, 2021', u: 'https://www.weforum.org/stories/2021/11/vegan-vegetarian-flexitarian-diets-save-money-new-research/', k: 'Same modelling study' },
   { t: 'A vegan diet needs a source of vitamin B12, such as a supplement.', s: 'German Nutrition Society, 2024', u: 'https://ernaehrungs-umschau.de/fileadmin/Ernaehrungs-Umschau/pdfs/pdf_2024/07_24/EU07_2024_M382_M386.pdf', k: 'Expert position' },

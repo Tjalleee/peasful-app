@@ -6,8 +6,10 @@ import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '.
 import { animalWords, sayPlant, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
 import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
-import { change, left } from '../js/strategy.js';
 import { cleanChallenge, dayOf, running, toggleDay } from '../js/challenge.js';
+import { FRIENDS, FRIEND_KINDS } from '../js/friends.js';
+import { FUN } from '../js/fun.js';
+import { galleryPage } from '../js/gallery.js';
 import { timeToAsk } from '../js/support.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
@@ -55,13 +57,8 @@ test('typed amounts scale, other numbers stay', () => {
   for (const [line, factor, want] of [['200 g lentils', 2, '400 g lentils'], ['400g rice', 0.5, '200g rice'], ['1½ onions', 2, '3 onions'], ['1/2 tsp salt', 3, '1½ tsp salt'], ['2-3 cloves garlic', 2, '4-6 cloves garlic'], ['1,5 l water', 2, '3 l water'], ['½ prei', 0.5, '¼ prei'], ['1 tin beans (400 g)', 2, '2 tin beans (400 g)'],
     ['5-spice powder', 2, '5-spice powder'], ['70% chocolate', 2, '70% chocolate'], ['00 flour', 2, '00 flour'], ['1/0 egg', 2, '1/0 egg'], ['salt', 2, 'salt'], ['200 g lentils', 1, '200 g lentils']]) assert.equal(scaleLine(line, factor), want, line);
 });
-test('everyone has the same 100 strategy points', () => {
-  assert.deepEqual(clean({ votes: ['photos', 'sync', 'prices', 'recipes'] }).strategy, { photos: 1, sync: 1, prices: 1 }, 'earlier picks still count');
-  assert.deepEqual(clean({ strategy: { photos: 8, sync: 7, prices: 6, recipes: -2, languages: 1.5, '<b>': 1 } }).strategy, { photos: 8, prices: 6 }, 'a changed backup gives no extra votes');
-  assert.deepEqual(clean({ strategy: {}, votes: ['photos'] }).strategy, {}, 'choosing nothing stays nothing');
-  let c = {}; for (let i = 0; i < 20; i++) c = change(c, 'photos', 1);
-  assert.deepEqual([c.photos, left(c)], [10, 0]); assert.equal(change(c, 'sync', 1), c); assert.deepEqual(change({ sync: 1 }, 'sync', -1), {}); assert.deepEqual(change({}, 'constructor', 1), { constructor: 1 });
-  assert.equal(new Set(IDEAS.map(([k]) => k)).size, IDEAS.length);
+test('earlier choices become plain votes', () => {
+  assert.deepEqual(clean({ strategy: { photos: 8, sync: 1, '<b>': 1 } }).picks, ['photos', 'sync']); assert.deepEqual(clean({ votes: ['photos'] }).picks, ['photos']); assert.deepEqual(clean({ picks: ['a', 'a', 3] }).picks, ['a']);
 });
 test('seasons follow the place', () => {
   const pumpkin = RECIPES.find((r) => r.id === 'pumpkin-dal');
@@ -213,4 +210,15 @@ test('cooking with what you have: complete matches come first, allergies stay ou
   const [best] = cookWith(['lentil', 'carrot', 'onion']); assert.equal(best.r.id, 'lentil-soup'); assert.deepEqual(best.missing, []);
   assert.deepEqual(cookWith([]), []); assert.ok(cookWith(['tofu'], ['soy']).every((x) => !x.r.has.includes('soy')));
   assert.equal(new Set(PANTRY).size, PANTRY.length); for (const x of PANTRY) assert.ok(cookWith([x]).length, x);
+});
+
+test('a gallery is one safe page, with the recipes inside for other apps', () => {
+  const page = galleryPage({ name: '<script>x</script>', words: 'a & b', dishes: [{ name: 'Dal </script><img src=x onerror=alert(1)>', serves: 2, min: 30, items: ['lentils'], steps: ['Cook'], tags: [] }] });
+  assert.ok(!page.includes('<img')); assert.equal((page.match(/<\/script>/g) ?? []).length, 1); assert.equal(JSON.parse(/id="peasful">(.*)<\/script>/s.exec(page)[1]).recipes[0].items[0], 'lentils');
+});
+test('names of helpers are real: no examples, and always a link', () => { for (const f of FRIENDS) { assert.ok(FRIEND_KINDS[f.kind] && f.name && f.what); assert.match(f.url, /^https:\/\//); assert.doesNotMatch(f.url, /example/); } });
+
+test('every fun challenge fits in an invitation, in all three languages', () => {
+  const seen = new Set(); for (const g of FUN) for (const x of g.list) for (const goal of x.slice(1)) { assert.deepEqual(cleanChallenge({ kind: 'own', own: goal, days: x[0], start: '2027-01-01' })?.own, goal); assert.ok(!seen.has(goal), goal); seen.add(goal); assert.deepEqual(animalWords([goal]), []); }
+  assert.ok(FUN.flatMap((g) => g.list).length >= 40);
 });

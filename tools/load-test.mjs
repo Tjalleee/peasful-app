@@ -25,10 +25,10 @@ async function measure(name, make, total = 3000, together = 50) {
 const as = (n) => ({ headers: { authorization: `Bearer ${token(n % PEOPLE)}`, 'content-type': 'application/json' } });
 console.log(`${PEOPLE} people, ${POSTS} posts, ${ANSWERS} answers, 50 requests at a time`);
 await measure('Read the newest posts', (n) => ['/posts', as(n)]);
-await measure('Read the top ideas', (n) => ['/posts?kind=idea&sort=votes', as(n)]);
+await measure('Read the top ideas', (n) => ['/posts?kind=idea&sort=top', as(n)]);
 await measure('Open a post', (n) => [`/posts/${id('b', (n * 37) % POSTS)}`, as(n)]);
 await measure('Get my locked copy (20 KB)', (n) => ['/copy', as(n * 5)]);
 await measure('Save my locked copy (20 KB)', (n) => ['/copy', { ...as(n * 5), method: 'PUT', body: JSON.stringify({ v: 1, data: blob }) }]);
-await measure('Vote', (n) => [`/votes/${id('b', (n % 50) * 4 + 2)}`, { ...as(n), method: 'POST', body: '{"n":3}' }]);
+await measure('Vote', (n) => [`/votes/${id('b', (n % 50) * 4 + 2)}`, { ...as(n), method: 'POST', body: '{"on":true}' }]);
 await measure('Search for a rare word', (n) => [`/posts?q=nothing${n}`, as(n)], 60, 5);
 web.closeAllConnections(); web.close(); db.close(); rmSync(dir, { recursive: true });

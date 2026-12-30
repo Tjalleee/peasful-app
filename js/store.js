@@ -2,7 +2,6 @@
 import { cleanDishes } from './cookbook.js';
 import { cleanChallenge, cleanDone } from './challenge.js';
 import { cleanTables } from './table.js';
-import { cleanStrategy } from './strategy.js';
 
 const KEY = 'peasful.v1';
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -25,7 +24,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, strategy: {}, region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '',
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -90,7 +89,11 @@ export function clean(raw) {
   s.start = ['recipes', 'try', 'people', 'learn'].includes(r.start) ? r.start : used ? 'try' : '';
   if (['en', 'nl', 'de'].includes(r.lang)) s.lang = r.lang;
   s.blocked = [...new Set((Array.isArray(r.blocked) ? r.blocked : []).filter(isId))].slice(0, 500);
-  s.strategy = cleanStrategy(r.strategy, r.votes);
+  // Earlier versions kept points per idea, or three picks. Each of those is now simply one vote.
+  const refs = (v) => { const seen = new Set(); return (Array.isArray(v) ? v : []).map((x) => ({ id: plain(x).id, name: text(plain(x).name, 100) })).filter((x) => isId(x.id) && x.name && !seen.has(x.id) && seen.add(x.id)).slice(0, 200); };
+  s.follows = refs(r.follows); s.keeps = refs(r.keeps);
+  if (['light', 'dark'].includes(r.look)) s.look = r.look;
+  s.picks = slugs(Array.isArray(r.picks) ? r.picks : r.strategy ? Object.keys(plain(r.strategy)) : r.votes, 50);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
   for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
   return s;

@@ -22,6 +22,13 @@ async function derive(secret, purpose) {
   const base = await crypto.subtle.importKey('raw', enc(secret), 'HKDF', false, ['deriveBits']);
   return crypto.subtle.deriveBits({ name: 'HKDF', hash: 'SHA-256', salt: enc('peasful.v1'), info: enc(purpose) }, base, 256);
 }
+// The code someone chose is mixed into the key, slowly on purpose. A stolen key alone opens nothing.
+export const cleanCode = (v) => String(v ?? '').normalize('NFC').trim();
+export const goodCode = (v) => cleanCode(v).length >= 6;
+export async function secretOf(key, code) {
+  const base = await crypto.subtle.importKey('raw', enc(cleanCode(code)), 'PBKDF2', false, ['deriveBits']);
+  return `${key}.${hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc(`peasful.v1.${key}`), iterations: 600000 }, base, 256))}`;
+}
 export const tokenOf = async (secret, purpose = 'sign-in') => hex(await derive(secret, purpose));
 export const lockOf = async (secret, purpose = 'lock') => crypto.subtle.importKey('raw', await derive(secret, purpose), 'AES-GCM', false, ['encrypt', 'decrypt']);
 export async function seal(lock, value) {
@@ -37,9 +44,9 @@ export class NetError extends Error { constructor(code, status = 0) { super(code
 
 export function createNet({ storage, store, server = SERVER, fetcher = (...a) => fetch(...a), changed = () => {} }) {
   let saved = null, token = '', lock = null, me = null, busy = null, again = false, state = { at: 0, error: '' };
-  try { saved = JSON.parse(storage.getItem(SAVED)); if (!readKey(saved?.key)) saved = null; } catch { saved = null; }
+  try { saved = JSON.parse(storage.getItem(SAVED)); if (!readKey(saved?.key) || typeof saved.secret !== 'string') saved = null; } catch { saved = null; }
   const keep = () => { try { if (saved) storage.setItem(SAVED, JSON.stringify(saved)); else storage.removeItem(SAVED); } catch { /* storage is full or off: this device just syncs more next time */ } };
-  const ready = async () => { if (saved && !token) { const key = saved.key; [token, lock] = await Promise.all([tokenOf(key), lockOf(key)]); } };
+  const ready = async () => { if (saved && !token) { [token, lock] = await Promise.all([tokenOf(saved.secret), lockOf(saved.secret)]); } };
 
   async function call(method, path, body) {
     if (!server) throw new NetError('closed');
@@ -85,17 +92,30 @@ export function createNet({ storage, store, server = SERVER, fetcher = (...a) =>
     try {
       await ready(); do { again = false; await syncCopy(); await syncPod(); } while (again && saved);
       state = { at: Date.now(), error: '' };
-    } catch (e) { state = { ...state, error: e instanceof NetError ? e.message : 'broken' }; }
+    } catch (e) {
+      if (e.message === 'sign-in') { forget(); state = { at: 0, error: 'signed-out' }; changed(); return; } // the code was changed on another device, or the account is gone
+      state = { ...state, error: e instanceof NetError ? e.message : 'broken' };
+    }
   }
   const forget = () => { saved = null; token = ''; lock = null; me = null; state = { at: 0, error: '' }; keep(); };
   return {
     open: () => !!server, on: () => !!saved, key: () => saved?.key ?? '', me: () => me, state: () => state, call,
     sync() { if (!server || !saved) return Promise.resolve(); if (busy) { again = true; return busy; } busy = run().finally(() => { busy = null; }); return busy; },
-    async create() { const key = newKey(); saved = { key, base: null }; token = ''; try { await ready(); me = await call('POST', '/account', { token }); keep(); } catch (e) { forget(); throw e; } },
-    async enter(typed) {
+    async create(code) { if (!goodCode(code)) throw new NetError('short-code'); const key = newKey(); saved = { key, secret: await secretOf(key, code), base: null }; token = ''; try { await ready(); me = await call('POST', '/account', { token }); keep(); } catch (e) { forget(); throw e; } },
+    async enter(typed, code) {
       const key = readKey(typed); if (!key) throw new NetError('bad-key');
-      saved = { key, base: null }; token = '';
+      saved = { key, secret: await secretOf(key, code), base: null }; token = '';
       try { me = await call('GET', '/account'); keep(); } catch (e) { forget(); throw e.status === 401 ? new NetError('unknown-key') : e; }
+    },
+    // Changes the code, and the key too if someone else may have seen it.
+    async change(old, code, fresh) {
+      if (await secretOf(saved.key, old) !== saved.secret) throw new NetError('wrong-code');
+      if (!goodCode(code)) throw new NetError('short-code');
+      await run(); if (!saved || state.error) throw new NetError(state.error || 'broken');
+      const key = fresh ? newKey() : saved.key, secret = await secretOf(key, code), next = store.get(), far = await call('GET', '/copy');
+      const [t, l] = await Promise.all([tokenOf(secret), lockOf(secret)]);
+      await call('POST', '/account/token', { token: t, v: far.v, data: await seal(l, next) });
+      saved = { key, secret, base: structuredClone(next) }; token = t; lock = l; keep();
     },
     async load() { if (saved) me = await call('GET', '/account'); return me; },
     set: (v) => { me = v; }, forget,

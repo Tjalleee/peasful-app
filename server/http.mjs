@@ -11,10 +11,11 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
 const OPEN = /^(index\.html|manifest\.webmanifest|sw\.js|(js|css|icons|fonts)\/[a-z0-9.-]+)$/;
 const SAFE = { 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'x-frame-options': 'DENY', 'permissions-policy': 'camera=(), microphone=(), geolocation=()', 'strict-transport-security': 'max-age=31536000' };
 
-export function createWeb(api, { origins = [], proxy = false, perMinute = 300, accountsPerDay = 30, log = console.error } = {}) {
+export function createWeb(api, { origins = [], proxy = false, ipHeader = 'x-forwarded-for', perMinute = 300, accountsPerDay = 30, log = console.error } = {}) {
   // Addresses are only counted, as a fingerprint that changes every day. They are never written down.
-  let salt = randomBytes(16), counts = new Map(), days = new Map();
+  let salt = randomBytes(16), counts = new Map(), days = new Map(), tries = new Map();
   const minute = setInterval(() => { counts = new Map(); }, 60000), day = setInterval(() => { salt = randomBytes(16); days = new Map(); try { api.tidy(); } catch (e) { log(e); } }, 86400000);
+  const hour = setInterval(() => { tries = new Map(); }, 3600000); hour.unref();
   minute.unref(); day.unref();
   const add = (map, k, most) => { const n = (map.get(k) ?? 0) + 1; map.set(k, n); return n > most; };
   const files = new Map();
@@ -49,17 +50,22 @@ export function createWeb(api, { origins = [], proxy = false, perMinute = 300, a
       }
       if (req.method === 'OPTIONS') { res.writeHead(204, cors).end(); return; }
       if (origin && !cors.vary && new URL(origin).host !== req.headers.host) throw new Refused(403, 'other-site');
-      const from = (proxy && String(req.headers['x-forwarded-for'] ?? '').split(',').at(-1).trim()) || req.socket.remoteAddress, who = createHash('sha256').update(salt).update(from).digest('base64').slice(0, 16);
+      const from = (proxy && String(req.headers[ipHeader] ?? '').split(',').at(-1).trim()) || req.socket.remoteAddress, who = createHash('sha256').update(salt).update(from).digest('base64').slice(0, 16);
       if (add(counts, who, perMinute)) throw new Refused(429, 'slow-down');
+      if (url.pathname === '/api/where') { json(200, { address: from }); return; } // to check that the server sees visitors apart
+      if (req.method === 'GET' && url.pathname.startsWith('/api/photos/')) { const f = api.photo(url.pathname.slice(12)); if (!f) throw new Refused(404, 'not-found'); res.writeHead(200, { ...SAFE, ...cors, 'content-type': f.type, 'cache-control': 'public, max-age=3600' }).end(f.data); return; }
       const path = url.pathname.slice(4), body = ['POST', 'PUT'].includes(req.method) ? await readBody(req) : {};
       if (path === '/account' && req.method === 'POST' && add(days, who, accountsPerDay)) throw new Refused(429, 'enough-today');
-      json(200, api.handle({ method: req.method, path, query: url.searchParams, body, token: /^Bearer ([a-f0-9]{64})$/.exec(req.headers.authorization ?? '')?.[1] ?? '' }));
+      // Someone trying keys or codes gets ten tries an hour.
+      const signIn = path === '/account' && req.method === 'GET';
+      if (signIn && (tries.get(who) ?? 0) >= 10) throw new Refused(429, 'too-many-tries');
+      try { json(200, api.handle({ method: req.method, path, query: url.searchParams, body, token: /^Bearer ([a-f0-9]{64})$/.exec(req.headers.authorization ?? '')?.[1] ?? '' })); } catch (e) { if (signIn && e.status === 401) add(tries, who, 0); throw e; }
     } catch (e) {
       if (res.headersSent || res.destroyed) return;
       if (e instanceof Refused) json(e.status, { error: e.message }); else if (e.code === 'ENOENT' || e instanceof URIError) json(404, { error: 'not-found' }); else { log(e); json(500, { error: 'broken' }); }
     }
   });
   server.requestTimeout = 20000; server.headersTimeout = 10000;
-  server.on('close', () => { clearInterval(minute); clearInterval(day); });
+  server.on('close', () => { clearInterval(minute); clearInterval(day); clearInterval(hour); });
   return server;
 }
