@@ -82,3 +82,10 @@ export const FACTS = [
   { t: 'Vegan diets may come with weaker bones and more fractures. The evidence is still weak, but calcium and vitamin D deserve attention.', s: 'German Nutrition Society, 2024', u: 'https://ernaehrungs-umschau.de/fileadmin/Ernaehrungs-Umschau/pdfs/pdf_2024/07_24/EU07_2024_M382_M386.pdf', k: 'Low certainty' },
   { t: 'Dropping VAT on fruit and vegetables and raising it on meat and milk could prevent about 20,000 deaths in Germany.', s: 'Thünen Institute, 2025', u: 'https://idw-online.de/en/news845476', k: 'Modelling study' },
 ];
+
+// What people can choose from on the "Help decide" screen. Keep in line with PLAN.md.
+export const IDEAS = [
+  ['recipes', 'Many more recipes'], ['photos', 'Photos with recipes'], ['languages', 'The app in my language'], ['following', 'Follow people and see what they cook'],
+  ['open-cookbook', 'One open cookbook for everyone'], ['nearby', 'Meals and actions near me'], ['leftovers', 'Cook with what I have at home'], ['prices', 'Prices and a weekly budget'],
+  ['restaurants', 'More places to eat out'], ['sync', 'The same data on all my devices'],
+];

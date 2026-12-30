@@ -119,7 +119,22 @@ The design is in [COOKBOOK.md](COOKBOOK.md).
 | Local events in one city | C, Y | Later |
 | Food trends as open data | C | Later |
 
-## Phase 10: Money and partners
+## Phase 10: Deciding together
+
+The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
+
+| Task | Who | Status |
+| --- | --- | --- |
+| "Help decide" screen: pick three ideas and share them | C | Done, advice only |
+| Agree on the four fixed points | Y | Next |
+| Ask the first 20 testers and publish the result | Y, C counts | With Phase 2 |
+| Collect ideas inside the app, with an answer to each | C, needs a server | To do |
+| Fair voting, one vote per active profile | C, needs profiles from Phase 8 | Later |
+| Panel of 15 users drawn by lot | Y, O | Later |
+| Open the code, with a guide for helpers | Y picks the licence, C writes | To do |
+| Set up a non-profit owned by its members | Y, O gives legal advice | Later |
+
+## Phase 11: Money and partners
 
 | Task | Who | Status |
 | --- | --- | --- |

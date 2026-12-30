@@ -15,6 +15,7 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Together:** pods with a shared goal, without a server. Friends send each other updates
 - **Change:** a letter in your own words, in English, German or Dutch
 - **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
+- **Help decide:** pick the three things we should build next
 - **Your data:** password-locked backups, and delete everything
 
 ## Run it
@@ -40,6 +41,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `sw.js` | Offline use. Change `VERSION` with every release |
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
+| `GOVERNANCE.md` | How users decide together |
 | `SOCIAL.md` | Design of the social platform |
 | `PLAN.md` | What is done, what is next and who does it |
 

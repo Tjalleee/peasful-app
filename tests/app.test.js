@@ -8,7 +8,7 @@ import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
-import { FACTS, GROWING, RECIPES, SWAPS } from '../js/content.js';
+import { FACTS, IDEAS, GROWING, RECIPES, SWAPS } from '../js/content.js';
 import { amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
 
 const me = { id: 'aaaaaaaa11111111', name: 'Mira' }, friend = { id: 'bbbbbbbb22222222', name: 'Jonas 🌱' };
@@ -40,6 +40,10 @@ test('the plant check notices animal products, not plant versions', () => {
 test('typed amounts scale, other numbers stay', () => {
   for (const [line, factor, want] of [['200 g lentils', 2, '400 g lentils'], ['400g rice', 0.5, '200g rice'], ['1½ onions', 2, '3 onions'], ['1/2 tsp salt', 3, '1½ tsp salt'], ['2-3 cloves garlic', 2, '4-6 cloves garlic'], ['1,5 l water', 2, '3 l water'], ['½ prei', 0.5, '¼ prei'], ['1 tin beans (400 g)', 2, '2 tin beans (400 g)'],
     ['5-spice powder', 2, '5-spice powder'], ['70% chocolate', 2, '70% chocolate'], ['00 flour', 2, '00 flour'], ['1/0 egg', 2, '1/0 egg'], ['salt', 2, 'salt'], ['200 g lentils', 1, '200 g lentils']]) assert.equal(scaleLine(line, factor), want, line);
+});
+test('nobody gets more than three votes', () => {
+  assert.deepEqual(clean({ votes: ['photos', 'photos', 'sync', 'prices', 'recipes'] }).votes, ['photos', 'sync', 'prices']);
+  assert.equal(new Set(IDEAS.map(([k]) => k)).size, IDEAS.length);
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};

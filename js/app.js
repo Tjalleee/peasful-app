@@ -3,7 +3,7 @@ import { createPod, encodePod, decodePod, mergePods, joinPod, podTotal } from '.
 import { lock, unlock } from './backup.js';
 import { findPlaces } from './places.js';
 import { writeLetter, ASKS, LANGUAGES } from './letter.js';
-import { RECIPES, SWAPS, FACTS, MONTHS, GROWING } from './content.js';
+import { RECIPES, SWAPS, FACTS, MONTHS, GROWING, IDEAS } from './content.js';
 import { cleanDish, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
 import { scaleLine } from './scale.js';
 import { WANTS, AVOID, byId, inSeason, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
@@ -14,7 +14,7 @@ const store = createStore(storage);
 const ui = {
   filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
-  why: '', asks: ['veg'], lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '',
+  why: '', asks: ['veg'], lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '',
 };
 const LOOKS = ['orange', 'green', 'gold', 'pink', 'red'];
 const $ = (s, root = document) => root.querySelector(s);
@@ -48,6 +48,7 @@ const views = {
       <section class="card"><h2>How did you eat today?</h2><div class="three">${press('eat', 'all', 'All plants', c === 'all', 'pick')}${press('eat', 'some', 'Partly', c === 'some', 'pick')}${press('eat', 'no', 'Not today', c === 'no', 'pick')}</div><p aria-live="polite">${reply}</p><a class="back" href="#feel">And how do you feel?</a></section>
       ${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. ${h(f.k)}.</p><button class="link" data-act="fact">Another one</button></section>
+      <a class="back" href="#decide">Help decide what we build next</a>
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
@@ -187,8 +188,15 @@ const views = {
       <section class="card"><h2>Account for syncing</h2><p>Coming later, and always optional. It will keep several devices up to date with data we can't read.</p></section>
       <section class="card"><h2>Delete everything</h2>${ui.wipe ? '<p><b>This can\'t be undone.</b></p><button class="main" data-act="wipe-yes">Yes, delete it all</button><button class="plain" data-act="wipe-no">Keep it</button>' : '<button class="plain" data-act="wipe">Delete my data</button>'}</section><a class="back" href="#privacy">Privacy, in plain words</a>`, 'today'];
   },
+  decide() {
+    const v = store.get().votes;
+    return ['Help decide', `<a class="back" href="#today">Today</a><h1 tabindex="-1">What should we build next?</h1><p>This app belongs to the people who use it. Pick up to three.</p>
+      <section class="card"><div class="list" role="group" aria-label="Ideas">${IDEAS.map(([k, l]) => press('vote', k, l, v.includes(k), 'pick')).join('')}</div><p class="small" aria-live="polite">${v.length} of 3 chosen</p></section>
+      <section class="card"><div class="field"><label for="idea">Something we haven't thought of?</label><textarea id="idea" data-in="idea" rows="3" maxlength="500">${h(ui.idea)}</textarea></div><button class="main" data-act="send-votes">Share my choice</button><p class="small">There is no voting server yet. This makes a message you can send to whoever invited you to test the app. Your choices are advice for now, not a binding vote.</p></section>
+      <section class="card"><h2>What a vote can't easily change</h2><ul class="steps"><li>Free for everyone, no ads</li><li>Plant-based food only</li><li>No tracking, and no account needed</li><li>Nobody is shamed for how they eat</li></ul></section>`, 'today'];
+  },
   privacy() {
-    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds your pod's nicknames and meal counts.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
+    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds your pod's nicknames and meal counts.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your picks and idea.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
   },
 };
 
@@ -280,6 +288,14 @@ const acts = {
   'no-dish': () => { ui.dish = null; go('cookbook'); },
   drop: (v) => { ui.drop = v; }, 'drop-no': () => { ui.drop = ''; },
   'drop-yes': (v) => { store.update((s) => { s.dishes = s.dishes.filter((x) => x.id !== v); }); ui.drop = ''; go('cookbook'); },
+  vote: (v) => { const now = store.get().votes; if (!now.includes(v) && now.length >= 3) toast('You already have three. Take one away first.'); else store.update((s) => { s.votes = flip(s.votes, v); }); },
+  async 'send-votes'() {
+    const picks = IDEAS.filter(([k]) => store.get().votes.includes(k)).map(([, l]) => `- ${l}`).join('\n'), idea = ui.idea.trim();
+    if (!picks && !idea) { toast('Pick something or write an idea first.'); return; }
+    const msg = `My choice for Peasful:\n${picks}${idea ? `\n\nMy idea: ${idea}` : ''}`;
+    if (navigator.share) { try { await navigator.share({ text: msg }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    await copy(msg, 'Copied. Paste it into a message.');
+  },
   leave: () => { store.update((s) => { s.pod = null; }); render(true); }, 'no-join': () => { ui.invite = null; render(true); },
   voice: () => store.update((s) => { s.voice = !s.voice; }),
   feel: (v) => { const [f, l] = v.split(':'); store.update((s) => { const d = (s.feel[dayKey()] ??= {}); if (d[f] === l) delete d[f]; else d[f] = l; }); },
