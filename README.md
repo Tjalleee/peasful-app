@@ -14,11 +14,12 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **The free recipe library:** opens more than 200 vegan recipes from the Wikibooks Cookbook inside the app, and leaves out the ones that mention animal ingredients
 - **On every device:** Android, iPhone, iPad, Mac, Windows and Linux, see [PLATFORMS.md](PLATFORMS.md)
 - **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list
-- **My cookbook:** write your own recipes and send them to friends as a link, and no animal ingredients. Amounts scale, and you can make your own version of any recipe
+- **My cookbook:** write your own recipes and send them to friends as a link, and no animal ingredients. Amounts scale, you can make your own version of any recipe, and add your own tags
 - **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
 - **Eat out for less:** vegan options and community kitchens near an area, from OpenStreetMap
 - **Together:** pods with a shared goal, without a server. Friends send each other updates
 - **Open tables:** invite people to eat with you at home or in a community kitchen. You approve every guest
+- **Help guide:** short answers about protein, B12, bloating, swaps and life at the table. The search runs on the phone
 - **Rewards:** filled days open something to do next, such as a letter for farmed animals. Nothing is really locked
 - **Composting, food waste and local food:** challenges beyond the plate, also as a tip for others
 - **Change:** a letter in your own words, in English, German or Dutch
@@ -56,6 +57,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/learn.js` | First dishes, kitchen words, quick help and creative ideas |
 | `js/links.js` | Other websites, checked weekly |
 | `js/install.js` | How to install the app on each device |
+| `js/guide.js` | The help guide and its search |
 | `js/rewards.js` | What filled days open, and composting |
 | `js/invite.js` | Challenge tips and calendar files |
 | `js/scale.js` | Scales amounts that people typed |

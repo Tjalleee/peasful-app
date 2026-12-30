@@ -19,13 +19,17 @@ export function cleanVideo(v) {
   return vimeo ? `https://vimeo.com/${vimeo}` : '';
 }
 
+// People make their own tags. Spelling is evened out, so "#Mexican" and "mexican " are one tag.
+export const TAG_IDEAS = ['indian', 'mexican', 'asian', 'middle eastern', 'african', 'italian', 'raw', 'grill', 'soup', 'breakfast', 'baking', 'quick', 'for a crowd', 'first dish', 'gluten-free'];
+export const cleanTags = (v) => [...new Set((Array.isArray(v) ? v : String(v ?? '').split(',')).map((x) => text(x, 40).replace(/^#+\s*/, '').toLowerCase().slice(0, 24).trim()).filter(Boolean))].slice(0, 8);
+
 export function cleanDish(raw) {
   if (!raw || typeof raw !== 'object') return null;
   const wiki = cleanWiki(raw.wiki);
   const d = {
     id: isId(raw.id) ? raw.id : newId(), name: text(raw.name, wiki ? 120 : 60), by: text(raw.by, 24), from: text(raw.from, 120),
     min: num(raw.min, 1, 1440, wiki ? 0 : 30), serves: num(raw.serves, 1, 50, wiki ? 0 : 2), // 0: the page doesn't say
-    items: lines(raw.items, LIMITS.items, LIMITS.item), steps: lines(raw.steps, LIMITS.steps, LIMITS.step), video: cleanVideo(raw.video), own: raw.own === true && !wiki,
+    items: lines(raw.items, LIMITS.items, LIMITS.item), steps: lines(raw.steps, LIMITS.steps, LIMITS.step), video: cleanVideo(raw.video), own: raw.own === true && !wiki, tags: cleanTags(raw.tags),
   };
   if (wiki) Object.assign(d, { wiki, info: text(raw.info, 140), warn: text(raw.warn, 1200) });
   return d.name && d.items.length && d.steps.length ? d : null;

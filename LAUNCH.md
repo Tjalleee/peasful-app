@@ -9,6 +9,7 @@ Everything that works safely without a server:
 - Challenges with a friend, also for composting, food waste and local food, with tips and invitations
 - Cooking from scratch, step by step, and asking someone for help
 - Our own recipes, the free recipe library, a planner and a shopping list
+- The help guide, once a dietitian has approved the health answers
 - Rewards, letters, open tables with a calendar file, and sourced facts
 - English, Dutch and German
 
@@ -19,6 +20,7 @@ These need a server, and people who read reports every day. Apple also asks for 
 - Profiles, following and a feed
 - The open cookbook where everyone can publish, and photos of food
 - Progress that updates by itself, and finding a buddy you don't know yet
+- Questions and answers between users, and public feedback totals
 - Public events per area, and public votes on new challenges
 
 ## Week by week

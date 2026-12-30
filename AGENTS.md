@@ -27,6 +27,7 @@ Peasful is an installable web app for plant-based eating: plain HTML, CSS and Ja
 - Lead with how good the food tastes.
 - No calorie counting, weight goals or fasting.
 - Health claims need an independent source. Include findings that don't favour vegan diets. A dietitian must approve health texts before release.
+- Name animal products only where someone is looking for an alternative, a letter needs them, or a fact is about them. Say what to do, not what to avoid.
 - Never invent recipes' test results, reviews, numbers or quotes. New recipes say they have not been test-cooked.
 - Recipes never contain animal ingredients. People are welcome whatever they eat, so never ask if someone is vegan.
 - Never copy recipes or photos from websites or books. The one exception is work under a free licence, such as the Wikibooks Cookbook: always with the source and licence on the screen, as plain text, and after the check for animal ingredients.

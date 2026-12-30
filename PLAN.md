@@ -75,6 +75,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Task | Who | Status |
 | --- | --- | --- |
 | Free recipe library, opened live from Wikibooks | AI | Done |
+| Search by kitchen, such as Indian or Mexican, and your own tags | AI | Done |
 | Weekly check of every link | AI | Done |
 | Start from scratch: five first dishes, step by step, with help | AI | Done, needs test-cooking |
 | Watch three people who never cook use it, without helping them | Founder | Next |
@@ -84,6 +85,21 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Answers to cooking questions from people in the community | AI, needs a server | Later |
 | More free sources and languages | AI finds, Founder approves | Next |
 | Look up packets in Open Food Facts | AI | To do |
+
+### Help guide
+
+The path we follow: what do I want, what do I cook, how do I do it, how do I feel, who is with me. Every screen should answer the next question on that path.
+
+| Task | Who | Status |
+| --- | --- | --- |
+| 25 short answers, with search in your own words and similar questions | AI | Done, health texts are drafts |
+| A dietitian checks every health answer | Others | Before 1.0 |
+| "Did this help?", kept on the phone and shared by choice | AI | Done |
+| Grow to 100 answers, from questions testers really ask | AI drafts, Others checks | Next |
+| Full recipes for the grill, for baking and for every swap | AI drafts, Others cooks | Next |
+| Products in shops: scan or search, with data from Open Food Facts | AI | After a test of the data per country |
+| Questions and answers between users, with similar questions shown first | AI, needs a server and moderators | After 1.0 |
+| Statistics from feedback: only when someone says yes, only totals, public for all | AI, needs a server | After 1.0 |
 
 ### On every device
 

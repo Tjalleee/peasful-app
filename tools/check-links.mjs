@@ -23,10 +23,13 @@ export function judge(url, status, finalUrl) {
 }
 // On GitHub, problems also show up as notes that everyone can read.
 const say = (state, line) => { console.log(`${state.padEnd(7)} ${line}`); if (process.env.GITHUB_ACTIONS) console.log(`::${{ ok: 'notice', unsure: 'warning', broken: 'error' }[state]}::${line}`); };
+const AGENT = { 'user-agent': 'PeasfulLinkCheck/1.0 (+https://github.com/Tjalleee/peasful-app)' };
+// Wikimedia asks scripts to say who they are. A browser does that by itself.
+const polite = (url, options) => fetch(url, { ...options, headers: AGENT });
 async function visit(url) {
   for (let i = 0; i < 2; i++) {
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'PeasfulLinkCheck/1.0 (+https://github.com/Tjalleee/peasful-app)' } });
+      const res = await fetch(url, { signal: AbortSignal.timeout(20000), headers: AGENT });
       await res.body?.cancel();
       return judge(url, res.status, res.url);
     } catch { /* try once more */ }
@@ -39,7 +42,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const all = [...new Set(readdirSync(folder).filter((f) => f.endsWith('.js')).flatMap((f) => linksIn(readFileSync(new URL(f, folder), 'utf8'))))].sort();
   let broken = 0;
   try {
-    const list = await findRecipes(), beans = await findRecipes('beans'), one = await openRecipe('Red Lentil Soup');
+    const list = await findRecipes('', polite), beans = await findRecipes('beans', polite), one = await openRecipe('Red Lentil Soup', polite);
     if (list.length < 100 || !beans.length || beans.length >= list.length) throw new Error(`only ${list.length} recipes, ${beans.length} with beans`);
     say('ok', `free library: ${list.length} recipes, ${beans.length} with beans, "${one.name}" opens with ${one.steps.length} steps`);
   } catch (e) { broken++; say('broken', `free library (${e.message})`); }

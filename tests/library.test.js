@@ -2,12 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { findRecipes, openRecipe, plainText, readRecipe } from '../js/library.js';
-import { animalWords, cleanDish, cleanWiki } from '../js/cookbook.js';
+import { animalWords, cleanDish, cleanTags, cleanWiki } from '../js/cookbook.js';
 import { clean } from '../js/store.js';
 import { FIRST, wordsIn } from '../js/learn.js';
 import { REWARDS, isOpen, justOpened, nextReward } from '../js/rewards.js';
 import { writeLetter } from '../js/letter.js';
 import { calendarFile, decodeIdea, encodeIdea } from '../js/invite.js';
+import { GUIDE, TOPICS, findAnswers } from '../js/guide.js';
 import { deviceOf } from '../js/install.js';
 import { judge, linksIn } from '../tools/check-links.mjs';
 
@@ -85,4 +86,16 @@ test('a challenge travels as a tip, and a dinner fits in a calendar', () => {
   const file = calendarFile({ id: 'aaaaaaaa', dish: 'Soup, bread; more\nX', by: 'Zoë', date: '2026-12-31', time: '23:00', area: 'é'.repeat(40) }, new Date(0));
   assert.match(file, /DTSTART:20261231T230000\r\nDTEND:20270101T010000\r\n/); assert.match(file, /SUMMARY:Soup\\, bread\\; more\\nX/);
   for (const line of file.split('\r\n')) assert.ok(new TextEncoder().encode(line).length <= 75);
+});
+test('the help guide understands everyday questions', () => {
+  const top = (q) => findAnswers(q)[0]?.id;
+  for (const [q, id] of [['how do i get enough protein', 'protein'], ['gas from beans', 'bloating'], ['opgeblazen buik', 'bloating'], ['what can I use instead of eggs in cake', 'eggs'], ['something on the BBQ', 'grill'], ['B12', 'b12'], ['is it expensive?', 'money'], ['I am pregnant', 'special'], ['käse', 'cheese']]) assert.equal(top(q), id, q);
+  assert.deepEqual(findAnswers('how do I'), []); assert.deepEqual(findAnswers('xyzzy'), []);
+  for (const g of GUIDE) { assert.ok(TOPICS[g.topic] && g.a.length); if (g.topic === 'body' && g.id !== 'cravings') assert.ok(g.src.length, `${g.id} needs a source`); }
+  assert.equal(new Set(GUIDE.map((g) => g.id)).size, GUIDE.length);
+  assert.deepEqual(clean({ helped: { b12: 'yes', iron: 'maybe', '<x>': 'no' } }).helped, { b12: 'yes' });
+});
+test('people make their own tags', () => {
+  assert.deepEqual(cleanTags(' #Mexican, mexican ,For a crowd,, <b>'), ['mexican', 'for a crowd', '<b>']); assert.equal(cleanTags('a,b,c,d,e,f,g,h,i,j').length, 8);
+  const d = cleanDish({ name: 'x', items: ['a'], steps: ['b'], tags: 'raw, Asian' }); assert.deepEqual(d.tags, ['raw', 'asian']); assert.deepEqual(cleanDish(d).tags, d.tags); assert.deepEqual(cleanDish({ name: 'x', items: ['a'], steps: ['b'] }).tags, []);
 });
