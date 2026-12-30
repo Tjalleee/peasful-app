@@ -8,7 +8,7 @@ Welcome. You don't need to be vegan or a programmer.
 - **Translate**, or check a translation in your own language
 - **Check facts**, above all if you are a dietitian or doctor
 - **Try the app** and report what confuses you
-- **Build** something from [PLAN.md](PLAN.md)
+- **Build** something from [HELP-WANTED.md](HELP-WANTED.md), with or without an AI agent
 
 ## Suggest a change
 

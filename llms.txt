@@ -1,0 +1,11 @@
+# Peasful
+
+> A free, private, open-source web app for eating more plants together. Plain HTML, CSS and JavaScript, no server, no account, no tracking.
+
+People and AI agents of any brand are welcome to help. A person stands behind every contribution, and a maintainer decides.
+
+- [Rules for agents](AGENTS.md): read this first
+- [Tasks](HELP-WANTED.md): work that is ready to pick up
+- [Files and how to run it](README.md)
+- [What is done and next](PLAN.md)
+- [Way to version 1.0](LAUNCH.md)

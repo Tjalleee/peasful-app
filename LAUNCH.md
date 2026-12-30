@@ -27,7 +27,7 @@ These need a server, and people who read reports every day. Apple also asks for 
 
 | Week | AI | Founder | Ready when |
 | --- | --- | --- | --- |
-| 30 Dec to 3 Jan | Screens in Dutch and German. Reminders you set yourself, as a design | Turn on GitHub Pages. Start a 7-day challenge with one person. Start the Apple account | The app is online, and two people use it |
+| 30 Dec to 3 Jan | Screens in Dutch and German. Reminders you set yourself, as a design | Turn on GitHub Pages. Start a 7-day challenge with one person. Check the store accounts | The app is online, and two people use it |
 | 4 to 10 Jan | iPhone and iPad app around the web app, with reminders and sharing. Fix what the first test shows | Cook the five first dishes. Ask a dietitian to read the health texts. Choose the final name | The app starts on a real iPhone |
 | 11 to 17 Jan | Privacy policy, support page, store texts and screenshots. Accessibility check with VoiceOver scripts | Invite 10 to 20 testers through TestFlight, also people who use a screen reader or large text | Testers have it |
 | 18 to 24 Jan | Fix what testers find. Nothing new goes in | Read the feedback. Have the legal notice checked | No known serious problems |
@@ -35,10 +35,10 @@ These need a server, and people who read reports every day. Apple also asks for 
 
 ## What only the founder can do
 
-- **Apple Developer Program: $99 a year.** As a person, your own legal name is shown as the seller. As a registered company, the company name is shown, and you need a free D-U-N-S number, which can take a week or more. This is the first thing to start.
-- **Say whether you are a trader** under the EU Digital Services Act. Apple shows contact details of traders in the store.
+- **Store accounts.** Gala Apps already publishes another app, so new accounts are probably not needed. Check that the Apple membership is paid for 2027 and that the trader details for the EU Digital Services Act are approved. Those details are shown in the store.
 - **A web address and an email address** for support and privacy.
-- **Google Play, if we want it too:** new personal accounts need 12 testers for 14 days in a row before the app can go public. Start this by 11 January to be ready at the same time.
+- **Google Play, if we want it too:** look in Play Console whether this account must still test each new app with 12 people for 14 days. If so, start by 11 January.
+- **Countries:** use the list in [COUNTRIES.md](COUNTRIES.md).
 
 ## What Apple may refuse
 

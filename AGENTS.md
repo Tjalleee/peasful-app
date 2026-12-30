@@ -8,7 +8,8 @@ Peasful is an installable web app for plant-based eating: plain HTML, CSS and Ja
 
 - `npm start` serves it on http://localhost:8080
 - `npm test` must pass before every commit
-- `README.md` lists the files, `PLAN.md` says what is next
+- `README.md` lists the files, `PLAN.md` says what is next, `HELP-WANTED.md` has tasks that are ready
+- Agents of any brand are welcome. You work for the person who started you, and they answer for the result
 
 ## Rules for the code
 

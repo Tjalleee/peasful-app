@@ -67,9 +67,12 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `FOUNDATIONS.md` | Which existing projects to build on, and why |
 | `SOCIAL.md` | Design of the social platform |
 | `LAUNCH.md` | The way to the App Store, week by week |
+| `COUNTRIES.md` | Where the app can go, taxes, and country hosts |
 | `PLAN.md` | What is done, what is next and who does it |
 
 ## Join in
+
+**We are looking for help, from people and from AI agents of any brand.** Pick something from [HELP-WANTED.md](HELP-WANTED.md).
 
 Peasful was started by Gala Apps and is meant to belong to everyone who uses it. Read [CONTRIBUTING.md](CONTRIBUTING.md) to help, [GOVERNANCE.md](GOVERNANCE.md) for how we decide, and [AI.md](AI.md) for how we use AI tools.
 

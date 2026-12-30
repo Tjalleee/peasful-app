@@ -109,7 +109,9 @@ The steps are in [PLATFORMS.md](PLATFORMS.md).
 | --- | --- | --- |
 | Install from the browser on phone, tablet and computer | AI | Done, needs a test on real devices |
 | Microsoft Store and Google Play | Founder opens the accounts, AI prepares | After the web address is fixed |
-| App Store | Founder decides, yearly fee | Later |
+| App Store | See [LAUNCH.md](LAUNCH.md) | January 2027 |
+| Country by country, see [COUNTRIES.md](COUNTRIES.md) | AI prepares, Founder decides | Next |
+| Screen for people who want to host a country | AI | Done |
 
 ## Phase 4: Health people can trust
 
