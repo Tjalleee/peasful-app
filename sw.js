@@ -1,5 +1,5 @@
 // Keeps the app working offline. Change VERSION with every release.
-const VERSION = 'peasful-0.15.0';
+const VERSION = 'peasful-0.15.1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   ...['app', 'store', 'pod', 'backup', 'places', 'letter', 'content', 'planner', 'cookbook', 'scale', 'config', 'season', 'table', 'support', 'challenge', 'library', 'learn', 'rewards', 'invite', 'guide', 'links', 'install'].map((f) => `js/${f}.js`),
   ...['bricolage-grotesque-latin-600', 'bricolage-grotesque-latin-700', 'figtree-latin-400', 'figtree-latin-600'].map((f) => `fonts/${f}-normal.woff2`)];

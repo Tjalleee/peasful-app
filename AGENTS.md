@@ -11,6 +11,8 @@ Peasful is an installable web app for plant-based eating: plain HTML, CSS and Ja
 - `README.md` lists the files, `PLAN.md` says what is next, `HELP-WANTED.md` has tasks that are ready
 - Agents of any brand are welcome. You work for the person who started you, and they answer for the result
 
+The seven core values in `GOVERNANCE.md` come before any feature. If a task clashes with one, stop and ask.
+
 ## Rules for the code
 
 - Add no dependencies, trackers, outside fonts or outside requests. The only outside requests are in `js/places.js`, after the person presses Search, and in `js/library.js`, when the person searches or opens a free recipe.

@@ -226,7 +226,7 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 | Task | Who | Status |
 | --- | --- | --- |
 | "Help decide" screen: pick three ideas and share them | AI | Done, advice only |
-| Agree on the four fixed points | Founder | Next |
+| Agree on the seven core values, see [GOVERNANCE.md](GOVERNANCE.md) | Founder, then the first users | Next |
 | Ask the first 20 testers and publish the result | Founder, AI counts | With Phase 2 |
 | Collect ideas inside the app, with an answer to each | AI, needs a server | To do |
 | Fair voting, one vote per active profile | AI, needs profiles from Phase 8 | Later |

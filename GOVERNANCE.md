@@ -16,15 +16,23 @@ The people who use Peasful decide where it goes. This is a proposal, and the fir
 
 Peasful was started by Gala Apps.
 
-## What a vote can't change easily
+## Our core values
 
-1. Every feature is free for everyone, without ads or selling data. The app may ask for a voluntary one-time contribution, at most once every 30 days
-2. No animal ingredients in recipes. People are welcome whatever they eat
-3. No tracking, and an account is never required, with open source code and freely shared recipes
-4. Nobody is shamed for how they eat
-5. What people add to the open cookbook belongs to everyone, never to Peasful alone
+All of us eat, and nearly all of us eat plants every day. That is where we start. These seven values hold everything together. Almost everything else is open: features, design, campaigns, house rules, even the name.
 
-Changing one of these takes two thirds of the votes, two votes three months apart, and a public explanation. This also protects against a group that signs up just to take over.
+1. **Everyone who eats belongs.** We don't ask what you eat, where you come from or what you can do. If someone can't take part, because of money, a disability, a language or an old phone, that is ours to fix.
+2. **Plants on the plate.** Every recipe is free of animal ingredients. We work, cheerfully, towards a world where nobody uses animals for food.
+3. **Together, and kindly.** Change starts with people who know each other. Nobody is shamed, ranked or pushed.
+4. **Free and private.** Every feature is free. No ads, no tracking, no selling of data, and never an account you must have.
+5. **Shared by all.** The open recipes and the code belong to everyone, never to one company. Anyone may use them and build on them.
+6. **Honest.** We say what we know, how sure we are, and what speaks against us. Evidence decides about health and safety, not votes.
+7. **Decided together.** One person, one vote. Money, followers and early membership give nobody extra say.
+
+**How they can change.** Better wording is always welcome. Changing what a value means takes two thirds of the votes, two votes three months apart, and a public explanation. This also protects against a group that signs up just to take over.
+
+**Who they bind.** Everyone, also the founder and any organisation that comes later.
+
+What follows from them today: the app may ask for a voluntary one-time contribution, at most once every 30 days, and "no" is always a full answer.
 
 ## From idea to app
 
@@ -64,6 +72,6 @@ The founder keeps final responsibility until there is a legal body that can take
 
 ## Open questions
 
-- [ ] Do these five fixed points say what we stand for?
+- [ ] Do these seven values say what we stand for? The first users are asked before they become final
 - [ ] Which part of the roadmap is open to a vote first?
 - [ ] Association or cooperative, and in which country?
