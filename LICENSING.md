@@ -11,6 +11,10 @@ Copyright © 2026 Gala-apps and the Peasful contributors.
 
 Content means `js/content.js`, the wording of the app and the `.md` files. Everything else is code.
 
+## The name
+
+These licences don't cover the name Peasful or its logo. You may say that your version is based on Peasful, but please give it a name and logo of its own, so people know who is behind it.
+
 ## App stores
 
 Some people believe app store terms clash with this kind of licence. As an additional permission under section 7 of the AGPL, you may distribute the app through app stores, even where store terms conflict with the licence, as long as the complete source code stays available to everyone under the AGPL.
@@ -21,7 +25,7 @@ A recipe you write in the app is yours. Sending it to a friend changes nothing. 
 
 ## Why not something else?
 
-- **Fair source** licences forbid competing use for a time, so they are not open source. That protects a company's sales. Peasful has nothing to sell, and some funders and donation hosts only support open source.
+- **Fair source** licences forbid competing use for a time, so they are not open source. That protects a company's sales. Peasful has nothing to sell, and some funders and donation hosts only support open source. It would also rule out building on AGPL projects. The full comparison is in [FOUNDATIONS.md](FOUNDATIONS.md).
 - **MIT** would let a company take the app, close it and add tracking. The AGPL prevents that.
 - **Creative Commons for the code** is advised against by Creative Commons itself.
 

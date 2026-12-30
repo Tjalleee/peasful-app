@@ -54,7 +54,9 @@ Partly. A phone can't be a dependable web server:
 
 Manyverse tried a network that lives fully on phones. One user reported that the first download could take an hour and a couple of gigabytes ([post](https://social.cleverlibre.org/@iLikeAltitude/105055576544537467)). That is a warning for our design.
 
-## The solution: phones plus small letterboxes
+## Where posts could live: phones plus small letterboxes
+
+> Update: before building this ourselves, we look at joining an existing project. A single Peasful server with existing open source software is now the first choice for public recipes and profiles. See [FOUNDATIONS.md](FOUNDATIONS.md). The design below remains an option for private posts.
 
 1. Your phone signs each post, so nobody can fake or change it.
 2. It drops the post in one or more small letterboxes (relays).
@@ -164,7 +166,7 @@ Labels show the difference: **tested in our kitchen**, **made by 5 people**, or 
 
 1. **Done:** make your own recipes and send them to friends as a link. No server.
 2. **Next:** photos with your recipes, kept small and stripped of location.
-3. **Then:** profiles, signed posts and following, on a test letterbox with 20 people.
+3. **Then:** profiles and following, on one test server with 20 people. Preferably with existing software.
 4. **After that:** "I made this", topics and action posts.
 5. **Later:** private profiles with follow requests, and groups.
 

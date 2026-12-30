@@ -21,6 +21,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Instructions for any AI tool | AI | Done |
 | Check the full history for private data and secrets | AI | Done, none found |
 | Check the spelling and legal details of Gala-apps | Founder | Next |
+| Final choice for the AGPL, see [FOUNDATIONS.md](FOUNDATIONS.md) | Founder | Next |
 | Read the public texts once | Founder | Next |
 | Set the repository to public | Founder | Next |
 | Turn on private vulnerability reporting and protect the main branch | Founder | Right after |
@@ -116,7 +117,9 @@ The design is in [SOCIAL.md](SOCIAL.md).
 | Welcome screen, little things to try, and a stop on animal ingredients | AI | Done |
 | Test the welcome with five people who never ate vegan | Founder | Next |
 | Photos with recipes, small and without location | AI | Next |
-| Profiles, signed posts and following, on a test relay | AI, needs a host | To do |
+| Contact Cookifed about working together, see [FOUNDATIONS.md](FOUNDATIONS.md) | AI drafts, Founder sends | Next, before building a server |
+| Try Cookifed on a test server and check its interface | AI, needs a host | After their answer |
+| Profiles and following, on one test server | AI, needs a host | To do |
 | Blocking, reporting and house rules | AI drafts, Founder decides | Before any public post |
 | Two people to read reports | Founder, Others | Before any public post |
 | Legal check of platform duties | Others, needs money | Before launch |
@@ -190,7 +193,7 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 1. Dutch and German for the whole app.
 2. The next 40 recipes, and an import of openly licensed ones with credit.
 3. Photos with recipes.
-4. A small test of profiles and following between two phones.
+4. A test with Cookifed, if they are open to it.
 5. Breakfasts and "use up what I have" in the planner.
 
 ## Rules we keep

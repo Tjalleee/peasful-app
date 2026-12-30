@@ -49,6 +49,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `COOKBOOK.md` | Design of the open cookbook |
 | `TABLES.md` | Design of open tables, safety and video |
 | `GOVERNANCE.md` | How users decide together |
+| `FOUNDATIONS.md` | Which existing projects to build on, and why |
 | `SOCIAL.md` | Design of the social platform |
 | `PLAN.md` | What is done, what is next and who does it |
 
