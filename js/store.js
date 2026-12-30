@@ -22,7 +22,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {},
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -72,6 +72,7 @@ export function clean(raw) {
   s.pod = r.pod ? cleanPod(r.pod) : null;
   s.plan = r.plan ? cleanPlan(r.plan) : null;
   s.dishes = cleanDishes(r.dishes);
+  for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
   return s;
 }
 

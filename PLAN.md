@@ -104,7 +104,22 @@ The design is in [SOCIAL.md](SOCIAL.md).
 | "I made this", topics and action posts | C | Later |
 | Private profiles, follow requests and groups | C, O checks security | Later |
 
-## Phase 9: Money and partners
+## Phase 9: The open cookbook
+
+The design is in [COOKBOOK.md](COOKBOOK.md).
+
+| Task | Who | Status |
+| --- | --- | --- |
+| Amounts for any number of people, your own version with credit | C | Done |
+| "Would you cook it again?", saved on the phone | C | Done |
+| Plan and shop with your own and friends' recipes | C | Next |
+| Agree on the licence for recipes | Y | Next |
+| Server for the open cookbook, with review and reports | C, needs a host | To do |
+| Dish pages with versions, scores and tips | C | To do |
+| Local events in one city | C, Y | Later |
+| Food trends as open data | C | Later |
+
+## Phase 10: Money and partners
 
 | Task | Who | Status |
 | --- | --- | --- |

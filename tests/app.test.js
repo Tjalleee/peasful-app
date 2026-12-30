@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
 import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
 import { animalWords, cleanDish, decodeDish, encodeDish } from '../js/cookbook.js';
+import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
@@ -35,6 +36,10 @@ test('recipes travel between phones, whatever is in them', () => {
 test('the plant check notices animal products, not plant versions', () => {
   assert.deepEqual(animalWords(['200 ml oat milk', 'vegan butter', '2 el pindakaas', 'havermelk', 'kokosmelk', 'soy yoghurt', 'Sojamilch', 'vegane Sahne', 'plantaardige room', 'peanut butter', 'eggplant', 'butternut squash', 'coconut cream', 'butter beans'.replace('butter beans', 'white beans')]), []);
   assert.deepEqual(animalWords(['200 ml milk', '2 Eier', '100 g kaas', 'boter']), ['milk', 'eier', 'kaas', 'boter']);
+});
+test('typed amounts scale, other numbers stay', () => {
+  for (const [line, factor, want] of [['200 g lentils', 2, '400 g lentils'], ['400g rice', 0.5, '200g rice'], ['1½ onions', 2, '3 onions'], ['1/2 tsp salt', 3, '1½ tsp salt'], ['2-3 cloves garlic', 2, '4-6 cloves garlic'], ['1,5 l water', 2, '3 l water'], ['½ prei', 0.5, '¼ prei'], ['1 tin beans (400 g)', 2, '2 tin beans (400 g)'],
+    ['5-spice powder', 2, '5-spice powder'], ['70% chocolate', 2, '70% chocolate'], ['00 flour', 2, '00 flour'], ['1/0 egg', 2, '1/0 egg'], ['salt', 2, 'salt'], ['200 g lentils', 1, '200 g lentils']]) assert.equal(scaleLine(line, factor), want, line);
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};

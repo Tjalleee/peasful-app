@@ -1,6 +1,6 @@
 # Peasful
 
-A free, private and friendly app for eating more plants together, growing into a social platform for plant-based food and activism. "Peasful" is a working title.
+A free, private and friendly app for eating more plants together, growing into an open, social cookbook for plant-based food and activism. "Peasful" is a working title.
 
 It is an installable web app. It has no account, no server, no trackers and no dependencies, and it works offline.
 
@@ -9,7 +9,7 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
 - **Cook:** 12 recipes with filters for season, cost and time, for any number of people
 - **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list
-- **My cookbook:** write your own recipes and send them to friends as a link, with a friendly check for animal products
+- **My cookbook:** write your own recipes and send them to friends as a link, with a friendly check for animal products. Amounts scale, and you can make your own version of any recipe
 - **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
 - **Eat out for less:** vegan options and community kitchens near an area, from OpenStreetMap
 - **Together:** pods with a shared goal, without a server. Friends send each other updates
@@ -38,6 +38,8 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/cookbook.js` | People's own recipes and how they are shared |
 | `js/backup.js` | Locked backup files |
 | `sw.js` | Offline use. Change `VERSION` with every release |
+| `js/scale.js` | Scales amounts that people typed |
+| `COOKBOOK.md` | Design of the open cookbook |
 | `SOCIAL.md` | Design of the social platform |
 | `PLAN.md` | What is done, what is next and who does it |
 
