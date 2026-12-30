@@ -66,6 +66,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
 | `TABLES.md` | Design of open tables, safety and video |
+| `TRUST.md` | How we know that someone is one person, without ID |
 | `VEGGIECOIN.md` | Draft white paper for a symbolic coin |
 | `POINTS.md` | Proposal for points, the Potluck and passing on the project |
 | `GOVERNANCE.md` | How users decide together |

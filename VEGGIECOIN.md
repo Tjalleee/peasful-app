@@ -47,10 +47,11 @@ Because coins can move freely, someone may sell them one day. We neither forbid 
 
 A signature proves which phone said yes. It doesn't prove that the phone belongs to someone else. So one person with several phones can still cheat in the test season. Before coins can be sent, we need more:
 
-1. **People vouch for people.** New members are confirmed by a few members who met them in person.
-2. **Trusted places.** A community kitchen, shared garden or cooking class can confirm deeds for everyone who was there, with a code that changes.
-3. **Spot checks.** Unusual circles of accounts that only confirm each other earn nothing until someone has looked.
-4. **Identity by choice.** Where it exists, an official digital identity can prove "one person" without sharing a name. Never required.
+1. **The Big Table.** Once a season people eat together at the same hour, and get a stamp. Nobody can be at two tables at once, so a second phone gets no stamp, and its yes doesn't count.
+2. **Circles.** A group that only confirms each other earns less and less.
+3. **Trusted places.** A community kitchen, garden or cooking class can confirm deeds for everyone who was there.
+
+The whole idea, with the ways to cheat, is in [TRUST.md](TRUST.md).
 
 Gifts of money don't bring coins. That would be selling them.
 

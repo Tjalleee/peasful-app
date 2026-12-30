@@ -232,6 +232,8 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 | Ask the first 20 testers and publish the result | Founder, AI counts | With Phase 2 |
 | Collect ideas inside the app, with an answer to each | AI, needs a server | To do |
 | Test season with play coins, confirmed by another person | AI | Done, runs without a server |
+| Try the count at an ordinary table, see [TRUST.md](TRUST.md) | AI builds, Founder tries | Next for coins |
+| One Big Table in one city | Founder, Others, AI needs a server | Later |
 | Leave coins out of the store version | AI | Before 1.0 |
 | Symbolic veggie coin, see [VEGGIECOIN.md](VEGGIECOIN.md) | AI builds, Founder and Others check | After 1.0, in six steps |
 | Fair voting, one vote per active profile | AI, needs profiles from Phase 8 | Later |

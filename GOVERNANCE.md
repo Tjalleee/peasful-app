@@ -49,7 +49,7 @@ Every idea gets an answer, also when it is no.
 
 - **One person, one vote.** Money, followers and years of membership don't add weight.
 - **Without accounts this is hard.** Until profiles exist, choices are advice and not a binding vote. We will say so on the page.
-- **Later:** a vote needs a profile that has been active for 30 days. Votes are secret, totals are public.
+- **Later:** a vote needs a stamp from the Big Table, so one person has one vote. See [TRUST.md](TRUST.md). Votes are secret, totals are public.
 - **Quiet voices count.** Votes tend to be decided by the most active people. So twice a year we draw 15 users by lot, paid if we can, to discuss one big question. They include new users, people on low incomes and people outside Europe.
 - **Access.** Voting works on old phones, with a screen reader and in every language of the app.
 
