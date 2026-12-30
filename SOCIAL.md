@@ -1,0 +1,105 @@
+# The social side of Peasful
+
+Peasful becomes a social platform for plant-based food and the activism around it. People follow each other, share recipes, and act together. The food brings people in. The activism gives it a direction.
+
+## The promise
+
+You own what you post. It lives on your phone and on the phones of people who follow you. We run no big database of people.
+
+## Can phones fetch directly from each other?
+
+Partly. A phone can't be a dependable web server:
+
+- iPhones pause apps in the background, and low-level networking stops with them ([Apple forum](https://developer.apple.com/forums/thread/799259)). Your friend would only see your post if you both had the app open at the same moment.
+- Two phones need a server in between to find each other, and often to pass the data along too.
+- A direct connection shows your internet address to everyone who fetches from you.
+
+Manyverse tried a network that lives fully on phones. One user reported that the first download could take an hour and a couple of gigabytes ([post](https://social.cleverlibre.org/@iLikeAltitude/105055576544537467)). That is a warning for our design.
+
+## The solution: phones plus small letterboxes
+
+1. Your phone signs each post, so nobody can fake or change it.
+2. It drops the post in one or more small letterboxes (relays).
+3. Followers collect it when they open the app, and keep their own copy.
+4. The letterbox deletes posts after a set time, for example 30 days. Your phone and your followers' phones keep them.
+5. Anyone can run a letterbox. If ours stops, people move to another and keep their followers.
+
+This is close to how [Nostr](https://github.com/nostr-protocol/nostr) works, an open protocol where people publish to several simple servers. A recipe app called Zap Cooking already uses it. Building on Nostr saves us from inventing the hard parts. We would run our own letterbox with our own rules, and hide everything about crypto and keys from users.
+
+## Public and private
+
+| | Public post | For approved followers |
+| --- | --- | --- |
+| Who can read it | Anyone | People whose request you accepted |
+| What the letterbox sees | The post | Locked data, plus who sends and collects |
+| Good for | Recipes, campaigns, events | Personal stories, plans with friends |
+| Build order | First | Second, after a security review |
+
+Be honest with people: once a follower has a copy, deleting becomes a request. Our app honours it, but nobody can force every copy to disappear.
+
+## Following 500 people, on your phone
+
+These are estimates to design with, not measurements.
+
+| What is kept | Sum | Size |
+| --- | --- | --- |
+| Recipes, 40 per person | 500 × 40 × 2 KB | 40 MB |
+| Short posts, 200 per person | 500 × 200 × 0.5 KB | 50 MB |
+| Small previews of the newest 2,000 photos | 2,000 × 15 KB | 30 MB |
+| **Total** | | **About 120 MB** |
+
+- Fetch only what is new since last time.
+- Load large photos only when someone opens a post. Photos need somewhere to live, which is the most expensive part.
+- Remove the oldest posts first when space runs low. Never remove what someone saved.
+- Phones may clear the storage of websites that aren't installed. Ask people to install the app, and offer backups.
+
+## Simple, like Instagram
+
+- **Home:** posts from people you follow, newest first, with an end. No endless feed, no algorithm.
+- **Post:** a photo, a recipe, or an action, with a few words.
+- **"I made this":** the heart of the app. You cook someone's recipe and answer with your photo. It says more than a like, and tells us which recipes work.
+- **Profile:** your recipes, your posts, your actions. No follower count on display.
+- **Following and requests:** follow public profiles, or ask to follow private ones.
+- **Topics instead of groups at first:** follow #budget, #baking or #berlin. Real groups can come later, once people look after them.
+
+## Activism
+
+- **Action posts** have a goal, a date, a place and one clear step: write, sign, cook, show up.
+- **Results** are posted back, including when something fails.
+- **Peaceful and legal only.** No threats, no private addresses, no targeting of individual people such as farmers or shop staff.
+- **Safe to take part.** Views on politics and ethics are sensitive. Joining an action is private unless you choose to show it.
+- **Room for beginners.** Someone who only came for the pasta is welcome, and can turn action posts off.
+
+## What we remain responsible for
+
+Even a letterbox stores other people's posts for a while, so we can't avoid all responsibility. European rules ask every hosting service for a contact point and a way to report illegal content, and a response to those reports ([overview](https://www.taylorwessing.com/de/interface/2022/the-eus-digital-services-act/digital-services-act---an-overview)). A lawyer should confirm what applies to us.
+
+Before the first public post we need:
+
+- [ ] Blocking, muting and reporting
+- [ ] At least two people who read reports, and house rules
+- [ ] A minimum age
+- [ ] Limits against spam and fake accounts
+- [ ] A check for health claims, such as "this cures illness"
+- [ ] Removal of location data from photos
+
+## Hundreds of recipes
+
+| Source | What to expect | Check needed |
+| --- | --- | --- |
+| Written for Peasful | 12 now, growing to 100 | Test-cooking |
+| Openly licensed collections, such as the Wikibooks Cookbook | Many, uneven quality | Licence credit, vegan check, test-cooking |
+| Food writers who say yes | Fewer, very good | Written permission |
+| The community | Hundreds over time | "I made this" and reports |
+
+Labels show the difference: **tested in our kitchen**, **made by 5 people**, or **new**. Quantity is easy, trust is not.
+
+## Steps
+
+1. **Done:** make your own recipes and send them to friends as a link. No server.
+2. **Next:** photos with your recipes, kept small and stripped of location.
+3. **Then:** profiles, signed posts and following, on a test letterbox with 20 people.
+4. **After that:** "I made this", topics and action posts.
+5. **Later:** private profiles with follow requests, and groups.
+
+Stop after step 3 and look: do people come back for each other's food? If not, change it before building more.

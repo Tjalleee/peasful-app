@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
 import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
+import { animalWords, cleanDish, decodeDish, encodeDish } from '../js/cookbook.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
@@ -18,6 +19,22 @@ test('damaged saved data never breaks the app', () => {
   }
   const store = createStore({ getItem: () => '{broken', setItem() { throw new Error(); }, removeItem() {} });
   assert.equal(store.works(), false);
+});
+test('recipes travel between phones, whatever is in them', () => {
+  const d = cleanDish({ name: 'Oma’s <b>erwtensoep', by: 'Mira', items: '500 g spliterwten\n\n 1 prei ', steps: ['Kook alles.'], serves: '4', min: 'x', own: true });
+  assert.deepEqual([d.items, d.serves, d.min], [['500 g spliterwten', '1 prei'], 4, 30]);
+  assert.deepEqual(decodeDish(`Try! https://x.org/#dish-${encodeDish(d)}`), { ...d, own: false });
+  for (const bad of ['', '#dish-abc', `#dish-${'a'.repeat(30000)}`]) assert.equal(decodeDish(bad), null);
+  assert.match(d.id, /^[a-f0-9]{16}$/, 'a new recipe gets its own id');
+  assert.match(clean({}).me.id, /^[a-f0-9]{16}$/);
+  assert.equal(cleanDish({ name: 'Only a name' }), null);
+  const big = cleanDish({ name: 'n'.repeat(99), items: Array(99).fill('é'.repeat(99)), steps: Array(99).fill('é'.repeat(999)) });
+  assert.ok(decodeDish(`#dish-${encodeDish(big)}`), 'the largest recipe still fits in a link');
+  assert.equal(clean({ dishes: [d, d, null, 4] }).dishes.length, 1);
+});
+test('the plant check notices animal products, not plant versions', () => {
+  assert.deepEqual(animalWords(['200 ml oat milk', 'vegan butter', '2 el pindakaas', 'havermelk', 'kokosmelk', 'soy yoghurt', 'Sojamilch', 'vegane Sahne', 'plantaardige room', 'peanut butter', 'eggplant', 'butternut squash', 'coconut cream', 'butter beans'.replace('butter beans', 'white beans')]), []);
+  assert.deepEqual(animalWords(['200 ml milk', '2 Eier', '100 g kaas', 'boter']), ['milk', 'eier', 'kaas', 'boter']);
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};

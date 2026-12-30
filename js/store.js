@@ -1,7 +1,10 @@
 // Everything the app remembers lives here, in this browser only.
+import { cleanDishes } from './cookbook.js';
+
 const KEY = 'peasful.v1';
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
-const ID = /^[a-z0-9]{8,32}$/;
+// Without the type check, a missing id would pass as the word "undefined".
+export const isId = (v) => typeof v === 'string' && /^[a-z0-9]{8,32}$/.test(v);
 const EATEN = ['all', 'some', 'no'];
 const LEVELS = ['Low', 'Okay', 'Good'];
 export const FEELINGS = ['Energy', 'Mood', 'Digestion'];
@@ -19,16 +22,16 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null,
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
   const p = plain(raw);
-  if (!ID.test(p.id) || !text(p.name, 40)) return null;
+  if (!isId(p.id) || !text(p.name, 40)) return null;
   const members = {};
   for (const [id, m] of Object.entries(plain(p.members)).slice(0, MAX_MEMBERS)) {
     const name = text(plain(m).name, 24);
-    if (!ID.test(id) || !name) continue;
+    if (!isId(id) || !name) continue;
     // A clock set in the future must not block later updates.
     members[id] = { name, meals: whole(m.meals, 0, 9999, 0), at: Math.min(whole(m.at, 0, 8.64e15, 0), now) };
   }
@@ -49,7 +52,7 @@ export function cleanPlan(raw) {
 export function clean(raw) {
   const r = plain(raw), s = empty();
   const me = plain(r.me);
-  if (ID.test(me.id)) s.me.id = me.id;
+  if (isId(me.id)) s.me.id = me.id;
   s.me.name = text(me.name, 24);
   for (const [d, v] of Object.entries(plain(r.checkins))) if (DATE.test(d) && EATEN.includes(v)) s.checkins[d] = v;
   for (const [d, v] of Object.entries(plain(r.feel))) {
@@ -63,11 +66,12 @@ export function clean(raw) {
   if (Array.isArray(r.saved)) s.saved = [...new Set(r.saved.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,40}$/.test(x)))];
   if (Array.isArray(r.places)) {
     s.places = r.places.slice(0, 200).map(plain)
-      .map((p) => ({ id: ID.test(p.id) ? p.id : newId(), name: text(p.name, 60), note: text(p.note, 160) }))
+      .map((p) => ({ id: isId(p.id) ? p.id : newId(), name: text(p.name, 60), note: text(p.note, 160) }))
       .filter((p) => p.name);
   }
   s.pod = r.pod ? cleanPod(r.pod) : null;
   s.plan = r.plan ? cleanPlan(r.plan) : null;
+  s.dishes = cleanDishes(r.dishes);
   return s;
 }
 

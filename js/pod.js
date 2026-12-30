@@ -2,8 +2,8 @@
 // other in any messenger. Opening it merges what both people know.
 import { cleanPod, newId, text, MAX_MEMBERS } from './store.js';
 
-const toB64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s))).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '');
-const fromB64 = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replaceAll('-', '+').replaceAll('_', '/')), (c) => c.charCodeAt(0)));
+export const toB64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s))).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '');
+export const fromB64 = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replaceAll('-', '+').replaceAll('_', '/')), (c) => c.charCodeAt(0)));
 
 export function createPod(name, goal, me) {
   return cleanPod({ id: newId(), name, goal, members: { [me.id]: { name: me.name, meals: 0, at: Date.now() } } });

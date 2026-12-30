@@ -48,7 +48,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | "Use up what I have" in the planner | C | Next |
 | Real prices per portion, with a budget in the planner | C, needs a price source | To do |
 | Photos under an open licence | O | To do |
-| Recipe sharing by users, with credit and checks | C, needs a server | Later |
+| Recipe sharing between friends | C | Done, see Phase 8 |
 
 ## Phase 4: Health people can trust
 
@@ -89,7 +89,22 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | A shared meal in one city | Y, O | Later |
 | Hand the statement to parliament | Y, O | Later |
 
-## Phase 8: Money and partners
+## Phase 8: The social platform
+
+The design is in [SOCIAL.md](SOCIAL.md).
+
+| Task | Who | Status |
+| --- | --- | --- |
+| Make your own recipe, edit it and send it to friends | C | Done |
+| Photos with recipes, small and without location | C | Next |
+| Profiles, signed posts and following, on a test relay | C, needs a host | To do |
+| Blocking, reporting and house rules | C drafts, Y decides | Before any public post |
+| Two people to read reports | Y, O | Before any public post |
+| Legal check of platform duties | O, needs money | Before launch |
+| "I made this", topics and action posts | C | Later |
+| Private profiles, follow requests and groups | C, O checks security | Later |
+
+## Phase 9: Money and partners
 
 | Task | Who | Status |
 | --- | --- | --- |
@@ -103,10 +118,11 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 
 ## What Claude does next
 
-1. Translate the app to German and Dutch.
-2. Add breakfasts and "use up what I have" to the planner.
-3. Write the dietitian review sheet and the tester questions.
-4. Draft the messages to Way to Vegan and ProVeg.
+1. Dutch and German for the whole app.
+2. The next 40 recipes, and an import of openly licensed ones with credit.
+3. Photos with recipes.
+4. A small test of profiles and following between two phones.
+5. Breakfasts and "use up what I have" in the planner.
 
 ## Rules we keep
 
