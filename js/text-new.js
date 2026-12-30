@@ -915,4 +915,148 @@ Wenn du Nachrichten auf dem Handy auswählst, leiten Apple, Google oder Mozilla 
 We are fixing something. You can read everything, and write again soon. What you do on this phone is kept.
 We zijn iets aan het herstellen. Je kunt alles lezen, en straks weer schrijven. Wat je op deze telefoon doet, blijft bewaard.
 Wir reparieren etwas. Du kannst alles lesen und bald wieder schreiben. Was du auf diesem Handy machst, bleibt erhalten.
+
+# tbsp
+# el
+# EL
+
+# tbsp {}
+# el {}
+# EL {}
+
+# tsp
+# tl
+# TL
+
+# tsp {}
+# tl {}
+# TL {}
+
+# g {}
+# g {}
+# g {}
+
+# ml {}
+# ml {}
+# ml {}
+
+# cm {}
+# cm {}
+# cm {}
+
+1 tin
+1 blik
+1 Dose
+
+1 tin {}
+1 blik {}
+1 Dose {}
+
+# tin
+# blikken
+# Dosen
+
+# tin {}
+# blikken {}
+# Dosen {}
+
+1 stick
+1 stengel
+1 Stange
+
+1 stick {}
+1 stengel {}
+1 Stange {}
+
+# stick
+# stengels
+# Stangen
+
+# stick {}
+# stengels {}
+# Stangen {}
+
+1 slice
+1 snee
+1 Scheibe
+
+1 slice {}
+1 snee {}
+1 Scheibe {}
+
+# slice
+# sneetjes
+# Scheiben
+
+# slice {}
+# sneetjes {}
+# Scheiben {}
+
+# clove
+# teen
+# Zehe
+
+# clove {}
+# teen {}
+# Zehe {}
+
+# cloves
+# tenen
+# Zehen
+
+# cloves {}
+# tenen {}
+# Zehen {}
+
+# {}
+# {}
+# {}
+
+# × {}
+# × {}
+# × {}
+
+University of Oxford, #
+Universiteit van Oxford, #
+Universität Oxford, #
+
+University of Minnesota, #
+Universiteit van Minnesota, #
+Universität Minnesota, #
+
+Mottet and others, FAO, #
+Mottet en anderen, FAO, #
+Mottet und andere, FAO, #
+
+German Nutrition Society, #
+Duitse voedingsvereniging DGE, #
+Deutsche Gesellschaft für Ernährung, #
+
+Faunalytics, on a # study
+Faunalytics, over een studie uit #
+Faunalytics, zu einer Studie von #
+
+UN Environment Programme, #
+VN-milieuprogramma, #
+UN-Umweltprogramm, #
+
+Food and Agriculture Organization, #
+Voedsel- en Landbouworganisatie van de VN, #
+Ernährungs- und Landwirtschaftsorganisation der UN, #
+
+Food and Agriculture Organization
+Voedsel- en Landbouworganisatie van de VN
+Ernährungs- und Landwirtschaftsorganisation der UN
+
+(team)
+(team)
+(Team)
+
+lentils, soup, chocolate
+linzen, soep, chocolade
+Linsen, Suppe, Schokolade
+
+The newsletter is separate from your account. If you sign up on our website, we keep your email address in a locked list until you leave it.
+De nieuwsbrief staat los van je account. Meld je je aan op onze website, dan bewaren we je e-mailadres in een lijst op slot, tot je je afmeldt.
+Der Newsletter ist von deinem Konto getrennt. Wenn du dich auf unserer Website anmeldest, bewahren wir deine E-Mail-Adresse in einer verschlossenen Liste auf, bis du dich abmeldest.
 `;

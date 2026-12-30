@@ -113,3 +113,10 @@ test('sentences with names and numbers are translated too', () => {
   setLanguage('nl'); assert.equal(tr('Low cost, in season, 30 min, one pot'), 'Goedkoop, in het seizoen, 30 min, één pan'); assert.equal(tr('December: kale, leeks.'), 'December: boerenkool, prei.'); assert.equal(tr('Hello Mira, good to see you'), 'Hallo Mira, fijn dat je er bent');
   setLanguage('de'); assert.equal(tr('3 answers'), '3 Antworten'); setLanguage('en'); assert.equal(tr('Today'), 'Today');
 });
+test('every recipe, fact and answer can be read in Dutch and German', async () => {
+  const c = await import('../js/content.js'), l = await import('../js/learn.js'), { GUIDE, findAnswers } = await import('../js/guide.js');
+  const all = [c.RECIPES.flatMap((r) => [r.name, r.allergens, ...r.steps, ...r.items.map((i) => i[2])]), c.SWAPS.flatMap((s) => [s.name, s.title, s.allergens, ...s.s.flat()]), c.FACTS.flatMap((f) => [f.t, f.k]), l.FIRST.flatMap((f) => [f.name, f.info, f.learn, ...f.items, ...f.steps]), l.WORDS.flatMap((w) => [w[1], w[2]]), l.HELP.flatMap((x) => [x[0], x[1]]), l.ART, GUIDE.flatMap((g) => [g.q, ...g.a])].flat().filter(Boolean);
+  const digits = (s) => (s.match(/\d+/g) ?? []).sort().join(' ');
+  for (const lang of ['nl', 'de']) { setLanguage(lang); for (const x of all) { const said = tr(x, false); assert.ok(BLOCKS.some((b) => b[0] === x), `not translated: ${x}`); assert.equal(digits(said), digits(x), `other numbers: ${said}`); } }
+  setLanguage('nl'); assert.equal(findAnswers('hoe krijg ik genoeg ijzer')[0].id, GUIDE.find((g) => /iron/.test(g.q)).id); assert.equal(tr('1 tin chickpeas'), '1 blik kikkererwten'); setLanguage('en');
+});

@@ -26,7 +26,9 @@ Open http://localhost:8090. The app and the server share one address, and accoun
 | Votes, reports | Yes, by account number. Others only see totals |
 | Internet addresses | Only counted for a day in scrambled form, in memory. Never written down |
 
-There is no email or phone number. The account opens with a key of 28 letters and numbers, together with a code people choose themselves. Whoever loses one of them loses the account.
+The newsletter is the only thing with an email address. It stands apart from accounts, and the list is locked with a key that is not on the server.
+
+There is no email or phone number in an account. The account opens with a key of 28 letters and numbers, together with a code people choose themselves. Whoever loses one of them loses the account.
 
 ## Settings
 
@@ -35,6 +37,9 @@ There is no email or phone number. The account opens with a key of 28 letters an
 | `DATA` | The database file | `data/peasful.db` |
 | `PORT`, `HOST` | Where it listens | `8090`, `127.0.0.1` |
 | `TRUST_PROXY` | `1` if exactly one proxy, such as Caddy, sits in front. Otherwise all visitors look like one | off |
+| `ROLE`, `MIRROR_URL`, `MIRROR_KEY` | A second server in another place that follows the first: see [HOSTING.md](../HOSTING.md) | one server |
+| `SITE`, `LETTER_KEY`, `LETTER_SECRET`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USER`, `MAIL_PASSWORD`, `MAIL_FROM` | The newsletter. All of them, or it stays off | off |
+| `CONTACT` | A mail address for Apple, Google and Mozilla when phone messages go wrong | none |
 | `ORIGINS` | Other websites that may use the API, with commas. Then also add this server to the security line in `index.html` | none |
 
 How to run it on bunny.net, with backups: [HOSTING.md](../HOSTING.md).
@@ -48,6 +53,15 @@ node server/main.mjs team <account number>      # may look at reports, answer id
 node server/main.mjs not-team <account number>
 node server/main.mjs backup backup.db           # safe while it runs
 ```
+
+## The newsletter
+
+1. `node server/main.mjs letter-keys` makes two keys. One goes on the server as `LETTER_KEY`. Keep the other in a password manager: whoever breaks into the server finds no addresses, and without it nobody can write to the list.
+2. Fill in the settings above. The form on the website shows by itself. People are on the list only after pressing the button in our mail.
+3. Write `letter.txt`, with a part per language: a line `[en] The subject`, then the text. Then `[nl]` and `[de]`.
+4. `node server/main.mjs letter-list > list.txt` on the server, and `node tools/send-letter.mjs letter.txt list.txt` at home, with `LETTER_PRIVATE`, `LETTER_SECRET`, `SITE`, `SENDER` and the `MAIL_` settings. It shows an example and sends nothing. Add `--send` when it is right.
+
+`SENDER` is the name and postal address under every letter. It was tested with a pretend mail server, not with a real one.
 
 People find their account number under My account. Keep backups for 30 days at most, because the privacy page promises that.
 

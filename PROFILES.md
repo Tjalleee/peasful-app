@@ -35,7 +35,7 @@ Read everything public, use the whole app, join a challenge from a link, send re
 | --- | --- | --- |
 | 1 | Download everything the server has about you | Built |
 | 2 | Your recipes as one web page that you can host anywhere, with the data inside | Built |
-| 3 | Friends posts, locked with keys that only friends have | Next. Needs a security check |
+| 3 | Friends posts, locked with keys that only friends have | Built. Needs an outside security check before it opens |
 | 4 | Your phone keeps a copy of the friends you follow, so it works offline | After step 3 |
 | 5 | Every post signed with your own key, so you can move to another server and still be you | Later |
 | 6 | Run your own small Peasful server, and still see each other | Later. Perhaps with an open standard such as ActivityPub or AT Protocol |

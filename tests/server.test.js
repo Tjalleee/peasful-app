@@ -281,3 +281,12 @@ test('the newsletter: only after a yes, unreadable on the server, and gone with 
 test('mail headers can’t be broken into', () => {
   const m = message({ from: 'Peasful <a@b.nl>', to: 'x@y.nl', subject: 'Hoi\r\nBcc: z@z.nl', text: 'Héé' }); assert.ok(!/^Bcc:/m.test(m)); assert.ok(m.includes(Buffer.from('Héé').toString('base64'))); for (const x of ['a@b', 'a b@c.nl', 'a@b.nl\r\nX: y', '<a@b.nl>', '']) assert.equal(isMail(x), false, x); assert.ok(isMail('Mira.K+x@voor-beeld.nl'));
 });
+
+test('the newsletter is written per language, says who sends it, and lets people leave with one tap', async () => {
+  const { prepare, parts } = await import('../tools/send-letter.mjs'); const db = openDb(), keys = newLetterKeys(), mails = [], secret = 's'.repeat(24), site = 'https://p.example', l = createLetter(db, { pub: keys.pub, secret, site, send: async (m) => { mails.push(m); } });
+  for (const [mail, lang] of [['a@example.org', 'nl'], ['b@example.org', 'de']]) { const at = Date.now(); let n = 0; while (!worked(mail, at, n)) n++; await l.ask({ mail, lang, at, n }); l.act(new URL(/https\S+/.exec(mails.at(-1).text)[0]).searchParams.get('t')); }
+  const list = db.all('SELECT box FROM letters').map((x) => x.box).join('\n'), letter = '[en] Soup\nHello\n\nSoup time.\n\n[nl] Soep\nHallo', base = { letter, list: `${list}\n${list}`, priv: keys.priv, secret, site, sender: 'Peasful, Street 1, Town' };
+  assert.deepEqual(Object.keys(parts(letter)), ['en', 'nl']); const out = prepare(base); assert.deepEqual(out.map((m) => m.subject).sort(), ['Soep', 'Soup']); assert.ok(out.every((m) => m.text.includes('Street 1')));
+  assert.throws(() => prepare({ ...base, sender: '' }), /SENDER/);
+  const off = new URL(out[0].headers['List-Unsubscribe'].slice(1, -1)); assert.equal(off.pathname, '/api/letter/act'); l.act(off.searchParams.get('t')); assert.equal(db.all('SELECT 1 FROM letters').length, 1);
+});

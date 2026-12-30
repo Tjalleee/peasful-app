@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 30 December 2026: **95 done, 99 an AI tool can do, 43 that need a person.**
+What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an AI tool can do, 45 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -67,9 +67,9 @@ What we want to do, in one list. Status on 30 December 2026: **95 done, 99 an AI
 - [x] 52. Profiles with a few words, and your own choice of layout
 - [x] 53. Text-only posts, without a title
 - [x] 54. Badge for people who give, which they can hide
-- [ ] 55. Usernames that only one person can have
-- [ ] 56. Friends: ask, say yes, and share posts only friends can read
-- [ ] 57. Choose per post: only me, friends or everyone
+- [x] 55. Usernames that only one person can have
+- [x] 56. Friends: ask, say yes, and share posts only friends can read
+- [x] 57. Choose per post: only me, friends or everyone
 - [ ] 58. Choose per post whether others may use your photo
 - [ ] 59. Groups per town or kitchen
 - [ ] 60. Memories, only for you
@@ -115,18 +115,18 @@ What we want to do, in one list. Status on 30 December 2026: **95 done, 99 an AI
 
 ## Languages
 
-- [x] 94. Dutch for the whole app, except recipes, facts and guide answers
-- [x] 95. German for the whole app, except recipes, facts and guide answers
+- [x] 94. Dutch for the whole app
+- [x] 95. German for the whole app
 - [x] 96. Choose your language on the first screen
 - [x] 97. Dates in your own language
 - [x] 98. Messages to friends in your own language
 - [x] 99. One file with all three languages under each other, easy to check
 - [x] 100. A test that finds missing or damaged translations
-- [ ] 101. Recipes in Dutch and German
-- [ ] 102. Guide answers in Dutch and German
-- [ ] 103. Facts in Dutch and German
-- [ ] 104. First dishes and kitchen words in Dutch and German
-- [ ] 105. Search the guide in Dutch and German
+- [x] 101. Recipes in Dutch and German
+- [x] 102. Guide answers in Dutch and German
+- [x] 103. Facts in Dutch and German
+- [x] 104. First dishes and kitchen words in Dutch and German
+- [x] 105. Search the guide in Dutch and German
 - [ ] 106. French
 - [ ] 107. Spanish
 - [ ] 108. Danish
@@ -234,7 +234,7 @@ What we want to do, in one list. Status on 30 December 2026: **95 done, 99 an AI
 - [ ] 192. **Person:** Press Submit
 - [x] 193. First icons, colours and store pictures
 - [x] 194. First version of the website
-- [ ] 195. **Person:** Choose the icon
+- [x] 195. The icon is chosen: the yellow sun
 - [ ] 196. **Person:** Register the web addresses
 
 ## Safe, fast and for everyone
@@ -283,3 +283,17 @@ What we want to do, in one list. Status on 30 December 2026: **95 done, 99 an AI
 - [ ] 235. **Person:** Read and decide on changes from others
 - [x] 236. Choose and remove team members from the command line
 - [x] 237. Back up the server while it runs
+
+## Added on 30 December
+
+- [x] 238. Choose which messages you get, and none at night
+- [x] 239. Phone messages without words, so nobody on the way can read them
+- [x] 240. Check a friend with a number, and a warning when their key changes
+- [x] 241. Page that shows what gifts pay for
+- [x] 242. A second server that follows the first
+- [x] 243. Newsletter form on the website, with a locked list
+- [x] 244. Tool to send the newsletter from your own computer
+- [ ] 245. The website in Dutch and German
+- [ ] 246. **Person:** Try both servers on bunny.net and turn one off
+- [ ] 247. **Person:** Choose a mail service in the EU and a sender address
+- [ ] 248. **Person:** Try phone messages on a real iPhone and Android phone

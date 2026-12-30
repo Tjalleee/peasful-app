@@ -5,6 +5,7 @@ const DGE = ['German Nutrition Society, 2024', 'https://ernaehrungs-umschau.de/f
 const BLOAT = ['NHS, bloating', 'https://www.nhs.uk/symptoms/bloating/'];
 const BEANS = ['Winham and Hutchins, 2011', 'https://pubmed.ncbi.nlm.nih.gov/22104320/'];
 
+import { tr } from './words.js';
 export const TOPICS = { body: 'Feeling good', swap: 'Instead of', make: 'Make it yourself', people: 'Life around the table' };
 // q: the question. words: other ways people ask it. a: the answer. src: where health facts come from.
 export const GUIDE = [
@@ -60,13 +61,13 @@ export const GUIDE = [
     a: ['Build on dried beans, lentils, oats, rice, potatoes and what is in season.', 'Meat and cheese substitutes are often the expensive part. Use them for fun, not for every day.', 'Cook double and freeze half.'] },
 ];
 const norm = (v) => String(v).toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
-const SMALL = new Set('the a an i is my me to of do does how what why can in it for and or with get enough de het een ik ich der die das instead need make'.split(' '));
+const SMALL = new Set('the a an i is my me to of do does how what why can in it for and or with get enough de het een ik ich der die das instead need make hoe wat wie was ist krijg genoeg genug heb habe nodig brauche bekomme plaats van mijn mein meine wo waar haal zu te'.split(' '));
 // The best answers first. It runs on the phone, so nobody sees what people worry about.
 export function findAnswers(question, max = 5) {
   const ask = [...new Set((norm(question).match(/[\p{L}\p{N}]+/gu) ?? []).filter((w) => w.length > 1 && !SMALL.has(w)))];
   if (!ask.length) return [];
   return GUIDE.map((g) => {
-    const title = norm(g.q).match(/[\p{L}\p{N}]+/gu), words = norm(g.words).split(' ');
+    const title = norm(`${g.q} ${tr(g.q, false)}`).match(/[\p{L}\p{N}]+/gu), words = norm(g.words).split(' ');
     const hit = (list, w) => (list.includes(w) ? 2 : w.length > 3 && list.some((x) => x.length > 3 && (x.startsWith(w) || w.startsWith(x))) ? 1 : 0);
     return { g, score: ask.reduce((n, w) => n + 2 * hit(title, w) + hit(words, w), 0) };
   }).filter((x) => x.score).sort((a, b) => b.score - a.score).slice(0, max).map((x) => x.g);

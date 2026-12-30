@@ -8,13 +8,38 @@ bunny.net is a European company (Slovenia). We need its **Magic Containers**: th
 
 1. **Make the container.** GitHub, Actions, "Server image", Run workflow. It runs all tests first and puts the image in the GitHub container registry. Make that package public once, under Packages.
 2. **bunny.net:** Magic Containers, Add App.
-3. **One region, one copy.** Choose a single region in the EU, and set both the smallest and the largest number of copies to 1. This matters most: every extra copy gets its own empty database.
+3. **One region, one copy per app.** Choose a single region in the EU, and set both the smallest and the largest number of copies to 1. This matters most: every extra copy gets its own empty database. For a second place, make a second app: see below.
 4. **Container:** registry GitHub, image `tjalleee/peasful-app`, the tag from step 1.
 5. **Volume:** 5 GB on `/data`. Without it, everything is gone after a restart.
 6. **Endpoint:** CDN, container port `8090`. Turn caching off for `/api/*`.
 7. **Settings:** `TRUST_PROXY=1`, plus the backup settings below.
 8. **Check the visitors.** Open `/api/where` on your phone without wifi and on your computer. You must see two different addresses, your own ones. If not, set `IP_HEADER` to the header in which bunny.net sends the visitor's address. Otherwise one person can block everyone.
 9. Make an account in the app, copy the account number from My account, and put it in `TEAM`. Restart.
+
+## Two places, so one can fall over
+
+Run the same container twice, as two apps in two EU regions. The first does the work. After every change it sends the change on, signed, and the second keeps a full copy.
+
+| | First app | Second app |
+| --- | --- | --- |
+| Region | for example Frankfurt | another city |
+| `ROLE` | leave empty | `second` |
+| `MIRROR_KEY` | a long secret, 24 characters or more | the same one |
+| `MIRROR_URL` | the address of the second app | leave empty |
+
+Then put both behind one web address, with a check on `/api/status`: bunny.net sends people to the second when the first doesn't answer.
+
+**What happens when the first one falls over**
+
+- The app keeps working on the phone, as always.
+- People can still read the community, and their locked copy is safe. They can't post until the first is back.
+- Gone for longer? Then a person decides. Turn the first one off for good, remove `ROLE` from the second and restart it. Now it does the work.
+
+A machine doesn't make that last step, on purpose. If the line between the two breaks while both are fine, both would start taking posts, and people would lose things. A few seconds of changes can be lost if the first disappears completely.
+
+`/api/status` on the first shows `mirror`, with `behind: true` when the second is not keeping up.
+
+Tested on one computer with two servers, not yet on bunny.net. Try it once before opening: stop the first and see what people get.
 
 ## Nightly backup
 

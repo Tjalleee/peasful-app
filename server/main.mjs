@@ -28,6 +28,9 @@ if (cmd === 'team' || cmd === 'not-team') {
 } else if (cmd === 'open-backup') {
   // node server/main.mjs open-backup peasful-05.backup restored.db
   writeFileSync(to, openFile(readFileSync(id), BACKUP_PASSWORD)); console.log(`Opened. The database is ${to}`); db.close();
+} else if (cmd === 'letter-list') {
+  // Locked addresses, one per line. Only the key you keep at home opens them: see tools/send-letter.mjs
+  for (const l of db.all('SELECT box FROM letters ORDER BY created')) console.log(l.box); db.close();
 } else if (cmd === 'letter-keys') {
   const k = newLetterKeys(); console.log(`Put this on the server as LETTER_KEY:\n${k.pub}\n\nKeep this one at home, in your password manager. Without it nobody can read the list:\n${k.priv}`); db.close();
 } else {
