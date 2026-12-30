@@ -108,7 +108,7 @@ export const FACTS = [
 export const IDEAS = [
   ['recipes', 'Many more recipes'], ['photos', 'Photos with recipes'], ['languages', 'The app in my language'], ['following', 'Follow people and see what they cook'],
   ['open-cookbook', 'One open cookbook for everyone'], ['nearby', 'Meals and actions near me'], ['leftovers', 'Cook with what I have at home'], ['prices', 'Prices and a weekly budget'],
-  ['restaurants', 'More places to eat out'], ['sync', 'The same data on all my devices'],
+  ['potluck', 'The Potluck: a place to share food, seeds and skills'], ['questions', 'Ask questions and answer each other'], ['restaurants', 'More places to eat out'], ['sync', 'The same data on all my devices'],
 ];
 
 // Small things to try, in any order, without a deadline. [id, what, where it leads]

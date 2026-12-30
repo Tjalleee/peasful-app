@@ -81,3 +81,4 @@ dl dd{margin:0 0 10px}
 [aria-pressed=true]:not(.pea-button)::before{content:"\2713\00a0"}
 @media(forced-colors:active){[aria-pressed=true],nav a[aria-current]{outline:3px solid Highlight;outline-offset:-3px}.main,.dark,.plain,.card,.deep,.good{border:2px solid CanvasText}}
 @media(prefers-contrast:more){:root{--soft:#16351F}}
+.votes{display:flex;gap:8px;flex:none}.votes .chip{width:48px;padding:0;font-size:1.25rem}.chip:disabled{opacity:.4;cursor:default}

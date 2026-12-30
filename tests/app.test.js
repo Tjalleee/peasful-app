@@ -6,6 +6,7 @@ import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '.
 import { animalWords, sayPlant, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
 import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
+import { change, left } from '../js/strategy.js';
 import { cleanChallenge, dayOf, running, toggleDay } from '../js/challenge.js';
 import { timeToAsk } from '../js/support.js';
 import { scaleLine } from '../js/scale.js';
@@ -54,8 +55,12 @@ test('typed amounts scale, other numbers stay', () => {
   for (const [line, factor, want] of [['200 g lentils', 2, '400 g lentils'], ['400g rice', 0.5, '200g rice'], ['1½ onions', 2, '3 onions'], ['1/2 tsp salt', 3, '1½ tsp salt'], ['2-3 cloves garlic', 2, '4-6 cloves garlic'], ['1,5 l water', 2, '3 l water'], ['½ prei', 0.5, '¼ prei'], ['1 tin beans (400 g)', 2, '2 tin beans (400 g)'],
     ['5-spice powder', 2, '5-spice powder'], ['70% chocolate', 2, '70% chocolate'], ['00 flour', 2, '00 flour'], ['1/0 egg', 2, '1/0 egg'], ['salt', 2, 'salt'], ['200 g lentils', 1, '200 g lentils']]) assert.equal(scaleLine(line, factor), want, line);
 });
-test('nobody gets more than three votes', () => {
-  assert.deepEqual(clean({ votes: ['photos', 'photos', 'sync', 'prices', 'recipes'] }).votes, ['photos', 'sync', 'prices']);
+test('everyone has the same 100 strategy points', () => {
+  assert.deepEqual(clean({ votes: ['photos', 'sync', 'prices', 'recipes'] }).strategy, { photos: 1, sync: 1, prices: 1 }, 'earlier picks still count');
+  assert.deepEqual(clean({ strategy: { photos: 8, sync: 7, prices: 6, recipes: -2, languages: 1.5, '<b>': 1 } }).strategy, { photos: 8, prices: 6 }, 'a changed backup gives no extra votes');
+  assert.deepEqual(clean({ strategy: {}, votes: ['photos'] }).strategy, {}, 'choosing nothing stays nothing');
+  let c = {}; for (let i = 0; i < 20; i++) c = change(c, 'photos', 1);
+  assert.deepEqual([c.photos, left(c)], [10, 0]); assert.equal(change(c, 'sync', 1), c); assert.deepEqual(change({ sync: 1 }, 'sync', -1), {}); assert.deepEqual(change({}, 'constructor', 1), { constructor: 1 });
   assert.equal(new Set(IDEAS.map(([k]) => k)).size, IDEAS.length);
 });
 test('seasons follow the place', () => {

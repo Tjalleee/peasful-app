@@ -2,6 +2,7 @@
 import { cleanDishes } from './cookbook.js';
 import { cleanChallenge, cleanDone } from './challenge.js';
 import { cleanTables } from './table.js';
+import { cleanStrategy } from './strategy.js';
 
 const KEY = 'peasful.v1';
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -24,7 +25,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, votes: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {},
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, strategy: {}, region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {},
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -87,7 +88,7 @@ export function clean(raw) {
   // People who used the app before the welcome screen existed don't need it.
   const used = Object.keys(s.checkins).length || s.saved.length || s.dishes.length || s.pod || s.plan || s.tables.length || s.me.name;
   s.start = ['recipes', 'try', 'people', 'learn'].includes(r.start) ? r.start : used ? 'try' : '';
-  s.votes = slugs(r.votes, 3);
+  s.strategy = cleanStrategy(r.strategy, r.votes);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
   for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
   return s;

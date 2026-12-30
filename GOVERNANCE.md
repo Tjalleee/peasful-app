@@ -39,7 +39,7 @@ What follows from them today: the app may ask for a voluntary one-time contribut
 1. **Suggest.** Anyone can post an idea, in any language, in two sentences.
 2. **Gather.** Similar ideas are merged. The rest of the community can support them.
 3. **Check.** The builders add what it costs, what it needs and what could go wrong.
-4. **Choose.** Every three months everyone picks up to three ideas.
+4. **Choose.** Every three months everyone spreads the same 100 strategy points over the ideas. How that works is in [POINTS.md](POINTS.md).
 5. **Build.** The top ideas go on the public roadmap.
 6. **Report.** We show what was built, what was not, and why.
 
@@ -63,7 +63,7 @@ Every idea gets an answer, also when it is no.
 
 | Phase | How decisions are made |
 | --- | --- |
-| Now | The founder decides, and asks testers for their top three |
+| Now | The founder decides, and asks testers for their strategy points |
 | First 100 active users | Results are published, and the founder explains when he or she decides otherwise |
 | First 1,000 active users | Three-monthly votes are binding for part of the roadmap |
 | After that | A non-profit owned by its members, such as an association or cooperative, with an elected board |
