@@ -12,7 +12,7 @@ Accounts, syncing between devices, a forum and votes are built as an optional se
 - **Do it with someone:** the heart of the app. Pick a goal and a few days, ask someone you know, and see each other's progress. Works by message, without an account
 - **Welcome:** start together or with the food. No questions about your diet
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
-- **Cook:** 13 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
+- **Cook:** 39 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
 - **Start from scratch:** five first dishes for people who never cooked, one step at a time, with kitchen words explained and a way to ask someone
 - **The free recipe library:** opens more than 200 vegan recipes from the Wikibooks Cookbook inside the app, and leaves out the ones that mention animal ingredients
 - **On every device:** Android, iPhone, iPad, Mac, Windows and Linux, see [PLATFORMS.md](PLATFORMS.md)

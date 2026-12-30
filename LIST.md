@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an AI tool can do, 45 that need a person.**
+What we want to do, in one list. Status on 30 December 2026: **135 done, 83 an AI tool can do, 46 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -25,7 +25,7 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [x] 13. Delete your account and all its posts and votes
 - [x] 14. Nobody needs an account for the rest of the app
 - [ ] 15. Show the key as a picture to scan with a second phone
-- [ ] 16. Print sheet to keep the key on paper
+- [x] 16. Print sheet to keep the key on paper
 - [ ] 17. List of signed-in devices
 - [x] 18. Change the key when someone else has seen it
 - [x] 19. Signing out shows your key first
@@ -72,8 +72,8 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [x] 57. Choose per post: only me, friends or everyone
 - [ ] 58. Choose per post whether others may use your photo
 - [ ] 59. Groups per town or kitchen
-- [ ] 60. Memories, only for you
-- [ ] 61. Polls by anyone
+- [x] 60. Look back at what you did, only for you
+- [x] 61. Polls by anyone
 - [ ] 62. Copies of people you follow, to read offline
 - [ ] 63. Posts signed with your own key
 - [ ] 64. **Person:** Security check of locked posts between friends
@@ -142,18 +142,18 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [ ] 115. Recipe idea for each day of a challenge
 - [x] 116. Timers in the step-by-step view
 - [x] 117. Keep the screen on while cooking
-- [ ] 118. Large text while cooking
+- [x] 118. Large text while cooking
 - [x] 119. Listen to the steps
-- [ ] 120. 20 more dinners
-- [ ] 121. 10 breakfasts
-- [ ] 122. 10 baked things
-- [ ] 123. 5 things for the grill
+- [ ] 120. 6 more dinners (14 of 20 written)
+- [ ] 121. 5 more breakfasts (5 of 10 written)
+- [ ] 122. 7 more baked things (3 of 10 written)
+- [ ] 123. 2 more things for the grill (3 of 5 written)
 - [ ] 124. 10 dishes that were always vegan
 - [ ] 125. Full recipe for every dish swap
 - [ ] 126. Fifteen more first dishes, each with one new skill
 - [ ] 127. Drawings of basic skills, such as cutting an onion
 - [ ] 128. Freezing and keeping food
-- [ ] 129. Two things to do with every leftover
+- [x] 129. Two things to do with every leftover
 - [ ] 130. A shopping list you share with your pod
 - [ ] 131. A budget per week, once we have good prices
 - [ ] 132. **Person:** Test-cook the five first dishes
@@ -177,7 +177,7 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [ ] 144. Several challenges at the same time
 - [ ] 145. Change a running challenge together
 - [ ] 146. Look back at a finished challenge
-- [ ] 147. Reminders you set yourself, off by default
+- [x] 147. Reminders you set yourself, off by default
 - [ ] 148. A message to the pod inside the app, locked
 - [ ] 149. Find a buddy you don't know yet, safely
 - [x] 150. A public list of open dinners per area
@@ -190,8 +190,8 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [x] 157. Forty fun challenges in three languages
 - [x] 158. Join from an invitation without knowing the app
 - [x] 159. Surprise me
-- [ ] 160. A hundred fun challenges
-- [ ] 161. Challenges for families, offices and schools
+- [x] 160. A hundred fun challenges
+- [x] 161. Challenges for families, offices and schools
 
 ## Health and guide
 
@@ -252,7 +252,7 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [ ] 207. A test that opens a backup every week
 - [ ] 208. A quiet page with the state of the server
 - [ ] 209. Test with a screen reader script
-- [ ] 210. Text spacing and dyslexia-friendly setting
+- [x] 210. Text spacing and dyslexia-friendly setting
 - [x] 211. Dark colours
 - [ ] 212. Less movement and simpler screens on request
 - [ ] 213. Check on slow connections and old phones
@@ -293,7 +293,25 @@ What we want to do, in one list. Status on 30 December 2026: **112 done, 92 an A
 - [x] 242. A second server that follows the first
 - [x] 243. Newsletter form on the website, with a locked list
 - [x] 244. Tool to send the newsletter from your own computer
-- [ ] 245. The website in Dutch and German
+- [x] 245. The website in Dutch and German
 - [ ] 246. **Person:** Try both servers on bunny.net and turn one off
 - [ ] 247. **Person:** Choose a mail service in the EU and a sender address
 - [ ] 248. **Person:** Try phone messages on a real iPhone and Android phone
+
+## Added in version 0.25.0
+
+- [x] 249. 60 new fun challenges, in 8 kinds: calm, art, family, work and school, kindness, animals, discovering, and the seasons
+- [x] 250. 26 new recipes
+- [x] 251. 20 questions for the table, and one of them every day on the first screen
+- [x] 252. 15 questions for your buddy
+- [x] 253. 20 ideas for leftovers
+- [x] 254. 15 themes for a dinner
+- [x] 255. 18 small things that change things
+- [x] 256. 12 ways to be lighter on the earth
+- [x] 257. 10 ways to paint with food
+- [x] 258. 8 friendly answers for when someone asks why
+- [x] 259. Search all recipes, in your own language, also by ingredient
+- [x] 260. Choose the kind of dish
+- [x] 261. Print a recipe
+- [ ] 262. **Person:** Test-cook the 26 new recipes
+- [ ] 263. Lists that people add to and vote on

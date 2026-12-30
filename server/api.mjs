@@ -11,7 +11,7 @@ const DAY = 86400000;
 export const NEWS = ['answer', 'seat', 'ask', 'friend', 'vote'];
 const choices = (v) => { let x = {}; try { x = JSON.parse(v || '{}'); } catch { /* start again */ } return { app: Array.isArray(x.app) ? x.app : ['answer', 'seat', 'ask', 'friend'], phone: Array.isArray(x.phone) ? x.phone : [] }; };
 export const LIMITS = { copy: 1500000, room: 60000, posts: 5, firstDayPosts: 2, replies: 40, votes: 200, reports: 20, hideAfter: 3, page: 20, roomDays: 180, photo: 400000 };
-export const KINDS = ['talk', 'question', 'idea', 'recipe', 'challenge', 'vote', 'dinner', 'share'];
+export const KINDS = ['talk', 'question', 'idea', 'recipe', 'challenge', 'vote', 'dinner', 'share', 'poll'];
 const STATUS = ['', 'looking', 'planned', 'built', 'no'];
 const REASONS = ['unkind', 'animals', 'unsafe', 'spam', 'private', 'illegal', 'other'];
 const hash = (v) => createHash('sha256').update(v).digest('hex');
@@ -62,6 +62,10 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
       // Who is coming is for the host and the guests. Everyone else sees only how many.
       Object.assign(out, { data: d, taken: going.reduce((t, x) => t + x.n, 0), going: u && (u.id === p.author || mine) ? going.map((x) => ({ id: x.id, name: x.name, n: x.n })) : null, mySeats: mine?.n ?? 0, over: p.closes < now() }); }
     if (p.kind === 'idea') Object.assign(out, { status: p.status, answer: p.answer });
+    if (p.kind === 'poll') {
+      const choices = JSON.parse(p.data || '{"choices":[]}').choices, over = p.closes <= now(), all = db.all('SELECT choice, count(*) AS n FROM ballots WHERE post = ? GROUP BY choice', p.id), mine = u ? db.get('SELECT choice FROM ballots WHERE post = ? AND user = ?', p.id, u.id)?.choice ?? '' : '';
+      Object.assign(out, { closes: p.closes, over, choices, voters: all.reduce((s, x) => s + x.n, 0), myChoice: mine, result: over || mine !== '' ? choices.map((_, i) => all.find((x) => x.choice === String(i))?.n ?? 0) : null });
+    }
     if (p.kind === 'vote') {
       const over = p.closes <= now(), all = db.all('SELECT choice, count(*) AS n FROM ballots WHERE post = ? GROUP BY choice', p.id);
       // Until it closes only the number of voters is public, so nobody votes along with the crowd.
@@ -203,6 +207,10 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
       const kind = KINDS.includes(body.kind) ? body.kind : no(400, 'bad-kind');
       let title = line(body.title, 100), data = '', closes = 0; const text = lines(body.body, 4000);
       if (kind === 'vote') { team(user); closes = Number(body.closes); if (!Number.isFinite(closes) || closes < now() + DAY || closes > now() + 90 * DAY) no(400, 'bad-date'); }
+      if (kind === 'poll') {
+        const choices = [...new Set((Array.isArray(body.data?.choices) ? body.data.choices : []).map((x) => line(x, 60)).filter(Boolean))]; if (choices.length < 2 || choices.length > 6) no(400, 'bad-choices');
+        data = JSON.stringify({ choices }); closes = now() + 7 * DAY;
+      }
       if (kind === 'recipe') {
         const d = cleanDish({ ...body.data, own: true });
         if (!d) no(400, 'bad-recipe');
@@ -251,7 +259,7 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
       const locked = table === 'posts' ? row.circle : findPost(row.post, user).circle;
       if (locked) { if (!SEALED.test(body.sealed ?? '') || body.sealed.length > 16000) no(400, 'bad-copy'); db.run(`UPDATE ${table} SET body = ?${table === 'posts' ? ', edited = 1' : ''} WHERE id = ?`, body.sealed, id); return { ok: true }; }
       if (table === 'replies') { if (!text) no(400, 'empty'); noSpam(user, text); db.run('UPDATE replies SET body = ? WHERE id = ?', text, id); return { ok: true }; }
-      if (row.kind === 'vote' && db.get('SELECT 1 FROM ballots WHERE post = ?', id)) no(422, 'votes-cast');
+      if (['vote', 'poll'].includes(row.kind) && db.get('SELECT 1 FROM ballots WHERE post = ?', id)) no(422, 'votes-cast');
       const title = row.kind === 'recipe' ? row.title : line(body.title, 100); if (!title || (!text && !row.data)) no(400, 'empty');
       if (row.kind === 'dinner' && animalWords([title]).length) no(422, 'animals');
       noSpam(user, `${title} ${text}`); db.run('UPDATE posts SET title = ?, body = ?, edited = 1 WHERE id = ?', title, text, id); return showPost(findPost(id, user), user, true); },
@@ -317,9 +325,9 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
 
     // A plain question: one person, one vote. You can change your mind until it closes.
     'POST /ballots/:id': ({ user, id, body }) => { speaker(user); const p = findPost(id, user);
-      if (p.kind !== 'vote') no(400, 'bad-kind');
+      if (!['vote', 'poll'].includes(p.kind)) no(400, 'bad-kind');
       if (p.closes <= now()) no(422, 'vote-closed');
-      if (!['yes', 'no', 'blank'].includes(body.choice)) no(400, 'bad-choice');
+      if (!(p.kind === 'poll' ? JSON.parse(p.data).choices.map((_, i) => String(i)) : ['yes', 'no', 'blank']).includes(body.choice)) no(400, 'bad-choice');
       db.run('INSERT INTO ballots(post, user, choice) VALUES(?1, ?2, ?3) ON CONFLICT(post, user) DO UPDATE SET choice = ?3', id, user.id, body.choice); return showPost(p, user, true); },
 
     'GET /team/reports': ({ user }) => { team(user); return { reports: db.all('SELECT target, group_concat(DISTINCT reason) AS reasons, count(*) AS n, min(created) AS first FROM reports WHERE done = 0 GROUP BY target ORDER BY n DESC, first LIMIT 100').map((r) => {

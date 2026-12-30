@@ -19,6 +19,7 @@ p{margin:0;max-width:36ch}a{color:inherit}
 :focus-visible{outline:4px solid var(--aubergine);outline-offset:4px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 header{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;position:relative;z-index:3}
+.tongues{display:flex;gap:2px}.tongues button{min-width:44px;min-height:44px;border:0;background:none;color:inherit;font:600 1rem Figtree,sans-serif;cursor:pointer;border-radius:22px}.tongues button[aria-pressed=true]{background:#16351F;color:#fff}
 header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}.logo{gap:10px;text-decoration:none;font:700 1.5rem Bricolage,sans-serif}.logo svg{width:52px;height:34px}
 .hero{position:relative;overflow:clip;background:var(--sky)}.hero .wrap{position:relative;z-index:2}.hero h1{max-width:9ch}.hero p{margin-top:20px;font-size:1.3rem;max-width:30ch}
 .go{display:inline-flex;align-items:center;min-height:56px;padding:0 26px;margin-top:26px;border-radius:30px;background:var(--aubergine);color:#fff;font-weight:600;text-decoration:none}
@@ -62,7 +63,7 @@ footer{padding-top:60px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{min-he
 
 <main>
 <div class="hero">
-<header class="wrap"><a class="logo" href="#top" id="top"><svg viewBox="-110 -40 220 90" aria-hidden="true"><use href="#pod"/></svg>Peasful</a><a href="#together">Challenges</a></header>
+<header class="wrap"><a class="logo" href="#top" id="top"><svg viewBox="-110 -40 220 90" aria-hidden="true"><use href="#pod"/></svg>Peasful</a><span class="tongues" role="group" aria-label="Language"><button type="button" data-l="en" lang="en" aria-label="English">EN</button><button type="button" data-l="nl" lang="nl" aria-label="Nederlands">NL</button><button type="button" data-l="de" lang="de" aria-label="Deutsch">DE</button></span></header>
 <div class="wrap"><h1>Eat more plants. Together.</h1><p>A free app to cook something good, with someone you like. You don't have to be vegan.</p><a class="go" href="#together">Find something fun to do</a></div>
 <svg class="scene" viewBox="0 0 1440 640" role="group" aria-label="A garden with happy vegetables. Choose one to hear what it says.">
 <circle cx="1210" cy="130" r="92" fill="#FFC72E"/><g stroke="#FFC72E" stroke-width="13" stroke-linecap="round"><path d="M1210 8v-34M1332 130h34M1296 44l24-24M1124 44l-24-24M1296 216l24 24M1124 216l-24 24M1088 130h-34"/></g>
@@ -108,17 +109,90 @@ footer{padding-top:60px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{min-he
 <footer><p>The first version is being tested. It opens to everyone soon.</p><a href="https://github.com/Tjalleee/peasful-app">See how it is made</a></footer></div></section>
 </main>
 <script>
+// The page is written in English. These are the same lines in Dutch and German.
+const WORDS = {
+  "Eat more plants. Together.": ["Eet meer planten. Samen.", "Iss mehr Pflanzen. Zusammen."],
+  "A free app to cook something good, with someone you like. You don't have to be vegan.": ["Een gratis app om iets lekkers te koken, met iemand die je leuk vindt. Je hoeft niet vegan te zijn.", "Eine kostenlose App, um etwas Gutes zu kochen, mit jemandem, den du magst. Du musst nicht vegan sein."],
+  "Find something fun to do": ["Vind iets leuks om te doen", "Finde etwas, das Spaß macht"],
+  "Tap a vegetable. They like to talk.": ["Tik op een groente. Ze praten graag.", "Tipp auf ein Gemüse. Sie reden gern."],
+  "Pick a seed, pick a friend": ["Kies een zaadje, kies een vriend", "Such dir einen Samen und jemanden dazu"],
+  "Choose a small challenge and send it to someone. They join from your link. Miss a day? Nothing happens. Tomorrow is a new one.": ["Kies een kleine uitdaging en stuur hem naar iemand. Die doet mee via je link. Een dag gemist? Er gebeurt niets. Morgen is er weer een.", "Wähl eine kleine Challenge und schick sie jemandem. Mitmachen geht über deinen Link. Einen Tag verpasst? Nichts passiert. Morgen ist ein neuer."],
+  "A different colour on the plate each day": ["Elke dag een andere kleur op je bord", "Jeden Tag eine andere Farbe auf dem Teller"],
+  "Cook the same dish, each at home, on a call": ["Hetzelfde koken, elk thuis, al bellend", "Dasselbe kochen, jeder zu Hause, am Telefon"],
+  "One picks the vegetable, the other the dish": ["De een kiest de groente, de ander het gerecht", "Einer wählt das Gemüse, der andere das Gericht"],
+  "Name every dish like a fancy restaurant": ["Elk gerecht een chique naam geven", "Jedem Gericht einen feinen Namen geben"],
+  "Soup from everything that is left": ["Soep van alles wat over is", "Suppe aus allem, was übrig ist"],
+  "Grow one herb from seed": ["Eén kruid kweken uit zaad", "Ein Kraut aus Samen ziehen"],
+  "3 days": ["3 dagen", "3 Tage"],
+  "7 days": ["7 dagen", "7 Tage"],
+  "30 days": ["30 dagen", "30 Tage"],
+  "Then sit down and eat": ["En dan aan tafel", "Und dann an den Tisch"],
+  "Recipes for people who love food, and for people who never cook. Tap what you have at home and see what it can become.": ["Recepten voor mensen die van eten houden, en voor mensen die nooit koken. Tik aan wat je in huis hebt en zie wat het kan worden.", "Rezepte für Menschen, die Essen lieben, und für Menschen, die nie kochen. Tipp an, was du zu Hause hast, und sieh, was daraus werden kann."],
+  "Creamy chickpea curry": ["Romige kikkererwtencurry", "Cremiges Kichererbsen-Curry"],
+  "Bright pink beetroot pasta": ["Knalroze bietenpasta", "Knallpinke Rote-Bete-Pasta"],
+  "Deep, dark lentil bolognese": ["Diepe, donkere linzenbolognese", "Tiefdunkle Linsen-Bolognese"],
+  "Crispy potatoes with smoky tofu": ["Krokante aardappels met gerookte tofu", "Knusprige Kartoffeln mit Räuchertofu"],
+  "Sticky peanut noodles": ["Plakkerige pindanoedels", "Klebrige Erdnussnudeln"],
+  "They're glad you came": ["Ze zijn blij dat je er bent", "Sie freuen sich, dass du da bist"],
+  "Every dinner made of plants is one they get to walk away from.": ["Van elk etentje met planten wandelen zij gewoon weer weg.", "Von jedem Essen aus Pflanzen dürfen sie einfach davonspazieren."],
+  "What it grows from": ["Waar het uit groeit", "Woraus es wächst"],
+  "Free, for everyone": ["Gratis, voor iedereen", "Kostenlos, für alle"],
+  "No ads and nothing locked away. A gift is welcome and never needed.": ["Geen reclame en niets achter slot. Een gift is welkom en nooit nodig.", "Keine Werbung und nichts hinter einer Schranke. Eine Spende ist willkommen und nie nötig."],
+  "Yours alone": ["Alleen van jou", "Nur deins"],
+  "It works without an account. If you make one, your notes are locked before they leave your phone.": ["Het werkt zonder account. Maak je er een, dan gaan je notities op slot voor ze je telefoon verlaten.", "Es funktioniert ohne Konto. Legst du eins an, werden deine Notizen verschlossen, bevor sie dein Handy verlassen."],
+  "Made by all of us": ["Gemaakt door ons allemaal", "Von uns allen gemacht"],
+  "The recipes belong to everyone. One person, one vote on what we build next.": ["De recepten zijn van iedereen. Eén mens, één stem over wat we hierna bouwen.", "Die Rezepte gehören allen. Ein Mensch, eine Stimme darüber, was wir als Nächstes bauen."],
+  "Honest": ["Eerlijk", "Ehrlich"],
+  "Every fact has a source, also the ones that don't flatter us.": ["Elk feit heeft een bron, ook de feiten die ons niet goed uitkomen.", "Jeder Fakt hat eine Quelle, auch die, die uns nicht schmeicheln."],
+  "Something tasty in your mail": ["Iets lekkers in je mail", "Etwas Leckeres in deiner Mail"],
+  "One letter a month at most: a recipe, a fun challenge and what is new. No tracking, and you can leave with one tap.": ["Hoogstens één brief per maand: een recept, een leuke uitdaging en wat er nieuw is. Geen tracking, en met één tik ben je eraf.", "Höchstens ein Brief im Monat: ein Rezept, eine schöne Challenge und was neu ist. Kein Tracking, und mit einem Tipp bist du wieder raus."],
+  "Your email address": ["Je e-mailadres", "Deine E-Mail-Adresse"],
+  "Language": ["Taal", "Sprache"],
+  "Send me the letter": ["Stuur mij de brief", "Schickt mir den Brief"],
+  "The first version is being tested. It opens to everyone soon.": ["De eerste versie wordt getest. Binnenkort gaat hij open voor iedereen.", "Die erste Version wird getestet. Bald öffnet sie für alle."],
+  "See how it is made": ["Bekijk hoe het gemaakt wordt", "Sieh, wie es gemacht wird"],
+  "One moment…": ["Een ogenblik…", "Einen Moment…"],
+  "Look in your mailbox. Press the button in our mail and you are on the list.": ["Kijk in je mailbox. Druk op de knop in onze mail en je staat op de lijst.", "Schau in dein Postfach. Drück den Knopf in unserer Mail, und du bist auf der Liste."],
+  "That did not work. Check the address and try again.": ["Dat lukte niet. Controleer het adres en probeer het opnieuw.", "Das hat nicht geklappt. Prüf die Adresse und versuch es noch einmal."],
+  "We can't reach the server. Try again later.": ["We kunnen de server niet bereiken. Probeer het later opnieuw.", "Wir erreichen den Server nicht. Versuch es später noch einmal."],
+  "A garden with happy vegetables. Choose one to hear what it says.": ["Een tuin met vrolijke groenten. Kies er een en hoor wat hij zegt.", "Ein Garten mit fröhlichem Gemüse. Wähl eins und hör, was es sagt."],
+  "A cow, a pig, a hen and a sheep in the grass, smiling": ["Een koe, een varken, een kip en een schaap in het gras, lachend", "Eine Kuh, ein Schwein, ein Huhn und ein Schaf lächelnd im Gras"],
+  "Carrot": ["Wortel", "Möhre"],
+  "Broccoli": ["Broccoli", "Brokkoli"],
+  "Two peas in a pod": ["Twee erwten in een peul", "Zwei Erbsen in einer Schote"],
+  "Aubergine": ["Aubergine", "Aubergine"],
+  "Tomato": ["Tomaat", "Tomate"],
+  "Pumpkin": ["Pompoen", "Kürbis"],
+  "Carrot: Roast me until my edges go dark. Trust me.": ["Wortel: Rooster me tot mijn randjes donker worden. Vertrouw me.", "Möhre: Röste mich, bis meine Ränder dunkel werden. Vertrau mir."],
+  "Broccoli: Hot oven, garlic, lemon. Then we talk.": ["Broccoli: Hete oven, knoflook, citroen. Dan praten we verder.", "Brokkoli: Heißer Ofen, Knoblauch, Zitrone. Dann reden wir."],
+  "Two peas: Easy peasy. We never do this alone.": ["Twee erwten: Makkie. Wij doen dit nooit alleen.", "Zwei Erbsen: Kinderleicht. Wir machen das nie allein."],
+  "Aubergine: Give me time and oil. I turn into butter, without the cow.": ["Aubergine: Geef me tijd en olie. Dan word ik boter, zonder koe.", "Aubergine: Gib mir Zeit und Öl. Ich werde zu Butter, ohne Kuh."],
+  "Tomato: Keep me out of the fridge, please. I like it warm.": ["Tomaat: Niet in de koelkast, alsjeblieft. Ik hou van warm.", "Tomate: Bitte nicht in den Kühlschrank. Ich mag es warm."],
+  "Pumpkin: One of me feeds the whole street.": ["Pompoen: Van één zoals ik eet de hele straat.", "Kürbis: Von einem wie mir wird die ganze Straße satt."],
+};
+let lang = ['nl', 'de'].find((l) => navigator.language.startsWith(l)) ?? 'en';
+const t = (x) => WORDS[x]?.[{ nl: 0, de: 1 }[lang]] ?? x;
+function speak(next) {
+  lang = next; document.documentElement.lang = lang;
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (walk.nextNode()) { const n = walk.currentNode, up = n.parentElement; if (up.closest('script,select,.tongues,#mailed,#say') || !n.data.trim()) continue; n.en ??= n.data; n.data = t(n.en.trim()); }
+  for (const el of document.querySelectorAll('[aria-label],[data-say]')) if (!el.closest('.tongues')) for (const a of ['aria-label', 'data-say']) if (el.hasAttribute(a)) { el[`en_${a}`] ??= el.getAttribute(a); el.setAttribute(a, t(el[`en_${a}`])); }
+  document.getElementById('say').textContent = t('Tap a vegetable. They like to talk.');
+  for (const b of document.querySelectorAll('.tongues button')) b.setAttribute('aria-pressed', b.dataset.l === lang);
+  document.getElementById('lang').value = lang;
+}
+for (const b of document.querySelectorAll('.tongues button')) b.addEventListener('click', () => speak(b.dataset.l));
+speak(lang);
 // The newsletter shows only where a server can really handle it.
 const form = document.getElementById('letter');
 fetch('/api/status').then((r) => r.json()).then((s) => { form.hidden = !s.letter; }).catch(() => {});
-document.getElementById('lang').value = ['nl', 'de'].find((l) => navigator.language.startsWith(l)) ?? 'en';
 form.addEventListener('submit', async (e) => {
-  e.preventDefault(); const b = form.querySelector('button'), out = document.getElementById('mailed'), mail = form.mail.value.trim().toLowerCase(), at = Date.now(); b.disabled = true; out.textContent = 'One moment…';
+  e.preventDefault(); const b = form.querySelector('button'), out = document.getElementById('mailed'), mail = form.mail.value.trim().toLowerCase(), at = Date.now(); b.disabled = true; out.textContent = t('One moment…');
   try {
     let n = 0; for (;; n++) { const h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${mail}|${at}|${n}`))); if (!h[0] && h[1] < 2) break; }
     const r = await fetch('/api/letter', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mail, at, n, lang: form.lang.value, website: form.website.value }) });
-    out.textContent = r.ok ? 'Look in your mailbox. Press the button in our mail and you are on the list.' : 'That did not work. Check the address and try again.';
-  } catch { out.textContent = 'We can\'t reach the server. Try again later.'; }
+    out.textContent = r.ok ? t('Look in your mailbox. Press the button in our mail and you are on the list.') : t('That did not work. Check the address and try again.');
+  } catch { out.textContent = t('We can\'t reach the server. Try again later.'); }
   b.disabled = false;
 });
 const say = document.getElementById('say');

@@ -183,12 +183,12 @@ test('content is complete and honest', () => {
     assert.ok(RECIPES.filter((r) => inSeason(r, { month, region }) !== false).length >= 6, `${region} ${month}`);
   }
   for (const r of RECIPES) for (const n of r.needs) assert.ok(REGIONS.nw.months.flat().includes(n), n);
-  const animal = /\b(milk|butter|cheese|cream|egg|eggs|honey|chicken|beef|pork|fish|yoghurt)\b/i, fine = /(soy|oat|coconut) milk|peanut butter|without egg/gi;
+  const animal = /\b(milk|butter|cheese|cream|egg|eggs|honey|chicken|beef|pork|fish|yoghurt)\b/i, fine = /(soy|oat|coconut) (milk|cream)|chocolate without milk|peanut butter|without egg/gi;
   for (const r of RECIPES) {
     const all = [...r.items.map((i) => i[2]), ...r.steps].join(' ');
     assert.doesNotMatch(r.items.map((i) => i[2]).join(' ').replace(fine, ''), animal, r.id);
-    assert.equal(/pasta|noodles|barley|oats/.test(all) , r.has.includes('gluten'), `${r.id} gluten`);
-    assert.equal(/tofu|soy/.test(all), r.has.includes('soy'), `${r.id} soy`);
+    assert.equal(/pasta|noodles|barley|oats|flour|couscous|sandwich bread/.test(all) , r.has.includes('gluten'), `${r.id} gluten`);
+    assert.equal(/tofu|soy|chocolate/.test(all), r.has.includes('soy'), `${r.id} soy`);
     assert.equal(/walnut|peanut|cashew/.test(all), r.has.includes('nuts'), `${r.id} nuts`);
   }
   for (const s of SWAPS) if (s.recipe) assert.ok(RECIPES.some((r) => r.id === s.recipe));
@@ -220,5 +220,18 @@ test('names of helpers are real: no examples, and always a link', () => { for (c
 
 test('every fun challenge fits in an invitation, in all three languages', () => {
   const seen = new Set(); for (const g of FUN) for (const x of g.list) for (const goal of x.slice(1)) { assert.deepEqual(cleanChallenge({ kind: 'own', own: goal, days: x[0], start: '2027-01-01' })?.own, goal); assert.ok(!seen.has(goal), goal); seen.add(goal); assert.deepEqual(animalWords([goal]), []); }
-  assert.ok(FUN.flatMap((g) => g.list).length >= 40);
+  assert.ok(FUN.flatMap((g) => g.list).length >= 100);
+});
+
+test('every list of ideas is complete, in three languages, and asks for nothing from an animal', async () => {
+  const { LISTS, questionOf, say } = await import('../js/ideas.js'), seen = new Set(); assert.ok(LISTS.flatMap((g) => g.list).length >= 118);
+  for (const g of LISTS) { assert.ok(g.name.length === 3 && g.what.length === 3); for (const row of g.list) { assert.equal(row.length, 3); for (const x of row) assert.ok(x.trim() && !x.includes('  '), x); assert.ok(!seen.has(row[0]), row[0]); seen.add(row[0]); } }
+  assert.notEqual(questionOf('2026-12-30'), questionOf('2026-12-31')); assert.equal(say(questionOf('2026-12-30'), 'xx'), questionOf('2026-12-30')[0]);
+});
+test('sweet things and breakfast never end up in the dinner plan', () => {
+  for (let i = 0; i < 60; i++) for (const m of makePlan({ days: 7, people: 2, wants: [], avoid: [], twice: false, month: 6, region: 'nw' }).meals) assert.ok(!RECIPES.find((r) => r.id === m.id).tags.some((t) => ['breakfast', 'sweet', 'snack', 'bake'].includes(t)));
+});
+test('a reminder rings once a day for as long as the challenge lasts', async () => {
+  const { reminderFile } = await import('../js/invite.js'), f = reminderFile({ id: 'x1', title: 'Soup, together; yes', start: '2027-01-02', days: 7, time: '17:30' });
+  assert.match(f, /DTSTART:20270102T173000\r\n/); assert.match(f, /RRULE:FREQ=DAILY;COUNT=7/); assert.match(f, /SUMMARY:Soup\\, together\\; yes/);
 });

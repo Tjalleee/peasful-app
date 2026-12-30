@@ -24,7 +24,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -75,7 +75,7 @@ export function clean(raw) {
   s.plan = r.plan ? cleanPlan(r.plan) : null;
   s.dishes = cleanDishes(r.dishes);
   s.tables = cleanTables(r.tables);
-  s.tried = slugs(r.tried, 100);
+  s.tried = slugs(r.tried, 500);
   // A date in the future would silence or repeat the question forever.
   if (typeof r.since === 'string' && DATE.test(r.since) && r.since <= s.since) s.since = r.since;
   if (typeof r.askedOn === 'string' && DATE.test(r.askedOn) && r.askedOn <= dayKey()) s.askedOn = r.askedOn;
@@ -100,6 +100,7 @@ export function clean(raw) {
   s.friends = (Array.isArray(r.friends) ? r.friends : []).map(plain).filter((f) => isId(f.id) && typeof f.pub === 'string' && f.pub.length === 88 && B64.test(f.pub)).slice(0, 1000).map((f) => ({ id: f.id, name: text(f.name, 24), pub: f.pub, keys: keys(f.keys), sure: f.sure === true }));
   s.diary = (Array.isArray(r.diary) ? r.diary : []).map(plain).filter((d) => isId(d.id) && typeof d.body === 'string' && d.body.trim()).slice(-300).map((d) => ({ id: d.id, at: whole(d.at, 0, 8.64e15, 0), body: d.body.slice(0, 4000) }));
   if (['light', 'dark'].includes(r.look)) s.look = r.look;
+  s.big = r.big === true; s.airy = r.airy === true;
   s.picks = slugs(Array.isArray(r.picks) ? r.picks : r.strategy ? Object.keys(plain(r.strategy)) : r.votes, 50);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
   for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;

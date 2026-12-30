@@ -290,3 +290,11 @@ test('the newsletter is written per language, says who sends it, and lets people
   assert.throws(() => prepare({ ...base, sender: '' }), /SENDER/);
   const off = new URL(out[0].headers['List-Unsubscribe'].slice(1, -1)); assert.equal(off.pathname, '/api/letter/act'); l.act(off.searchParams.get('t')); assert.equal(db.all('SELECT 1 FROM letters').length, 1);
 });
+test('anyone can ask a small poll, and people see the result after they choose', () => {
+  const { ask, person, later } = setup(), u = person('Mira'), v = person('Jonas');
+  refuses(() => ask(u, 'POST', '/posts', { kind: 'poll', title: 'x', data: { choices: ['Sweet', 'Sweet'] } }), 'bad-choices');
+  const p = ask(u, 'POST', '/posts', { kind: 'poll', title: 'Breakfast?', data: { choices: ['Sweet', ' Salty ', ''] } }); assert.deepEqual(p.choices, ['Sweet', 'Salty']); assert.equal(p.result, null);
+  refuses(() => ask(v, 'POST', `/ballots/${p.id}`, { choice: '2' }), 'bad-choice'); refuses(() => ask(v, 'POST', `/ballots/${p.id}`, { choice: 'yes' }), 'bad-choice');
+  assert.deepEqual(ask(v, 'POST', `/ballots/${p.id}`, { choice: '0' }).result, [1, 0]); assert.deepEqual(ask(v, 'POST', `/ballots/${p.id}`, { choice: '1' }).result, [0, 1]); assert.equal(ask(u, 'GET', `/posts/${p.id}`).post.result, null);
+  later(8 * DAY); refuses(() => ask(u, 'POST', `/ballots/${p.id}`, { choice: '0' }), 'vote-closed'); assert.deepEqual(ask(null, 'GET', `/posts/${p.id}`).post.result, [0, 1]);
+});

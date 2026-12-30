@@ -58,7 +58,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 
 | Task | Who | Status |
 | --- | --- | --- |
-| Test-cook the 12 recipes | Founder, Others | Next |
+| Test-cook the 39 recipes | Founder, Others | Next |
 | Grow to 50 recipes, with dishes that were always vegan | AI drafts, Others cooks | To do |
 | Full recipes for every dish swap | AI drafts, Others cooks | To do |
 | What is in season by region, and tips based on what you like | AI | Done |

@@ -13,6 +13,12 @@ export function decodeIdea(hash) {
 const safe = (v) => String(v).replace(/[\\;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
 // Lines in a calendar file hold 75 bytes at most.
 const fold = (line) => { let out = '', n = 0; for (const c of line) { const b = new TextEncoder().encode(c).length; if (n + b > 73) { out += '\r\n '; n = 1; } out += c; n += b; } return out; };
+// A ring at the same time every day of a challenge, from the phone's own calendar.
+export function reminderFile({ id, title, start, days, time }, now = new Date()) {
+  const [y, m, d] = start.split('-').map(Number), [hour, min] = time.split(':').map(Number), stamp = (x) => x.toISOString().replace(/[-:]|\.\d+/g, '');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Peasful//EN', 'BEGIN:VEVENT', `UID:${id}-daily@peasful`, `DTSTAMP:${stamp(now)}`, `DTSTART:${stamp(new Date(Date.UTC(y, m - 1, d, hour, min))).slice(0, -1)}`, 'DURATION:PT10M', `RRULE:FREQ=DAILY;COUNT=${days}`,
+    `SUMMARY:${safe(title)}`, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:PT0M', `DESCRIPTION:${safe(title)}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+}
 export function calendarFile(t, now = new Date()) {
   const [y, m, d] = t.date.split('-').map(Number), [hour, min] = t.time.split(':').map(Number), end = new Date(Date.UTC(y, m - 1, d, hour + 2, min));
   const stamp = (x) => x.toISOString().replace(/[-:]|\.\d+/g, '');

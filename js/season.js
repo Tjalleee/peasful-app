@@ -17,7 +17,7 @@ export function inSeason(r, when) {
   return now ? r.needs.every((x) => now.includes(x)) : null;
 }
 
-const TASTE = { pulses: 'beans or lentils', pasta: 'pasta or noodles', curry: 'warm spices', soup: 'soups and stews', tofu: 'tofu', breakfast: 'breakfast' };
+const TASTE = { pulses: 'beans or lentils', pasta: 'pasta or noodles', curry: 'warm spices', soup: 'soups and stews', tofu: 'tofu', breakfast: 'breakfast', bake: 'baking', sweet: 'something sweet', grill: 'something for the grill', snack: 'snacks' };
 
 // Up to three suggestions, each with an honest reason. No hidden scores.
 export function suggest({ made, saved, avoid = [], ...when }) {

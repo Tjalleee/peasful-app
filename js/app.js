@@ -14,7 +14,8 @@ import { scaleLine } from './scale.js';
 import { findRecipes, openRecipe } from './library.js';
 import { FIRST, HELP, ART, wordsIn } from './learn.js';
 import { REWARDS, isOpen, nextReward, justOpened, ECONOMY, CANTEEN, HOST, COMPOST } from './rewards.js';
-import { calendarFile, decodeIdea, encodeIdea } from './invite.js';
+import { LISTS, questionOf, say as pick } from './ideas.js';
+import { calendarFile, reminderFile, decodeIdea, encodeIdea } from './invite.js';
 import { GUIDE, TOPICS, findAnswers } from './guide.js';
 import { GOALS } from './goals.js';
 import { FRIENDS, FRIEND_KINDS } from './friends.js';
@@ -36,7 +37,7 @@ let soon;
 const syncSoon = (ms = 3000) => { if (!net.on()) return; clearTimeout(soon); soon = setTimeout(() => net.sync(), ms); };
 store.watch(() => syncSoon());
 const ui = {
-  gallery: { name: '', words: '', out: [] }, timer: null, have: [], filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
+  gallery: { name: '', words: '', out: [] }, timer: null, have: [], filters: ['season'], cookText: '', dishKind: '', swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
   why: '', asks: ['veg', 'switch', 'meals'], topic: '', canteen: CANTEEN, lang: store.get().lang || 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
   free: { list: null, search: '', note: '', name: '', dish: null }, guideText: '', tag: '', installer: null, steps: null, question: '', art: Math.floor(Math.random() * ART.length),
@@ -71,6 +72,7 @@ const made = (id) => {
   return `<section class="card"><h2>I made this</h2><p>Would you cook it again?</p><div class="three">${press('made', `${id}:yes`, 'Yes', v === 'yes', 'pick')}${press('made', `${id}:tweak`, 'With changes', v === 'tweak', 'pick')}${press('made', `${id}:no`, 'No', v === 'no', 'pick')}</div><p class="small" aria-live="polite">${{ yes: 'Lovely. You can find it under "Cook again".', tweak: 'Tell others what you changed: make your own version.', no: 'Good to know. Not every dish is for everyone.' }[v] ?? 'Only saved on this phone for now.'}</p><a class="back" href="#version-${id}">Make my own version</a></section>`;
 };
 const servings = (n) => `<div class="person"><h2>For ${n} ${n === 1 ? 'person' : 'people'}</h2><div class="chips"><button class="chip" data-act="fewer" aria-label="Fewer people">−</button><button class="chip" data-act="more" aria-label="More people">+</button></div></div>`;
+const DISHES = [['breakfast', 'Breakfast'], ['soup', 'Soup and stew'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['pulses', 'Beans and lentils'], ['tofu', 'Tofu'], ['grill', 'For the grill'], ['bake', 'Baking'], ['sweet', 'Something sweet'], ['snack', 'Snacks']];
 const effort = (r) => [r.cost === 1 ? 'Low cost' : 'Medium cost', r.needs.length ? { true: 'in season', false: 'not in season' }[inSeason(r, now())] : 'all year', `${r.min} min`, r.pots === 1 ? 'one pot' : ''].filter(Boolean).join(', ');
 const recipeCard = (r, extra = '') => `<a class="recipe" href="#recipe-${r.id}">${plate(r.look)}<div><b class="title">${h(r.name)}</b><p class="small">${h(extra || effort(r))}</p></div></a>`;
 
@@ -108,20 +110,32 @@ const views = {
       ${timeToAsk(s, canGive) ? `<section class="card" aria-label="A question about supporting Peasful"><h2>Enjoying Peasful?</h2><p>You can support it once with ${AMOUNT}. It keeps the app free for everyone, without ads. If you'd rather not, nothing changes.</p><a class="plain" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Yes, give ${AMOUNT} once</a><button class="plain" data-act="not-now">No, continue for free</button><button class="link" data-act="gave">I already gave, don't ask again</button></section>` : ''}
       ${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. <span>${h(f.k)}</span>.</p><button class="link" data-act="fact">Another one</button></section>
-      <a class="dark" href="#guide">Ask anything: the help guide</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}
+      <section class="card"><h2>Question of the day</h2><p translate="no">${h(pick(questionOf(dayKey()), s.lang || 'en'))}</p><button class="plain" data-act="send-question">Send it to someone</button><a class="back" href="#lists-table">More questions</a></section>
+      <a class="door" href="#lists"><b>Ideas for every day</b><span>Questions for the table, leftovers, themes for a dinner, and small things that help</span></a><a class="dark" href="#guide">Ask anything: the help guide</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
     const { month, region } = now(), s = store.get(), saved = s.saved, on = ui.filters, fresh = growing({ month, region });
     const tips = suggest({ made: s.made, saved, avoid: s.plan?.avoid ?? ui.form.avoid, month, region });
     const tests = { cheap: (r) => r.cost === 1, season: (r) => inSeason(r, now()) !== false, quick: (r) => r.min <= 30, pot: (r) => r.pots <= 1, saved: (r) => saved.includes(r.id), again: (r) => store.get().made[r.id] === 'yes' };
-    const list = RECIPES.filter((r) => on.every((k) => tests[k](r)));
+    const q = ui.cookText.trim().toLowerCase(), hit = (r) => !q || [r.name, ...r.items.map((i) => i[2])].some((x) => `${x} ${tr(x, false)}`.toLowerCase().includes(q));
+    const list = RECIPES.filter((r) => hit(r) && (!ui.dishKind || r.tags.includes(ui.dishKind)) && on.every((k) => tests[k](r)));
     const names = [['cheap', 'Low cost'], ['season', 'In season'], ['quick', 'Under 30 min'], ['pot', 'One pot'], ['saved', 'Saved'], ['again', 'Cook again']];
     return ['Cook', `<h1 tabindex="-1">What's growing now</h1><p>${fresh ? `${MONTHS[month - 1]}: ${fresh.join(', ')}.` : "We don't know yet what grows where you live. Your local market does."}</p><details><summary>${h(REGIONS[region].name)}. Change this</summary><div class="field"><label for="region">Where do you live?</label><select id="region" data-in="region">${Object.entries(REGIONS).map(([k, r]) => `<option value="${k}" ${k === region ? 'selected' : ''}>${h(r.name)}</option>`).join('')}</select></div><p class="small">${s.region ? '' : "We guessed this from your phone's clock. "}A rough guide. It stays on this phone.</p></details>
       <a class="main" href="#plan">Plan my cooking and shopping</a><div class="two"><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#pantry">Cook with what I have</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#new-dish">Share my recipe</a></div><a class="dark" href="#eat-out">Eat out for less</a><a class="door" href="#learn"><b>New to cooking? Start here</b><span>Five first dishes, from toast to curry. Every step explained.</span></a><a class="door" href="#free"><b>The free recipe library</b><span>Hundreds of vegan recipes from all over the world, opened right here.</span></a>
       ${tips.length ? `<h2>Tips for you</h2><div class="list">${tips.map((t) => recipeCard(t.r, t.why)).join('')}</div><p class="small">Worked out on this phone, from what you saved and would cook again.</p><h2>All recipes</h2>` : ''}
+      <div class="field" role="search"><label for="cooktext">Search recipes</label><input id="cooktext" data-in="cookText" value="${h(ui.cookText)}" maxlength="60" autocomplete="off" placeholder="A dish or an ingredient"></div><div class="chips" role="group" aria-label="Kind of dish">${DISHES.map(([k, l]) => press('dish-kind', k, l, ui.dishKind === k)).join('')}</div>
       <div class="chips" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
       <p class="small" aria-live="polite">${list.length === 1 ? '1 recipe' : `${list.length} recipes`}</p><div class="list">${list.map((r) => recipeCard(r)).join('') || '<p>Nothing fits all of that. Try fewer filters.</p>'}</div>`, 'cook'];
+  },
+  lists(id) {
+    const l = store.get().lang || 'en', t = store.get().tried, g = LISTS.find((x) => x.id === id), count = (x) => x.list.filter((_, i) => t.includes(`idea-${x.id}-${i}`)).length;
+    if (!g) return ['Ideas for every day', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Ideas for every day</h1><p>Pick a list. Tick what you did, or send one to a friend.</p><div class="list">${LISTS.map((x) => `<a class="door" href="#lists-${x.id}"><b translate="no">${h(pick(x.name, l))}</b><span>${count(x) ? `${x.list.length} ideas, ${count(x)} done` : `${x.list.length} ideas`}</span></a>`).join('')}</div>`, 'today'];
+    return [pick(g.name, l), `<a class="back" href="#lists">All lists</a><h1 tabindex="-1" translate="no">${h(pick(g.name, l))}</h1><p translate="no">${h(pick(g.what, l))}</p><section class="card">${g.list.map((x, i) => `<div class="person"><label class="check" translate="no"><input type="checkbox" id="idea-${g.id}-${i}" data-act="tried" data-v="idea-${g.id}-${i}" ${t.includes(`idea-${g.id}-${i}`) ? 'checked' : ''}>${h(pick(x, l))}</label><button class="link" data-act="send-idea" data-v="${g.id}:${i}">Send it</button></div>`).join('')}</section>`, 'today'];
+  },
+  back() {
+    const s = store.get(), rows = [['Days you checked in', Object.keys(s.checkins).length], ['Peas you filled', s.peas], ['Recipes you would cook again', Object.values(s.made).filter((x) => x === 'yes').length], ['Recipes you wrote', s.dishes.filter((d) => d.own).length], ['Ideas you tried', s.tried.length], ['Tables you set', s.tables.filter((t) => t.own).length]].filter(([, n]) => n), again = RECIPES.filter((r) => s.made[r.id] === 'yes');
+    return ['Look back', `<a class="back" href="#today">Today</a><h1 tabindex="-1">What you did so far</h1><p>Only on this phone. No scores, and nothing you missed.</p>${rows.length ? `<section class="card"><dl>${rows.map(([k, n]) => `<dt>${k}</dt><dd class="big">${n}</dd>`).join('')}</dl></section>` : '<section class="card"><p>Still empty, and that is fine. Cook something nice first.</p></section>'}<p class="small">You are here since ${shortDate(s.since)}.</p>${again.length ? `<h2>Recipes you would cook again</h2><div class="list">${again.map((r) => recipeCard(r)).join('')}</div>` : ''}`, 'today'];
   },
   recipe(id) {
     const r = byId(id);
@@ -131,7 +145,7 @@ const views = {
       <section class="card">${servings(ui.people)}
       <ul class="items">${r.items.map(([n, u, name]) => `<li><b>${h(amount((n * ui.people) / 2, u))}</b> ${h(name)}</li>`).join('')}</ul></section>
       <section class="card"><h2>How to make it</h2><ol class="steps">${r.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${cookButton(`recipe:${id}`)}${wordList([...r.items.map((x) => `${x[1]} ${x[2]}`), ...r.steps])}
-      <p><b>Allergens:</b> ${h(r.allergens)} Always check the packets.</p><button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button><button class="plain" data-act="share-card" data-v="recipe:${id}">Make a picture to post</button>
+      <p><b>Allergens:</b> ${h(r.allergens)} Always check the packets.</p><button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button><button class="plain" data-act="share-card" data-v="recipe:${id}">Make a picture to post</button><button class="plain" data-act="print">Print it</button>
       ${made(id)}<p class="small">Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.</p>`, 'cook'];
   },
   gallery() {
@@ -339,6 +353,7 @@ const views = {
         ${alone && d < c.days ? `<section class="good"><h2>Who will you ask?</h2><p>Someone you eat with, see at work or call often. You only need one person who says "sure, why not".</p><button class="dark" data-act="share">Send the invitation</button><p>No one in mind yet? Start on your own and ask someone along the way. Or meet people at an <a href="#tables">open table</a>.</p></section>` : ''}
         <section class="card">${Object.entries(pod.members).map(([id, m]) => `<div class="stack"><div class="person"><b>${h(m.name)}${id === s.me.id ? ' (you)' : ''}</b><span>${m.done.length} of ${c.days}</span></div><div class="peas" aria-hidden="true">${Array.from({ length: c.days }, (_, i) => `<i class="${m.done.includes(i) ? 'full' : i === d ? 'now' : ''}"></i>`).join('')}</div></div>`).join('')}</section>
         ${alone ? '' : `<button class="main" data-act="share">Send my update</button><button class="plain" data-act="help">Ask for a hand</button><p class="small">${net.on() ? 'Friends with an account see your progress by itself. Everyone else needs a message from you.' : 'Your friends see your progress when you send an update. The message holds nicknames, the goal and which days are done.'}</p>`}${paste}
+        ${d < c.days ? `<details class="card"><summary>Remind me</summary><form class="stack wide" data-form="remind"><p>Your own calendar can ring each day. We don't see it.</p><div class="field"><label for="rtime">At what time?</label><input id="rtime" name="time" type="time" required value="17:30"></div><button class="plain">Put it in my calendar</button></form></details>` : ''}<a class="door" href="#lists-buddy"><b translate="no">${h(pick(LISTS[1].name, s.lang || 'en'))}</b></a>
         <a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#tables">Eat together: open tables</a><a class="back" href="#rewards">What your peas open</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
     }
     const total = podTotal(pod), mine = pod.members[s.me.id]?.meals ?? 0, done = total >= pod.goal;
@@ -411,6 +426,7 @@ const views = {
     const s = store.get();
     return ['Your data', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Your data, your way</h1><p>${net.on() ? 'Your data is on this device, and a locked copy is in your account.' : 'Everything is on this phone only. There is no tracking.'}</p>${languageForm()}${store.works() ? '' : '<p class="alert">This browser won\'t let us save. Your progress disappears when you close the page.</p>'}
       <section class="card"><h2>Light or dark</h2><div class="three">${[['', 'As my phone'], ['light', 'Light'], ['dark', 'Dark']].map(([k, l]) => press('look', k, l, s.look === k, 'pick')).join('')}</div></section>
+      <section class="card"><h2>Bigger letters and more space</h2><label class="check"><input type="checkbox" id="set-big" data-act="set" data-v="big" ${s.big ? 'checked' : ''}>Bigger letters</label><label class="check"><input type="checkbox" id="set-airy" data-act="set" data-v="airy" ${s.airy ? 'checked' : ''}>More space between letters and lines</label></section>
       <form class="card" data-form="name"><div class="field"><label for="myname">What should we call you?</label><input id="myname" name="name" maxlength="24" value="${h(s.me.name)}"></div><button class="plain">Save name</button></form>
       <form class="card" data-form="backup"><h2>Make a backup</h2><p>You get a locked file for a new phone, or in case you lose this one.</p><div class="field"><label for="pw">Choose a password, at least 10 characters</label><input id="pw" name="pw" type="password" minlength="10" required autocomplete="new-password"></div><button class="main">Make my backup</button><p class="small">We can't recover this password. Please write it down.</p></form>
       <form class="card" data-form="restore"><h2>Open a backup</h2><div class="field"><label for="file">Backup file</label><input id="file" name="file" type="file" accept=".peasful,application/json" required></div><div class="field"><label for="pw2">Its password</label><input id="pw2" name="pw" type="password" required autocomplete="off"></div><button class="plain">Open it</button><p class="small">This replaces what is on this phone now.</p></form>
@@ -480,6 +496,7 @@ function route() {
   if (hash.startsWith('table-')) return ['table', hash.slice(6)];
   if (hash.startsWith('free-') && cleanWiki(hash.slice(5))) return ['free-recipe', cleanWiki(hash.slice(5))];
   if (hash.startsWith('post-')) return ['post', hash.slice(5)];
+  if (hash.startsWith('lists-')) return ['lists', hash.slice(6)];
   if (hash === 'ideas') { ui.club.kind = 'idea'; ui.club.sort = 'top'; ui.club.list = null; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
   if (hash.startsWith('person-')) return ['person', hash.slice(7)];
   if (hash === 'for-animals') return ['change', 'animals'];
@@ -505,7 +522,7 @@ function render(moved = false) {
   setLanguage(store.get().lang || 'en');
   document.title = `${tr(title)} | Peasful`;
   $('#view').innerHTML = html;
-  document.documentElement.dataset.look = store.get().look; tick();
+  document.documentElement.dataset.look = store.get().look; document.documentElement.classList.toggle('big-text', store.get().big); document.documentElement.classList.toggle('airy', store.get().airy); tick();
   translate($('#view')); translate($('nav')); stayAwake(name === 'steps');
   for (const a of document.querySelectorAll('nav a')) if (a.hash === `#${tab}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   if (fresh) { scrollTo(0, 0); if (!first) $('h1')?.focus({ preventScroll: true }); } else if (back) $(`#view ${back}`)?.focus({ preventScroll: true });
@@ -597,6 +614,11 @@ const acts = {
   },
   timer: (v) => { const min = Number(v); ui.timer = min ? { end: Date.now() + min * 60000, name: ui.steps.name } : null; if (min) ui.sound ??= new (window.AudioContext ?? window.webkitAudioContext)(); tick(); },
   read: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(ui.steps.steps[ui.steps.i]); u.rate = 0.95; speechSynthesis.speak(u); },
+  set: (v) => store.update((s) => { if (v === 'big' || v === 'airy') s[v] = !s[v]; }),
+  print: () => { window.print(); },
+  'dish-kind': (v) => { ui.dishKind = ui.dishKind === v ? '' : v; if (ui.dishKind) ui.filters = ui.filters.filter((x) => x !== 'season'); },
+  'send-idea': (v) => { const [g, i] = v.split(':'); return send(pick(LISTS.find((x) => x.id === g).list[i], store.get().lang || 'en'), '', 'Copied. Paste it to someone.'); },
+  'send-question': () => send(pick(questionOf(dayKey()), store.get().lang || 'en'), '', 'Copied. Paste it to someone.'),
   look: (v) => { store.update((s) => { s.look = v; }); },
   have: (v) => { ui.have = flip(ui.have, v); }, 'have-none': () => { ui.have = []; },
   tick: (v) => store.update((s) => { s.plan.ticked = flip(s.plan.ticked, v); }),
@@ -698,6 +720,10 @@ const acts = {
 };
 
 const forms = {
+  remind(d) {
+    const { pod } = store.get(), c = pod.challenge, first = Math.max(0, dayOf(c)), at = new Date(`${c.start}T12:00:00Z`); at.setUTCDate(at.getUTCDate() + first);
+    download('peasful-challenge.ics', 'text/calendar', reminderFile({ id: pod.id, title: tr(goalText(c)), start: at.toISOString().slice(0, 10), days: c.days - first, time: String(d.get('time')) })); toast('Open the file to add it to your calendar.');
+  },
   gallery(d) {
     const g = Object.assign(ui.gallery, { name: text(d.get('name'), 60), words: text(d.get('words'), 600) }), dishes = store.get().dishes.filter((x) => x.own && !g.out.includes(x.id) && !animalWords(x.items).length);
     download('peasful-gallery.html', 'text/html', galleryPage({ name: g.name, words: g.words, dishes, lang: store.get().lang || 'en', labels: { need: tr('What you need'), make: tr('How to make it'), free: tr('Free to share under CC BY-SA 4.0, with my name.') } })); toast('Your gallery is saved. Open the file to see it.');
@@ -794,7 +820,9 @@ document.addEventListener('input', (e) => {
   if (k === 'ulang') { store.update((s) => { s.lang = e.target.value; }); ui.lang = e.target.value; render(); return; }
   if (k === 'region') { store.update((s) => { s.region = e.target.value; }); render(); return; }
   if (k === 'body') ui.letter.body = e.target.value; else ui[k] = e.target.value;
-  if (k === 'swapText' || k === 'guideText') { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
+  // Someone who looks for a dish wants to see it, in season or not.
+  if (k === 'cookText' && ui.cookText) ui.filters = ui.filters.filter((x) => x !== 'season');
+  if (k === 'swapText' || k === 'guideText' || k === 'cookText') { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
 });
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ui.installer = e; if (route()[0] === 'install') render(); });
 addEventListener('hashchange', () => { ui.hint = null; ui.draft = null; ui.drop = ''; ui.asked = ''; club.reset(); render(true); });
