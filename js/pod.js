@@ -5,8 +5,8 @@ import { cleanPod, newId, text, MAX_MEMBERS } from './store.js';
 export const toB64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s))).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '');
 export const fromB64 = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replaceAll('-', '+').replaceAll('_', '/')), (c) => c.charCodeAt(0)));
 
-export function createPod(name, goal, me) {
-  return cleanPod({ id: newId(), name, goal, members: { [me.id]: { name: me.name, meals: 0, at: Date.now() } } });
+export function createPod(name, goal, me, challenge = null) {
+  return cleanPod({ id: newId(), name, goal, challenge, members: { [me.id]: { name: me.name, meals: 0, at: Date.now() } } });
 }
 
 export const encodePod = (pod) => toB64(JSON.stringify(pod));
@@ -30,7 +30,7 @@ export function mergePods(mine, theirs, myId) {
 
 export function joinPod(pod, me) {
   const old = pod.members[me.id];
-  return { ...pod, members: { ...pod.members, [me.id]: { name: text(me.name, 24), meals: old?.meals ?? 0, at: Date.now() } } };
+  return { ...pod, members: { ...pod.members, [me.id]: { name: text(me.name, 24), meals: old?.meals ?? 0, done: old?.done ?? [], at: Date.now() } } };
 }
 
 export const podTotal = (pod) => Object.values(pod.members).reduce((n, m) => n + m.meals, 0);

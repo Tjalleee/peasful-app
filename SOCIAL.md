@@ -2,6 +2,31 @@
 
 Peasful becomes a social platform for plant-based food and the activism around it. People follow each other, share recipes, and act together. The food brings people in. The activism gives it a direction.
 
+## The heart: do it with someone
+
+Peasful starts with two people who try something together. Everything else supports that.
+
+In a trial with 1,213 people, only those encouraged to bring a friend or relative still ate clearly fewer animal products after three months ([summary](https://faunalytics.org/?p=86157)). So the first question in the app is who you will do it with.
+
+- **Someone from your own life first.** A partner, colleague or neighbour. An app can't sit at the table with you.
+- **A small promise.** One meal a day, dinners, whole days, or a goal of your own, for 3 to 30 days.
+- **Seeing each other.** You see which days the other did. A missed day is just a missed day: no broken streak, no red, no ranking.
+- **Asking for a hand** is one tap, and as normal as saying it went well.
+- **Alone is fine too.** You can start by yourself and ask someone later.
+- **A nice ending.** Cook for each other, invite someone new, or pick the next challenge.
+
+**Finding a buddy when you have none** comes later. Open tables in public places are the first step. Matching strangers in the app needs profiles, reporting and moderators first.
+
+The way the pieces fit:
+
+| Moment | What helps |
+| --- | --- |
+| We want to try | Challenge with a buddy |
+| What do we eat? | The cookbook, planner and shopping list |
+| It's hard today | Ask for a hand, or swap a favourite dish |
+| We did it | Open table, a shared recipe, a new challenge |
+| We want more | The network, actions and the statement |
+
 ## Peasful: one name, two rooms
 
 Peas and peaceful. It is a cookbook and a network, and you can use one without the other.

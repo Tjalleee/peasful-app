@@ -68,3 +68,6 @@ nav a[aria-current]{background:var(--pea)}
 .break{overflow-wrap:anywhere}
 .card.check{flex-direction:row;font-weight:600}
 .door{display:flex;flex-direction:column;gap:3px;text-align:left;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:16px 18px;min-height:72px}.door b{font:600 19px/1.2 Bricolage,system-ui,sans-serif}.person .check{flex:1}
+.peas{display:flex;flex-wrap:wrap;gap:6px}.peas i{width:20px;height:20px;border-radius:50%;background:#DCE8D4;border:2px solid #DCE8D4}.peas .full{background:#4C8A3F;border-color:#4C8A3F}.peas .now{border-color:var(--ink)}
+.pea-button{min-height:56px;border-radius:28px;border:2px solid var(--pea);background:transparent;color:#fff;font-weight:600;font-size:18px}.pea-button[aria-pressed=true]{background:var(--pea);color:var(--ink)}
+.deep .main{background:var(--pea);color:var(--ink)}

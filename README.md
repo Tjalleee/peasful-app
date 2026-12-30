@@ -6,7 +6,8 @@ It is an installable web app. It has no account, no server, no trackers and no d
 
 ## What works now
 
-- **Welcome:** choose recipes, small things to try, or people. No account and no questions about your diet
+- **Do it with someone:** the heart of the app. Pick a goal and a few days, ask someone you know, and see each other's progress. Works by message, without an account
+- **Welcome:** start together or with the food. No questions about your diet
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
 - **Cook:** 13 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
 - **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list

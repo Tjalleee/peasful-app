@@ -1,5 +1,6 @@
 // Everything the app remembers lives here, in this browser only.
 import { cleanDishes } from './cookbook.js';
+import { cleanChallenge, cleanDone } from './challenge.js';
 import { cleanTables } from './table.js';
 
 const KEY = 'peasful.v1';
@@ -34,9 +35,9 @@ export function cleanPod(raw, now = Date.now()) {
     const name = text(plain(m).name, 24);
     if (!isId(id) || !name) continue;
     // A clock set in the future must not block later updates.
-    members[id] = { name, meals: whole(m.meals, 0, 9999, 0), at: Math.min(whole(m.at, 0, 8.64e15, 0), now) };
+    members[id] = { name, meals: whole(m.meals, 0, 9999, 0), done: cleanDone(m.done), at: Math.min(whole(m.at, 0, 8.64e15, 0), now) };
   }
-  return { id: p.id, name: text(p.name, 40), goal: whole(p.goal, 1, 9999, 50), members };
+  return { id: p.id, name: text(p.name, 40), goal: whole(p.goal, 1, 9999, 50), challenge: cleanChallenge(p.challenge), members };
 }
 
 const slugs = (v, max) => (Array.isArray(v) ? [...new Set(v.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,80}$/.test(x)))].slice(0, max) : []);

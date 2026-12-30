@@ -6,6 +6,7 @@ import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '.
 import { animalWords, sayPlant, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
 import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
+import { cleanChallenge, dayOf, running, toggleDay } from '../js/challenge.js';
 import { timeToAsk } from '../js/support.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
@@ -111,6 +112,19 @@ test('the money question is rare, and no means no for 30 days', () => {
   assert.equal(timeToAsk({ ...s, gave: true }, true, '2028-01-01'), false);
   assert.equal(timeToAsk({ ...s, feel: { '2027-01-31': { Mood: 'Low' } } }, true, '2027-01-31'), false);
   assert.equal(clean({ since: '2999-01-01' }).since, dayKey()); assert.equal(clean({ askedOn: '2999-01-01' }).askedOn, ''); assert.equal(clean({ since: '2026-01-01' }).since, '2026-01-01');
+});
+test('a challenge travels to a friend, and both see each other', () => {
+  const c = cleanChallenge({ kind: 'meal', days: 7, start: '2027-03-25' });
+  assert.deepEqual([dayOf(c, '2027-03-24'), dayOf(c, '2027-03-25'), dayOf(c, '2027-03-31')], [-1, 0, 6], 'also across the change of clocks');
+  assert.deepEqual([running(c, '2027-03-24'), running(c, '2027-03-31'), running(c, '2027-04-01')], [false, true, false]);
+  const mine = createPod('x', 50, me, c); mine.members[me.id].done = toggleDay([], 0);
+  const theirs = joinPod(decodePod(`#pod-${encodePod(mine)}`), friend);
+  theirs.members[friend.id].done = [0, 1]; theirs.members[me.id].done = [0, 1, 2, 3]; theirs.members[me.id].at += 9;
+  const merged = mergePods(mine, decodePod(encodePod(theirs)), me.id);
+  assert.deepEqual([merged.members[me.id].done, merged.members[friend.id].done, merged.challenge], [[0], [0, 1], c], 'a friend cannot tick my days');
+  assert.deepEqual(toggleDay([0, 1], 1), [0]);
+  for (const bad of [null, { kind: 'x', days: 7, start: '2027-01-01' }, { kind: 'meal', days: 5000, start: '2027-01-01' }, { kind: 'own', own: ' ', days: 7, start: '2027-01-01' }, { kind: 'meal', days: 7, start: 'soon' }]) assert.equal(cleanChallenge(bad), null);
+  assert.equal(clean({ pod: { id: 'aaaaaaaa', name: 'Old pod', goal: 20, members: {} } }).pod.challenge, null, 'pods from before still work');
 });
 test('two low weeks', () => {
   const now = new Date(2026, 0, 20), feel = {};

@@ -7,6 +7,7 @@ import { RECIPES, SWAPS, FACTS, MONTHS, REGIONS, IDEAS, CHALLENGES } from './con
 import { cleanTable, encodeTable, decodeTable, encodeRequest, decodeRequest, addRequest, decide, free, MAX_GROUP } from './table.js';
 import { cleanDish, cleanVideo, sayPlant, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
 import { MAKER, SOURCE_URL, DONATE_URL, AMOUNT } from './config.js';
+import { KINDS, LENGTHS, cleanChallenge, dayOf, goalText, running, toggleDay } from './challenge.js';
 import { timeToAsk } from './support.js';
 import { growing, guessRegion, inSeason, suggest } from './season.js';
 import { scaleLine } from './scale.js';
@@ -18,8 +19,17 @@ const store = createStore(storage);
 const ui = {
   filters: ['season'], swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
   form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
-  why: '', asks: ['veg'], lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', table: null, asked: '',
+  why: '', asks: ['veg'], lang: 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
 };
+const shortDate = (d) => { const [y, m, n] = d.split('-').map(Number); return new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(y, m - 1, n)); };
+function challengeCard(s) {
+  const { pod } = s, c = pod.challenge, d = dayOf(c), me = pod.members[s.me.id];
+  const others = Object.entries(pod.members).filter(([id]) => id !== s.me.id).map(([, m]) => m.name);
+  const who = others.length ? `With ${others.map(h).join(', ')}` : 'Just you, for now';
+  if (d < 0) return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>${h(goalText(c))}</b>, ${c.days} days. ${who}.</p><p>You start on ${shortDate(c.start)}. Time to plan something tasty.</p></section>`;
+  const done = me.done.includes(d);
+  return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>Day ${d + 1} of ${c.days}.</b> ${h(goalText(c))}. ${who}.</p><button class="pea-button" data-act="done" aria-pressed="${done}">${done ? 'Done today' : 'Mark today as done'}</button><p aria-live="polite">${done ? (others.length ? 'Lovely. Let the others know?' : 'Lovely. What was the best bite?') : 'Skipping a day is fine. Tomorrow is a new one.'}</p></section>`;
+}
 const canGive = /^https:\/\//.test(DONATE_URL);
 const LOOKS = ['orange', 'green', 'gold', 'pink', 'red'];
 const $ = (s, root = document) => root.querySelector(s);
@@ -39,17 +49,17 @@ const recipeCard = (r, extra = '') => `<a class="recipe" href="#recipe-${r.id}">
 function podPicture(pod, meId) {
   const others = Object.entries(pod?.members ?? {}).filter(([id]) => id !== meId).slice(0, 4).map(([, m]) => dayKey(new Date(m.at)) === dayKey());
   const spots = [[108, 22], [202, 22], [63, 19], [247, 19]];
-  const mine = !!store.get().checkins[dayKey()];
+  const c = pod?.challenge, mine = c && running(c) ? pod.members[meId].done.includes(dayOf(c)) : !!store.get().checkins[dayKey()];
   return `<svg class="pod" viewBox="0 0 310 104" role="img" aria-label="A pea pod. The pea in the middle is you${mine ? ', and it is filled' : ''}."><path class="shell" d="M6 52C50 2 260 2 304 52C260 102 50 102 6 52Z"/><path class="in" d="M22 52C62 18 248 18 288 52C248 86 62 86 22 52Z"/><path class="stem" d="M304 52q8-12 2-24"/>${spots.map(([x, r], i) => (pod && i < others.length ? `<circle class="${others[i] ? 'on' : 'off'}" cx="${x}" cy="52" r="${r}"/>` : '')).join('')}<circle class="me ${mine ? 'on' : 'off'}" cx="155" cy="52" r="24"/></svg>`;
 }
 
 const views = {
   welcome() {
-    return ['Welcome', `<section class="deep">${podPicture(null, '')}<h1 tabindex="-1">Hungry? Come on in.</h1><p>Good food made from plants, by and for everyone. You don't have to be vegan, and you don't need an account.</p></section>
-      <h2>What would you like?</h2><div class="list">
+    return ['Welcome', `<section class="deep">${podPicture(null, '')}<h1 tabindex="-1">Eat more plants. Together.</h1><p>Pick someone you like, pick a few days, and do it side by side. You don't have to be vegan, and you don't need an account.</p></section>
+      <button class="main" data-act="start" data-v="people">Do it with someone</button>
+      <h2>Or start with the food</h2><div class="list">
       <button class="door" data-act="start" data-v="recipes"><b>Just great recipes</b><span>Cook, plan and shop. Nothing else needed.</span></button>
-      <button class="door" data-act="start" data-v="try"><b>Try something new</b><span>Five tasty little firsts, at your own pace.</span></button>
-      <button class="door" data-act="start" data-v="people"><b>Meet people around food</b><span>Eat together, share recipes and make a change.</span></button></div>
+      <button class="door" data-act="start" data-v="try"><b>Try something new</b><span>Five tasty little firsts, at your own pace.</span></button></div>
       <p class="small">You can do all of it later too. Everything stays on this phone. We hope for a world where nobody uses animals for food, and you're welcome here whatever you eat.</p>`, 'today'];
   },
   challenges() {
@@ -64,8 +74,8 @@ const views = {
     const reply = { all: 'Lovely. What was the best bite?', some: 'Every plant-based meal counts. Thanks for sharing.', no: 'Thanks for being honest. You still fill your pea.' }[c] ?? 'Any answer fills your pea. Showing up is what counts.';
     const next = s.plan?.meals.map((m) => byId(m.id)).find(Boolean);
     return ['Today', `<div class="top"><h1 tabindex="-1">Hello${s.me.name ? ` ${h(s.me.name)}` : ''}, good to see you</h1><a class="round" href="#saving" aria-label="Your data and backup"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a></div>
-      ${quiet ? suggest({ made: s.made, saved: s.saved, avoid: s.plan?.avoid, ...now() }).slice(0, 1).map((t) => recipeCard(t.r, t.why)).join('') : `<section class="deep"><p><b>${s.pod ? `Your pod: ${h(s.pod.name)}` : 'Your pod is just you, for now'}</b></p>${podPicture(s.pod, s.me.id)}${s.pod ? '' : '<p><a href="#together">Start a pod with a friend</a></p>'}</section>`}
-      <section class="card"><h2>How did you eat today?</h2><div class="three">${press('eat', 'all', 'All plants', c === 'all', 'pick')}${press('eat', 'some', 'Partly', c === 'some', 'pick')}${press('eat', 'no', 'Not today', c === 'no', 'pick')}</div><p aria-live="polite">${reply}</p><a class="back" href="#feel">And how do you feel?</a></section>
+      ${s.pod?.challenge && dayOf(s.pod.challenge) < s.pod.challenge.days ? challengeCard(s) : ''}${s.pod?.challenge ? '' : quiet ? suggest({ made: s.made, saved: s.saved, avoid: s.plan?.avoid, ...now() }).slice(0, 1).map((t) => recipeCard(t.r, t.why)).join('') : `<section class="deep"><p><b>${s.pod ? `Your pod: ${h(s.pod.name)}` : 'Your pod is just you, for now'}</b></p>${podPicture(s.pod, s.me.id)}${s.pod ? '' : '<p><a href="#together">Start a pod with a friend</a></p>'}</section>`}
+      ${s.pod?.challenge && running(s.pod.challenge) ? '<a class="back" href="#feel">How do you feel today?</a>' : `<section class="card"><h2>How did you eat today?</h2><div class="three">${press('eat', 'all', 'All plants', c === 'all', 'pick')}${press('eat', 'some', 'Partly', c === 'some', 'pick')}${press('eat', 'no', 'Not today', c === 'no', 'pick')}</div><p aria-live="polite">${reply}</p><a class="back" href="#feel">And how do you feel?</a></section>`}
       ${timeToAsk(s, canGive) ? `<section class="card" aria-label="A question about supporting Peasful"><h2>Enjoying Peasful?</h2><p>You can support it once with ${AMOUNT}. It keeps the app free for everyone, without ads. If you'd rather not, nothing changes.</p><a class="plain" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Yes, give ${AMOUNT} once</a><button class="plain" data-act="not-now">No, continue for free</button><button class="link" data-act="gave">I already gave, don't ask again</button></section>` : ''}
       ${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. ${h(f.k)}.</p><button class="link" data-act="fact">Another one</button></section>
@@ -166,13 +176,31 @@ const views = {
       <section class="card"><h2>My own places</h2>${own.map((p) => `<div class="person"><div><b>${h(p.name)}</b>${p.note ? `<p class="small">${h(p.note)}</p>` : ''}</div><button class="link" data-act="drop-place" data-v="${p.id}" aria-label="Remove ${h(p.name)}">Remove</button></div>`).join('')}
       <form class="list" data-form="place"><div class="field"><label for="pname">Name</label><input id="pname" name="name" required maxlength="60"></div><div class="field"><label for="pnote">What's good there?</label><input id="pnote" name="note" maxlength="160"></div><button class="plain">Keep this place</button></form><p class="small">Only you can see these.</p></section>`, 'cook'];
   },
+  buddy() {
+    const f = ui.buddy;
+    if (store.get().pod) return views.together();
+    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
+      <form class="card" data-form="buddy"><fieldset><legend>Our goal</legend>${Object.entries(KINDS).map(([k, l]) => `<label class="check"><input type="radio" name="kind" id="kind-${k}" value="${k}" data-act="kind" data-v="${k}" ${f.kind === k ? 'checked' : ''}>${l}</label>`).join('')}</fieldset>
+      ${f.kind === 'own' ? `<div class="field"><label for="own">What is it?</label><input id="own" name="own" required maxlength="60" value="${h(f.own)}" data-in="buddyOwn" placeholder="For example no alcohol, or ten minutes of quiet"></div>` : ''}
+      <div class="stack"><h3>For how long?</h3><div class="chips">${LENGTHS.map((n) => press('length', n, `${n} days`, f.days === n)).join('')}</div></div>
+      <div class="field"><label for="from">Starting on</label><input id="from" name="start" type="date" required min="${dayKey()}" value="${h(f.start || dayKey())}" data-in="buddyStart"></div>
+      <div class="field"><label for="bme">Your first name or nickname</label><input id="bme" name="me" required maxlength="24" value="${h(store.get().me.name)}" autocomplete="given-name"></div><button class="main">Next: ask someone</button></form>`, 'together'];
+  },
   together() {
     const s = store.get(), pod = s.pod;
     const who = `<div class="field"><label for="me">Your first name or nickname</label><input id="me" name="me" required maxlength="24" value="${h(s.me.name)}" autocomplete="given-name"></div>`;
     const paste = `<form class="card" data-form="paste"><h2>${pod ? 'Got an update from a friend?' : 'Got an invite?'}</h2><div class="field"><label for="code">Paste their message</label><textarea id="code" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>`;
-    if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. The goal is ${ui.invite.goal} plant-based meals together.</p>${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
-    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
-      <form class="card" data-form="pod"><h2>Start a pod</h2>${who}<div class="field"><label for="podname">Name of your pod</label><input id="podname" name="name" required maxlength="40" placeholder="Sunday Soup Club"></div><div class="field"><label for="goal">Plant-based meals to reach together</label><input id="goal" name="goal" type="number" inputmode="numeric" min="1" max="9999" value="50" required></div><button class="main">Start</button></form>${paste}<a class="back" href="#statement">See our statement</a>`, 'together'];
+    if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. ${ui.invite.challenge ? `<b>${h(goalText(ui.invite.challenge))}</b>, ${ui.invite.challenge.days} days, from ${shortDate(ui.invite.challenge.start)}.` : `The goal is ${ui.invite.goal} plant-based meals together.`}</p>${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
+    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1><a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
+      <form class="card" data-form="pod"><h2>Or collect meals with a group</h2>${who}<div class="field"><label for="podname">Name of your pod</label><input id="podname" name="name" required maxlength="40" placeholder="Sunday Soup Club"></div><div class="field"><label for="goal">Plant-based meals to reach together</label><input id="goal" name="goal" type="number" inputmode="numeric" min="1" max="9999" value="50" required></div><button class="main">Start</button></form>${paste}<a class="back" href="#statement">See our statement</a>`, 'together'];
+    if (pod.challenge) {
+      const c = pod.challenge, d = dayOf(c), alone = Object.keys(pod.members).length === 1, all = Object.values(pod.members).reduce((n, m) => n + m.done.length, 0);
+      return ['Together', `<h1 tabindex="-1">${h(goalText(c))}</h1>${d >= c.days ? `<section class="deep"><h2>That was it. How was it?</h2><p>${alone ? 'You' : 'Together you'} filled ${all} ${all === 1 ? 'pea' : 'peas'}. What was the best thing you ate?</p></section><a class="main" href="#new-table">Celebrate: cook for someone</a><button class="plain" data-act="again">Pick a new challenge</button>` : challengeCard(s)}
+        ${alone && d < c.days ? `<section class="good"><h2>Who will you ask?</h2><p>Someone you eat with, see at work or call often. You only need one person who says "sure, why not".</p><button class="dark" data-act="share">Send the invitation</button><p>No one in mind yet? Start on your own and ask someone along the way. Or meet people at an <a href="#tables">open table</a>.</p></section>` : ''}
+        <section class="card">${Object.entries(pod.members).map(([id, m]) => `<div class="stack"><div class="person"><b>${h(m.name)}${id === s.me.id ? ' (you)' : ''}</b><span>${m.done.length} of ${c.days}</span></div><div class="peas" aria-hidden="true">${Array.from({ length: c.days }, (_, i) => `<i class="${m.done.includes(i) ? 'full' : i === d ? 'now' : ''}"></i>`).join('')}</div></div>`).join('')}</section>
+        ${alone ? '' : `<button class="main" data-act="share">Send my update</button><button class="plain" data-act="help">Ask for a hand</button><p class="small">Your friends see your progress when you send an update. The message holds nicknames, the goal and which days are done.</p>`}${paste}
+        <a class="dark" href="#tables">Eat together: open tables</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
+    }
     const total = podTotal(pod), mine = pod.members[s.me.id]?.meals ?? 0, done = total >= pod.goal;
     return ['Together', `<h1 tabindex="-1">${h(pod.name)}</h1><a class="dark" href="#tables">Eat together: open tables</a><section class="deep"><p>Our goal: ${pod.goal} plant-based meals</p><p class="big">${total} so far</p><progress max="${pod.goal}" value="${Math.min(total, pod.goal)}" aria-label="Meals shared"></progress><p>${done ? 'You did it. Pick your reward: cook a big meal together, give one to a food bank, or <a href="#change">write a letter</a>.' : 'When you get there, you choose what to do with it.'}</p></section>
       <button class="main" data-act="meal">I had a plant-based meal</button>${mine ? '<button class="link" data-act="unmeal">Take one back</button>' : ''}
@@ -262,7 +290,7 @@ const views = {
       <section class="card"><h2>Open to everyone</h2><p>Started by ${h(MAKER)}. The code is open source under the AGPL, and the recipes and texts are free to share under CC BY-SA 4.0, like Wikipedia. They belong to everyone, not to us.</p><a href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
   },
   privacy() {
-    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds your pod's nicknames and meal counts.</li><li>When you set a table: the invitation holds what you filled in, and anyone with the link can read it. A request to join holds a name, group size and allergies, and goes to the host. Tables are deleted from the phone a week after the date.</li><li>When you open a recipe video: YouTube or Vimeo opens, with its own rules.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your picks and idea.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
+    return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans, region and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds nicknames, your goal, meal counts and which days are done.</li><li>When you set a table: the invitation holds what you filled in, and anyone with the link can read it. A request to join holds a name, group size and allergies, and goes to the host. Tables are deleted from the phone a week after the date.</li><li>When you open a recipe video: YouTube or Vimeo opens, with its own rules.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your picks and idea.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
   },
 };
 
@@ -343,7 +371,7 @@ const addMeals = (n) => store.update((s) => { const m = s.pod.members[s.me.id]; 
 const step = (obj, key, by, max) => { obj[key] = Math.min(max, Math.max(1, obj[key] + Number(by))); };
 
 const acts = {
-  start: (v) => { store.update((s) => { s.start = v; }); go({ recipes: 'cook', try: 'challenges', people: 'together' }[v]); },
+  start: (v) => { store.update((s) => { s.start = v; }); go({ recipes: 'cook', try: 'challenges', people: 'buddy' }[v]); },
   tried: (v) => store.update((s) => { s.tried = flip(s.tried, v); }),
   'say-plant': () => {
     const items = sayPlant($('#ditems').value.split('\n'));
@@ -371,7 +399,7 @@ const acts = {
   mail: () => { location.href = `mailto:?subject=${encodeURIComponent(ui.letter.subject)}&body=${encodeURIComponent(ui.letter.body)}`; return true; },
   meal: () => { addMeals(1); toast('Nice one. Added to your pod.'); }, unmeal: () => addMeals(-1),
   async share() {
-    const pod = store.get().pod, link = `${location.origin}${location.pathname}#pod-${encodePod(pod)}`, msg = `Eat more plants with me? This is our pod "${pod.name}".`;
+    const pod = store.get().pod, link = `${location.origin}${location.pathname}#pod-${encodePod(pod)}`, c = pod.challenge, msg = !c ? `Eat more plants with me? This is our pod "${pod.name}".` : Object.keys(pod.members).length > 1 ? `My update for our challenge: ${pod.members[store.get().me.id].done.length} of ${c.days} days done.` : `Will you do this with me? ${goalText(c)}, ${c.days} days, from ${shortDate(c.start)}.`;
     if (navigator.share) { try { await navigator.share({ text: msg, url: link }); return; } catch (e) { if (e.name === 'AbortError') return; } }
     await copy(`${msg} ${link}`, 'Message copied. Paste it to your friends.');
   },
@@ -403,6 +431,10 @@ const acts = {
   'guest-no': (v) => onTable(v, (t, id) => decide(t, id, false)),
   tell: (v) => { const [tid, gid] = v.split(':'), t = store.get().tables.find((x) => x.id === tid), g = t.guests.find((x) => x.id === gid); return send(`Hi ${g.name}, you're welcome${g.n > 1 ? ` with your group of ${g.n}` : ''}! ${t.dish}, ${when(t)}. The address is: `, '', 'Copied. Add the address and send it to your guest.'); },
   'table-yes': (v) => { store.update((s) => { s.tables = s.tables.filter((t) => t.id !== v); }); ui.drop = ''; go('tables'); },
+  kind: (v) => { ui.buddy.kind = v; }, length: (v) => { ui.buddy.days = Number(v); },
+  done: () => store.update((s) => { const m = s.pod.members[s.me.id]; m.done = toggleDay(m.done, dayOf(s.pod.challenge)); m.at = Date.now(); }),
+  help: () => send('I could use a hand with our challenge today. Do you have a tip, or shall we eat together?', '', 'Copied. Send it to your buddy.'),
+  again: () => { store.update((s) => { s.pod = null; }); ui.buddy.start = ''; go('buddy'); },
   leave: () => { store.update((s) => { s.pod = null; }); render(true); }, 'no-join': () => { ui.invite = null; render(true); },
   voice: () => store.update((s) => { s.voice = !s.voice; }),
   feel: (v) => { const [f, l] = v.split(':'); store.update((s) => { const d = (s.feel[dayKey()] ??= {}); if (d[f] === l) delete d[f]; else d[f] = l; }); },
@@ -429,6 +461,11 @@ const forms = {
     if (Number(raw.online) > t.seats) { ui.draft = raw; toast('You are giving away more seats than you have.'); return; }
     if (store.get().tables.length >= 50) { ui.draft = raw; toast('You have a lot of tables. Remove one first.'); return; }
     store.update((s) => { s.me.name ||= t.by; s.tables.push(t); }); ui.draft = null; go(`table-${t.id}`);
+  },
+  buddy(d) {
+    const name = text(d.get('me'), 24), c = cleanChallenge({ kind: ui.buddy.kind, days: ui.buddy.days, start: d.get('start'), own: d.get('own') });
+    if (!name || !c || dayOf(c) > 0) { toast(name && c ? 'Pick a date that is still to come.' : 'Please fill in your name and your goal.'); return; }
+    store.update((s) => { s.me.name = name; s.pod = createPod(`${name}'s challenge`, 50, s.me, c); }); go('together');
   },
   async ask(d) {
     const id = route()[1], t = store.get().tables.find((x) => x.id === id), name = text(d.get('name'), 24);
@@ -476,6 +513,8 @@ document.addEventListener('submit', async (e) => {
 document.addEventListener('input', (e) => {
   const k = e.target.dataset.in;
   if (!k) return;
+  if (k === 'buddyOwn') { ui.buddy.own = e.target.value; return; }
+  if (k === 'buddyStart') { ui.buddy.start = e.target.value; return; }
   if (k === 'region') { store.update((s) => { s.region = e.target.value; }); render(); return; }
   if (k === 'body') ui.letter.body = e.target.value; else ui[k] = e.target.value;
   if (k === 'swapText') { const at = e.target.selectionStart; render(); $('#dish').setSelectionRange(at, at); }

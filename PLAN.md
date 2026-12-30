@@ -143,6 +143,18 @@ The design is in [COOKBOOK.md](COOKBOOK.md).
 | Local events in one city | AI, Founder | Later |
 | Food trends as open data | AI | Later |
 
+### Do it with someone
+
+| Task | Who | Status |
+| --- | --- | --- |
+| Challenge with a buddy: goal, days, invitation, progress and asking for a hand | AI | Done |
+| Try it for seven days with someone you know | Founder | Next, the most useful test of all |
+| Several challenges at the same time | AI | To do |
+| A recipe idea for each day of the challenge | AI | Next |
+| Progress that updates by itself, without sending messages | AI, needs a server | Later |
+| Reminders you set yourself | AI, needs a server | Later |
+| Finding a buddy nearby | AI, others moderate | Later, after profiles and reporting |
+
 ### Open tables and video
 
 The design is in [TABLES.md](TABLES.md).
