@@ -1,0 +1,38 @@
+// The database: one SQLite file, built into Node. No packages needed.
+import { DatabaseSync } from 'node:sqlite';
+
+export function openDb(file = ':memory:') {
+  const db = new DatabaseSync(file);
+  db.exec(`
+    PRAGMA journal_mode = WAL; PRAGMA synchronous = NORMAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000; PRAGMA secure_delete = ON;
+    CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY, auth TEXT UNIQUE NOT NULL, name TEXT NOT NULL DEFAULT '', created INTEGER NOT NULL, seen INTEGER NOT NULL, role TEXT NOT NULL DEFAULT '', stopped TEXT NOT NULL DEFAULT '', voice INTEGER NOT NULL DEFAULT 0) STRICT;
+    CREATE TABLE IF NOT EXISTS copies(user TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, v INTEGER NOT NULL, data TEXT NOT NULL, at INTEGER NOT NULL) STRICT;
+    CREATE TABLE IF NOT EXISTS rooms(id TEXT PRIMARY KEY, v INTEGER NOT NULL, data TEXT NOT NULL, at INTEGER NOT NULL) STRICT;
+    CREATE TABLE IF NOT EXISTS posts(n INTEGER PRIMARY KEY AUTOINCREMENT, id TEXT UNIQUE NOT NULL, kind TEXT NOT NULL, author TEXT REFERENCES users(id) ON DELETE SET NULL, title TEXT NOT NULL, body TEXT NOT NULL, data TEXT NOT NULL DEFAULT '', created INTEGER NOT NULL, replies INTEGER NOT NULL DEFAULT 0, votes INTEGER NOT NULL DEFAULT 0, hidden TEXT NOT NULL DEFAULT '', checked INTEGER NOT NULL DEFAULT 0, status TEXT NOT NULL DEFAULT '', answer TEXT NOT NULL DEFAULT '', closes INTEGER NOT NULL DEFAULT 0) STRICT;
+    CREATE INDEX IF NOT EXISTS posts_kind ON posts(kind, n);
+    CREATE INDEX IF NOT EXISTS posts_votes ON posts(kind, votes, n);
+    CREATE INDEX IF NOT EXISTS posts_author ON posts(author, created);
+    CREATE TABLE IF NOT EXISTS replies(n INTEGER PRIMARY KEY AUTOINCREMENT, id TEXT UNIQUE NOT NULL, post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, author TEXT REFERENCES users(id) ON DELETE CASCADE, body TEXT NOT NULL, created INTEGER NOT NULL, hidden TEXT NOT NULL DEFAULT '', checked INTEGER NOT NULL DEFAULT 0) STRICT;
+    CREATE INDEX IF NOT EXISTS replies_post ON replies(post, n);
+    CREATE INDEX IF NOT EXISTS replies_author ON replies(author, created);
+    CREATE TABLE IF NOT EXISTS thanks(giver TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, target TEXT NOT NULL, receiver TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, created INTEGER NOT NULL, PRIMARY KEY(giver, target)) STRICT, WITHOUT ROWID;
+    CREATE INDEX IF NOT EXISTS thanks_receiver ON thanks(receiver);
+    CREATE INDEX IF NOT EXISTS thanks_target ON thanks(target);
+    CREATE TABLE IF NOT EXISTS reports(user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, target TEXT NOT NULL, reason TEXT NOT NULL, created INTEGER NOT NULL, done INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user, target)) STRICT, WITHOUT ROWID;
+    CREATE INDEX IF NOT EXISTS reports_target ON reports(target, done);
+    CREATE TABLE IF NOT EXISTS votes(season TEXT NOT NULL, user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, n INTEGER NOT NULL, PRIMARY KEY(season, user, post)) STRICT, WITHOUT ROWID;
+    CREATE INDEX IF NOT EXISTS votes_post ON votes(post);
+    CREATE TABLE IF NOT EXISTS ballots(post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, choice TEXT NOT NULL, PRIMARY KEY(post, user)) STRICT, WITHOUT ROWID;
+  `);
+  const known = new Map();
+  const q = (sql) => { let s = known.get(sql); if (!s) known.set(sql, s = db.prepare(sql)); return s; };
+  return {
+    raw: db,
+    get: (sql, ...a) => q(sql).get(...a),
+    all: (sql, ...a) => q(sql).all(...a),
+    run: (sql, ...a) => q(sql).run(...a),
+    // Everything in fn happens, or nothing does.
+    together(fn) { db.exec('BEGIN IMMEDIATE'); try { const r = fn(); db.exec('COMMIT'); return r; } catch (e) { db.exec('ROLLBACK'); throw e; } },
+    close: () => db.close(),
+  };
+}

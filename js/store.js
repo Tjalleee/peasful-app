@@ -25,7 +25,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, strategy: {}, region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {},
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, strategy: {}, region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -88,6 +88,8 @@ export function clean(raw) {
   // People who used the app before the welcome screen existed don't need it.
   const used = Object.keys(s.checkins).length || s.saved.length || s.dishes.length || s.pod || s.plan || s.tables.length || s.me.name;
   s.start = ['recipes', 'try', 'people', 'learn'].includes(r.start) ? r.start : used ? 'try' : '';
+  if (['en', 'nl', 'de'].includes(r.lang)) s.lang = r.lang;
+  s.blocked = [...new Set((Array.isArray(r.blocked) ? r.blocked : []).filter(isId))].slice(0, 500);
   s.strategy = cleanStrategy(r.strategy, r.votes);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
   for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
@@ -95,7 +97,7 @@ export function clean(raw) {
 }
 
 export function createStore(storage) {
-  let state, works = true;
+  let state, works = true, watcher = () => {};
   try {
     const raw = storage.getItem(KEY);
     state = raw ? clean(JSON.parse(raw)) : empty();
@@ -107,8 +109,10 @@ export function createStore(storage) {
   return {
     get: () => state,
     works: () => works,
-    update(fn) { fn(state); save(); },
-    replace(raw) { state = clean(raw); save(); },
+    // quiet: the change came from syncing, so there is no need to send it again.
+    update(fn, quiet = false) { fn(state); save(); if (!quiet) watcher(); },
+    replace(raw, quiet = false) { state = clean(raw); save(); if (!quiet) watcher(); },
+    watch(fn) { watcher = fn; },
     wipe() { state = empty(); try { storage.removeItem(KEY); } catch { /* nothing stored */ } },
   };
 }

@@ -1,12 +1,13 @@
 {
   "name": "peasful",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "private": true,
   "license": "AGPL-3.0-or-later",
   "type": "module",
   "description": "A free, private, friendly app for eating more plants together.",
   "scripts": {
     "start": "node tools/serve.mjs",
+    "server": "node server/main.mjs",
     "check-links": "node tools/check-links.mjs",
     "test": "node --test tests/*.test.js"
   }

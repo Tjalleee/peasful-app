@@ -82,3 +82,6 @@ dl dd{margin:0 0 10px}
 @media(forced-colors:active){[aria-pressed=true],nav a[aria-current]{outline:3px solid Highlight;outline-offset:-3px}.main,.dark,.plain,.card,.deep,.good{border:2px solid CanvasText}}
 @media(prefers-contrast:more){:root{--soft:#16351F}}
 .votes{display:flex;gap:8px;flex:none}.votes .chip{width:48px;padding:0;font-size:1.25rem}.chip:disabled{opacity:.4;cursor:default}
+.key{font:600 1.25rem/1.5 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;overflow-wrap:anywhere;user-select:all}
+.words{display:grid;gap:8px;overflow-wrap:anywhere}.card h1,.card h3,h1{overflow-wrap:anywhere}.card a[href^="#post-"]{display:inline-flex;align-items:center;min-height:44px}
+.grow{flex:1}.low{align-self:flex-end;min-height:48px}.wide{gap:10px}
