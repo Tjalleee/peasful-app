@@ -14,11 +14,13 @@ The people who use Peasful decide where it goes. This is a proposal, and the fir
 | Health texts and allergens | Dietitians and evidence, not votes |
 | Safety, privacy and the law | The responsible team. Decisions are explained afterwards |
 
+Peasful was started by Gala-apps.
+
 ## What a vote can't change easily
 
 1. Free for everyone, without ads or selling data
 2. Plant-based food only
-3. No tracking, and an account is never required
+3. No tracking, and an account is never required, with open source code and freely shared recipes
 4. Nobody is shamed for how they eat
 
 Changing one of these takes two thirds of the votes, two votes three months apart, and a public explanation. This also protects against a group that signs up just to take over.

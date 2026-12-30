@@ -24,7 +24,7 @@ Wikipedia has one article per subject. Food doesn't work like that: there is no 
 - **"Make my own version"** copies a recipe as your starting point and keeps the credit. This works in the app today.
 - **The dish page shows the best version first**, and also the cheapest, quickest and one without common allergens.
 
-People agree to an open licence before a recipe becomes public. CC BY-SA 4.0 is the proposal: copy and change freely, with credit, and share changes the same way.
+People agree to an open licence before a recipe becomes public. It is CC BY-SA 4.0: copy and change freely, with credit, and share changes the same way.
 
 ## Appreciation that means something
 

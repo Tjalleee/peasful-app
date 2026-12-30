@@ -1,7 +1,8 @@
 {
   "name": "peasful",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "description": "A free, private, friendly app for eating more plants together.",
   "scripts": {

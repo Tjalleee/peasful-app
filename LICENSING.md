@@ -1,0 +1,32 @@
+# Licences
+
+Copyright © 2026 Gala-apps and the Peasful contributors.
+
+| What | Licence | In short |
+| --- | --- | --- |
+| The code | [GNU AGPL 3.0 or later](LICENSE) | Use, change and share it. If you run a changed version for others, share your changes too |
+| Recipes, swaps, texts and documents | [CC BY-SA 4.0](LICENSE-CONTENT) | Copy and change them with credit, under the same licence. Wikipedia uses this licence too |
+| Fonts | SIL Open Font License 1.1 | See `fonts/` |
+| Place data shown in the app | Open Database License | © OpenStreetMap contributors |
+
+Content means `js/content.js`, the wording of the app and the `.md` files. Everything else is code.
+
+## App stores
+
+Some people believe app store terms clash with this kind of licence. As an additional permission under section 7 of the AGPL, you may distribute the app through app stores, even where store terms conflict with the licence, as long as the complete source code stays available to everyone under the AGPL.
+
+## Recipes from users
+
+A recipe you write in the app is yours. Sending it to a friend changes nothing. Only when you choose to add it to the open cookbook, and agree on that screen, does it become CC BY-SA 4.0. That part is not built yet.
+
+## Why not something else?
+
+- **Fair source** licences forbid competing use for a time, so they are not open source. That protects a company's sales. Peasful has nothing to sell, and some funders and donation hosts only support open source.
+- **MIT** would let a company take the app, close it and add tracking. The AGPL prevents that.
+- **Creative Commons for the code** is advised against by Creative Commons itself.
+
+## Your contributions
+
+You keep your copyright and share your work under the licences above. We don't ask you to sign your rights away. That also means nobody, including Gala-apps, can later close the work of others.
+
+This is a plain summary and not legal advice. The licence texts decide.

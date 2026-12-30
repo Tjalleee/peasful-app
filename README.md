@@ -16,6 +16,7 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Change:** a letter in your own words, in English, German or Dutch
 - **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
 - **Help decide:** pick the three things we should build next
+- **Support:** what gifts pay for, ready for a donation link
 - **Your data:** password-locked backups, and delete everything
 
 ## Run it
@@ -38,6 +39,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/pod.js` | Pods and update messages |
 | `js/cookbook.js` | People's own recipes and how they are shared |
 | `js/backup.js` | Locked backup files |
+| `js/config.js` | Maker, source link and donation link |
 | `sw.js` | Offline use. Change `VERSION` with every release |
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
@@ -45,9 +47,13 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `SOCIAL.md` | Design of the social platform |
 | `PLAN.md` | What is done, what is next and who does it |
 
+## Join in
+
+Peasful was started by Gala-apps and is meant to belong to everyone who uses it. Read [CONTRIBUTING.md](CONTRIBUTING.md) to help, [GOVERNANCE.md](GOVERNANCE.md) for how we decide, and [AI.md](AI.md) for how we use AI tools.
+
+The code is open source under the AGPL 3.0 or later. Recipes and texts are under CC BY-SA 4.0. Details are in [LICENSING.md](LICENSING.md).
+
 ## Good to know
 
 - The recipes and swaps have not been test-cooked yet, and no dietitian has reviewed the health texts.
 - The Eat out search has only been tested with sample data, not the live map service.
-- No open-source licence has been chosen yet, so the code is not open for reuse until there is one.
-- The fonts are under the SIL Open Font License, see `fonts/`. Place data is © OpenStreetMap contributors, ODbL.

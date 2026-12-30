@@ -5,6 +5,7 @@ import { findPlaces } from './places.js';
 import { writeLetter, ASKS, LANGUAGES } from './letter.js';
 import { RECIPES, SWAPS, FACTS, MONTHS, GROWING, IDEAS } from './content.js';
 import { cleanDish, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
+import { MAKER, SOURCE_URL, DONATE_URL } from './config.js';
 import { scaleLine } from './scale.js';
 import { WANTS, AVOID, byId, inSeason, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
 
@@ -48,7 +49,7 @@ const views = {
       <section class="card"><h2>How did you eat today?</h2><div class="three">${press('eat', 'all', 'All plants', c === 'all', 'pick')}${press('eat', 'some', 'Partly', c === 'some', 'pick')}${press('eat', 'no', 'Not today', c === 'no', 'pick')}</div><p aria-live="polite">${reply}</p><a class="back" href="#feel">And how do you feel?</a></section>
       ${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. ${h(f.k)}.</p><button class="link" data-act="fact">Another one</button></section>
-      <a class="back" href="#decide">Help decide what we build next</a>
+      <a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
@@ -194,6 +195,13 @@ const views = {
       <section class="card"><div class="list" role="group" aria-label="Ideas">${IDEAS.map(([k, l]) => press('vote', k, l, v.includes(k), 'pick')).join('')}</div><p class="small" aria-live="polite">${v.length} of 3 chosen</p></section>
       <section class="card"><div class="field"><label for="idea">Something we haven't thought of?</label><textarea id="idea" data-in="idea" rows="3" maxlength="500">${h(ui.idea)}</textarea></div><button class="main" data-act="send-votes">Share my choice</button><p class="small">There is no voting server yet. This makes a message you can send to whoever invited you to test the app. Your choices are advice for now, not a binding vote.</p></section>
       <section class="card"><h2>What a vote can't easily change</h2><ul class="steps"><li>Free for everyone, no ads</li><li>Plant-based food only</li><li>No tracking, and no account needed</li><li>Nobody is shamed for how they eat</li></ul></section>`, 'today'];
+  },
+  support() {
+    const open = /^https:\/\//.test(DONATE_URL);
+    return ['Support Peasful', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Keep it free for everyone</h1><p>Peasful has no ads and sells nothing. Everything in the app stays free, whether you give or not.</p>
+      <section class="card"><h2>What gifts pay for</h2><ul class="steps"><li>AI tools and people that help build the app</li><li>Hosting and a web address</li><li>A dietitian to check the health texts</li><li>A security check, before we add accounts</li></ul><p>We'll publish what comes in and where it goes.</p>${open ? `<a class="main" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Give what you like</a><p class="small">This opens another website, with its own privacy rules. The app doesn't see what you give.</p>` : '<p><b>Giving isn\'t open yet.</b> We are setting up a page where everyone can see the income and spending.</p>'}</section>
+      <section class="card"><h2>Help without money</h2><p>Cook a recipe and tell us what to improve, translate, check facts, or invite a friend.</p></section>
+      <section class="card"><h2>Open to everyone</h2><p>Started by ${h(MAKER)}. The code is open source under the AGPL, and the recipes and texts are free to share under CC BY-SA 4.0, like Wikipedia.</p><a href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a></section>`, 'today'];
   },
   privacy() {
     return ['Privacy', `<a class="back" href="#saving">Your data</a><h1 tabindex="-1">Privacy, in plain words</h1><section class="card"><h2>What we store about you</h2><p>Nothing. Your check-ins, notes, plans and pod are saved in this browser, on this device.</p><h2>What leaves your phone</h2><ul class="steps"><li>When you press Search in Eat out: the area you typed goes to OpenStreetMap services.</li><li>When you share a pod update: the message you send holds your pod's nicknames and meal counts.</li><li>When you share a recipe: the message holds the recipe and the name you gave.</li><li>When you share your choice of what to build: the message holds your picks and idea.</li><li>When you send a letter: it goes from your own email.</li></ul><h2>What the web host sees</h2><p>Like any website, the server sees your internet address when it sends you the app.</p><h2>What we don't use</h2><p>No cookies, ads, trackers, or outside fonts.</p><h2>Our goal</h2><p>We hope for a world where nobody uses animals for food. You're welcome here whether you share that or not.</p></section>`, 'today'];
