@@ -10,14 +10,14 @@ This draft describes a coin that is given away for free and not sold. Don't expe
 
 ## Like vegetables, coins don't keep forever
 
-A coin stays fresh for one year. After that it goes on the **compost heap**: a shared pot that feeds the welcome gifts for newcomers. So saving them up makes no sense, and giving them away does.
+A coin stays fresh for one year. After that it goes on the **compost heap**: a shared pot that gives people a little extra at their first Big Table. So saving them up makes no sense, and giving them away does.
 
 ## How it feels to use
 
 1. You make an account, if you want one. The app also works fully without.
 2. We ask: "Would you like veggie coins too?" Yes or no are both fine, and you can start later.
 3. If you say yes, a wallet is made in the background. You open it with your fingerprint, face or device code. No list of secret words, and no costs.
-4. You get a small welcome gift, and your first task is to give one away.
+4. The wallet starts empty. You get your first coins at your first Big Table, or as a thank-you from someone. A new account alone never brings coins, because then fake accounts would pay off.
 
 People see "3 veggie coins from Sam, for the soup". The word blockchain is on the page "How it works", for those who like that.
 
@@ -34,7 +34,7 @@ People see "3 veggie coins from Sam, for the soup". The word blockchain is on th
 | No influence on votes, roles or features | See [POINTS.md](POINTS.md) and the core values in [GOVERNANCE.md](GOVERNANCE.md) |
 | The rules are public, and changing them takes a vote | It belongs to everyone |
 
-Because coins can move freely, someone may sell them one day. We neither forbid nor encourage it. If coins ever get a price, fake accounts will come to collect them. So there is a plan for that: a lower weekly limit, and a pause on new coins when earning is clearly being abused. The members decide about anything that lasts longer than a month.
+Because coins can move freely, someone may sell them one day. We neither forbid nor encourage it. If coins ever get a price, people will try harder to cheat the count. Then the members can lower the number of new coins per season, and the responsible team can pause new coins when a count is clearly being abused. The members decide about anything that lasts longer than a month.
 
 ## Technology
 
