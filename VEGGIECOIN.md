@@ -6,7 +6,7 @@
 
 A veggie coin is a thank-you you can hold. You get one when you do something real for others, and someone who was there confirms it. You can give coins to people who help you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
 
-You can't buy it from us, we never sell it, and we won't bring it to an exchange. We expect it to be worth nothing in money. It is a symbol, like a pressed flower in a letter. What you do with your own coins is up to you.
+This draft describes a coin that is given away for free and not sold. Don't expect it to be worth money. Anything beyond this draft needs legal advice and a vote by the members first, in the open. It is a symbol, like a pressed flower in a letter. What you do with your own coins is up to you.
 
 ## Like vegetables, coins don't keep forever
 
@@ -68,7 +68,7 @@ What is written on a blockchain can't be erased. So:
 Our reading of public sources, not legal advice.
 
 - **EU crypto rules (MiCA)** don't ask for an official white paper when a coin is offered for free. A coin is not "free" if people must give personal data or another benefit for it. Whether helping in the community counts as a benefit is the first question for a lawyer.
-- That exception is lost when someone announces plans to bring the coin to a trading platform. We have no such plans.
+- That exception is lost when someone announces plans to bring the coin to a trading platform. This draft is only about a free coin.
 - Coins that can be sent to anyone fall under more rules than coins that stay between members. The lawyer looks at this first.
 - **App Store.** Apple only allows wallets from developers enrolled as an organisation, and crypto apps may not pay people in coins for tasks. So veggie coins start in the web version only. The app in the stores works without them.
 - **Tax.** A gift without a price is probably simple. If coins get a price, people may owe tax on what they receive or sell. An accountant checks it.
