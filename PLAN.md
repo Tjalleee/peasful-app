@@ -1,5 +1,7 @@
 # Action plan
 
+The way to version 1.0 is in [LAUNCH.md](LAUNCH.md).
+
 Status on 30 December 2026. **AI** = an AI tool can do it, and a person checks. **Founder** = Gala Apps, until there are more maintainers. **Others** = cooks, dietitians, translators, lawyers or volunteers.
 
 The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn that into real change.
@@ -174,6 +176,10 @@ The design is in [COOKBOOK.md](COOKBOOK.md).
 | --- | --- | --- |
 | Challenge with a buddy: goal, days, invitation, progress and asking for a hand | AI | Done |
 | Try it for seven days with someone you know | Founder | Next, the most useful test of all |
+| Challenges for composting, food waste and local food | AI | Done |
+| Rewards that open something to do, from ideas to a letter for the animals | AI | Done |
+| Send a challenge as a tip, and suggest one for everyone | AI | Done, public voting needs a server |
+| Dinners in your own calendar | AI | Done |
 | Several challenges at the same time | AI | To do |
 | A recipe idea for each day of the challenge | AI | Next |
 | Progress that updates by itself, without sending messages | AI, needs a server | Later |

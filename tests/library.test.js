@@ -7,6 +7,7 @@ import { clean } from '../js/store.js';
 import { FIRST, wordsIn } from '../js/learn.js';
 import { REWARDS, isOpen, justOpened, nextReward } from '../js/rewards.js';
 import { writeLetter } from '../js/letter.js';
+import { calendarFile, decodeIdea, encodeIdea } from '../js/invite.js';
 import { deviceOf } from '../js/install.js';
 import { judge, linksIn } from '../tools/check-links.mjs';
 
@@ -77,4 +78,11 @@ test('peas open rewards, and older saved data keeps its days', () => {
   const old = { me: { id: 'aaaaaaaa', name: 'M' }, pod: { id: 'bbbbbbbb', name: 'P', challenge: { kind: 'compost', days: 7, start: '2026-12-30' }, members: { aaaaaaaa: { name: 'M', done: [0, 1] } } } };
   assert.equal(clean(old).peas, 2); assert.equal(clean({ ...old, peas: 9 }).peas, 9); assert.equal(clean({ peas: -4 }).peas, 0); assert.equal(clean(old).pod.challenge.kind, 'compost');
   for (const lang of ['en', 'de', 'nl']) { const l = writeLetter({ lang, why: '', asks: ['veg', 'cages'], name: '', topic: 'animals' }); assert.match(l.body, /2026/); assert.doesNotMatch(l.body, /VAT|Mehrwertsteuer|btw/); }
+});
+test('a challenge travels as a tip, and a dinner fits in a calendar', () => {
+  for (const x of [{ kind: 'waste', days: 7, own: '' }, { kind: 'own', days: 14, own: 'Bake bread - 100% ours' }]) assert.deepEqual(decodeIdea(decodeURIComponent(encodeIdea(x))), x);
+  for (const x of ['try-', 'try-own-7', 'try-meal-8', 'try-constructor-7', 'try-meal']) assert.equal(decodeIdea(x), null, x);
+  const file = calendarFile({ id: 'aaaaaaaa', dish: 'Soup, bread; more\nX', by: 'Zoë', date: '2026-12-31', time: '23:00', area: 'é'.repeat(40) }, new Date(0));
+  assert.match(file, /DTSTART:20261231T230000\r\nDTEND:20270101T010000\r\n/); assert.match(file, /SUMMARY:Soup\\, bread\\; more\\nX/);
+  for (const line of file.split('\r\n')) assert.ok(new TextEncoder().encode(line).length <= 75);
 });

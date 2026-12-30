@@ -19,6 +19,8 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Eat out for less:** vegan options and community kitchens near an area, from OpenStreetMap
 - **Together:** pods with a shared goal, without a server. Friends send each other updates
 - **Open tables:** invite people to eat with you at home or in a community kitchen. You approve every guest
+- **Rewards:** filled days open something to do next, such as a letter for farmed animals. Nothing is really locked
+- **Composting, food waste and local food:** challenges beyond the plate, also as a tip for others
 - **Change:** a letter in your own words, in English, German or Dutch
 - **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
 - **Help decide:** pick the three things we should build next
@@ -54,12 +56,15 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/learn.js` | First dishes, kitchen words, quick help and creative ideas |
 | `js/links.js` | Other websites, checked weekly |
 | `js/install.js` | How to install the app on each device |
+| `js/rewards.js` | What filled days open, and composting |
+| `js/invite.js` | Challenge tips and calendar files |
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
 | `TABLES.md` | Design of open tables, safety and video |
 | `GOVERNANCE.md` | How users decide together |
 | `FOUNDATIONS.md` | Which existing projects to build on, and why |
 | `SOCIAL.md` | Design of the social platform |
+| `LAUNCH.md` | The way to the App Store, week by week |
 | `PLAN.md` | What is done, what is next and who does it |
 
 ## Join in
