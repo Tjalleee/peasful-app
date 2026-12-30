@@ -14,7 +14,7 @@ import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
 import { CHALLENGES, FACTS, IDEAS, REGIONS, RECIPES, SWAPS } from '../js/content.js';
-import { amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
+import { PANTRY, cookWith, amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
 
 const me = { id: 'aaaaaaaa11111111', name: 'Mira' }, friend = { id: 'bbbbbbbb22222222', name: 'Jonas 🌱' };
 
@@ -207,4 +207,10 @@ test('places: map data is read safely', async () => {
 test('every app file is available offline', () => {
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   for (const f of readdirSync(new URL('../js/', import.meta.url))) assert.ok(sw.includes(`'${f.replace('.js', '')}'`), f);
+});
+
+test('cooking with what you have: complete matches come first, allergies stay out', () => {
+  const [best] = cookWith(['lentil', 'carrot', 'onion']); assert.equal(best.r.id, 'lentil-soup'); assert.deepEqual(best.missing, []);
+  assert.deepEqual(cookWith([]), []); assert.ok(cookWith(['tofu'], ['soy']).every((x) => !x.r.has.includes('soy')));
+  assert.equal(new Set(PANTRY).size, PANTRY.length); for (const x of PANTRY) assert.ok(cookWith([x]).length, x);
 });

@@ -28,14 +28,14 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
   const blocked = (p) => p.by && store.get().blocked.includes(p.by.id);
   const speak = () => { if (!net.on() || !net.me()?.name) { go(net.on() ? 'join' : 'account'); return false; } return true; };
 
-  async function loadList(more = false) {
+  async function loadList(more = false, quiet = false) {
     const mark = c.busy = `${c.kind}|${c.q}|${more}`;
-    if (!more) c.list = null;
+    if (!more && !quiet) c.list = null;
     c.error = '';
     try {
       const q = new URLSearchParams({ ...(c.kind ? { kind: c.kind } : {}), ...(c.q ? { q: c.q } : {}), ...(c.kind === 'idea' ? { sort: 'votes' } : {}), ...(more ? { [c.kind === 'idea' ? 'skip' : 'before']: c.next } : {}) }), r = await net.call('GET', `/posts?${q}`);
       if (c.busy !== mark) return;
-      c.list = more ? [...c.list, ...r.posts.filter((p) => !c.list.some((x) => x.id === p.id))] : r.posts; c.next = r.next; c.at = Date.now();
+      c.list = more ? [...c.list, ...r.posts.filter((p) => !c.list.some((x) => x.id === p.id))] : r.posts; c.next = r.next;
       if (net.on()) c.votes = await net.call('GET', '/votes');
     } catch (e) { if (c.busy !== mark) return; fail(e); if (!more) c.list = []; }
     c.busy = ''; render();
@@ -46,14 +46,14 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
     render();
   }
   const voteRow = (p) => { const n = p.myVotes, rest = c.votes?.left ?? BUDGET; return `<div class="person" role="group" aria-label="Your votes"><span>${n ? `You gave ${n} ${n === 1 ? 'vote' : 'votes'}` : 'You gave no votes yet'}</span><div class="votes"><button class="chip" data-act="club-vote" data-v="${p.id}:${n - 1}" aria-label="One vote less" ${n ? '' : 'disabled'}>−</button><button class="chip" data-act="club-vote" data-v="${p.id}:${n + 1}" aria-label="One vote more" ${2 * n + 1 > rest || n >= 10 ? 'disabled' : ''}>+</button></div></div>`; };
-  const card = (p) => `<article class="card"><p class="small">${ONE[p.kind]}, ${by(p)}</p><h3><a href="#post-${p.id}" translate="no" dir="auto">${h(p.title)}</a></h3>${p.hidden ? '<p class="small"><b>Hidden for others</b></p>' : ''}${p.kind === 'idea' ? `${p.status ? `<p class="small"><b>${STATUS[p.status]}</b></p>` : ''}<p>${p.votes} ${p.votes === 1 ? 'vote' : 'votes'}</p>${voteRow(p)}` : p.kind === 'vote' ? `<p>${p.over ? 'Closed' : `Open until ${date(p.closes)}`}</p>` : p.body ? `<p translate="no" dir="auto">${h(p.body)}${p.body.length >= 240 ? '…' : ''}</p>` : ''}<p class="small">${p.replies} ${p.replies === 1 ? 'answer' : 'answers'}, ${p.thanks} ${p.thanks === 1 ? 'thank-you' : 'thank-yous'}</p></article>`;
+  const card = (p) => `<article class="card"><p class="small">${ONE[p.kind]}, ${by(p)}</p><h2 class="title"><a href="#post-${p.id}" translate="no" dir="auto">${h(p.title)}</a></h2>${p.hidden ? '<p class="small"><b>Hidden for others</b></p>' : ''}${p.kind === 'idea' ? `${p.status ? `<p class="small"><b>${STATUS[p.status]}</b></p>` : ''}<p>${p.votes} ${p.votes === 1 ? 'vote' : 'votes'}</p>${voteRow(p)}` : p.kind === 'vote' ? `<p>${p.over ? 'Closed' : `Open until ${date(p.closes)}`}</p>` : p.body ? `<p translate="no" dir="auto">${h(p.body)}${p.body.length >= 240 ? '…' : ''}</p>` : ''}<p class="small">${p.replies} ${p.replies === 1 ? 'answer' : 'answers'}, ${p.thanks} ${p.thanks === 1 ? 'thank-you' : 'thank-yous'}</p></article>`;
   const under = (p, isPost) => `<div class="chips">${p.mine ? '' : p.by ? press('club-thank', p.id, p.thanked ? 'You said thanks' : 'Say thanks', p.thanked) : ''}${p.mine ? (c.sure === p.id ? `<button class="chip" data-act="club-remove" data-v="${p.id}">Yes, remove it</button><button class="chip" data-act="club-sure" data-v="">Keep it</button>` : `<button class="chip" data-act="club-sure" data-v="${p.id}">Remove</button>`) : `<button class="chip" data-act="club-report" data-v="${p.id}" aria-expanded="${c.report === p.id}">Report or block</button>`}</div><p class="small">${p.thanks} ${p.thanks === 1 ? 'thank-you' : 'thank-yous'}</p>
     ${c.report === p.id ? `<section class="stack" role="group" aria-label="Report"><p><b>What is wrong?</b></p><div class="chips">${Object.entries(REASONS).map(([k, l]) => `<button class="chip" data-act="club-tell" data-v="${p.id}:${k}">${l}</button>`).join('')}</div>${p.by ? `<button class="link" data-act="club-block" data-v="${p.by.id}">Block this person, so I never see them again</button>` : ''}<p class="small">Someone from the team looks at every report. They don't see it on their side.</p></section>` : ''}${net.me()?.team && !p.mine ? `<form class="stack" data-form="club-check"><input type="hidden" name="id" value="${p.id}"><div class="field"><label for="why-${p.id}">Team: reason, shown to the writer</label><input id="why-${p.id}" name="why" maxlength="200"></div><div class="chips"><button class="chip">Hide it</button><button type="button" class="chip" data-act="club-fine" data-v="${p.id}">It is fine</button>${p.by ? `<button type="button" class="chip" data-act="club-stop" data-v="${p.by.id}:${p.id}">Stop this person</button>` : ''}</div></form>` : ''}`;
 
   const views = {
     community() {
       if (!net.open()) return closed('Community', 'together');
-      if (!c.busy && !c.error && (!c.list || Date.now() - c.at > 60000)) loadList();
+      if (!c.busy && !c.error && (!c.list || c.old)) { c.old = false; loadList(false, !!c.list); }
       const list = (c.list ?? []).filter((p) => !blocked(p)), rest = c.votes?.left ?? BUDGET;
       return ['Community', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What's on the table</h1>
         <div class="chips" role="group" aria-label="Show">${Object.entries(TABS).map(([k, l]) => press('club-tab', k, l, c.kind === k)).join('')}</div>
@@ -113,12 +113,12 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
         <section class="card"><h2>Syncing</h2><p role="status">${st.error ? h(say({ message: st.error })) : st.at ? 'Everything is in step.' : 'Getting it…'}</p><button class="plain" data-act="club-sync">Sync now</button></section>
         <section class="${c.fresh ? 'good' : 'card'}"><h2>Your key</h2>${c.fresh || c.show ? `<p class="key" translate="no">${showKey(net.key())}</p><button class="dark" data-act="club-copy-key">Copy the key</button>` : '<button class="plain" data-act="club-show">Show my key</button>'}<p><b>Write it down or keep it in your password manager.</b> You need it for a new device. If you lose it, nobody can bring your account back, not even we.</p></section>
         <section class="card"><h2>In the community</h2><p>${me?.name ? `Others see you as ${own(me.name)}.` : 'You have no public name yet, so nobody can see you.'}</p><a class="plain" href="#join">${me?.name ? 'Change my name' : 'Join the community'}</a>${s.blocked.length ? `<button class="link" data-act="club-unblock">Unblock everyone (${s.blocked.length})</button>` : ''}${me ? `<p class="small">Account number: <span translate="no">${me.id}</span></p>` : ''}</section>
-        <section class="card"><h2>Leave</h2><button class="plain" data-act="club-export">Download what the server has</button><button class="plain" data-act="club-out">Sign out on this device</button>${c.sure === 'account' ? '<p><b>This removes your account, your posts, your votes and the locked copy, for good.</b> What is on this device stays.</p><button class="main" data-act="club-erase">Yes, delete my account</button><button class="plain" data-act="club-sure" data-v="">Keep it</button>' : '<button class="plain" data-act="club-sure" data-v="account">Delete my account</button>'}</section>`, 'today'];
+        <section class="card"><h2>Leave</h2><button class="plain" data-act="club-export">Download what the server has</button>${c.sure === 'out' ? `<p><b>Do you have your key?</b> Without it you can't come back.</p><p class="key" translate="no">${showKey(net.key())}</p><button class="main" data-act="club-out">Yes, sign out</button><button class="plain" data-act="club-sure" data-v="">Stay signed in</button>` : '<button class="plain" data-act="club-sure" data-v="out">Sign out on this device</button>'}${c.sure === 'account' ? '<p><b>This removes your account, your posts, your votes and the locked copy, for good.</b> What is on this device stays.</p><button class="main" data-act="club-erase">Yes, delete my account</button><button class="plain" data-act="club-sure" data-v="">Keep it</button>' : '<button class="plain" data-act="club-sure" data-v="account">Delete my account</button>'}</section>`, 'today'];
     },
     team() {
       if (!net.me()?.team) return views.community();
       if (!c.team && !c.error) net.call('GET', '/team/reports').then((r) => { c.team = r.reports; render(); }).catch((e) => { fail(e); render(); });
-      return ['Reports', `${back}<h1 tabindex="-1">Reports</h1>${c.error ? problem('club-team') : c.team ? c.team.map((r) => `<article class="card"><p class="small">${r.n} × ${r.reasons.map((x) => REASONS[x]).join(', ')}${r.hidden ? ', hidden' : ''}</p>${r.title ? `<h3 translate="no">${h(r.title)}</h3>` : ''}<p translate="no">${h(r.body.slice(0, 400))}</p><a class="back" href="#post-${r.post}">Look at it</a></article>`).join('') || '<p>All clear. Nothing to look at.</p>' : wait}`, 'together'];
+      return ['Reports', `${back}<h1 tabindex="-1">Reports</h1>${c.error ? problem('club-team') : c.team ? c.team.map((r) => `<article class="card"><p class="small">${r.n} × ${r.reasons.map((x) => REASONS[x]).join(', ')}${r.hidden ? ', hidden' : ''}</p>${r.title ? `<h2 class="title" translate="no">${h(r.title)}</h2>` : ''}<p translate="no">${h(r.body.slice(0, 400))}</p><a class="back" href="#post-${r.post}">Look at it</a></article>`).join('') || '<p>All clear. Nothing to look at.</p>' : wait}`, 'together'];
     },
   };
 
@@ -142,7 +142,7 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
     'club-create': safely(async () => { await net.create(); c.fresh = true; toast('Your account is ready. Now keep the key safe.'); net.sync().then(() => render()); }),
     'club-copy-key': async () => { try { await navigator.clipboard.writeText(showKey(net.key())); toast('Copied. Paste it somewhere safe.'); } catch { toast("Copying didn't work here. Select the text and copy it by hand."); } },
     'club-sync': async () => { await net.sync(); await net.load().catch(() => {}); },
-    'club-out': () => { net.forget(); c.show = c.fresh = c.busyMe = false; c.votes = null; toast('Signed out. Your data is still on this device.'); },
+    'club-out': () => { net.forget(); c.show = c.fresh = c.busyMe = false; c.sure = ''; c.votes = null; toast('Signed out. Your data is still on this device.'); },
     'club-erase': safely(async () => { await net.erase(); c.sure = ''; c.show = c.fresh = c.busyMe = false; c.votes = null; toast('Your account is deleted.'); }),
     'club-export': safely(async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(await net.call('GET', '/account/all'), null, 2)], { type: 'application/json' })); a.download = 'peasful-account.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000); }),
     'club-fine': safely(async (v) => { await net.call('POST', `/team/check/${v}`, { hide: false }); c.team = null; toast('Saved.'); await loadPost(c.id); }),
@@ -165,5 +165,5 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
     'club-answer': safely(async (d) => { c.post = await net.call('POST', `/team/answer/${c.id}`, { status: d.get('status'), answer: d.get('answer') }); toast('Saved.'); }),
     'club-check': safely(async (d) => { await net.call('POST', `/team/check/${d.get('id')}`, { hide: true, why: d.get('why') }); c.team = null; toast('Saved.'); await loadPost(c.id); }),
   };
-  return { views, acts, forms, reset: () => { c.report = ''; c.sure = ''; c.show = false; c.fresh = false; c.error = ''; if (!location.hash.startsWith('#post-')) c.id = ''; c.team = null; } };
+  return { views, acts, forms, reset: () => { c.old = true; c.report = ''; c.sure = ''; c.show = false; c.fresh = false; c.error = ''; if (!location.hash.startsWith('#post-')) c.id = ''; c.team = null; } };
 }

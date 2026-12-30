@@ -4,6 +4,9 @@ A free, private and friendly app for eating more plants together, growing into a
 
 It is an installable web app. It has no account, no server, no trackers and no dependencies, and it works offline.
 
+
+Accounts, syncing between devices, a forum and votes are built as an optional server in [server/](server/README.md). It is not online yet. Everything we want to do is in [LIST.md](LIST.md).
+
 ## What works now
 
 - **Do it with someone:** the heart of the app. Pick a goal and a few days, ask someone you know, and see each other's progress. Works by message, without an account
@@ -49,7 +52,13 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/pod.js` | Pods and update messages |
 | `js/cookbook.js` | People's own recipes and how they are shared |
 | `js/backup.js` | Locked backup files |
-| `js/config.js` | Maker, source link and donation link |
+| `js/config.js` | Maker, source link, donation link and server |
+| `js/net.js` | The optional account, locks and syncing |
+| `js/merge.js` | Puts the changes of two devices together |
+| `js/community.js` | Account, forum, votes and Ripe screens |
+| `js/words.js`, `js/languages.js` | Turns the screen into Dutch or German |
+| `js/text-app.js`, `js/text-people.js` | All lines in three languages |
+| `server/` | The optional server |
 | `sw.js` | Offline use. Change `VERSION` with every release |
 | `js/season.js` | What grows when and where, and suggestions |
 | `js/table.js` | Open tables, requests and seats |

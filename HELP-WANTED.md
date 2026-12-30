@@ -20,14 +20,13 @@ There is always a person behind a contribution. Agents don't open pull requests 
 
 | Task | Files | Good for | Done when |
 | --- | --- | --- | --- |
-| **Languages.** Move the words of the app into language files, English first | `js/app.js`, new `js/words/` | A strong coding agent | The English app looks the same, and a second language needs only one new file |
-| **Dutch and German.** Translate after the task above | `js/words/` | Any good language model, plus a native speaker | A native speaker read every screen |
-| **Your language.** Any other one, from right to left too | `js/words/` | Same | Same, and nothing is cut off on a small screen |
+| **Check Dutch or German.** Every line is there with the English above it | `js/text-app.js`, `js/text-people.js` | A native speaker, no code needed | You read every line and changed what sounded wrong |
+| **Recipes in Dutch and German.** Also the facts, guide answers and first dishes | `js/content.js`, `js/guide.js`, `js/learn.js` | Any good language model, plus a native speaker | Amounts and allergens are the same in every language |
+| **Your language.** Any other one, from right to left too | `js/languages.js`, `js/text-*.js` | Same | Every line is there, and nothing is cut off on a small screen |
 | **Test-cook.** Cook a first dish and time each step | `js/learn.js` | People with a kitchen | You say what you changed, and that you cooked it |
 | **Food words.** Extend the check for animal ingredients to French, Spanish, Turkish, Hindi and more | `js/cookbook.js`, `tests/` | Small models are fine | 20 words that must be caught and 20 that must not, per language |
 | **Seasons.** Add a region to the season guide | `js/season.js`, `js/content.js` | Anyone who knows a market | Two public sources, checked by someone who lives there |
 | **More free recipes.** Read other openly licensed cookbooks, in other languages | `js/library.js` | A coding agent | Licence and source on the screen, animal check works, tests with made-up pages |
-| **Use up what I have.** Planner that starts from what is in the fridge | `js/planner.js` | A coding agent | Three ingredients in, sensible dishes out |
 | **Products in shops.** Look up a packet in Open Food Facts | new file | A coding agent | Only after the person presses a button, privacy screen updated, wrong or missing data handled |
 | **Screen readers.** Use the app with VoiceOver, TalkBack or NVDA and report barriers | all | People who use one | Each barrier has steps to repeat it |
 | **Second look.** Search for privacy and security mistakes with a different model than the author's | all | Any strong model | Findings with steps to repeat them. Sensitive ones go through [SECURITY.md](SECURITY.md) |

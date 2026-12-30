@@ -77,3 +77,15 @@ export function shoppingList(plan) {
 }
 
 export const listAsText = (groups) => groups.map((g) => `${g.title}\n${g.items.map((i) => `- ${i.label}`).join('\n')}`).join('\n\n');
+
+// "Cook with what I have": everyday things most kitchens have don't count as missing.
+const BASICS = /\b(oil|salt|water|sugar|garlic|cumin|paprika|turmeric|curry powder|oregano|cinnamon|stock|soy sauce|lemon juice|lime juice|herbs|chives|linseed|quick vegetables)\b/;
+const mainPart = (x) => x.replace(/,.*$/, '').replace(/\b(red|brown|white|dried|fresh|green|cooked|firm|smoked|old|chopped|ground|pearl|rolled|wheat|without egg|or squash)\b/g, '').replace(/ with .*$/, '').replace(/\s+/g, ' ').trim();
+const one = (x) => x.replace(/ies$/, 'y').replace(/(ch|sh|to)es$/, '$1').replace(/([^su])s$/, '$1');
+export const needsOf = (r) => [...new Set(r.items.map((i) => (Array.isArray(i) ? i[2] : i)).filter((x) => !BASICS.test(x)).map(mainPart).filter(Boolean))];
+export const PANTRY = [...new Set(RECIPES.flatMap(needsOf).map(one))].sort();
+export function cookWith(have, avoid = []) {
+  if (!have.length) return [];
+  return RECIPES.filter((r) => !r.has.some((h) => avoid.includes(h))).map((r) => { const needs = needsOf(r), missing = needs.filter((x) => !have.includes(one(x))); return { r, missing, got: needs.length - missing.length }; })
+    .filter((x) => x.got).sort((a, b) => a.missing.length - b.missing.length || b.got - a.got).slice(0, 6);
+}

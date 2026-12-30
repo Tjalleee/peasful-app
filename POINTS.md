@@ -1,12 +1,13 @@
 # Points
 
-A proposal. Only strategy points exist in the app today, as advice. The first users decide with us whether this is a good plan.
+A proposal. Strategy points exist in the app today, as advice. Ripe is built and waits for the server to open. The first users decide with us whether this is a good plan.
 
-Three things stay apart, because one kind of point can't be a thank-you, a role and a fair vote at the same time.
+These stay apart, because one kind of point can't be a thank-you, a role and a fair vote at the same time.
 
 | | How you get it | Can you give it away? | What it does |
 | --- | --- | --- | --- |
-| **Veggie coins** | You buy them to support Peasful, or someone gives them to you | Yes | Say thank you. Nothing else |
+| **Ripe** | One for every day you did what you planned, and one for every thank-you from someone else. They never fade | You say thanks, and the other person gets one. It costs you nothing | Say thank you. Nothing else |
+| **Veggie coins** (idea, not built) | You buy them to support Peasful, or someone gives them to you | Yes | Say thank you. Nothing else |
 | **Track record** | It grows when others confirm your work. Coins don't count | No | Opens roles, such as ambassador or host of a country |
 | **Strategy points** | Everyone gets the same 100 each season | No | Decide what we build next |
 

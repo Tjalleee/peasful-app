@@ -1,6 +1,6 @@
 # Action plan
 
-The way to version 1.0 is in [LAUNCH.md](LAUNCH.md).
+The way to version 1.0 is in [LAUNCH.md](LAUNCH.md). All tasks in one list: [LIST.md](LIST.md).
 
 Status on 30 December 2026. **AI** = an AI tool can do it, and a person checks. **Founder** = Gala Apps, until there are more maintainers. **Others** = cooks, dietitians, translators, lawyers or volunteers.
 
@@ -49,7 +49,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Pick a host and a web address | Founder | Next |
 | Prepare the app for that host | AI | After the choice |
 | Privacy statement and legal notice (Impressum) with your details | AI drafts, Founder and Others check | To do |
-| Translate the whole app to German and Dutch | AI, then Others checks | Next |
+| Translate the app to German and Dutch | AI, then Others checks | Done, except recipes, facts and guide answers. Needs a check |
 | Invite 20 people for four weeks | Founder | To do |
 | Short weekly questions for testers | AI drafts, Founder sends | To do |
 | Measure: are pods still active after four weeks? | Founder, AI | To do |
@@ -65,7 +65,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Check the season guide with growers, and add more regions | Others | To do |
 | Suggestions from your own and friends' recipes too | AI | To do |
 | Breakfast, lunch and snacks in the planner | AI | Next |
-| "Use up what I have" in the planner | AI | Next |
+| Cook with what I have | AI | Done |
 | Real prices per portion, with a budget in the planner | AI, needs a price source | To do |
 | Photos under an open licence | Others | To do |
 | Recipe sharing between friends | AI | Done, see Phase 8 |
@@ -137,8 +137,9 @@ The steps are in [PLATFORMS.md](PLATFORMS.md).
 
 | Task | Who | Status |
 | --- | --- | --- |
-| Test Evolu for encrypted syncing | AI | To do |
-| Login with passkey or email link, and a recovery code | AI | Later |
+| Our own small server with locked syncing, see [server/README.md](server/README.md) | AI | Built and tested, not online |
+| An account with one key, without email | AI | Built and tested, not online |
+| Choose a host in the EU | Founder | Next |
 | Outside security check | Others, needs money | Later |
 | Advice from a privacy lawyer | Others, needs money | Later |
 
@@ -256,7 +257,7 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 
 ## Next up for AI tools
 
-1. Dutch and German for the whole app.
+1. Recipes, facts and guide answers in Dutch and German.
 2. The next 40 recipes, and an import of openly licensed ones with credit.
 3. Photos with recipes.
 4. A test with Cookifed, if they are open to it.

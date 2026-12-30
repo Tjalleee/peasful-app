@@ -1,7 +1,6 @@
 // The app is written in English. This turns the screen into Dutch or German after it is drawn, so the code stays readable.
 // Keys are the English words. "#" stands for a number, "{}" for anything else, and <0>…</0> for a link or bold part inside a sentence.
-import { nl } from './nl.js';
-import { de } from './de.js';
+import { nl, de } from './languages.js';
 
 export const NAMES = { en: 'English', nl: 'Nederlands', de: 'Deutsch' };
 const BOOKS = { nl, de }, INLINE = new Set(['B', 'A', 'BR', 'SPAN', 'BUTTON']);
@@ -21,7 +20,8 @@ export function setLanguage(next) {
 }
 export function find(key) {
   if (exact.has(key)) return exact.get(key);
-  for (const [re, v] of loose) { const m = re.exec(key); if (m) { let i = 1; return v.replace(/\{(\d?)\}|#(\d?)/g, (_, a, b) => { const at = Number(a || b) || i++, x = m[at] ?? ''; return exact.get(x) ?? x; }); } }
+  if (key.includes(', ')) { const parts = key.split(', ').map((x) => exact.get(x)); if (parts.every(Boolean)) return parts.join(', '); }
+  for (const [re, v] of loose) { const m = re.exec(key); if (m) { let i = 1; return v.replace(/\{(\d?)\}|#(\d?)/g, (_, a, b) => { const at = Number(a || b) || i++, x = m[at] ?? ''; return (x.length < key.length && find(x)) || x; }); } }
   return null;
 }
 export const missing = new Set();

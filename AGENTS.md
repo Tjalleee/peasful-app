@@ -4,24 +4,27 @@ For any tool or model. People follow the same rules.
 
 ## The project
 
-Peasful is an installable web app for plant-based eating: plain HTML, CSS and JavaScript modules, without a framework, dependencies or build step. No server, no account, no tracking.
+Peasful is an installable web app for plant-based eating: plain HTML, CSS and JavaScript modules, without a framework, dependencies or build step. No tracking. The app works fully without an account. The optional server in `server/` adds accounts, syncing and the community, also without dependencies.
 
 - `npm start` serves it on http://localhost:8080
+- `npm run server` serves the app with the optional server on http://localhost:8090
 - `npm test` must pass before every commit
-- `README.md` lists the files, `PLAN.md` says what is next, `HELP-WANTED.md` has tasks that are ready
+- `README.md` lists the files, `LIST.md` and `PLAN.md` say what is next, `HELP-WANTED.md` has tasks that are ready
 - Agents of any brand are welcome. You work for the person who started you, and they answer for the result
 
 The seven core values in `GOVERNANCE.md` come before any feature. If a task clashes with one, stop and ask.
 
 ## Rules for the code
 
-- Add no dependencies, trackers, outside fonts or outside requests. The only outside requests are in `js/places.js`, after the person presses Search, and in `js/library.js`, when the person searches or opens a free recipe.
+- Add no dependencies, trackers, outside fonts or outside requests. The only requests are in `js/net.js`, to our own server and only when one is set, in `js/places.js`, after the person presses Search, and in `js/library.js`, when the person searches or opens a free recipe.
 - Escape everything that goes into HTML with `h()`. Data from links, backups and maps is untrusted.
 - Everything saved passes through `clean()` in `js/store.js`. New fields need a safe default there, and old saved data must keep working.
 - If something new leaves the phone, update the privacy screen in `js/app.js` in the same change.
 - New links to other websites go in `js/links.js` or `js/content.js`, after a person approved them. `npm run check-links` tests them, and GitHub does that weekly.
 - With every release, change `VERSION` in `sw.js`, and add new files to its list.
 - Controls are at least 44 px high, work with a keyboard and have a label. Nothing may be wider than a 360 px screen.
+- Every new or changed line on the screen needs Dutch and German in `js/text-app.js` or `js/text-people.js`. Words that people wrote go in an element with `translate="no"`.
+- The server never gets the account key or anything personal that isn't locked. Never write internet addresses down. New rules belong on the server, not only on the phone, and need a test.
 - Keep changes small. Fix the cause, not the symptom. Add a test that fails without your change.
 
 ## Rules for the words

@@ -4,7 +4,7 @@ Goal: send version 1.0 to Apple on **Friday 29 January 2027**. The web version i
 
 ## What is in 1.0
 
-Everything that works safely without a server:
+The list of all work is in [LIST.md](LIST.md). Everything that works safely without a server:
 
 - Challenges with a friend, also for composting, food waste and local food, with tips and invitations
 - Cooking from scratch, step by step, and asking someone for help
@@ -15,7 +15,7 @@ Everything that works safely without a server:
 
 ## What comes after 1.0
 
-These need a server, and people who read reports every day. Apple also asks for reporting, blocking and moderation when people post things. Rushing this would not be safe.
+The server for accounts, syncing, the forum and votes is built and tested, see [server/README.md](server/README.md). It is not online. It needs an outside security check, a host, legal advice and people who read reports every day. Apple also asks for reporting, blocking and moderation when people post things. Rushing this would not be safe.
 
 - Profiles, following and a feed
 - The open cookbook where everyone can publish, and photos of food
@@ -27,7 +27,7 @@ These need a server, and people who read reports every day. Apple also asks for 
 
 | Week | AI | Founder | Ready when |
 | --- | --- | --- | --- |
-| 30 Dec to 3 Jan | Screens in Dutch and German. Reminders you set yourself, as a design | Turn on GitHub Pages. Start a 7-day challenge with one person. Check the store accounts | The app is online, and two people use it |
+| 30 Dec to 3 Jan | Done: screens in Dutch and German, and the server. Next: recipes in Dutch and German, reminders as a design | Turn on GitHub Pages. Start a 7-day challenge with one person. Check the store accounts | The app is online, and two people use it |
 | 4 to 10 Jan | iPhone and iPad app around the web app, with reminders and sharing. Fix what the first test shows | Cook the five first dishes. Ask a dietitian to read the health texts. Choose the final name | The app starts on a real iPhone |
 | 11 to 17 Jan | Privacy policy, support page, store texts and screenshots. Accessibility check with VoiceOver scripts | Invite 10 to 20 testers through TestFlight, also people who use a screen reader or large text | Testers have it |
 | 18 to 24 Jan | Fix what testers find. Nothing new goes in | Read the feedback. Have the legal notice checked | No known serious problems |
@@ -54,8 +54,8 @@ These need a server, and people who read reports every day. Apple also asks for 
 ## Quality we don't bargain on
 
 - **For everyone.** WCAG 2.2 level AA is the goal. On 30 December, an automatic check (axe-core) of more than 30 screens found no problems, also with text at 200%. Such a check finds only part of the barriers, so people with different disabilities must test it too.
-- **Safe.** No account, no tracking, everything from outside is treated as untrusted, tests run on every change.
-- **Fast.** The app stays under 400 KB and opens offline.
+- **Safe.** No account needed, no tracking, everything from outside is treated as untrusted, tests run on every change.
+- **Fast.** The first visit loads about 250 KB, and after that it opens offline.
 - **Honest.** Recipes that were not cooked by a person say so.
 
 If something isn't ready on 24 January, we send less or we send later.

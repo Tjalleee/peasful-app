@@ -107,11 +107,13 @@ export function createApi(db, { now = () => Date.now() } = {}) {
     'GET /posts': ({ user, query }) => {
       const kind = query.get('kind') ?? '', before = Number(query.get('before')) || Number.MAX_SAFE_INTEGER, search = line(query.get('q') ?? '', 60).replace(/[\\%_]/g, '\\$&');
       if (kind && !KINDS.includes(kind)) no(400, 'bad-kind');
-      const where = ['n < ?', "title <> ''"], args = [before];
+      const where = ["title <> ''"], args = [];
       if (user?.role !== 'team') { where.push("(hidden = '' OR author = ?)"); args.push(user?.id ?? ''); }
       if (kind) { where.push('kind = ?'); args.push(kind); }
       if (search) { where.push("(title LIKE ? ESCAPE '\\' OR body LIKE ? ESCAPE '\\')"); args.push(`%${search}%`, `%${search}%`); }
       const top = kind === 'idea' && query.get('sort') === 'votes', skip = top ? Math.min(1000, Math.max(0, Number(query.get('skip')) || 0)) : 0;
+      // Sorted by votes, the list needs no lower limit. Leaving it out lets the database use its votes index.
+      if (!top) { where.push('n < ?'); args.push(before); }
       const rows = db.all(`SELECT * FROM posts WHERE ${where.join(' AND ')} ORDER BY ${top ? 'votes DESC, ' : ''}n DESC LIMIT ${LIMITS.page + 1}${top ? ` OFFSET ${skip}` : ''}`, ...args);
       const page = rows.slice(0, LIMITS.page);
       return { posts: page.map((p) => showPost(p, user)), next: rows.length > LIMITS.page ? (top ? skip + LIMITS.page : page.at(-1).n) : 0 };

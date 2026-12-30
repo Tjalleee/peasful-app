@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { BLOCKS } from '../js/languages.js';
+import { setLanguage, tr } from '../js/words.js';
 import { readFileSync, readdirSync } from 'node:fs';
 import { findRecipes, openRecipe, plainText, readRecipe } from '../js/library.js';
 import { animalWords, cleanDish, cleanTags, cleanWiki } from '../js/cookbook.js';
@@ -98,4 +100,16 @@ test('the help guide understands everyday questions', () => {
 test('people make their own tags', () => {
   assert.deepEqual(cleanTags(' #Mexican, mexican ,For a crowd,, <b>'), ['mexican', 'for a crowd', '<b>']); assert.equal(cleanTags('a,b,c,d,e,f,g,h,i,j').length, 8);
   const d = cleanDish({ name: 'x', items: ['a'], steps: ['b'], tags: 'raw, Asian' }); assert.deepEqual(d.tags, ['raw', 'asian']); assert.deepEqual(cleanDish(d).tags, d.tags); assert.deepEqual(cleanDish({ name: 'x', items: ['a'], steps: ['b'] }).tags, []);
+});
+
+test('every line has all three languages, with the same marks', () => {
+  const seen = new Set(), marks = (s) => (s.match(/#|\{\d?\}|<\/?\d>/g) ?? []).map((m) => m.replace(/\d(?=\})/, '')).sort().join(' ');
+  for (const b of BLOCKS) {
+    assert.equal(b.length, 3, b.join(' | ')); assert.ok(b.every((x) => x.trim()), b[0]); assert.ok(!seen.has(b[0]), `twice: ${b[0]}`); seen.add(b[0]);
+    for (const t of b.slice(1)) assert.equal(marks(t), marks(b[0]), t);
+  }
+});
+test('sentences with names and numbers are translated too', () => {
+  setLanguage('nl'); assert.equal(tr('Low cost, in season, 30 min, one pot'), 'Goedkoop, in het seizoen, 30 min, één pan'); assert.equal(tr('December: kale, leeks.'), 'December: boerenkool, prei.'); assert.equal(tr('Hello Mira, good to see you'), 'Hallo Mira, fijn dat je er bent');
+  setLanguage('de'); assert.equal(tr('3 answers, 1 thank-you'), '3 Antworten, 1 Dankeschön'); setLanguage('en'); assert.equal(tr('Today'), 'Today');
 });
