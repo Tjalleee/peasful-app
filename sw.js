@@ -1,7 +1,7 @@
 // Keeps the app working offline. Change VERSION with every release.
-const VERSION = 'peasful-0.22.0';
+const VERSION = 'peasful-0.23.0';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  ...['app', 'store', 'pod', 'backup', 'places', 'letter', 'content', 'planner', 'cookbook', 'scale', 'config', 'season', 'table', 'support', 'challenge', 'library', 'learn', 'rewards', 'invite', 'guide', 'links', 'install', 'merge', 'net', 'community', 'words', 'languages', 'text-app', 'text-people', 'text-new', 'gallery', 'picture', 'friends', 'fun', 'circle'].map((f) => `js/${f}.js`),
+  ...['app', 'store', 'pod', 'backup', 'places', 'letter', 'content', 'planner', 'cookbook', 'scale', 'config', 'season', 'table', 'support', 'challenge', 'library', 'learn', 'rewards', 'invite', 'guide', 'links', 'install', 'merge', 'net', 'community', 'words', 'languages', 'text-app', 'text-people', 'text-new', 'gallery', 'picture', 'friends', 'fun', 'circle', 'goals'].map((f) => `js/${f}.js`),
   ...['bricolage-grotesque-latin-600', 'bricolage-grotesque-latin-700', 'figtree-latin-400', 'figtree-latin-600'].map((f) => `fonts/${f}-normal.woff2`)];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('peasful-') && k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
@@ -9,3 +9,6 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin || new URL(e.request.url).pathname.startsWith('/api/')) return;
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((hit) => hit ?? fetch(e.request)));
 });
+// The message is empty on purpose, so nobody in between can read what it is about.
+self.addEventListener('push', (e) => e.waitUntil(self.registration.showNotification('Peasful', { body: { nl: 'Er is iets nieuws op tafel.', de: 'Es gibt etwas Neues auf dem Tisch.' }[(self.navigator.language ?? '').slice(0, 2)] ?? 'There is something new on the table.', icon: 'icons/icon-192.png', tag: 'peasful', silent: true })));
+self.addEventListener('notificationclick', (e) => { e.notification.close(); e.waitUntil(self.clients.matchAll({ type: 'window' }).then((all) => (all[0] ? all[0].focus().then((c) => c.navigate('./#news')) : self.clients.openWindow('./#news')))); });

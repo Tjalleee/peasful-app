@@ -4,11 +4,15 @@ import { dirname } from 'node:path';
 import { openDb } from './db.mjs';
 import { createApi } from './api.mjs';
 import { openFile, sendBackup } from './backup.mjs';
+import { newVapid, ring } from './push.mjs';
 import { createWeb } from './http.mjs';
 
-const { DATA = 'data/peasful.db', PORT = '8090', HOST = '127.0.0.1', ORIGINS = '', TRUST_PROXY = '', IP_HEADER = 'x-forwarded-for', TEAM = '', BACKUP_URL = '', BACKUP_KEY = '', BACKUP_PASSWORD = '' } = process.env;
+const { DATA = 'data/peasful.db', PORT = '8090', HOST = '127.0.0.1', ORIGINS = '', TRUST_PROXY = '', IP_HEADER = 'x-forwarded-for', TEAM = '', BACKUP_URL = '', BACKUP_KEY = '', BACKUP_PASSWORD = '', CONTACT = 'https://github.com/Tjalleee/peasful-app' } = process.env;
 mkdirSync(dirname(DATA), { recursive: true });
-const db = openDb(DATA), api = createApi(db), [cmd, id, to] = process.argv.slice(2);
+const db = openDb(DATA);
+let vapid = JSON.parse(db.get("SELECT v FROM settings WHERE k = 'vapid'")?.v ?? 'null');
+if (!vapid) db.run("INSERT INTO settings(k, v) VALUES('vapid', ?)", JSON.stringify(vapid = newVapid()));
+const api = createApi(db, { vapid: vapid.pub, bell: (at) => { ring(at, vapid, CONTACT).then((ok) => { if (!ok) db.run('DELETE FROM pushes WHERE endpoint = ?', at); }).catch(() => {}); } }), [cmd, id, to] = process.argv.slice(2);
 if (cmd === 'team' || cmd === 'not-team') {
   const r = db.run('UPDATE users SET role = ? WHERE id = ?', cmd === 'team' ? 'team' : '', id ?? '');
   console.log(r.changes ? 'Done.' : 'No account with that number. People find theirs under Your data.'); db.close();

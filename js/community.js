@@ -10,6 +10,7 @@ import { plateArt } from './gallery.js';
 
 export const TABS = { '': 'Everything', '~': 'My friends', '-': 'Only me', question: 'Questions', recipe: 'Recipes', challenge: 'Challenges', dinner: 'Dinners', share: 'Give and ask', idea: 'Ideas', vote: 'Votes', talk: 'Table talk', '*': 'Following' };
 const ONE = { question: 'Question', recipe: 'Recipe', challenge: 'Challenge', idea: 'Idea', dinner: 'Dinner', share: 'Give and ask', vote: 'Vote', talk: 'Table talk' };
+const HEAR = { answer: 'Answers to my posts', seat: 'Guests at my dinners', ask: 'Someone wants to be friends', friend: 'New posts from friends', vote: 'Votes for my posts' };
 const STATUS = { looking: 'We are looking into it', planned: 'Planned', built: 'Built', no: 'Not now' };
 export const REASONS = { unkind: 'Unkind or hurtful', animals: 'Not plant-based', unsafe: 'Unsafe food or health advice', spam: 'Spam or selling', private: 'Shares private details', illegal: 'Against the law', other: 'Something else' };
 export const ERRORS = {
@@ -18,6 +19,7 @@ export const ERRORS = {
   'links-later': 'New accounts can add links after one day.', animals: 'Recipes here are fully plant-based. Please check the ingredients.', 'vote-closed': 'This vote is closed.',
   yourself: 'That one is yours.', stopped: 'You can no longer write here. Your own data still syncs.', 'not-found': 'This is no longer here.', empty: 'Please write a title and a few words.', 'too-big': 'Your data is too big to sync. Remove some recipes first.', 'bad-date': 'Pick a date between tomorrow and 90 days from now.', 'say-why': 'Please say why.',
   'bad-handle': 'A username has 3 to 20 letters, numbers or _.', 'handle-taken': 'That username is taken. Try another one.', 'no-such-person': 'We know nobody with that username.', 'not-ready': 'This person has to open the app once more before you can become friends.', 'not-friends': 'You are not friends any more.',
+  'push-off': 'Your phone does not allow messages from Peasful. You can change that in its settings.',
   'short-code': 'Your own code needs at least 6 characters.', 'wrong-code': "That isn't your current code.", 'too-many-tries': 'Too many tries. Wait an hour.', 'signed-out': 'You are signed out here. The code may have been changed on another device. Your data is still on this device.',
   'no-alt': "Please describe the photo, for people who can't see it.", 'photo-big': 'This photo is too big. Try another one.', 'bad-photo': "We can't use this photo. Try another one.", 'public-place': 'Dinners here are only in public places.', 'bad-dinner-date': 'Pick a date and time within a year from now.', 'bad-dinner': 'Please fill in the place, the seats and what is in the food.', full: 'There are not enough seats left.', over: 'This dinner is over.', 'no-area': 'Please fill in your neighbourhood or town.', 'no-money': 'Give and ask is without money. Please leave prices out.', 'votes-cast': "People have already voted, so this can't change any more.",
 };
@@ -182,11 +184,17 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
         ${yes.map((f) => { const mine = store.get().friends.find((x) => x.id === f.id); return `<section class="card"><p>${name(f)}</p>${f.changed ? '<p class="alert"><b>Their key has changed.</b> That can happen, but it can also be someone in between. We share nothing new until you remove them and become friends again.</p>' : ''}${c.check === f.id ? `<p>Read these numbers to each other, on the phone or side by side. The same on both? Then nobody sits in between.</p><p class="key" translate="no">${h(c.number)}</p><label class="check"><input type="checkbox" id="sure-${f.id}" data-act="club-certain" data-v="${f.id}" ${mine?.sure ? 'checked' : ''}>We compared them, and they are the same</label>` : `<button class="link" data-act="club-check" data-v="${f.id}">${mine?.sure ? 'Checked. See the numbers' : 'Check that it is really them'}</button>`}${c.sure === f.id ? `<p><b>Stop being friends?</b> They keep what they already saw. New posts stay closed for them.</p><div class="chips"><button class="chip" data-act="club-unfriend" data-v="${f.id}">Yes, stop</button><button class="chip" data-act="club-sure" data-v="">Stay friends</button></div>` : `<button class="link" data-act="club-sure" data-v="${f.id}">Stop being friends</button>`}</section>`; }).join('') || '<p>No friends here yet. Who would you like to cook with?</p>'}
         ${wait4.length ? `<h2>You asked</h2>${wait4.map((f) => `<div class="person"><span>${name(f)}</span><button class="link" data-act="club-unfriend" data-v="${f.id}">Take it back</button></div>`).join('')}` : ''}`, 'together'];
     },
+    notify() {
+      const me = net.me(); if (!net.open()) return closed('Community', 'together'); if (!me) return views.account();
+      const can = 'serviceWorker' in navigator && 'PushManager' in window && isSecureContext, row = (where) => Object.entries(HEAR).map(([k, l]) => `<label class="check"><input type="checkbox" name="${where}" value="${k}" ${me.notify[where].includes(k) ? 'checked' : ''}>${l}</label>`).join('');
+      return ['What I hear about', `<a class="back" href="#news">What's new for you</a><h1 tabindex="-1">What do you want to hear about?</h1><form class="card" data-form="club-notify"><fieldset><legend>In the app, when I open it myself</legend>${row('app')}</fieldset>
+        <fieldset><legend>A message on this phone</legend>${can ? row('phone') : '<p>This works once the app is on your Home Screen, on a phone or browser that supports it.</p>'}</fieldset><button class="main">Save</button><p class="small">Everything on your phone is off until you choose it. At most once an hour, without sound, and never between ten at night and eight in the morning. The message only says that there is something new. Apple, Google or Mozilla pass it on, and can't see what it is about.</p></form>`, 'together'];
+    },
     news() {
       if (!net.open()) return closed('Community', 'together');
       if (!net.on()) return views.account();
       if (!c.news && !c.error) net.call('GET', '/news').then((r) => { c.news = r.news; net.call('POST', '/news').catch(() => {}); render(); }).catch((e) => { fail(e); render(); });
-      return ["What's new for you", `${back}<h1 tabindex="-1">What's new for you</h1><p>Answers to your posts and guests at your dinners. We never send you a push message.</p>${c.error ? problem('club-news') : c.news ? `<div class="list">${c.news.map((x) => `<a class="door" href="#post-${x.post}"><b ${x.circle ? '' : 'translate="no"'}>${x.circle ? 'Your post for friends' : h(x.title)}</b><span>${x.what === 'seat' ? 'A guest for your dinner' : 'A new answer'}, <span translate="no">${h(x.by?.name ?? '')}</span>${x.fresh ? ' <b class="badge">New</b>' : ''}</span></a>`).join('') || '<p>Nothing new. Time to cook.</p>'}</div>` : wait}`, 'together'];
+      return ["What's new for you", `${back}<h1 tabindex="-1">What's new for you</h1><p>Only what you chose.</p><a class="dark" href="#notify">Choose what I hear about</a>${c.error ? problem('club-news') : c.news ? `<div class="list">${c.news.map((x) => `<a class="door" href="${x.what === 'ask' ? '#my-people' : `#post-${x.post}`}"><b ${x.circle || x.what === 'ask' ? '' : 'translate="no"'}>${x.what === 'ask' ? 'Friends' : x.what === 'friend' ? 'Something from a friend' : x.circle ? 'Your post for friends' : h(x.title)}</b><span>${x.what === 'vote' ? `${x.many} ${x.many === 1 ? 'vote' : 'votes'}` : `${{ seat: 'A guest for your dinner', ask: 'Wants to be friends', friend: 'New post' }[x.what] ?? 'A new answer'}, <span translate="no">${h(x.by?.name ?? '')}</span>`}${x.fresh ? ' <b class="badge">New</b>' : ''}</span></a>`).join('') || '<p>Nothing new. Time to cook.</p>'}</div>` : wait}`, 'together'];
     },
     team() {
       if (!net.me()?.team) return views.community();
@@ -240,6 +248,18 @@ export function createCommunity({ net, store, h, press, text, ui, render, toast,
     'club-edit': safely(async (d) => { const id = d.get('id'); await net.call('PUT', `/posts/${id}`, c.post.circle ? { sealed: await lockPost(c.post.key, net.me().id, { body: d.get('body'), alt: id === c.post.id ? c.post.photo?.alt ?? '' : '' }) } : { title: d.get('title') ?? undefined, body: d.get('body') }); c.edit = ''; toast('Saved.'); await loadPost(c.id); }),
     'club-enter': safely(async (d) => { await net.enter(d.get('key'), d.get('code')); await net.sync(); toast('Welcome back. Everything is here.'); }),
     'club-name': safely(async (d) => { c.draft.handle = d.get('handle'); if (String(d.get('handle')).toLowerCase() !== net.me()?.handle) net.set(await net.call('POST', '/account/handle', { handle: d.get('handle') })); net.set(await net.call('POST', '/account/name', { name: text(d.get('name'), 24), agreed: d.get('agreed') === 'on' && d.get('age') === 'on' })); toast('Saved.'); go(c.draft.title || c.draft.body ? 'write' : 'community'); }),
+    'club-notify': safely(async (d) => {
+      const phone = d.getAll('phone');
+      if ('serviceWorker' in navigator && 'PushManager' in window) {
+        const reg = await navigator.serviceWorker.getRegistration(); let sub = await reg?.pushManager.getSubscription();
+        if (phone.length && reg) {
+          if (await Notification.requestPermission() !== 'granted') throw new Error('push-off');
+          if (!sub) { const { key } = await net.call('GET', '/push'), raw = atob(key.replaceAll('-', '+').replaceAll('_', '/')); try { sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: Uint8Array.from(raw, (x) => x.charCodeAt(0)) }); } catch { throw new Error('push-off'); } }
+          await net.call('POST', '/account/push', { endpoint: sub.endpoint, on: true, minutes: -new Date().getTimezoneOffset() });
+        } else if (sub) { await net.call('POST', '/account/push', { endpoint: sub.endpoint, on: false }); await sub.unsubscribe(); }
+      }
+      net.set(await net.call('POST', '/account/notify', { app: d.getAll('app'), phone })); c.news = null; toast('Saved.'); go('news');
+    }),
     'club-find': safely(async (d) => { const p = await net.call('GET', `/handle/${encodeURIComponent(String(d.get('handle')).trim().replace(/^@/, ''))}`); go(`person-${p.id}`); }),
     'club-profile': safely(async (d) => { net.set(await net.call('POST', '/account/profile', { words: d.get('words'), show: d.get('show') })); c.whoId = ''; toast('Saved.'); go(`person-${net.me().id}`); }),
     'club-post': async (d) => {

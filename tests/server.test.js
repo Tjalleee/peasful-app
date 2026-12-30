@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { openDb } from '../server/db.mjs';
 import { createApi } from '../server/api.mjs';
+import { newVapid, ring } from '../server/push.mjs';
 import { createWeb } from '../server/http.mjs';
 import { createNet, newKey, readKey, showKey } from '../js/net.js';
 import { boxFor, checkNumber, lockPost, newCircle, newPair, openBox, openPost } from '../js/circle.js';
@@ -236,4 +237,19 @@ test('boxes open for the right friend only, and locked posts can’t change hand
   const post = await lockPost(ring.key, 'mira', { body: 'soup' }); assert.deepEqual(await openPost(ring.key, 'mira', post), { body: 'soup' }); await assert.rejects(openPost(ring.key, 'jonas', post)); await assert.rejects(openPost(newCircle().key, 'mira', post)); assert.ok(!post.includes('soup'));
   assert.equal(await checkNumber(a.pub, b.pub), await checkNumber(b.pub, a.pub)); assert.notEqual(await checkNumber(a.pub, b.pub), await checkNumber(a.pub, c.pub)); assert.match(await checkNumber(a.pub, b.pub), /^(\d{5} ){5}\d{5}$/);
   const s = clean({ pair: a, rings: { [ring.kid]: ring.key }, circle: { kid: ring.kid }, friends: [{ id: 'b'.repeat(16), name: 'J', pub: b.pub, keys: { [ring.kid]: ring.key, bad: 1 } }, { id: 'x' }] }); assert.deepEqual(s.pair, a); assert.equal(s.circle.kid, ring.kid); assert.equal(s.friends.length, 1); assert.deepEqual(clean(s), s);
+});
+
+test('people choose what they hear about, and the phone rings rarely and never at night', () => {
+  let time = Date.UTC(2027, 0, 10, 12); const rung = [], db = openDb(), api = createApi(db, { now: () => time, bell: (x) => rung.push(x) }), ask = (u, method, path, body) => api.handle({ method, path, body, token: u?.token ?? '' });
+  const make = (n, name) => { const token = String(n).padStart(64, '0'), { id } = ask(null, 'POST', '/account', { token }); const u = { token, id }; ask(u, 'POST', '/account/name', { name, agreed: true }); return u; }, u = make(1, 'Mira'), v = make(2, 'Jonas'), at = 'https://web.push.apple.com/abc';
+  const p = ask(u, 'POST', '/posts', { kind: 'talk', title: 'a', body: 'b' }), answer = () => ask(v, 'POST', `/posts/${p.id}/replies`, { body: 'x' });
+  refuses(() => ask(u, 'POST', '/account/push', { on: true, endpoint: 'https://evil.example/x' }), 'bad-push'); refuses(() => ask(u, 'POST', '/account/push', { on: true, endpoint: 'https://evil.example/push.apple.com/' }), 'bad-push'); ask(u, 'POST', '/account/push', { on: true, endpoint: at, minutes: 60 });
+  answer(); assert.deepEqual(rung, [], 'off until chosen'); ask(u, 'POST', '/account/notify', { app: ['vote'], phone: ['answer', 'nonsense'] }); answer(); answer(); assert.deepEqual(rung, [at]); time += 2 * 3600000; answer(); assert.equal(rung.length, 2);
+  time = Date.UTC(2027, 0, 10, 21, 30); answer(); assert.equal(rung.length, 2, 'half past ten at night in Amsterdam'); assert.equal(ask(u, 'GET', '/news').news.length, 0); ask(v, 'POST', `/votes/${p.id}`, { on: true }); const n = ask(u, 'GET', '/news').news; assert.equal(n[0].many, 1); assert.equal(n[0].by, null, 'who voted stays private');
+});
+test('a push message carries no words', async () => {
+  const v = newVapid(); let sent; assert.equal(await ring('https://fcm.googleapis.com/fcm/send/x', v, 'https://x.y', async (u, o) => { sent = o; return { status: 201 }; }), true); assert.equal(sent.body, undefined);
+  const [, t, k] = /^vapid t=(.*), k=(.*)$/.exec(sent.headers.authorization), [head, body, sig] = t.split('.'), raw = Buffer.from(k, 'base64url'), key = await crypto.subtle.importKey('raw', raw, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);
+  assert.ok(await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, Buffer.from(sig, 'base64url'), Buffer.from(`${head}.${body}`))); assert.equal(JSON.parse(Buffer.from(body, 'base64url')).aud, 'https://fcm.googleapis.com');
+  assert.equal(await ring('https://fcm.googleapis.com/x', v, 'https://x.y', async () => ({ status: 410 })), false);
 });

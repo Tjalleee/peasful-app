@@ -284,10 +284,6 @@ Team: take the badge back
 Team: neem de badge terug
 Team: Abzeichen zurücknehmen
 
-Answers to your posts and guests at your dinners. We never send you a push message.
-Antwoorden op je berichten en gasten bij je etentjes. We sturen je nooit een pushbericht.
-Antworten auf deine Beiträge und Gäste bei deinen Essen. Wir schicken dir nie eine Push-Nachricht.
-
 A guest for your dinner, {}
 Een gast voor je etentje, {}
 Ein Gast für dein Essen, {}
@@ -779,4 +775,140 @@ Dein Beitrag für Freunde
 What you share with friends is locked on your phone. Only friends can open it. The server does see who is friends with whom, and when something was posted.
 Wat je met vrienden deelt, wordt op je telefoon vergrendeld. Alleen vrienden kunnen het openen. De server ziet wel wie met wie bevriend is, en wanneer er iets is geplaatst.
 Was du mit Freunden teilst, wird auf deinem Handy verschlüsselt. Nur Freunde können es öffnen. Der Server sieht aber, wer mit wem befreundet ist und wann etwas gepostet wurde.
+
+Only what you chose.
+Alleen wat je zelf koos.
+Nur, was du ausgewählt hast.
+
+Choose what I hear about
+Kies waar ik over hoor
+Auswählen, wovon ich höre
+
+What I hear about
+Waar ik over hoor
+Wovon ich höre
+
+What do you want to hear about?
+Waar wil je over horen?
+Wovon möchtest du hören?
+
+In the app, when I open it myself
+In de app, als ik hem zelf open
+In der App, wenn ich sie selbst öffne
+
+A message on this phone
+Een melding op deze telefoon
+Eine Nachricht auf diesem Handy
+
+Answers to my posts
+Antwoorden op mijn berichten
+Antworten auf meine Beiträge
+
+Guests at my dinners
+Gasten bij mijn etentjes
+Gäste bei meinen Essen
+
+Someone wants to be friends
+Iemand wil vrienden worden
+Jemand möchte befreundet sein
+
+New posts from friends
+Nieuwe berichten van vrienden
+Neue Beiträge von Freunden
+
+Votes for my posts
+Stemmen op mijn berichten
+Stimmen für meine Beiträge
+
+This works once the app is on your Home Screen, on a phone or browser that supports it.
+Dit werkt zodra de app op je beginscherm staat, op een telefoon of browser die het kan.
+Das geht, sobald die App auf deinem Home-Bildschirm ist, auf einem Handy oder Browser, der es kann.
+
+Everything on your phone is off until you choose it. At most once an hour, without sound, and never between ten at night and eight in the morning. The message only says that there is something new. Apple, Google or Mozilla pass it on, and can't see what it is about.
+Alles op je telefoon staat uit tot je het kiest. Hoogstens één keer per uur, zonder geluid, en nooit tussen tien uur 's avonds en acht uur 's ochtends. De melding zegt alleen dat er iets nieuws is. Apple, Google of Mozilla geeft hem door en kan niet zien waar het over gaat.
+Auf deinem Handy ist alles aus, bis du es auswählst. Höchstens einmal pro Stunde, ohne Ton und nie zwischen zehn Uhr abends und acht Uhr morgens. Die Nachricht sagt nur, dass es etwas Neues gibt. Apple, Google oder Mozilla leiten sie weiter und können nicht sehen, worum es geht.
+
+Your phone does not allow messages from Peasful. You can change that in its settings.
+Je telefoon staat geen meldingen van Peasful toe. Je kunt dat veranderen bij de instellingen.
+Dein Handy erlaubt keine Nachrichten von Peasful. Das kannst du in den Einstellungen ändern.
+
+Something from a friend
+Iets van een vriend
+Etwas von einem Freund
+
+Wants to be friends, {}
+Wil vrienden worden, {}
+Möchte befreundet sein, {}
+
+New post, {}
+Nieuw bericht, {}
+Neuer Beitrag, {}
+
+In this order. You can say which one your gift is for.
+In deze volgorde. Je kunt zeggen waar je gift voor is.
+In dieser Reihenfolge. Du kannst sagen, wofür deine Spende ist.
+
+Costs: <0>€500 to €1,500, once</0>
+Kosten: <0>€500 tot €1.500, eenmalig</0>
+Kosten: <0>500 bis 1.500 €, einmalig</0>
+
+We don't know the cost yet. We ask for quotes first, and show them here.
+We weten nog niet wat het kost. We vragen eerst offertes en laten die hier zien.
+Wir wissen noch nicht, was es kostet. Wir holen erst Angebote ein und zeigen sie hier.
+
+€# received
+€# ontvangen
+# € erhalten
+
+The foundation
+De stichting
+Die Stiftung
+
+A notary writes down that Peasful can never be sold.
+Een notaris legt vast dat Peasful nooit verkocht kan worden.
+Ein Notar hält fest, dass Peasful nie verkauft werden kann.
+
+The server and web addresses
+De server en webadressen
+Der Server und die Webadressen
+
+So accounts, friends and the community can open.
+Zodat accounts, vrienden en de community open kunnen.
+Damit Konten, Freunde und Community öffnen können.
+
+An outside security check
+Een veiligheidscontrole door buitenstaanders
+Eine Sicherheitsprüfung von außen
+
+Someone who did not build this tries to break in. We publish what they find.
+Iemand die dit niet heeft gebouwd probeert in te breken. We maken openbaar wat diegene vindt.
+Jemand, der das nicht gebaut hat, versucht einzubrechen. Wir veröffentlichen das Ergebnis.
+
+A dietitian
+Een diëtist
+Eine Ernährungsfachkraft
+
+Every health text is read by someone who studied for it.
+Elke gezondheidstekst wordt gelezen door iemand die ervoor heeft gestudeerd.
+Jeder Gesundheitstext wird von jemandem gelesen, der das studiert hat.
+
+Test cooks
+Proefkoks
+Testköche
+
+Groceries for people who cook every recipe and tell us what to change.
+Boodschappen voor mensen die elk recept koken en vertellen wat er anders moet.
+Einkäufe für Leute, die jedes Rezept kochen und sagen, was anders werden soll.
+
+Building tools
+Gereedschap om te bouwen
+Werkzeuge zum Bauen
+
+The AI tools and people that build the app.
+De AI-hulpmiddelen en mensen die de app bouwen.
+Die KI-Werkzeuge und Menschen, die die App bauen.
+
+If you choose messages on your phone, Apple, Google or Mozilla pass them on. They see that Peasful rings, not why. We keep the address of your phone's mailbox and your time zone for it.
+Als je meldingen op je telefoon kiest, geeft Apple, Google of Mozilla ze door. Zij zien dat Peasful aanbelt, niet waarom. We bewaren daarvoor het adres van de brievenbus van je telefoon en je tijdzone.
+Wenn du Nachrichten auf dem Handy auswählst, leiten Apple, Google oder Mozilla sie weiter. Sie sehen, dass Peasful klingelt, nicht warum. Wir speichern dafür die Adresse des Briefkastens deines Handys und deine Zeitzone.
 `;
