@@ -41,12 +41,23 @@ export function decodeDish(input) {
   try { const d = cleanDish(JSON.parse(fromB64(found[1]))); return d && { ...d, own: false }; } catch { return null; }
 }
 
-// A friendly hint, not a judge. English, German and Dutch.
-const PLANT = /\b(soy|soja|oat|hafer|haver|almond|mandel|amandel|coconut|kokos|rice|reis|rijst|cashew|peanut|erdnuss|pinda|cocoa|kakao|cacao|shea|vegan|veganer|vegane|vegan[ei]?s?|plant-based|plant|plantaardige?|pflanzlicher?|pflanzliche)[\s-]?(based )?(milk|milch|melk|butter|boter|kaas|cheese|käse|cream|sahne|room|yoghurt|yogurt|joghurt|egg|eggs|ei|eieren|chicken|kip|hähnchen|mince|gehakt|hack|fish|vis|honey|honing|honig|mayonnaise|mayo)\b/giu;
-const ANIMAL = ['milk', 'butter', 'cheese', 'cream', 'yoghurt', 'yogurt', 'egg', 'eggs', 'honey', 'chicken', 'beef', 'pork', 'bacon', 'ham', 'lamb', 'fish', 'tuna', 'salmon', 'prawns', 'shrimp', 'gelatine', 'gelatin', 'parmesan', 'feta', 'mozzarella',
-  'milch', 'käse', 'sahne', 'joghurt', 'quark', 'ei', 'eier', 'honig', 'hähnchen', 'huhn', 'rind', 'rindfleisch', 'schwein', 'speck', 'schinken', 'fisch', 'thunfisch', 'lachs', 'garnelen',
-  'melk', 'boter', 'kaas', 'room', 'slagroom', 'kwark', 'eieren', 'eiren', 'honing', 'kip', 'kipfilet', 'rundvlees', 'varkensvlees', 'spek', 'gehakt', 'vis', 'tonijn', 'zalm', 'garnalen'];
+// The one rule for recipes: no animal ingredients. English, German and Dutch.
+// It is a word list, so it misses things. Reports by people come on top later.
+const ANIMAL = `milk butter cheese cream yoghurt yogurt egg eggs honey ghee whey lard chicken turkey duck beef pork bacon ham lamb mince sausage sausages fish tuna salmon anchovies prawns shrimp crab lobster mussels gelatine gelatin parmesan feta mozzarella
+  milch vollmilch käse sahne schlagsahne joghurt quark schmand ei eier honig hähnchen hähnchenbrust huhn pute ente rindfleisch hackfleisch rinderhack schwein schweinefleisch speck schinken wurst lammfleisch fisch thunfisch lachs garnelen gelatine
+  melk boter roomboter kaas room slagroom kwark eieren honing kip kipfilet kalkoen eend rundvlees varkensvlees lamsvlees spek gehakt rundergehakt worst vis tonijn zalm garnalen ansjovis mosselen`.split(/\s+/);
+const ANY = [...new Set(ANIMAL)].sort((a, b) => b.length - a.length).join('|');
+const FROM = 'soy|soya|soja|oat|hafer|haver|almond|mandel|amandel|coconut|kokos|rice|reis|rijst|cashew|peanut|erdnuss|pinda|cocoa|kakao|cacao|shea|nut|pea|erbsen|erwten|vegan|vegane[rsnm]?|veganistische?|plant|plant-based|plantaardige?|pflanzliche[rsnm]?';
+// "oat milk", "havermelk", "vegan smoked bacon", "egg-free", "without egg", and food that only sounds animal.
+const FINE = new RegExp(`(?<!\\p{L})(?:(?:${FROM})[\\s-]?(?:\\p{L}+ )?(?:${ANY})|(?:without|no|ohne|zonder|geen|kein|keine) (?:${ANY})|(?:${ANY})[\\s-](?:free|frei|vrij|vrije)|butter ?beans?|butter lettuce|cream of tartar|room temperature)(?!\\p{L})`, 'giu');
+
 export function animalWords(items) {
-  const words = items.join('\n').toLowerCase().replace(PLANT, ' ').match(/\p{L}+/gu) ?? [];
+  const words = items.join('\n').toLowerCase().replace(FINE, ' ').match(/\p{L}+/gu) ?? [];
   return [...new Set(words.filter((w) => ANIMAL.includes(w)))];
 }
+// For someone who meant the plant version: say so in the recipe, so every reader knows.
+export const sayPlant = (lines) => lines.map((line) => {
+  let out = line;
+  for (const w of animalWords([line])) out = out.replace(new RegExp(`(?<!\\p{L})(${w})(?!\\p{L})`, 'iu'), 'vegan $1');
+  return out;
+});

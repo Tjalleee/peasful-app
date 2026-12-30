@@ -113,6 +113,8 @@ The design is in [SOCIAL.md](SOCIAL.md).
 | Task | Who | Status |
 | --- | --- | --- |
 | Make your own recipe, edit it and send it to friends | AI | Done |
+| Welcome screen, little things to try, and a stop on animal ingredients | AI | Done |
+| Test the welcome with five people who never ate vegan | Founder | Next |
 | Photos with recipes, small and without location | AI | Next |
 | Profiles, signed posts and following, on a test relay | AI, needs a host | To do |
 | Blocking, reporting and house rules | AI drafts, Founder decides | Before any public post |

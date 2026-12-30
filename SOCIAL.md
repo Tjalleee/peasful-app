@@ -2,6 +2,44 @@
 
 Peasful becomes a social platform for plant-based food and the activism around it. People follow each other, share recipes, and act together. The food brings people in. The activism gives it a direction.
 
+## Peasful: one name, two rooms
+
+Peas and peaceful. It is a cookbook and a network, and you can use one without the other.
+
+| | The Cookbook | The Pods |
+| --- | --- | --- |
+| What | An open collection of great recipes, by everyone | A network of people who cook, share and act together |
+| For | Anyone who is hungry | Anyone who wants company |
+| Account | Never needed | Only needed for a public profile, later |
+
+Working line: **Peasful. Good food, by the people.**
+
+## Easy to enter, easy to go deeper
+
+The hardest part is being a home for people who live plant-based, and an open door for someone who never tried it. These choices keep both true:
+
+1. **Food first.** The first screen asks what you'd like, not who you are. Nobody has to say whether they are vegan.
+2. **You can stop at any depth.** Someone who only uses recipes is not a lesser member. The app never nags them to join the network.
+3. **One rule for content, none for people.** Recipes contain no animal ingredients. The person who cooks them is welcome, whatever else they eat.
+4. **Plain words.** No jargon and no insider jokes that need explaining.
+5. **Little things to try**, in any order and without a deadline.
+6. **The deeper parts are visible, not pushed.** Actions, the statement and debate have their own place.
+
+| Depth | What people do | What they need |
+| --- | --- | --- |
+| Taste | Find, cook, plan, shop, swap a dish, rate for themselves | Nothing |
+| Share | Send recipes, set a table, start a pod by link | A nickname |
+| Connect, later | Public profile, following, posting, adding to the open cookbook, voting | An account |
+
+Without an account, people can still suggest a recipe for the open cookbook. It then waits for a person to review it.
+
+## How the plant-based rule works
+
+- The app stops a recipe that lists an animal ingredient, in English, German or Dutch. One tap marks it as the plant version, or you change it.
+- Received recipes with animal ingredients can't be kept, but you can turn them into a plant-based version.
+- A word list misses things and sometimes gets it wrong. In the open cookbook, reports and reviewers come on top.
+- The house rules for how we treat each other still apply to everyone.
+
 ## The promise
 
 You own what you post. It lives on your phone and on the phones of people who follow you. We run no big database of people.

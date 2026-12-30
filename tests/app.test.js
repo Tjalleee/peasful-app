@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
 import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
-import { animalWords, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
+import { animalWords, sayPlant, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
 import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
-import { FACTS, IDEAS, REGIONS, RECIPES, SWAPS } from '../js/content.js';
+import { CHALLENGES, FACTS, IDEAS, REGIONS, RECIPES, SWAPS } from '../js/content.js';
 import { amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
 
 const me = { id: 'aaaaaaaa11111111', name: 'Mira' }, friend = { id: 'bbbbbbbb22222222', name: 'Jonas 🌱' };
@@ -35,9 +35,18 @@ test('recipes travel between phones, whatever is in them', () => {
   assert.ok(decodeDish(`#dish-${encodeDish(big)}`), 'the largest recipe still fits in a link');
   assert.equal(clean({ dishes: [d, d, null, 4] }).dishes.length, 1);
 });
-test('the plant check notices animal products, not plant versions', () => {
-  assert.deepEqual(animalWords(['200 ml oat milk', 'vegan butter', '2 el pindakaas', 'havermelk', 'kokosmelk', 'soy yoghurt', 'Sojamilch', 'vegane Sahne', 'plantaardige room', 'peanut butter', 'eggplant', 'butternut squash', 'coconut cream', 'butter beans'.replace('butter beans', 'white beans')]), []);
-  assert.deepEqual(animalWords(['200 ml milk', '2 Eier', '100 g kaas', 'boter']), ['milk', 'eier', 'kaas', 'boter']);
+test('the one rule: animal products are caught, plant versions are not', () => {
+  const fine = ['200 ml oat milk', 'vegan butter', '2 el pindakaas', 'havermelk', 'kokosmelk', 'soy yoghurt', 'Sojamilch', 'vegane Sahne', 'plantaardige room', 'peanut butter', 'eggplant', 'butternut squash', 'coconut cream', 'butter beans', 'egg-free noodles', 'pasta without egg', 'water at room temperature', 'lemon rind', 'vegan smoked bacon', 'cream of tartar', 'champignons', 'aubergine', 'eikenbladsla', 'Reis', 'vegane Hähnchenbrust'];
+  for (const x of fine) assert.deepEqual(animalWords([x]), [], x);
+  for (const [x, w] of [['200 ml milk', 'milk'], ['2 Eier', 'eier'], ['100 g kaas', 'kaas'], ['roomboter', 'roomboter'], ['1 Hähnchenbrust', 'hähnchenbrust'], ['Butter', 'butter'], ['oats and milk', 'milk'], ['rundergehakt', 'rundergehakt']]) assert.deepEqual(animalWords([x]), [w], x);
+  for (const r of RECIPES) assert.deepEqual(animalWords(r.items.map((i) => i[2])), [], r.id);
+  const fixed = sayPlant(['200 ml milk', '1 onion', 'butter and cheese']);
+  assert.deepEqual(fixed, ['200 ml vegan milk', '1 onion', 'vegan butter and vegan cheese']); assert.deepEqual(animalWords(fixed), []);
+});
+test('newcomers get a welcome, people who already used the app do not', () => {
+  assert.equal(clean({}).start, ''); assert.equal(clean({ checkins: { '2026-12-30': 'some' } }).start, 'try'); assert.equal(clean({ start: '<b>' }).start, '');
+  const ids = CHALLENGES.flatMap((c) => c.steps.map((s) => s[0]));
+  assert.equal(new Set(ids).size, ids.length); assert.deepEqual(clean({ tried: [ids[0], 'X!'] }).tried, [ids[0]]);
 });
 test('typed amounts scale, other numbers stay', () => {
   for (const [line, factor, want] of [['200 g lentils', 2, '400 g lentils'], ['400g rice', 0.5, '200g rice'], ['1½ onions', 2, '3 onions'], ['1/2 tsp salt', 3, '1½ tsp salt'], ['2-3 cloves garlic', 2, '4-6 cloves garlic'], ['1,5 l water', 2, '3 l water'], ['½ prei', 0.5, '¼ prei'], ['1 tin beans (400 g)', 2, '2 tin beans (400 g)'],

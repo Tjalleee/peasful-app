@@ -6,10 +6,11 @@ It is an installable web app. It has no account, no server, no trackers and no d
 
 ## What works now
 
+- **Welcome:** choose recipes, small things to try, or people. No account and no questions about your diet
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
 - **Cook:** 13 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
 - **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list
-- **My cookbook:** write your own recipes and send them to friends as a link, with a friendly check for animal products. Amounts scale, and you can make your own version of any recipe
+- **My cookbook:** write your own recipes and send them to friends as a link, and no animal ingredients. Amounts scale, and you can make your own version of any recipe
 - **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
 - **Eat out for less:** vegan options and community kitchens near an area, from OpenStreetMap
 - **Together:** pods with a shared goal, without a server. Friends send each other updates

@@ -19,7 +19,7 @@ Peasful was started by Gala-apps.
 ## What a vote can't change easily
 
 1. Free for everyone, without ads or selling data
-2. Plant-based food only
+2. No animal ingredients in recipes. People are welcome whatever they eat
 3. No tracking, and an account is never required, with open source code and freely shared recipes
 4. Nobody is shamed for how they eat
 

@@ -101,3 +101,14 @@ export const IDEAS = [
   ['open-cookbook', 'One open cookbook for everyone'], ['nearby', 'Meals and actions near me'], ['leftovers', 'Cook with what I have at home'], ['prices', 'Prices and a weekly budget'],
   ['restaurants', 'More places to eat out'], ['sync', 'The same data on all my devices'],
 ];
+
+// Small things to try, in any order, without a deadline. [id, what, where it leads]
+export const CHALLENGES = [
+  { id: 'firsts', name: 'Five tasty firsts', intro: 'For anyone who is curious. No rules about the rest of your day.', steps: [
+    ['first-soup', 'Cook one pot of something warm', 'recipe-lentil-soup'], ['first-swap', 'Find the plant version of a dish you love', 'swap'],
+    ['first-milk', 'Try a plant milk in your coffee, tea or porridge', ''], ['first-out', 'Order something with plants when you eat out', 'eat-out'], ['first-share', 'Let someone else have a taste', '']] },
+  { id: 'budget', name: 'Good food, small budget', intro: 'Three days of cooking with one shopping list.', steps: [
+    ['budget-plan', 'Plan three days', 'plan'], ['budget-twice', 'Cook once, eat twice', 'plan'], ['budget-season', 'Cook something that is in season now', 'cook']] },
+  { id: 'table', name: 'Bring people together', intro: 'Food tastes better with company.', steps: [
+    ['table-recipe', 'Send a friend a recipe', 'cookbook'], ['table-pod', 'Start a pod', 'together'], ['table-open', 'Set a table, big or small', 'new-table']] },
+];
