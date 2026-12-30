@@ -18,6 +18,8 @@ const line = (v, max) => (typeof v === 'string' ? v.replace(/[\p{Cc}\p{Cf}]/gu, 
 const lines = (v, max) => (typeof v === 'string' ? v.replace(/\r\n?/g, '\n').replace(/[^\S\n]+/g, ' ').replace(/[\u0000-\u0009\u000b-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g, '').replace(/\n{3,}/g, '\n\n').trim().slice(0, max) : '');
 const isId = (v) => typeof v === 'string' && /^[a-f0-9]{16}$/.test(v);
 const HEX64 = /^[a-f0-9]{64}$/;
+const SEALED = /^[A-Za-z0-9+/=]{16}\.[A-Za-z0-9+/=]{20,}$/;
+const HANDLE = /^[a-z0-9_]{3,20}$/;
 const LINK = /https?:\/\/|www\.|\b[a-z0-9-]+\.(com|net|org|io|ru|shop|xyz|info|biz|top)\b/i;
 
 export function createApi(db, { now = () => Date.now() } = {}) {
@@ -28,7 +30,9 @@ export function createApi(db, { now = () => Date.now() } = {}) {
   const speaker = (u) => { member(u); if (u.stopped) no(403, 'stopped'); if (!u.name) no(403, 'name-first'); return u; };
   const team = (u) => { member(u); if (u.role !== 'team') no(403, 'team-only'); return u; };
   const noSpam = (u, text) => { if (now() - u.created < DAY && u.role !== 'team' && LINK.test(text)) no(422, 'links-later'); };
-  const visible = (row, u) => !row.hidden || (u && (u.id === row.author || u.role === 'team'));
+  const areFriends = (x, y) => !!db.get('SELECT 1 FROM friends WHERE ok = 1 AND ((a = ?1 AND b = ?2) OR (a = ?2 AND b = ?1))', x, y);
+  // Friends posts are for the writer and their friends. Not even for the team.
+  const visible = (row, u) => (row.circle ? !!u && (u.id === row.author || areFriends(u.id, row.author)) : !row.hidden || (u && (u.id === row.author || u.role === 'team')));
   const findPost = (id, u) => { const p = isId(id) && db.get('SELECT * FROM posts WHERE id = ?', id); if (!p || !visible(p, u)) no(404, 'not-found'); return p; };
   const target = (id, u) => {
     if (!isId(id)) no(404, 'not-found');
@@ -37,10 +41,10 @@ export function createApi(db, { now = () => Date.now() } = {}) {
     if (!post) findPost(row.post, u);
     return { table: post ? 'posts' : 'replies', row };
   };
-  const person = (id) => { const p = id && db.get('SELECT id, name, role, supporter, badge FROM users WHERE id = ?', id); return p ? { id: p.id, name: p.name, team: p.role === 'team', supporter: !!(p.supporter && p.badge) } : null; };
+  const person = (id) => { const p = id && db.get('SELECT id, name, handle, role, supporter, badge FROM users WHERE id = ?', id); return p ? { id: p.id, name: p.name, handle: p.handle ?? '', team: p.role === 'team', supporter: !!(p.supporter && p.badge) } : null; };
   const voted = (id, u) => !!u && !!db.get('SELECT 1 FROM votes WHERE user = ? AND target = ?', u.id, id);
   const showPost = (p, u, full = false) => {
-    const out = { n: p.n, id: p.id, kind: p.kind, by: person(p.author), title: p.title, body: full ? p.body : p.body.slice(0, 240), created: p.created, edited: !!p.edited, area: p.area, photo: p.photo ? { id: p.photo, alt: db.get('SELECT alt FROM photos WHERE id = ?', p.photo)?.alt ?? '' } : null, replies: p.replies, hidden: p.hidden, mine: !!u && u.id === p.author, votes: p.votes, voted: voted(p.id, u) };
+    const out = { n: p.n, id: p.id, kind: p.kind, circle: p.circle, kid: p.kid, free: !!p.free, by: person(p.author), title: p.title, body: full || p.circle ? p.body : p.body.slice(0, 240), created: p.created, edited: !!p.edited, area: p.area, photo: p.photo ? { id: p.photo, alt: db.get('SELECT alt FROM photos WHERE id = ?', p.photo)?.alt ?? '' } : null, replies: p.replies, hidden: p.hidden, mine: !!u && u.id === p.author, votes: p.votes, voted: voted(p.id, u) };
     if (p.data && full) out.data = JSON.parse(p.data);
     if (p.kind === 'question') out.best = p.best;
     if (p.kind === 'dinner') { const d = JSON.parse(p.data || '{}'), going = db.all('SELECT s.n, u.id, u.name FROM seats s JOIN users u ON u.id = s.user WHERE s.post = ? ORDER BY s.created', p.id), mine = u && going.find((x) => x.id === u.id);
@@ -54,7 +58,7 @@ export function createApi(db, { now = () => Date.now() } = {}) {
     }
     return out;
   };
-  const meOf = (u) => ({ id: u.id, name: u.name, created: u.created, team: u.role === 'team', stopped: u.stopped, voice: !!u.voice, points: u.points, supporter: !!u.supporter, badge: !!u.badge, words: u.words, show: u.show });
+  const meOf = (u) => ({ id: u.id, name: u.name, created: u.created, team: u.role === 'team', stopped: u.stopped, voice: !!u.voice, points: u.points, supporter: !!u.supporter, badge: !!u.badge, words: u.words, show: u.show, handle: u.handle ?? '', pub: u.pub });
   const countVotes = (id) => { for (const t of ['posts', 'replies']) db.run(`UPDATE ${t} SET votes = (SELECT count(*) FROM votes WHERE target = ?1) WHERE id = ?1`, id); };
   const dropPhoto = (post) => db.run('DELETE FROM photos WHERE post = ?', post);
   const recount = (id) => db.run('UPDATE posts SET replies = (SELECT count(*) FROM replies WHERE post = ?1 AND hidden = \'\') WHERE id = ?1', id);
@@ -90,7 +94,34 @@ export function createApi(db, { now = () => Date.now() } = {}) {
       }); },
     'POST /account/badge': ({ user, body }) => { member(user); db.run('UPDATE users SET badge = ? WHERE id = ?', body.on === true ? 1 : 0, user.id); return meOf({ ...user, badge: body.on === true }); },
     'GET /people/:id': ({ user, id }) => { const p = isId(id) && db.get('SELECT * FROM users WHERE id = ?', id); if (!p || !p.name) no(404, 'not-found');
-      return { ...person(p.id), created: p.created, points: p.points, words: p.words, show: p.show, posts: db.all("SELECT * FROM posts WHERE author = ? AND hidden = '' ORDER BY n DESC LIMIT 60", p.id).map((x) => ({ ...showPost(x, user), items: x.kind === 'recipe' && x.data ? JSON.parse(x.data).items.slice(0, 14) : undefined })) }; },
+      return { ...person(p.id), pub: p.pub, created: p.created, points: p.points, words: p.words, show: p.show, posts: db.all("SELECT * FROM posts WHERE author = ? AND hidden = '' AND circle = '' ORDER BY n DESC LIMIT 60", p.id).map((x) => ({ ...showPost(x, user), items: x.kind === 'recipe' && x.data ? JSON.parse(x.data).items.slice(0, 14) : undefined })) }; },
+    'POST /account/handle': ({ user, body }) => { member(user); const handle = String(body.handle ?? '').trim().toLowerCase().replace(/^@/, '');
+      if (!HANDLE.test(handle)) no(400, 'bad-handle');
+      if ((/peasful|admin|moderator|support/.test(handle) || handle === 'team') && user.role !== 'team') no(422, 'handle-taken');
+      if (db.get('SELECT 1 FROM users WHERE handle = ? AND id <> ?', handle, user.id)) no(422, 'handle-taken');
+      db.run('UPDATE users SET handle = ? WHERE id = ?', handle, user.id); return meOf({ ...user, handle }); },
+    'POST /account/pub': ({ user, body }) => { member(user); if (!/^[A-Za-z0-9+/]{87}=$/.test(body.pub ?? '')) no(400, 'bad-token'); db.run('UPDATE users SET pub = ? WHERE id = ?', body.pub, user.id); return meOf({ ...user, pub: body.pub }); },
+    'GET /handle/:id': ({ id }) => { const p = db.get("SELECT id FROM users WHERE handle = ? AND name <> ''", String(id).toLowerCase().replace(/^(@|%40)/, '')); return p ? person(p.id) : no(404, 'no-such-person'); },
+
+    // Friends say yes to each other. Each gives the other a locked box with the key of their friends posts.
+    'GET /friends': ({ user }) => { member(user); return { friends: db.all('SELECT * FROM friends WHERE a = ?1 OR b = ?1 ORDER BY created DESC', user.id).map((f) => { const other = f.a === user.id ? f.b : f.a; return { ...person(other), pub: db.get('SELECT pub FROM users WHERE id = ?', other).pub, state: f.ok ? 'friend' : f.a === user.id ? 'you-asked' : 'asked-you',
+      boxes: f.ok ? db.all('SELECT kid, box FROM boxes WHERE giver = ? AND taker = ? ORDER BY created DESC LIMIT 50', other, user.id) : [], given: db.all('SELECT kid FROM boxes WHERE giver = ? AND taker = ?', user.id, other).map((x) => x.kid) }; }) }; },
+    'POST /friends/:id': ({ user, id, body }) => { speaker(user); const other = isId(id) && db.get("SELECT * FROM users WHERE id = ? AND name <> ''", id);
+      if (!other) no(404, 'no-such-person'); if (id === user.id) no(422, 'yourself'); if (!other.pub) no(422, 'not-ready');
+      if (!isId(body.kid) || !SEALED.test(body.box ?? '') || body.box.length > 400) no(400, 'bad-copy');
+      return db.together(() => {
+        const asked = db.get('SELECT * FROM friends WHERE a = ? AND b = ?', id, user.id), mine = db.get('SELECT * FROM friends WHERE a = ? AND b = ?', user.id, id);
+        if (asked) db.run('UPDATE friends SET ok = 1 WHERE a = ? AND b = ?', id, user.id);
+        else if (!mine) { if (since('friends', user.id, 'a') >= 20) no(429, 'enough-today'); db.run('INSERT INTO friends(a, b, created) VALUES(?, ?, ?)', user.id, id, now()); }
+        db.run('INSERT INTO boxes(giver, taker, kid, box, created) VALUES(?, ?, ?, ?, ?) ON CONFLICT DO NOTHING', user.id, id, body.kid, body.box, now());
+        return { state: asked || mine?.ok ? 'friend' : 'you-asked' };
+      }); },
+    'POST /boxes/:id': ({ user, id, body }) => { member(user); if (!areFriends(user.id, id)) no(403, 'not-friends'); if (!isId(body.kid) || !SEALED.test(body.box ?? '') || body.box.length > 400) no(400, 'bad-copy'); db.run('INSERT INTO boxes(giver, taker, kid, box, created) VALUES(?, ?, ?, ?, ?) ON CONFLICT DO NOTHING', user.id, id, body.kid, body.box, now()); return { ok: true }; },
+    'DELETE /friends/:id': ({ user, id }) => { member(user); return db.together(() => { db.run('DELETE FROM friends WHERE (a = ?1 AND b = ?2) OR (a = ?2 AND b = ?1)', user.id, id); db.run('DELETE FROM boxes WHERE (giver = ?1 AND taker = ?2) OR (giver = ?2 AND taker = ?1)', user.id, id); return { gone: true }; }); },
+    'GET /friends/posts': ({ user, query }) => { member(user); const before = Number(query.get('before')) || Number.MAX_SAFE_INTEGER;
+      const rows = db.all(`SELECT * FROM posts WHERE circle = 'friends' AND title = '' AND body <> '' AND n < ?2 AND (author = ?1 OR author IN (SELECT b FROM friends WHERE a = ?1 AND ok = 1 UNION SELECT a FROM friends WHERE b = ?1 AND ok = 1)) ORDER BY n DESC LIMIT ${LIMITS.page + 1}`, user.id, before), page = rows.slice(0, LIMITS.page);
+      return { posts: page.map((p) => showPost(p, user)), next: rows.length > LIMITS.page ? page.at(-1).n : 0 }; },
+    'GET /locked/:id': ({ user, id }) => { member(user); const f = isId(id) && db.get('SELECT f.data, p.author, p.circle, p.hidden FROM photos f JOIN posts p ON p.id = f.post WHERE f.id = ? AND f.locked = 1', id); if (!f || !visible(f, user)) no(404, 'not-found'); return { data: Buffer.from(f.data).toString('utf8') }; },
     'POST /account/profile': ({ user, body }) => { member(user); const words = lines(body.words, 300), show = ['list', 'grid', 'both'].includes(body.show) ? body.show : no(400, 'bad-choice'); noSpam(user, words); db.run('UPDATE users SET words = ?, show = ? WHERE id = ?', words, show, user.id); return meOf({ ...user, words, show }); },
     'GET /account/all': ({ user }) => { member(user); return {
       me: meOf(user), posts: db.all('SELECT id, kind, title, body, data, created, hidden FROM posts WHERE author = ?', user.id), replies: db.all('SELECT id, post, body, created, hidden FROM replies WHERE author = ?', user.id),
@@ -99,7 +130,7 @@ export function createApi(db, { now = () => Date.now() } = {}) {
       const touched = db.all('SELECT DISTINCT post FROM replies WHERE author = ?', user.id), votes = db.all('SELECT target FROM votes WHERE user = ?', user.id);
       db.run('DELETE FROM posts WHERE author = ? AND replies = 0', user.id);
       // Other people's answers stay readable. The words of the person who left do not.
-      db.run("UPDATE posts SET title = '', body = '', data = '', hidden = '', area = '', photo = '' WHERE author = ?", user.id);
+      db.run("UPDATE posts SET title = '', body = '', data = '', hidden = '', area = '', photo = '', circle = '' WHERE author = ?", user.id);
       db.run('DELETE FROM users WHERE id = ?', user.id);
       for (const { post } of touched) recount(post);
       // The points someone gave stay with the people who got them. Only who gave them is forgotten.
@@ -125,7 +156,7 @@ export function createApi(db, { now = () => Date.now() } = {}) {
     'GET /posts': ({ user, query }) => {
       const kind = query.get('kind') ?? '', before = Number(query.get('before')) || Number.MAX_SAFE_INTEGER, search = line(query.get('q') ?? '', 60).replace(/[\\%_]/g, '\\$&');
       if (kind && !KINDS.includes(kind)) no(400, 'bad-kind');
-      const where = ["title <> ''"], args = [];
+      const where = ["title <> ''", "circle = ''"], args = [];
       if (user?.role !== 'team') { where.push("(hidden = '' OR author = ?)"); args.push(user?.id ?? ''); }
       if (kind) { where.push('kind = ?'); args.push(kind); }
       if (search) { where.push("(title LIKE ? ESCAPE '\\' OR body LIKE ? ESCAPE '\\' OR area LIKE ? ESCAPE '\\')"); args.push(`%${search}%`, `%${search}%`, `%${search}%`); }
@@ -142,6 +173,14 @@ export function createApi(db, { now = () => Date.now() } = {}) {
       return { posts: page.map((p) => showPost(p, user)), next: rows.length > LIMITS.page ? (top ? skip + LIMITS.page : page.at(-1).n) : 0 };
     },
     'POST /posts': ({ user, body }) => { speaker(user);
+      if (body.circle === 'friends') {
+        // Locked on the phone. We can't read it, so we only look at the size.
+        if (!isId(body.kid) || !SEALED.test(body.sealed ?? '') || body.sealed.length > 16000) no(400, 'bad-copy');
+        if (since('posts', user.id) >= 20) no(429, 'enough-today');
+        const id = newId(), photo = body.photo ? db.get("SELECT id FROM photos WHERE id = ? AND owner = ? AND post = '' AND locked = 1", String(body.photo), user.id) ?? no(400, 'bad-photo') : null;
+        db.together(() => { db.run("INSERT INTO posts(id, kind, author, title, body, created, circle, kid, photo) VALUES(?, 'talk', ?, '', ?, ?, 'friends', ?, ?)", id, user.id, body.sealed, now(), body.kid, photo?.id ?? ''); if (photo) db.run('UPDATE photos SET post = ? WHERE id = ?', id, photo.id); });
+        return showPost(findPost(id, user), user, true);
+      }
       const kind = KINDS.includes(body.kind) ? body.kind : no(400, 'bad-kind');
       let title = line(body.title, 100), data = '', closes = 0; const text = lines(body.body, 4000);
       if (kind === 'vote') { team(user); closes = Number(body.closes); if (!Number.isFinite(closes) || closes < now() + DAY || closes > now() + 90 * DAY) no(400, 'bad-date'); }
@@ -169,12 +208,12 @@ export function createApi(db, { now = () => Date.now() } = {}) {
       if (!title && kind === 'talk' && text) { const first = text.split('\n')[0]; title = first.length > 80 ? `${first.slice(0, 79).replace(/\s+\S*$/, '')}…` : first; }
       if (!title && kind === 'talk' && body.photo) title = db.get('SELECT alt FROM photos WHERE id = ?', String(body.photo))?.alt.slice(0, 80) ?? '';
       if (!title || (!text && !data && !body.photo)) no(400, 'empty');
-      const photo = body.photo ? db.get("SELECT id FROM photos WHERE id = ? AND owner = ? AND post = ''", String(body.photo), user.id) ?? no(400, 'bad-photo') : null;
+      const photo = body.photo ? db.get("SELECT id FROM photos WHERE id = ? AND owner = ? AND post = '' AND locked = 0", String(body.photo), user.id) ?? no(400, 'bad-photo') : null;
       noSpam(user, `${title} ${text} ${data}`);
       const most = now() - user.created < DAY ? LIMITS.firstDayPosts : LIMITS.posts;
       if (user.role !== 'team' && since('posts', user.id) >= most) no(429, 'enough-today');
       const id = newId();
-      db.together(() => { db.run('INSERT INTO posts(id, kind, author, title, body, data, created, closes, area, photo) VALUES(?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', id, kind, user.id, title, text, data, now(), closes, area, photo?.id ?? ''); if (photo) db.run('UPDATE photos SET post = ? WHERE id = ?', id, photo.id); });
+      db.together(() => { db.run('INSERT INTO posts(id, kind, author, title, body, data, created, closes, area, photo, free) VALUES(?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', id, kind, user.id, title, text, data, now(), closes, area, photo?.id ?? '', body.free === true ? 1 : 0); if (photo) db.run('UPDATE photos SET post = ? WHERE id = ?', id, photo.id); });
       return showPost(findPost(id, user), user, true);
     },
     'GET /posts/:id': ({ user, id, query }) => {
@@ -182,14 +221,16 @@ export function createApi(db, { now = () => Date.now() } = {}) {
       const rows = db.all("SELECT * FROM replies WHERE post = ? AND n > ? AND (hidden = '' OR author = ? OR ?) ORDER BY n LIMIT 51", p.id, after, user?.id ?? '', user?.role === 'team' ? 1 : 0), page = rows.slice(0, 50);
       return { post: showPost(p, user, true), replies: page.map((r) => ({ id: r.id, by: person(r.author), body: r.body, created: r.created, hidden: r.hidden, mine: !!user && user.id === r.author, votes: r.votes, voted: voted(r.id, user) })), next: rows.length > 50 ? page.at(-1).n : 0 };
     },
-    'POST /posts/:id/replies': ({ user, id, body }) => { speaker(user); const p = findPost(id, user), text = lines(body.body, 2000);
+    'POST /posts/:id/replies': ({ user, id, body }) => { speaker(user); const p = findPost(id, user), text = p.circle ? (SEALED.test(body.sealed ?? '') && body.sealed.length <= 9000 ? body.sealed : '') : lines(body.body, 2000);
       if (!text) no(400, 'empty');
-      noSpam(user, text);
+      if (!p.circle) noSpam(user, text);
       if (user.role !== 'team' && since('replies', user.id) >= LIMITS.replies) no(429, 'enough-today');
       return db.together(() => { const rid = newId(); db.run('INSERT INTO replies(id, post, author, body, created) VALUES(?, ?, ?, ?, ?)', rid, p.id, user.id, text, now()); recount(p.id); return { id: rid }; }); },
     // Correcting your own words. The page says that it was changed. A vote can't change once someone voted.
     'PUT /posts/:id': ({ user, id, body }) => { speaker(user); const { table, row } = target(id, user), text = lines(body.body, table === 'posts' ? 4000 : 2000);
       if (row.author !== user.id) no(403, 'not-yours');
+      const locked = table === 'posts' ? row.circle : findPost(row.post, user).circle;
+      if (locked) { if (!SEALED.test(body.sealed ?? '') || body.sealed.length > 16000) no(400, 'bad-copy'); db.run(`UPDATE ${table} SET body = ?${table === 'posts' ? ', edited = 1' : ''} WHERE id = ?`, body.sealed, id); return { ok: true }; }
       if (table === 'replies') { if (!text) no(400, 'empty'); noSpam(user, text); db.run('UPDATE replies SET body = ? WHERE id = ?', text, id); return { ok: true }; }
       if (row.kind === 'vote' && db.get('SELECT 1 FROM ballots WHERE post = ?', id)) no(422, 'votes-cast');
       const title = row.kind === 'recipe' ? row.title : line(body.title, 100); if (!title || (!text && !row.data)) no(400, 'empty');
@@ -208,13 +249,18 @@ export function createApi(db, { now = () => Date.now() } = {}) {
       }); },
     // Photos arrive small and clean: the phone takes out where and when they were made, and the server refuses them if that is still inside.
     'POST /photos': ({ user, body }) => { speaker(user); const alt = line(body.alt, 300), data = typeof body.data === 'string' ? Buffer.from(body.data, 'base64') : Buffer.alloc(0);
+      if (body.locked === true) { // for friends: a sealed text, that even the server can't check
+        if (!SEALED.test(body.data ?? '') || body.data.length > 800000) no(400, 'bad-photo');
+        if (db.get('SELECT count(*) AS n FROM photos WHERE owner = ? AND created > ?', user.id, now() - DAY).n >= 10) no(429, 'enough-today');
+        const id = newId(); db.run("INSERT INTO photos(id, owner, type, alt, locked, data, created) VALUES(?, ?, '', '', 1, ?, ?)", id, user.id, Buffer.from(body.data), now()); return { id };
+      }
       if (!alt) no(400, 'no-alt'); if (data.length > LIMITS.photo) no(413, 'photo-big');
       if (data.length < 100 || data.readUInt16BE(0) !== 0xffd8 || data.includes('Exif\0') || data.includes('http://ns.adobe.com/xap')) no(422, 'bad-photo');
       if (db.get('SELECT count(*) AS n FROM photos WHERE owner = ? AND created > ?', user.id, now() - DAY).n >= 10) no(429, 'enough-today');
       const id = newId(); db.run("INSERT INTO photos(id, owner, type, alt, data, created) VALUES(?, ?, 'image/jpeg', ?, ?, ?)", id, user.id, alt, data, now()); return { id }; },
     // What happened to your own posts since you last looked.
     'GET /news': ({ user }) => { member(user); const since = user.looked;
-      const list = [...db.all("SELECT r.created, r.author, p.id AS post, p.title FROM replies r JOIN posts p ON p.id = r.post WHERE p.author = ?1 AND r.author <> ?1 AND r.hidden = '' ORDER BY r.n DESC LIMIT 30", user.id).map((x) => ({ ...x, what: 'answer' })), ...db.all('SELECT s.created, s.user AS author, p.id AS post, p.title FROM seats s JOIN posts p ON p.id = s.post WHERE p.author = ? ORDER BY s.created DESC LIMIT 30', user.id).map((x) => ({ ...x, what: 'seat' }))].sort((a, b) => b.created - a.created).slice(0, 30);
+      const list = [...db.all("SELECT r.created, r.author, p.id AS post, p.title, p.circle FROM replies r JOIN posts p ON p.id = r.post WHERE p.author = ?1 AND r.author <> ?1 AND r.hidden = '' ORDER BY r.n DESC LIMIT 30", user.id).map((x) => ({ ...x, what: 'answer' })), ...db.all('SELECT s.created, s.user AS author, p.id AS post, p.title, p.circle FROM seats s JOIN posts p ON p.id = s.post WHERE p.author = ? ORDER BY s.created DESC LIMIT 30', user.id).map((x) => ({ ...x, what: 'seat' }))].sort((a, b) => b.created - a.created).slice(0, 30);
       return { fresh: list.filter((x) => x.created > since).length, news: list.map(({ author, ...x }) => ({ ...x, by: person(author), fresh: x.created > since })) }; },
     'POST /news': ({ user }) => { member(user); db.run('UPDATE users SET looked = ? WHERE id = ?', now(), user.id); return { ok: true }; },
     'DELETE /posts/:id': ({ user, id }) => { member(user); const { table, row } = target(id, user);
@@ -266,7 +312,7 @@ export function createApi(db, { now = () => Date.now() } = {}) {
   return {
     who, routes,
     // Only photos of posts that everyone may see.
-    photo: (id) => (isId(id) ? db.get("SELECT f.type, f.data FROM photos f JOIN posts p ON p.id = f.post WHERE f.id = ? AND p.hidden = ''", id) : undefined),
+    photo: (id) => (isId(id) ? db.get("SELECT f.type, f.data FROM photos f JOIN posts p ON p.id = f.post WHERE f.id = ? AND f.locked = 0 AND p.hidden = '' AND p.circle = ''", id) : undefined),
     handle({ method, path, query = new URLSearchParams(), body = {}, token = '' }) {
       const parts = path.split('/').slice(1);
       const r = table.find((x) => x.method === method && x.parts.length === parts.length && x.parts.every((p, i) => p === ':id' || p === parts[i]));

@@ -24,7 +24,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '',
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -92,6 +92,13 @@ export function clean(raw) {
   // Earlier versions kept points per idea, or three picks. Each of those is now simply one vote.
   const refs = (v) => { const seen = new Set(); return (Array.isArray(v) ? v : []).map((x) => ({ id: plain(x).id, name: text(plain(x).name, 100) })).filter((x) => isId(x.id) && x.name && !seen.has(x.id) && seen.add(x.id)).slice(0, 200); };
   s.follows = refs(r.follows); s.keeps = refs(r.keeps);
+  const B64 = /^[A-Za-z0-9+/]+=*$/, keys = (v) => Object.fromEntries(Object.entries(plain(v)).filter(([k, x]) => isId(k) && typeof x === 'string' && x.length === 44 && B64.test(x)).slice(-200));
+  const pair = plain(r.pair), circle = plain(r.circle);
+  if (typeof pair.pub === 'string' && pair.pub.length === 88 && B64.test(pair.pub) && typeof pair.priv === 'string' && pair.priv.length < 400 && B64.test(pair.priv)) s.pair = { pub: pair.pub, priv: pair.priv };
+  s.rings = keys(r.rings);
+  if (isId(circle.kid) && s.rings[circle.kid]) s.circle = { kid: circle.kid };
+  s.friends = (Array.isArray(r.friends) ? r.friends : []).map(plain).filter((f) => isId(f.id) && typeof f.pub === 'string' && f.pub.length === 88 && B64.test(f.pub)).slice(0, 1000).map((f) => ({ id: f.id, name: text(f.name, 24), pub: f.pub, keys: keys(f.keys), sure: f.sure === true }));
+  s.diary = (Array.isArray(r.diary) ? r.diary : []).map(plain).filter((d) => isId(d.id) && typeof d.body === 'string' && d.body.trim()).slice(-300).map((d) => ({ id: d.id, at: whole(d.at, 0, 8.64e15, 0), body: d.body.slice(0, 4000) }));
   if (['light', 'dark'].includes(r.look)) s.look = r.look;
   s.picks = slugs(Array.isArray(r.picks) ? r.picks : r.strategy ? Object.keys(plain(r.strategy)) : r.votes, 50);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;

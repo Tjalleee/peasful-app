@@ -4,6 +4,7 @@ import { openDb } from '../server/db.mjs';
 import { createApi } from '../server/api.mjs';
 import { createWeb } from '../server/http.mjs';
 import { createNet, newKey, readKey, showKey } from '../js/net.js';
+import { boxFor, checkNumber, lockPost, newCircle, newPair, openBox, openPost } from '../js/circle.js';
 import { mergeStates } from '../js/merge.js';
 import { clean, createStore, empty } from '../js/store.js';
 import { lockFile, openFile, sendBackup } from '../server/backup.mjs';
@@ -89,7 +90,7 @@ test('one vote per person, for posts and answers, and the writer gets one Ripe',
 test('a profile shows points and a badge people can hide, and nothing private', () => {
   const { db, ask, person } = setup(), u = person('Mira'), quiet = person();
   db.run('UPDATE users SET supporter = 1 WHERE id = ?', u.id); assert.equal(ask(null, 'GET', `/people/${u.id}`).supporter, true); ask(u, 'POST', '/account/badge', { on: false }); const p = ask(null, 'GET', `/people/${u.id}`); assert.equal(p.supporter, false);
-  assert.deepEqual(Object.keys(p).sort(), ['created', 'id', 'name', 'points', 'posts', 'show', 'supporter', 'team', 'words']); refuses(() => ask(null, 'GET', `/people/${quiet.id}`), 'not-found');
+  assert.deepEqual(Object.keys(p).sort(), ['created', 'handle', 'id', 'name', 'points', 'posts', 'pub', 'show', 'supporter', 'team', 'words']); refuses(() => ask(null, 'GET', `/people/${quiet.id}`), 'not-found');
 });
 
 test('a plain vote: one person, one vote, and no peeking', () => {
@@ -209,4 +210,30 @@ test('a server backup is locked, and opens again', async () => {
 test('a thought needs no title, and people choose how their profile looks', () => {
   const { ask, person } = setup(), u = person('Mira'); assert.equal(ask(u, 'POST', '/posts', { kind: 'talk', body: 'Soup again today.\nNo regrets.' }).title, 'Soup again today.'); refuses(() => ask(u, 'POST', '/posts', { kind: 'question', body: 'x' }), 'empty');
   ask(u, 'POST', '/account/profile', { words: 'I like soup', show: 'grid' }); const p = ask(null, 'GET', `/people/${u.id}`); assert.equal(p.show, 'grid'); assert.equal(p.words, 'I like soup'); refuses(() => ask(u, 'POST', '/account/profile', { show: 'loud' }), 'bad-choice');
+});
+
+const sealed = (n = 60) => `${'A'.repeat(16)}.${'B'.repeat(n)}`, PUB = `${'C'.repeat(87)}=`, KID = 'a'.repeat(16);
+test('usernames are unique, and nobody can pretend to be the team', () => {
+  const { ask, person } = setup(), u = person('Mira'), v = person('Jonas');
+  assert.equal(ask(u, 'POST', '/account/handle', { handle: '@Mira_Cooks' }).handle, 'mira_cooks'); refuses(() => ask(v, 'POST', '/account/handle', { handle: 'MIRA_cooks' }), 'handle-taken'); refuses(() => ask(v, 'POST', '/account/handle', { handle: 'peasful_team' }), 'handle-taken');
+  for (const x of ['ab', 'a b c', '<b>', 'x'.repeat(21), '']) refuses(() => ask(v, 'POST', '/account/handle', { handle: x }), 'bad-handle');
+  assert.equal(ask(null, 'GET', '/handle/Mira_cooks').id, u.id); refuses(() => ask(null, 'GET', '/handle/nobody'), 'no-such-person');
+});
+test('friends posts reach friends only: not strangers, not the team, not after goodbye', () => {
+  const { db, ask, api, person } = setup(), u = person('Mira'), f = person('Jonas'), x = person('Ada'), t = person('Boss'); db.run("UPDATE users SET role = 'team' WHERE id = ?", t.id); for (const p of [u, f, x]) ask(p, 'POST', '/account/pub', { pub: PUB });
+  ask(u, 'POST', `/friends/${f.id}`, { kid: KID, box: sealed() }); refuses(() => ask(f, 'GET', '/friends/posts') && ask(f, 'POST', `/boxes/${u.id}`, { kid: KID, box: sealed() }), 'not-friends'); assert.equal(ask(f, 'GET', '/friends').friends[0].state, 'asked-you'); assert.deepEqual(ask(f, 'GET', '/friends').friends[0].boxes, []);
+  const photo = ask(u, 'POST', '/photos', { locked: true, data: sealed(500) }).id, p = ask(u, 'POST', '/posts', { circle: 'friends', kid: KID, sealed: sealed(), photo });
+  assert.equal(ask(f, 'GET', '/friends/posts').posts.length, 0); refuses(() => ask(f, 'GET', `/posts/${p.id}`), 'not-found');
+  assert.equal(ask(f, 'POST', `/friends/${u.id}`, { kid: KID, box: sealed() }).state, 'friend'); assert.equal(ask(f, 'GET', '/friends/posts').posts.length, 1); assert.equal(ask(f, 'GET', `/locked/${photo}`).data, sealed(500)); ask(f, 'POST', `/posts/${p.id}/replies`, { sealed: sealed() }); refuses(() => ask(f, 'POST', `/posts/${p.id}/replies`, { body: 'open words' }), 'empty');
+  const r = ask(u, 'GET', `/posts/${p.id}`).replies[0].id;
+  for (const who of [null, x, t]) { refuses(() => ask(who, 'GET', `/posts/${p.id}`), 'not-found'); if (who) { refuses(() => ask(who, 'GET', `/locked/${photo}`), 'not-found'); for (const id of [p.id, r]) { refuses(() => ask(who, 'POST', `/votes/${id}`, { on: true }), 'not-found'); refuses(() => ask(who, 'POST', `/report/${id}`, { reason: 'spam' }), 'not-found'); } refuses(() => ask(who, 'POST', `/posts/${p.id}/replies`, { sealed: sealed() }), 'not-found'); } }
+  assert.equal(api.photo(photo), undefined); assert.equal(ask(t, 'GET', '/posts').posts.length, 0); assert.equal(ask(f, 'GET', `/people/${u.id}`).posts.length, 0); assert.equal(ask(t, 'GET', '/posts', {}, `by=${u.id}`).posts.length, 0); refuses(() => ask(t, 'POST', `/team/check/${p.id}`, { hide: true, why: 'x' }), 'not-found');
+  ask(u, 'DELETE', `/friends/${f.id}`); refuses(() => ask(f, 'GET', `/posts/${p.id}`), 'not-found'); refuses(() => ask(f, 'GET', `/locked/${photo}`), 'not-found'); assert.equal(db.all('SELECT * FROM boxes').length, 0);
+});
+test('boxes open for the right friend only, and locked posts can’t change hands', async () => {
+  const [a, b, c] = await Promise.all([newPair(), newPair(), newPair()]), ring = newCircle(), box = await boxFor(a, b.pub, ring);
+  assert.equal(await openBox(b, a.pub, ring.kid, box), ring.key); await assert.rejects(openBox(c, a.pub, ring.kid, box)); await assert.rejects(openBox(b, c.pub, ring.kid, box), 'someone else can’t claim to have sent it'); await assert.rejects(openBox(b, a.pub, newCircle().kid, box));
+  const post = await lockPost(ring.key, 'mira', { body: 'soup' }); assert.deepEqual(await openPost(ring.key, 'mira', post), { body: 'soup' }); await assert.rejects(openPost(ring.key, 'jonas', post)); await assert.rejects(openPost(newCircle().key, 'mira', post)); assert.ok(!post.includes('soup'));
+  assert.equal(await checkNumber(a.pub, b.pub), await checkNumber(b.pub, a.pub)); assert.notEqual(await checkNumber(a.pub, b.pub), await checkNumber(a.pub, c.pub)); assert.match(await checkNumber(a.pub, b.pub), /^(\d{5} ){5}\d{5}$/);
+  const s = clean({ pair: a, rings: { [ring.kid]: ring.key }, circle: { kid: ring.kid }, friends: [{ id: 'b'.repeat(16), name: 'J', pub: b.pub, keys: { [ring.kid]: ring.key, bad: 1 } }, { id: 'x' }] }); assert.deepEqual(s.pair, a); assert.equal(s.circle.kid, ring.kid); assert.equal(s.friends.length, 1); assert.deepEqual(clean(s), s);
 });

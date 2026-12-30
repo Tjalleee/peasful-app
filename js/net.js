@@ -1,6 +1,7 @@
 // The optional account. It has no email and no password: only a key that is made on this device.
 // From that key come two things: a token to sign in, and a lock for the data. The server never gets the key or the lock.
 import { SERVER } from './config.js';
+import { boxFor, newCircle, newPair, openBox } from './circle.js';
 import { mergeStates, same } from './merge.js';
 import { mergePods } from './pod.js';
 import { clean, cleanPod } from './store.js';
@@ -88,16 +89,40 @@ export function createNet({ storage, store, server = SERVER, fetcher = (...a) =>
       try { await call('PUT', `/room/${room}`, { v: far.v, data: await seal(key, next) }); return; } catch (e) { if (e.message !== 'newer') throw e; }
     }
   }
+  // Friends: make our own keys once, open the boxes others gave us, and give ours to everyone we said yes to.
+  let list = [];
+  const freshCircle = (s) => { const c = newCircle(); s.rings[c.kid] = c.key; s.circle = { kid: c.kid }; };
+  async function syncFriends() {
+    if (!store.get().pair) { const pair = await newPair(); store.update((s) => { s.pair ??= pair; }, true); again = true; }
+    if (!store.get().circle) { store.update(freshCircle, true); again = true; }
+    me ??= await call('GET', '/account');
+    const { pair } = store.get(); if (me.pub !== pair.pub) me = await call('POST', '/account/pub', { pub: pair.pub });
+    const before = list; list = (await call('GET', '/friends')).friends;
+    if (before.map((f) => f.id + f.state).join() !== list.map((f) => f.id + f.state).join()) setTimeout(changed); // someone asked, or said yes
+    const yes = list.filter((f) => f.state === 'friend'), known = structuredClone(store.get().friends);
+    // Someone said goodbye: from now on we lock with a new key.
+    const gone = known.filter((f) => !yes.some((x) => x.id === f.id)), next = known.filter((f) => !gone.includes(f));
+    for (const f of yes) {
+      let mine = next.find((x) => x.id === f.id);
+      if (!mine) next.push(mine = { id: f.id, name: f.name, pub: f.pub, keys: {}, sure: false });
+      f.changed = mine.pub !== f.pub; if (f.changed) continue; // their key is not the one we know: we stop and show it
+      mine.name = f.name;
+      for (const b of f.boxes) if (!mine.keys[b.kid]) try { mine.keys[b.kid] = await openBox(pair, f.pub, b.kid, b.box); } catch { /* not meant for us */ }
+    }
+    if (gone.length || !same(next, store.get().friends)) { store.update((s) => { s.friends = next; if (gone.length) freshCircle(s); }, true); again = true; changed(); }
+    const s = store.get(), circle = { kid: s.circle.kid, key: s.rings[s.circle.kid] };
+    for (const f of yes) if (!f.changed && !f.given.includes(circle.kid)) await call('POST', `/boxes/${f.id}`, { kid: circle.kid, box: await boxFor(s.pair, f.pub, circle) });
+  }
   async function run() {
     try {
-      await ready(); do { again = false; await syncCopy(); await syncPod(); } while (again && saved);
+      await ready(); do { again = false; await syncCopy(); await syncPod(); await syncFriends(); } while (again && saved);
       state = { at: Date.now(), error: '' };
     } catch (e) {
       if (e.message === 'sign-in') { forget(); state = { at: 0, error: 'signed-out' }; changed(); return; } // the code was changed on another device, or the account is gone
       state = { ...state, error: e instanceof NetError ? e.message : 'broken' };
     }
   }
-  const forget = () => { saved = null; token = ''; lock = null; me = null; state = { at: 0, error: '' }; keep(); };
+  const forget = () => { list = []; saved = null; token = ''; lock = null; me = null; state = { at: 0, error: '' }; keep(); };
   return {
     open: () => !!server, on: () => !!saved, key: () => saved?.key ?? '', me: () => me, state: () => state, call,
     sync() { if (!server || !saved) return Promise.resolve(); if (busy) { again = true; return busy; } busy = run().finally(() => { busy = null; }); return busy; },
@@ -117,6 +142,9 @@ export function createNet({ storage, store, server = SERVER, fetcher = (...a) =>
       await call('POST', '/account/token', { token: t, v: far.v, data: await seal(l, next) });
       saved = { key, secret, base: structuredClone(next) }; token = t; lock = l; keep();
     },
+    friends: () => list,
+    async befriend(id) { const f = list.find((x) => x.id === id), pub = f?.pub ?? (await call('GET', `/people/${id}`)).pub; if (!pub) throw new NetError('not-ready'); const s = store.get(), kid = s.circle.kid, r = await call('POST', `/friends/${id}`, { kid, box: await boxFor(s.pair, pub, { kid, key: s.rings[kid] }) }); await this.sync(); return r; },
+    async unfriend(id) { await call('DELETE', `/friends/${id}`); await this.sync(); },
     async load() { if (saved) me = await call('GET', '/account'); return me; },
     set: (v) => { me = v; }, forget,
     async erase() { await call('DELETE', '/account'); forget(); },

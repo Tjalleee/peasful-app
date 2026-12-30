@@ -8,7 +8,7 @@ export const same = (a, b) => {
   const ka = Object.keys(a), kb = Object.keys(b);
   return ka.length === kb.length && ka.every((k) => Object.hasOwn(b, k) && same(a[k], b[k]));
 };
-const WHOLE = ['plan', 'challenge']; // a mix of two plans is no plan
+const WHOLE = ['plan', 'challenge', 'pair', 'circle']; // a mix of two plans is no plan
 const blank = (v) => v === null || v === undefined || v === '' || v === false;
 const COUNTS = ['peas', 'meals'];
 

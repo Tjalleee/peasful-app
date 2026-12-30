@@ -563,4 +563,220 @@ Um die Welt, selbst gemacht, Spiel mit Farbe und mehr
 I want this
 Dit wil ik
 Will ich
+
+My friends
+Mijn vrienden
+Meine Freunde
+
+Only me
+Alleen ik zelf
+Nur für mich
+
+Everyone
+Iedereen
+Alle
+
+Friends
+Vrienden
+Freunde
+
+Friends, someone is asking
+Vrienden, iemand vraagt iets
+Freunde, jemand fragt an
+
+For friends, {}
+Voor vrienden, {}
+Für Freunde, {}
+
+A username has # to # letters, numbers or _.
+Een gebruikersnaam heeft # tot # letters, cijfers of _.
+Ein Benutzername hat # bis # Buchstaben, Zahlen oder _.
+
+That username is taken. Try another one.
+Die gebruikersnaam is al bezet. Probeer een andere.
+Dieser Benutzername ist vergeben. Versuch einen anderen.
+
+We know nobody with that username.
+We kennen niemand met die gebruikersnaam.
+Wir kennen niemanden mit diesem Benutzernamen.
+
+This person has to open the app once more before you can become friends.
+Deze persoon moet de app nog een keer openen voordat jullie vrienden kunnen worden.
+Diese Person muss die App noch einmal öffnen, bevor ihr Freunde werden könnt.
+
+You are not friends any more.
+Jullie zijn geen vrienden meer.
+Ihr seid keine Freunde mehr.
+
+This was written before you were friends, so it stays closed.
+Dit is geschreven voordat jullie vrienden waren, dus het blijft dicht.
+Das wurde geschrieben, bevor ihr Freunde wart, deshalb bleibt es zu.
+
+Notes only you can read. A good place for how a dish turned out.
+Notities die alleen jij kunt lezen. Een goede plek voor hoe een gerecht uitpakte.
+Notizen, die nur du lesen kannst. Ein guter Ort dafür, wie ein Gericht gelungen ist.
+
+Nothing from your friends yet. Only you and they can read what is here.
+Nog niets van je vrienden. Alleen jij en zij kunnen lezen wat hier staat.
+Noch nichts von deinen Freunden. Nur du und sie können lesen, was hier steht.
+
+You may use this photo too, under CC BY-SA #, with the name of the maker.
+Jij mag deze foto ook gebruiken, onder CC BY-SA #, met de naam van de maker.
+Du darfst dieses Foto auch nutzen, unter CC BY-SA #, mit dem Namen der Person, die es gemacht hat.
+
+This photo belongs to its maker. Ask before you use it.
+Deze foto is van de maker. Vraag het voordat je hem gebruikt.
+Dieses Foto gehört der Person, die es gemacht hat. Frag, bevor du es nutzt.
+
+Only friends of the writer can read this.
+Alleen vrienden van de schrijver kunnen dit lezen.
+Nur Freunde der schreibenden Person können das lesen.
+
+Who can see it?
+Wie mag het zien?
+Wer darf es sehen?
+
+Anyone can read it, also without an account.
+Iedereen kan het lezen, ook zonder account.
+Alle können es lesen, auch ohne Konto.
+
+Locked on your phone. Only friends can open it, not even we can.
+Op je telefoon vergrendeld. Alleen vrienden kunnen het openen, zelfs wij niet.
+Auf deinem Handy verschlüsselt. Nur Freunde können es öffnen, nicht einmal wir.
+
+A note in your own locked copy.
+Een notitie in je eigen vergrendelde kopie.
+Eine Notiz in deiner eigenen verschlüsselten Kopie.
+
+Others may use this photo too, with my name
+Anderen mogen deze foto ook gebruiken, met mijn naam
+Andere dürfen dieses Foto auch nutzen, mit meinem Namen
+
+Post it for everyone
+Plaatsen voor iedereen
+Für alle veröffentlichen
+
+Share with my friends
+Delen met mijn vrienden
+Mit meinen Freunden teilen
+
+Keep it for myself
+Voor mezelf bewaren
+Für mich behalten
+
+Your recipes are free to share. Your words and photos stay yours. <0>House rules</0>
+Je recepten mag iedereen delen. Je woorden en foto's blijven van jou. <0>Huisregels</0>
+Deine Rezepte dürfen alle teilen. Deine Worte und Fotos bleiben deine. <0>Hausregeln</0>
+
+Kept for yourself.
+Voor jezelf bewaard.
+Für dich behalten.
+
+Shared with your friends.
+Gedeeld met je vrienden.
+Mit deinen Freunden geteilt.
+
+Your username, to find you
+Je gebruikersnaam, zodat ze je vinden
+Dein Benutzername, damit man dich findet
+
+You are friends
+Jullie zijn vrienden
+Ihr seid Freunde
+
+You asked to be friends. Now it is their turn.
+Je hebt gevraagd om vrienden te worden. Nu is de ander aan de beurt.
+Du hast gefragt, ob ihr Freunde sein wollt. Jetzt ist die andere Person dran.
+
+Say yes, become friends
+Zeg ja, word vrienden
+Ja sagen, Freunde werden
+
+Ask to be friends
+Vraag om vrienden te worden
+Freundschaft anfragen
+
+Friends say yes to each other. Then you can read each other's friends posts, and nobody else can.
+Vrienden zeggen ja tegen elkaar. Dan kunnen jullie elkaars berichten voor vrienden lezen, en niemand anders.
+Freunde sagen Ja zueinander. Dann könnt ihr die Beiträge für Freunde voneinander lesen, und niemand sonst.
+
+Someone is asking
+Iemand vraagt je
+Jemand fragt dich
+
+Yes, become friends
+Ja, word vrienden
+Ja, Freunde werden
+
+Find someone by username
+Zoek iemand op gebruikersnaam
+Jemanden über den Benutzernamen finden
+
+Yours is <0>{}</0>
+Die van jou is <0>{}</0>
+Deiner ist <0>{}</0>
+
+<0>Their key has changed.</0> That can happen, but it can also be someone in between. We share nothing new until you remove them and become friends again.
+<0>Hun sleutel is veranderd.</0> Dat kan gebeuren, maar er kan ook iemand tussen zitten. We delen niets nieuws tot je ze verwijdert en jullie opnieuw vrienden worden.
+<0>Der Schlüssel hat sich geändert.</0> Das kann vorkommen, aber es kann auch jemand dazwischen sitzen. Wir teilen nichts Neues, bis du die Person entfernst und ihr neu Freunde werdet.
+
+Read these numbers to each other, on the phone or side by side. The same on both? Then nobody sits in between.
+Lees elkaar deze cijfers voor, aan de telefoon of naast elkaar. Bij allebei hetzelfde? Dan zit er niemand tussen.
+Lest euch diese Zahlen vor, am Telefon oder nebeneinander. Bei beiden gleich? Dann sitzt niemand dazwischen.
+
+We compared them, and they are the same
+We hebben ze vergeleken, en ze zijn hetzelfde
+Wir haben sie verglichen, und sie sind gleich
+
+Checked. See the numbers
+Gecontroleerd. Bekijk de cijfers
+Geprüft. Zahlen ansehen
+
+Check that it is really them
+Controleer of zij het echt zijn
+Prüfen, ob sie es wirklich ist
+
+<0>Stop being friends?</0> They keep what they already saw. New posts stay closed for them.
+<0>Geen vrienden meer zijn?</0> Ze houden wat ze al zagen. Nieuwe berichten blijven dicht voor ze.
+<0>Freundschaft beenden?</0> Was die Person schon gesehen hat, behält sie. Neue Beiträge bleiben für sie zu.
+
+Yes, stop
+Ja, stoppen
+Ja, beenden
+
+Stay friends
+Vrienden blijven
+Freunde bleiben
+
+Stop being friends
+Stop met vrienden zijn
+Freundschaft beenden
+
+No friends here yet. Who would you like to cook with?
+Hier nog geen vrienden. Met wie zou je willen koken?
+Noch keine Freunde hier. Mit wem würdest du gern kochen?
+
+You asked
+Jij vroeg
+Du hast gefragt
+
+Take it back
+Trek het in
+Zurücknehmen, bitte
+
+You are friends now.
+Jullie zijn nu vrienden.
+Ihr seid jetzt Freunde.
+
+Asked. You will see it here when they say yes.
+Gevraagd. Je ziet het hier als ze ja zeggen.
+Gefragt. Du siehst es hier, wenn sie Ja sagt.
+
+Your post for friends
+Je bericht voor vrienden
+Dein Beitrag für Freunde
+
+What you share with friends is locked on your phone. Only friends can open it. The server does see who is friends with whom, and when something was posted.
+Wat je met vrienden deelt, wordt op je telefoon vergrendeld. Alleen vrienden kunnen het openen. De server ziet wel wie met wie bevriend is, en wanneer er iets is geplaatst.
+Was du mit Freunden teilst, wird auf deinem Handy verschlüsselt. Nur Freunde können es öffnen. Der Server sieht aber, wer mit wem befreundet ist und wann etwas gepostet wurde.
 `;
