@@ -6,6 +6,7 @@ COPY css ./css
 COPY fonts ./fonts
 COPY icons ./icons
 COPY server ./server
+COPY site ./site
 RUN mkdir /data && chown node /data
 USER node
 ENV DATA=/data/peasful.db HOST=0.0.0.0 PORT=8090

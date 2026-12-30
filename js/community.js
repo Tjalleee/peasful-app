@@ -14,6 +14,7 @@ const HEAR = { answer: 'Answers to my posts', seat: 'Guests at my dinners', ask:
 const STATUS = { looking: 'We are looking into it', planned: 'Planned', built: 'Built', no: 'Not now' };
 export const REASONS = { unkind: 'Unkind or hurtful', animals: 'Not plant-based', unsafe: 'Unsafe food or health advice', spam: 'Spam or selling', private: 'Shares private details', illegal: 'Against the law', other: 'Something else' };
 export const ERRORS = {
+  'reading-only': 'We are fixing something. You can read everything, and write again soon. What you do on this phone is kept.',
   offline: "We can't reach the server. Check your connection and try again.", closed: 'Accounts are not open yet.', 'bad-key': "That key isn't complete. Check every letter and number.", 'unknown-key': "That key and code don't open an account.",
   'sign-in': 'This account no longer exists.', 'name-first': 'Choose a name first.', 'name-taken': 'Please pick another name.', 'no-name': 'Please fill in a name.', 'enough-today': 'That is enough for today. You can go on tomorrow.', 'slow-down': 'A bit too fast. Wait a minute and try again.',
   'links-later': 'New accounts can add links after one day.', animals: 'Recipes here are fully plant-based. Please check the ingredients.', 'vote-closed': 'This vote is closed.',

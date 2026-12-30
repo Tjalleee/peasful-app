@@ -34,6 +34,7 @@ header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
 .cloth{height:64px;margin-top:60px;background:repeating-linear-gradient(90deg,var(--tomato) 0 32px,#fff 32px 64px);clip-path:polygon(0 0,100% 0,100% 60%,97.5% 100%,95% 60%,92.5% 100%,90% 60%,87.5% 100%,85% 60%,82.5% 100%,80% 60%,77.5% 100%,75% 60%,72.5% 100%,70% 60%,67.5% 100%,65% 60%,62.5% 100%,60% 60%,57.5% 100%,55% 60%,52.5% 100%,50% 60%,47.5% 100%,45% 60%,42.5% 100%,40% 60%,37.5% 100%,35% 60%,32.5% 100%,30% 60%,27.5% 100%,25% 60%,22.5% 100%,20% 60%,17.5% 100%,15% 60%,12.5% 100%,10% 60%,7.5% 100%,5% 60%,2.5% 100%,0 60%)}
 .animals{background:var(--sun)}.animals>div{background:#2461A6;overflow:clip;color:#fff;padding:70px 0 0}.animals p{margin-top:18px;font-size:1.25rem}.animals svg{display:block;width:100%;height:auto;margin-top:20px}
 .soil{background:var(--soil);color:#fff;padding:0 0 60px}.soil>svg{display:block;width:100%;height:auto}.roots{display:grid;gap:34px;margin-top:44px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.roots h3{font-size:1.7rem;color:var(--pea);margin-bottom:8px}
+#letter{margin-top:80px;display:grid;gap:18px}#letter[hidden]{display:none}#letter div{display:grid;gap:8px;max-width:420px}#letter label{font-weight:600}#letter input,#letter select{font:inherit;min-height:54px;border:0;border-radius:14px;padding:0 16px;background:#fff;color:var(--ink);width:100%}#letter button{font:inherit;font-weight:600;min-height:56px;border:0;border-radius:28px;background:var(--pea);color:var(--ink);margin-top:10px;cursor:pointer}.no{position:absolute;left:-9999px}
 footer{padding-top:60px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{min-height:44px;display:inline-flex;align-items:center}
 @keyframes sway{50%{transform:rotate(2.5deg)}}.hop{animation:hop .5s}@keyframes hop{40%{transform:translateY(-22px) rotate(-4deg)}}.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite}.veg g{transform-box:fill-box;transform-origin:50% 100%}
 @media(min-width:820px){.table .wrap{grid-template-columns:1fr 1.25fr}.scene{margin-top:-190px}}
@@ -103,9 +104,23 @@ footer{padding-top:60px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{min-he
 <div><h3>Yours alone</h3><p>It works without an account. If you make one, your notes are locked before they leave your phone.</p></div>
 <div><h3>Made by all of us</h3><p>The recipes belong to everyone. One person, one vote on what we build next.</p></div>
 <div><h3>Honest</h3><p>Every fact has a source, also the ones that don't flatter us.</p></div></div>
+<form id="letter" hidden><h2>Something tasty in your mail</h2><p>One letter a month at most: a recipe, a fun challenge and what is new. No tracking, and you can leave with one tap.</p><div><label for="mail">Your email address</label><input id="mail" type="email" name="mail" required maxlength="200" autocomplete="email"><input class="no" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label for="lang">Language</label><select id="lang"><option value="en">English</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select><button>Send me the letter</button></div><p role="status" id="mailed"></p></form>
 <footer><p>The first version is being tested. It opens to everyone soon.</p><a href="https://github.com/Tjalleee/peasful-app">See how it is made</a></footer></div></section>
 </main>
 <script>
+// The newsletter shows only where a server can really handle it.
+const form = document.getElementById('letter');
+fetch('/api/status').then((r) => r.json()).then((s) => { form.hidden = !s.letter; }).catch(() => {});
+document.getElementById('lang').value = ['nl', 'de'].find((l) => navigator.language.startsWith(l)) ?? 'en';
+form.addEventListener('submit', async (e) => {
+  e.preventDefault(); const b = form.querySelector('button'), out = document.getElementById('mailed'), mail = form.mail.value.trim().toLowerCase(), at = Date.now(); b.disabled = true; out.textContent = 'One moment…';
+  try {
+    let n = 0; for (;; n++) { const h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${mail}|${at}|${n}`))); if (!h[0] && h[1] < 2) break; }
+    const r = await fetch('/api/letter', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mail, at, n, lang: form.lang.value, website: form.website.value }) });
+    out.textContent = r.ok ? 'Look in your mailbox. Press the button in our mail and you are on the list.' : 'That did not work. Check the address and try again.';
+  } catch { out.textContent = 'We can\'t reach the server. Try again later.'; }
+  b.disabled = false;
+});
 const say = document.getElementById('say');
 function talk(v) { say.textContent = v.dataset.say; const g = v.querySelector('g'); g.classList.remove('hop'); void g.getBoundingClientRect(); g.classList.add('hop'); }
 for (const v of document.querySelectorAll('.veg')) { v.addEventListener('click', () => talk(v)); v.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); talk(v); } }); }

@@ -911,4 +911,8 @@ Die KI-Werkzeuge und Menschen, die die App bauen.
 If you choose messages on your phone, Apple, Google or Mozilla pass them on. They see that Peasful rings, not why. We keep the address of your phone's mailbox and your time zone for it.
 Als je meldingen op je telefoon kiest, geeft Apple, Google of Mozilla ze door. Zij zien dat Peasful aanbelt, niet waarom. We bewaren daarvoor het adres van de brievenbus van je telefoon en je tijdzone.
 Wenn du Nachrichten auf dem Handy auswählst, leiten Apple, Google oder Mozilla sie weiter. Sie sehen, dass Peasful klingelt, nicht warum. Wir speichern dafür die Adresse des Briefkastens deines Handys und deine Zeitzone.
+
+We are fixing something. You can read everything, and write again soon. What you do on this phone is kept.
+We zijn iets aan het herstellen. Je kunt alles lezen, en straks weer schrijven. Wat je op deze telefoon doet, blijft bewaard.
+Wir reparieren etwas. Du kannst alles lesen und bald wieder schreiben. Was du auf diesem Handy machst, bleibt erhalten.
 `;

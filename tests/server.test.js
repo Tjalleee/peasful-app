@@ -2,6 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { openDb } from '../server/db.mjs';
 import { createApi } from '../server/api.mjs';
+import { createFollower, createLeader } from '../server/mirror.mjs';
+import { createLetter, newLetterKeys, openAddress, worked } from '../server/letter.mjs';
+import { isMail, message } from '../server/mail.mjs';
 import { newVapid, ring } from '../server/push.mjs';
 import { createWeb } from '../server/http.mjs';
 import { createNet, newKey, readKey, showKey } from '../js/net.js';
@@ -252,4 +255,29 @@ test('a push message carries no words', async () => {
   const [, t, k] = /^vapid t=(.*), k=(.*)$/.exec(sent.headers.authorization), [head, body, sig] = t.split('.'), raw = Buffer.from(k, 'base64url'), key = await crypto.subtle.importKey('raw', raw, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);
   assert.ok(await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, Buffer.from(sig, 'base64url'), Buffer.from(`${head}.${body}`))); assert.equal(JSON.parse(Buffer.from(body, 'base64url')).aud, 'https://fcm.googleapis.com');
   assert.equal(await ring('https://fcm.googleapis.com/x', v, 'https://x.y', async () => ({ status: 410 })), false);
+});
+
+test('the second server follows every change, also after trouble, and only listens to its leader', async () => {
+  const a = openDb(), b = openDb(), key = 'k'.repeat(24), api = createApi(a), ask = (u, method, path, body) => api.handle({ method, path, body, token: u ?? '' }); let up = true, lose = false; const f = createFollower(b, { key });
+  const lead = createLeader(a, { url: 'https://second', key, log: () => {}, fetcher: async (_, o) => { if (!up) throw new Error('down'); const status = f.take(o.headers, o.body); if (lose) { lose = false; throw new Error('answer lost'); } return { status, ok: status === 200 }; } });
+  const T = 'a'.repeat(64), me = ask(null, 'POST', '/account', { token: T }), same = () => { for (const t of ['users', 'posts', 'replies', 'copies', 'photos']) assert.deepEqual(b.all(`SELECT * FROM ${t}`), a.all(`SELECT * FROM ${t}`), t); };
+  await lead.send(); same(); ask(T, 'POST', '/account/name', { name: 'Mira', agreed: true }); const p = ask(T, 'POST', '/posts', { kind: 'talk', title: 'Soup', body: 'x' }); ask(T, 'POST', `/posts/${p.id}/replies`, { body: 'y' }); ask(T, 'PUT', '/copy', { v: 0, data: 'locked' }); ask(T, 'POST', '/photos', { alt: 'x', data: Buffer.concat([Buffer.from([0xff, 0xd8]), Buffer.alloc(200)]).toString('base64') }); await lead.send(); same(); assert.equal(b.all('SELECT * FROM posts').length, 1);
+  up = false; ask(T, 'POST', '/posts', { kind: 'talk', title: 'Two', body: 'x' }); await lead.send(); up = true; ask(T, 'DELETE', `/posts/${p.id}`); await lead.send(); await lead.send(); same();
+  lose = true; ask(T, 'POST', '/account/name', { name: 'Ada' }); await lead.send(); await lead.send(); same(); const g = createFollower(b, { key }); assert.equal(g.take({ 'x-at': String(Date.now()), 'x-sign': 'f'.repeat(64) }, Buffer.from('x')), 401);
+  b.raw.exec('DELETE FROM posts'); ask(T, 'DELETE', '/account'); await lead.send(); await lead.send(); await lead.send(); same(); assert.ok(me.id);
+});
+test('the second server reads, and never writes', async () => {
+  const db = openDb(), web = createWeb(createApi(db), { follower: createFollower(db, { key: 'k'.repeat(24) }) }); await new Promise((ok) => web.listen(0, '127.0.0.1', ok)); const at = `http://127.0.0.1:${web.address().port}/api`;
+  try { assert.equal((await (await fetch(`${at}/status`)).json()).role, 'second'); const r = await fetch(`${at}/account`, { method: 'POST', body: JSON.stringify({ token: 'a'.repeat(64) }) }); assert.equal(r.status, 503); assert.equal((await fetch(`${at}/mirror`, { method: 'POST', body: 'x' })).status, 401); } finally { web.closeAllConnections(); web.close(); }
+});
+test('the newsletter: only after a yes, unreadable on the server, and gone with one tap', async () => {
+  const db = openDb(), keys = newLetterKeys(), mails = []; let time = Date.now(); const l = createLetter(db, { pub: keys.pub, secret: 's'.repeat(24), site: 'https://p.example', send: async (m) => { mails.push(m); }, now: () => time });
+  const solve = (mail) => { const at = time; let n = 0; while (!worked(mail, at, n)) n++; return { mail, at, n, lang: 'nl' }; }, link = () => new URL(/https:\S+/.exec(mails.at(-1).text)[0]).searchParams.get('t');
+  assert.equal((await l.ask({ mail: 'mira@example.org', at: time, n: 0 })).error ?? 'lucky', 'try-again'); assert.equal((await l.ask({ ...solve('nope'), mail: 'nope' })).error, 'bad-mail'); assert.ok((await l.ask({ ...solve('bot@example.org'), website: 'x' })).ok); assert.equal(mails.length, 0);
+  await l.ask(solve('mira@example.org')); await l.ask(solve('mira@example.org')); assert.equal(mails.length, 1); assert.equal(db.all('SELECT * FROM letters').length, 0, 'nothing kept before the yes'); const t = link(); assert.match(l.look(t).button, /Ja/); assert.equal(db.all('SELECT * FROM letters').length, 0, 'looking is not saying yes');
+  l.act(t); l.act(t); const rows = db.all('SELECT * FROM letters'); assert.equal(rows.length, 1); assert.ok(!JSON.stringify(rows).includes('mira')); assert.equal(openAddress(keys.priv, rows[0].box).mail, 'mira@example.org');
+  const bye = new URL(l.bye('mira@example.org', 'nl')).searchParams.get('t'); time += 900 * DAY; assert.match(l.look(t).text, /verlopen/); l.act(bye); assert.equal(db.all('SELECT * FROM letters').length, 0); assert.match(l.act('nonsense').text, /expired/);
+});
+test('mail headers can’t be broken into', () => {
+  const m = message({ from: 'Peasful <a@b.nl>', to: 'x@y.nl', subject: 'Hoi\r\nBcc: z@z.nl', text: 'Héé' }); assert.ok(!/^Bcc:/m.test(m)); assert.ok(m.includes(Buffer.from('Héé').toString('base64'))); for (const x of ['a@b', 'a b@c.nl', 'a@b.nl\r\nX: y', '<a@b.nl>', '']) assert.equal(isMail(x), false, x); assert.ok(isMail('Mira.K+x@voor-beeld.nl'));
 });
