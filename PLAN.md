@@ -24,7 +24,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Read the public texts once | Founder | Next |
 | Set the repository to public | Founder | Next |
 | Turn on private vulnerability reporting and protect the main branch | Founder | Right after |
-| Run the tests automatically on every change | AI | Right after |
+| Run the tests automatically on every change | AI | Done |
 
 ## Phase 1: First working version
 
