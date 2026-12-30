@@ -7,6 +7,7 @@ Copyright © 2026 Gala Apps and the Peasful contributors.
 | The code | [GNU AGPL 3.0 or later](LICENSE) | Use, change and share it. If you run a changed version for others, share your changes too |
 | Recipes, swaps, texts and documents | [CC BY-SA 4.0](LICENSE-CONTENT) | Copy and change them with credit, under the same licence. Wikipedia uses this licence too |
 | Fonts | SIL Open Font License 1.1 | See `fonts/` |
+| Recipes in the free library | CC BY-SA 4.0 | Written by Wikibooks contributors. Opened from Wikibooks, not stored in this repository |
 | Place data shown in the app | Open Database License | © OpenStreetMap contributors |
 
 Content means `js/content.js`, the wording of the app and the `.md` files. Everything else is code.

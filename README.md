@@ -10,6 +10,9 @@ It is an installable web app. It has no account, no server, no trackers and no d
 - **Welcome:** start together or with the food. No questions about your diet
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
 - **Cook:** 13 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
+- **Start from scratch:** five first dishes for people who never cooked, one step at a time, with kitchen words explained and a way to ask someone
+- **The free recipe library:** opens more than 200 vegan recipes from the Wikibooks Cookbook inside the app, and leaves out the ones that mention animal ingredients
+- **On every device:** Android, iPhone, iPad, Mac, Windows and Linux, see [PLATFORMS.md](PLATFORMS.md)
 - **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list
 - **My cookbook:** write your own recipes and send them to friends as a link, and no animal ingredients. Amounts scale, and you can make your own version of any recipe
 - **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
@@ -28,6 +31,7 @@ You need Node 20 or newer.
 
     npm start    # then open http://localhost:8080
     npm test
+    npm run check-links    # needs internet
 
 There is nothing to install or build. To put it online, serve this folder over HTTPS.
 
@@ -46,6 +50,10 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `sw.js` | Offline use. Change `VERSION` with every release |
 | `js/season.js` | What grows when and where, and suggestions |
 | `js/table.js` | Open tables, requests and seats |
+| `js/library.js` | Reads free recipes from Wikibooks as plain text |
+| `js/learn.js` | First dishes, kitchen words, quick help and creative ideas |
+| `js/links.js` | Other websites, checked weekly |
+| `js/install.js` | How to install the app on each device |
 | `js/scale.js` | Scales amounts that people typed |
 | `COOKBOOK.md` | Design of the open cookbook |
 | `TABLES.md` | Design of open tables, safety and video |
@@ -63,4 +71,5 @@ The code is open source under the AGPL 3.0 or later. Recipes and texts are under
 ## Good to know
 
 - The recipes and swaps have not been test-cooked yet, and no dietitian has reviewed the health texts.
+- The free recipes are written by volunteers and not checked by us. The filter for animal ingredients is a word list, so it can miss something.
 - The Eat out search has only been tested with sample data, not the live map service.

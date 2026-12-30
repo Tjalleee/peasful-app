@@ -1,0 +1,21 @@
+name: Links
+# If a link breaks, this fails and GitHub tells the maintainers.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['js/**', 'tools/check-links.mjs', '.github/workflows/links.yml']
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run check-links

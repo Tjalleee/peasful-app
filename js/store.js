@@ -82,7 +82,7 @@ export function clean(raw) {
   s.gave = r.gave === true;
   // People who used the app before the welcome screen existed don't need it.
   const used = Object.keys(s.checkins).length || s.saved.length || s.dishes.length || s.pod || s.plan || s.tables.length || s.me.name;
-  s.start = ['recipes', 'try', 'people'].includes(r.start) ? r.start : used ? 'try' : '';
+  s.start = ['recipes', 'try', 'people', 'learn'].includes(r.start) ? r.start : used ? 'try' : '';
   s.votes = slugs(r.votes, 3);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
   for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;

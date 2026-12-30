@@ -1,0 +1,71 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { findRecipes, openRecipe, plainText, readRecipe } from '../js/library.js';
+import { animalWords, cleanDish, cleanWiki } from '../js/cookbook.js';
+import { clean } from '../js/store.js';
+import { FIRST, wordsIn } from '../js/learn.js';
+import { deviceOf } from '../js/install.js';
+import { judge, linksIn } from '../tools/check-links.mjs';
+
+const PAGE = `{{recipesummary|servings = 4|time = 20 minutes}}
+== Ingredients ==
+=== Sauce ===
+* 2 [[Cookbook:Cup|cups]] [[Cookbook:Tomato|tomatoes]]<ref>{{cite web|title=x}}</ref>
+* [[File:A.jpg|thumb|A [[Cookbook:Pan|pan]]]]1 onion<script>alert(1)</script>
+== Procedure ==
+# Heat to {{convert|350|F|C}}.
+# Cut into {{convert|1|-|2|cm}} pieces, ''gently''.
+== Warnings ==
+* Boil the beans first.
+[[Category:Vegan recipes]]`;
+const reply = (json, ok = true) => async () => ({ ok, json: async () => json });
+const pageReply = (content, extra = {}) => reply({ query: { pages: [{ pageid: 7, title: 'Cookbook:Test Stew', categories: [{ title: 'Category:Vegan recipes' }], revisions: [{ slots: { main: { content } } }], ...extra }] } });
+
+test('wiki pages become plain, complete recipes', () => {
+  const d = readRecipe('Test Stew', PAGE, 7);
+  assert.deepEqual(d.items, ['Sauce:', '2 cups tomatoes', '1 onionalert(1)']); // tags go, and h() escapes the rest
+  assert.deepEqual(d.steps, ['Heat to 350 F.', 'Cut into 1 - 2 cm pieces, gently.']);
+  assert.equal(d.warn, 'Boil the beans first.'); assert.equal(d.info, 'Serves 4. 20 minutes'); assert.match(d.from, /CC BY-SA 4\.0/);
+  assert.deepEqual(clean({ dishes: [d] }).dishes[0], d, 'survives saving');
+  assert.equal(readRecipe('T', '{|\n|1 cup\n|}\n== Ingredients ==\n* a\n== Procedure ==\n# b', 1), null, 'amounts in tables are not guessed');
+  assert.equal(readRecipe('T', `== Ingredients ==\n* a\n== Procedure ==\n${'# step\n'.repeat(41)}`, 1), null, 'never cut off halfway');
+  assert.equal(plainText('a [https://x.example label] b'), 'a label b');
+});
+test('only vegan pages open, and problems have a clear name', async () => {
+  assert.equal((await openRecipe('Test Stew', pageReply(PAGE))).name, 'Test Stew');
+  await assert.rejects(openRecipe('Test Stew', pageReply(PAGE, { categories: undefined })), /unknown/);
+  await assert.rejects(openRecipe('Test Stew', pageReply('nothing here')), /unreadable/);
+  await assert.rejects(openRecipe('Test Stew', reply({}, false)), /offline/);
+  await assert.rejects(openRecipe('../evil?x', pageReply(PAGE)), /unknown/);
+});
+test('a search stays inside the vegan recipes', async () => {
+  let asked;
+  const names = await findRecipes('beans" OR incategory:"Meat', async (url) => { asked = new URL(url); return { ok: true, json: async () => ({ query: { search: [{ title: 'Cookbook:B' }, { title: 'Cookbook:A' }, { title: 'Cookbook:<x>' }, null] } }) }; });
+  assert.equal(asked.searchParams.get('srsearch'), 'incategory:"Vegan recipes" beans or incategory meat');
+  assert.deepEqual(names, ['A', 'B']);
+});
+test('animal ingredients in the free library are noticed', () => {
+  for (const x of ['1 kg meat', '4 large eggs', '2 tbsp honey', '¼ cup ghee', '100 g clams']) assert.equal(animalWords([x]).length, 1, x);
+  for (const x of ['oyster mushrooms', 'veggie butter', 'egg replacer', 'meat substitute', 'pumpkin meat']) assert.deepEqual(animalWords([x]), [], x);
+  assert.equal(cleanWiki('Rice an\' Peas'), 'Rice an\' Peas'); assert.equal(cleanWiki('a/b'), ''); assert.equal(cleanDish({ name: 'x', items: ['a'], steps: ['b'] }).wiki, undefined);
+});
+test('first dishes are plant-based, and kitchen words are explained', () => {
+  for (const d of FIRST) { assert.deepEqual(animalWords(d.items.filter((x) => !/without egg/.test(x))), [], d.id); assert.ok(d.steps.length > 5); }
+  assert.deepEqual(wordsIn(['Dice the onion and simmer.']).map(([w]) => w), ['Simmer', 'Dice']);
+});
+test('broken and hijacked links are caught', () => {
+  assert.equal(judge('https://a.org/x', 200, 'https://www.a.org/x')[0], 'ok');
+  assert.equal(judge('https://a.org/x', 404, 'https://a.org/x')[0], 'broken');
+  assert.equal(judge('https://a.org/x', 200, 'https://casino.example/')[0], 'broken');
+  assert.equal(judge('https://a.org/x', 200, 'https://a.org/')[0], 'broken');
+  assert.equal(judge('http://a.org/', 200, 'http://a.org/')[0], 'broken');
+  assert.equal(judge('https://a.org/x', 403, 'https://a.org/x')[0], 'unsure');
+  assert.deepEqual(linksIn("url: 'https://a.org/x', `https://b.org/${id}`"), ['https://a.org/x']);
+});
+test('every device gets its own steps, and every file works offline', () => {
+  assert.equal(deviceOf('Mozilla/5.0 (Macintosh; Intel Mac OS X)', 5), 'ios'); assert.equal(deviceOf('Mozilla/5.0 (Macintosh)', 0), 'mac');
+  assert.equal(deviceOf('Mozilla/5.0 (Linux; Android 16)'), 'android'); assert.equal(deviceOf('Windows NT 10.0'), 'windows'); assert.equal(deviceOf('X11; Linux'), 'linux');
+  const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
+  for (const f of readdirSync(new URL('../js/', import.meta.url))) assert.ok(sw.includes(`'${f.replace('.js', '')}'`), `${f} is missing in sw.js`);
+});

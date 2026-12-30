@@ -71,3 +71,9 @@ nav a[aria-current]{background:var(--pea)}
 .peas{display:flex;flex-wrap:wrap;gap:6px}.peas i{width:20px;height:20px;border-radius:50%;background:#DCE8D4;border:2px solid #DCE8D4}.peas .full{background:#4C8A3F;border-color:#4C8A3F}.peas .now{border-color:var(--ink)}
 .pea-button{min-height:56px;border-radius:28px;border:2px solid var(--pea);background:transparent;color:#fff;font-weight:600;font-size:18px}.pea-button[aria-pressed=true]{background:var(--pea);color:var(--ink)}
 .deep .main{background:var(--pea);color:var(--ink)}
+.steps .part{list-style:none;margin-left:-24px}
+a.door{text-decoration:none;min-height:56px;justify-content:center}
+p{max-width:68ch}
+@media(min-width:900px){#app,nav div{max-width:860px}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}form.card{max-width:560px;width:100%}}
+.now{font:600 22px/1.35 Bricolage,system-ui,sans-serif}
+dl dd{margin:0 0 10px}

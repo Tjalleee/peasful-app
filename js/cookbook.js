@@ -2,7 +2,9 @@
 import { isId, newId, text } from './store.js';
 import { toB64, fromB64 } from './pod.js';
 
-export const LIMITS = { items: 30, item: 80, steps: 12, step: 300, dishes: 1000 };
+export const LIMITS = { items: 60, item: 200, steps: 40, step: 1200, dishes: 1000 };
+// The name of a page in the Wikibooks Cookbook, without anything that means something in a web address or wiki code.
+export const cleanWiki = (v) => { const t = text(v, 120); return /^[^#<>[\]{}|\\/?%]+$/.test(t) ? t : ''; };
 const lines = (v, count, max) => (Array.isArray(v) ? v : String(v ?? '').split('\n')).map((x) => text(x, max)).filter(Boolean).slice(0, count);
 const num = (v, min, max, or) => { const n = Math.round(Number(v)); return n >= min && n <= max ? n : or; };
 
@@ -19,11 +21,13 @@ export function cleanVideo(v) {
 
 export function cleanDish(raw) {
   if (!raw || typeof raw !== 'object') return null;
+  const wiki = cleanWiki(raw.wiki);
   const d = {
-    id: isId(raw.id) ? raw.id : newId(), name: text(raw.name, 60), by: text(raw.by, 24), from: text(raw.from, 120),
-    min: num(raw.min, 1, 1440, 30), serves: num(raw.serves, 1, 50, 2),
-    items: lines(raw.items, LIMITS.items, LIMITS.item), steps: lines(raw.steps, LIMITS.steps, LIMITS.step), video: cleanVideo(raw.video), own: raw.own === true,
+    id: isId(raw.id) ? raw.id : newId(), name: text(raw.name, wiki ? 120 : 60), by: text(raw.by, 24), from: text(raw.from, 120),
+    min: num(raw.min, 1, 1440, wiki ? 0 : 30), serves: num(raw.serves, 1, 50, wiki ? 0 : 2), // 0: the page doesn't say
+    items: lines(raw.items, LIMITS.items, LIMITS.item), steps: lines(raw.steps, LIMITS.steps, LIMITS.step), video: cleanVideo(raw.video), own: raw.own === true && !wiki,
   };
+  if (wiki) Object.assign(d, { wiki, info: text(raw.info, 140), warn: text(raw.warn, 1200) });
   return d.name && d.items.length && d.steps.length ? d : null;
 }
 export const cleanDishes = (v) => {
@@ -37,19 +41,19 @@ export function encodeDish(dish) {
 }
 export function decodeDish(input) {
   const found = /#dish-([\w-]+)/.exec(input);
-  if (!found || found[1].length > 24000) return null;
+  if (!found || found[1].length > 170000) return null;
   try { const d = cleanDish(JSON.parse(fromB64(found[1]))); return d && { ...d, own: false }; } catch { return null; }
 }
 
 // The one rule for recipes: no animal ingredients. English, German and Dutch.
 // It is a word list, so it misses things. Reports by people come on top later.
-const ANIMAL = `milk butter cheese cream yoghurt yogurt egg eggs honey ghee whey lard chicken turkey duck beef pork bacon ham lamb mince sausage sausages fish tuna salmon anchovies prawns shrimp crab lobster mussels gelatine gelatin parmesan feta mozzarella
+const ANIMAL = `meat steak veal oyster oysters anchovy sardine sardines prawn shrimps clams squid buttermilk milk butter cheese cream yoghurt yogurt egg eggs honey ghee whey lard chicken turkey duck beef pork bacon ham lamb mince sausage sausages fish tuna salmon anchovies prawns shrimp crab lobster mussels gelatine gelatin parmesan feta mozzarella
   milch vollmilch käse sahne schlagsahne joghurt quark schmand ei eier honig hähnchen hähnchenbrust huhn pute ente rindfleisch hackfleisch rinderhack schwein schweinefleisch speck schinken wurst lammfleisch fisch thunfisch lachs garnelen gelatine
   melk boter roomboter kaas room slagroom kwark eieren honing kip kipfilet kalkoen eend rundvlees varkensvlees lamsvlees spek gehakt rundergehakt worst vis tonijn zalm garnalen ansjovis mosselen`.split(/\s+/);
 const ANY = [...new Set(ANIMAL)].sort((a, b) => b.length - a.length).join('|');
-const FROM = 'soy|soya|soja|oat|hafer|haver|almond|mandel|amandel|coconut|kokos|rice|reis|rijst|cashew|peanut|erdnuss|pinda|cocoa|kakao|cacao|shea|nut|pea|erbsen|erwten|vegan|vegane[rsnm]?|veganistische?|plant|plant-based|plantaardige?|pflanzliche[rsnm]?';
+const FROM = 'soy|soya|soja|oat|hafer|haver|almond|mandel|amandel|coconut|kokos|rice|reis|rijst|cashew|peanut|erdnuss|pinda|cocoa|kakao|cacao|shea|nut|pea|erbsen|erwten|veggie|nondairy|non-dairy|dairy-free|seitan|tofu|vegan|vegane[rsnm]?|veganistische?|plant|plant-based|plantaardige?|pflanzliche[rsnm]?';
 // "oat milk", "havermelk", "vegan smoked bacon", "egg-free", "without egg", and food that only sounds animal.
-const FINE = new RegExp(`(?<!\\p{L})(?:(?:${FROM})[\\s-]?(?:\\p{L}+ )?(?:${ANY})|(?:without|no|ohne|zonder|geen|kein|keine) (?:${ANY})|(?:${ANY})[\\s-](?:free|frei|vrij|vrije)|butter ?beans?|butter lettuce|cream of tartar|room temperature)(?!\\p{L})`, 'giu');
+const FINE = new RegExp(`(?<!\\p{L})(?:(?:${FROM})[\\s-]?(?:\\p{L}+ )?(?:${ANY})|(?:without|no|ohne|zonder|geen|kein|keine) (?:${ANY})|(?:${ANY})[\\s-](?:free|frei|vrij|vrije|substitutes?|replacers?|alternatives?)|oyster mushrooms?|(?:pumpkin|squash|coconut) meat|butter ?beans?|butter lettuce|cream of tartar|room temperature)(?!\\p{L})`, 'giu');
 
 export function animalWords(items) {
   const words = items.join('\n').toLowerCase().replace(FINE, ' ').match(/\p{L}+/gu) ?? [];

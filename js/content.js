@@ -93,6 +93,14 @@ export const FACTS = [
   { t: 'Only about one in five new vegans and vegetarians switched overnight. Most took it step by step.', s: 'Faunalytics', u: 'https://faunalytics.org/?p=53787', k: 'Study of 222 people' },
   { t: 'Vegan diets may come with weaker bones and more fractures. The evidence is still weak, but calcium and vitamin D deserve attention.', s: 'German Nutrition Society, 2024', u: 'https://ernaehrungs-umschau.de/fileadmin/Ernaehrungs-Umschau/pdfs/pdf_2024/07_24/EU07_2024_M382_M386.pdf', k: 'Low certainty' },
   { t: 'Dropping VAT on fruit and vegetables and raising it on meat and milk could prevent about 20,000 deaths in Germany.', s: 'Thünen Institute, 2025', u: 'https://idw-online.de/en/news845476', k: 'Modelling study' },
+  { t: 'In a study of 55,504 people in the UK, vegan diets caused about 75% less greenhouse gas than diets with a lot of meat.', s: 'University of Oxford, 2023', u: 'https://pubmed.ncbi.nlm.nih.gov/37474804/', k: 'Real diets combined with farm data' },
+  { t: 'Vegan diets put about 66% less pressure on wildlife, and used about 54% less water, than diets with a lot of meat.', s: 'University of Oxford, 2023', u: 'https://pubmed.ncbi.nlm.nih.gov/37474804/', k: 'Same study, with a wide margin of uncertainty' },
+  { t: 'Without meat and dairy, the world could be fed with about three quarters less farmland.', s: 'University of Oxford, 2018', u: 'https://www.leap.ox.ac.uk/article/reducing-foods-environmental-impacts', k: 'Data from almost 40,000 farms' },
+  { t: 'More than 80 billion land animals are killed for food every year. Fish come on top of that.', s: 'Our World in Data', u: 'https://ourworldindata.org/animal-welfare', k: 'Based on UN statistics' },
+  { t: 'About three in four farmed land animals live on factory farms.', s: 'Our World in Data', u: 'https://ourworldindata.org/how-many-animals-are-factory-farmed', k: 'Estimate, because few countries count this' },
+  { t: 'Farmed animals cause about 12% of the greenhouse gas that comes from people.', s: 'Food and Agriculture Organization, 2023', u: 'https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/', k: 'UN estimate for 2015. Other studies come out higher' },
+  { t: 'Farming threatens 24,000 of the 28,000 species that are at risk of extinction.', s: 'UN Environment Programme, 2021', u: 'https://www.unep.org/en/news-and-stories/press-release/our-global-food-system-primary-driver-biodiversity-loss', k: 'All farming together, not only animals' },
+  { t: 'At least 1.3 billion people earn a living with farmed animals. A fair change includes them.', s: 'Food and Agriculture Organization', u: 'https://www.fao.org/animal-production', k: 'UN estimate' },
 ];
 
 // What people can choose from on the "Help decide" screen. Keep in line with PLAN.md.

@@ -68,6 +68,31 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | Photos under an open licence | Others | To do |
 | Recipe sharing between friends | AI | Done, see Phase 8 |
 
+### Learn to cook, and play
+
+| Task | Who | Status |
+| --- | --- | --- |
+| Free recipe library, opened live from Wikibooks | AI | Done |
+| Weekly check of every link | AI | Done |
+| Start from scratch: five first dishes, step by step, with help | AI | Done, needs test-cooking |
+| Watch three people who never cook use it, without helping them | Founder | Next |
+| A first-dishes path of 20, each with one new skill | AI drafts, Others cooks | To do |
+| Drawings or short videos of basic skills, such as cutting an onion | Others, AI | To do |
+| Pictures of what people made, as an open gallery without scores | AI, needs a server and moderation | Later |
+| Answers to cooking questions from people in the community | AI, needs a server | Later |
+| More free sources and languages | AI finds, Founder approves | Next |
+| Look up packets in Open Food Facts | AI | To do |
+
+### On every device
+
+The steps are in [PLATFORMS.md](PLATFORMS.md).
+
+| Task | Who | Status |
+| --- | --- | --- |
+| Install from the browser on phone, tablet and computer | AI | Done, needs a test on real devices |
+| Microsoft Store and Google Play | Founder opens the accounts, AI prepares | After the web address is fixed |
+| App Store | Founder decides, yearly fee | Later |
+
 ## Phase 4: Health people can trust
 
 | Task | Who | Status |
