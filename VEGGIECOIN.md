@@ -1,107 +1,56 @@
-# Veggie coin: a playful experiment
+# Veggie coin
 
-**First draft of a white paper, 30 December 2026.** The app has a test season with play coins. No coin on a blockchain exists yet. This is not an offer, and there is nothing to buy. It is written to be read by anyone. If the law asks for an official white paper, that is a separate document with a fixed form.
+**Draft plan, 30 December 2026.** There is no coin yet, and nothing to buy. Not legal or financial advice.
 
-## In one minute
+## The whole idea
 
-A veggie coin is a thank-you you can hold. Everyone who comes to the Big Table gets the same number each season. You give them to people who do something good for you. It is real crypto: it lives on a public blockchain, and nobody can quietly change the books, not even us.
+1. **A coin only comes into being when someone buys it.** That money supports Peasful.
+2. **You can give coins away**, as a thank-you for a meal, a lesson or a good answer.
+3. That's all.
 
-This draft describes a coin that is given away for free and not sold. Don't expect it to be worth money. Anything beyond this draft needs legal advice and a vote by the members first, in the open. It is a symbol, like a pressed flower in a letter. What you do with your own coins is up to you.
+There are no coins for signing up, good deeds, invitations or likes. So people who help still earn coins, because others give them theirs.
 
-## Like vegetables, coins don't keep forever
+## Why nobody can cheat
 
-A coin stays fresh for one year. After that it goes on the **compost heap**: a shared pot that gives people a little extra at their first Big Table. So saving them up makes no sense, and giving them away does.
+There is nothing to claim, so there is nothing to lie about.
 
-## How it feels to use
+- **Two phones, or a hundred?** A new account has zero coins. A hundred accounts have a hundred times zero.
+- **Thanking each other for nothing?** What one gets, the other loses. The total stays the same.
+- **Pretending you paid?** The App Store confirms every purchase with its own signature, and our server checks it. No payment, no coin.
+- **Spending a coin twice?** There is one shared logbook, on a server and not on the phone.
+- **Asking for your money back?** Then the coins go too. If they were already given away, the receiver keeps them, Peasful takes the loss, and that account can't buy for a while.
 
-1. You make an account, if you want one. The app also works fully without.
-2. We ask: "Would you like veggie coins too?" Yes or no are both fine, and you can start later.
-3. If you say yes, a wallet is made in the background. You open it with your fingerprint, face or device code. No list of secret words, and no costs.
-4. The wallet starts empty. You get your first coins at your first Big Table, or as a thank-you from someone. A new account alone never brings coins, because then fake accounts would pay off.
+Every coin was paid for, by a buyer or, after such a refund, by Peasful. Anyone can check those totals. What remains are ordinary risks of software, such as a mistake in our code. That is why an outside expert tests it first.
 
-People see "3 veggie coins from Sam, for the soup". The word blockchain is on the page "How it works", for those who like that.
+## What a coin does
 
-## The rules inside the coin
+- It says thank you, with a name and a few words.
+- You can plant it in a **community garden** in the app that everyone sees grow.
+- It never gives votes, roles, features or a better place in a list. Everything in Peasful stays free, also for people without a single coin.
 
-| Rule | Why |
-| --- | --- |
-| Never sold, no investors, no share set aside for the founder | Nobody gets in early to profit from those who come later |
-| You can send your coins to anyone, inside or outside Peasful | They are yours. We don't organise, promote or help with selling |
-| New coins only at the Big Table, the same number for everyone | Bots can't sit at a table, and nobody has to prove a good deed |
-| Thanking someone costs you a coin | A false thank-you gains nothing |
-| No fixed maximum | Someone who joins in ten years has the same chance |
-| Fresh for one year, then compost | Giving beats saving |
-| No influence on votes, roles or features | See [POINTS.md](POINTS.md) and the core values in [GOVERNANCE.md](GOVERNANCE.md) |
-| The rules are public, and changing them takes a vote | It belongs to everyone |
+## What a coin doesn't do
 
-Because coins can move freely, someone may sell them one day. We neither forbid nor encourage it. If coins ever get a price, people will try harder to cheat the count. Then the members can lower the number of new coins per season, and the responsible team can pause new coins when a count is clearly being abused. The members decide about anything that lasts longer than a month.
+- **No going back to money.** Peasful doesn't buy coins back.
+- **No votes.** Money must never decide where this goes. Everyone keeps the same strategy points, see [POINTS.md](POINTS.md).
+- **No ranking** of who has or gives the most.
+- **It is not a donation.** You get something for it, so it is a purchase, with tax and a receipt. We call it "support Peasful".
 
-## Technology
+## Is it crypto?
 
-- An existing public network, not our own. We look for an Ethereum layer 2: low costs, low energy use, open tools and wallets that work with a fingerprint. **Not chosen yet.**
-- We pay the small network costs, up to a monthly limit that we publish.
-- Someone who loses their phone can recover the wallet with a second device or with friends they chose.
-- First on a test network, where everything is pretend. Then an outside security check. Only then for real.
+Not at the start. It begins as an ordinary coin inside the app, because that is simple, cheap and allowed in the App Store. Apple says that bought coins may not expire, so they stay good.
 
-## Keeping it real
-
-A signature proves which phone said yes. It doesn't prove that the phone belongs to someone else. So one person with several phones can still cheat in the test season. Before coins can be sent, we need more:
-
-So the real coin will work differently from the test:
-
-1. **New coins only come from being there.** At the Big Table, everyone gets the same number, whatever they did. There is no story to invent.
-2. **A thank-you costs you your own coin.** So two friends who thank each other for nothing gain nothing.
-
-The whole idea, with the ways to cheat, is in [TRUST.md](TRUST.md).
-
-Gifts of money don't bring coins. That would be selling them.
-
-## Privacy
-
-What is written on a blockchain can't be erased. So:
-
-- No names, messages, places, recipes or health details go on it. Only a random wallet number, amounts and times.
-- The link between you and your wallet number is kept off the chain and can be deleted.
-- Patterns can still give people away. We say so before you choose, and you can use the app without coins.
-- A privacy expert checks this before we start.
-
-## What the law seems to say
-
-Our reading of public sources, not legal advice.
-
-- **EU crypto rules (MiCA)** don't ask for an official white paper when a coin is offered for free. A coin is not "free" if people must give personal data or another benefit for it. Whether helping in the community counts as a benefit is the first question for a lawyer.
-- That exception is lost when someone announces plans to bring the coin to a trading platform. This draft is only about a free coin.
-- Coins that can be sent to anyone fall under more rules than coins that stay between members. The lawyer looks at this first.
-- **App Store.** Apple only allows wallets from developers enrolled as an organisation, and crypto apps may not pay people in coins for tasks. So veggie coins start in the web version only. The app in the stores works without them.
-- **Tax.** A gift without a price is probably simple. If coins get a price, people may owe tax on what they receive or sell. An accountant checks it.
-
-## What could go wrong
-
-- The coin may get a price for a while. Then some people gain, and whoever bought last can lose. We never advise anyone to buy or to wait for a price.
-- Fake accounts may collect coins. See the plan above.
-- Mistakes in the code can't always be undone.
-- Some people distrust crypto, for good reasons. For them, coins stay out of sight.
-- It can take time and money away from recipes and cooking. If it does, we stop.
-
-## Others who went before us
-
-Circles in Berlin and the Sarafu network in Kenya use blockchain for community currencies, and researchers have studied both. We want to talk to them before we build, and learn what didn't work.
+The same rule, "no coin without a payment", can later run on a public blockchain. Then nobody has to trust our logbook. That is a big step: selling crypto in the EU asks for a legal person and comes with its own rules, and Apple only allows wallets from organisations. A lawyer and the members come first.
 
 ## Steps
 
-| Step | What | We go on only if |
+| Step | What | Needs |
 | --- | --- | --- |
-| 1. Paper | People read this draft and shoot holes in it | At least 20 testers think it adds something |
-| 2. Play, **running now** | Test coins inside the app, signed by the phone of the person who confirms. No blockchain, no value, not sendable | People enjoy it, and it brings them together |
-| 3. Test network | The real technology with pretend coins | It is easy for someone who knows nothing about crypto |
-| 4. Checks | Lawyer, privacy expert, security check | All three say yes |
-| 5. Small start | 100 members, one season | It brings people together |
-| 6. Everyone | Open to all who want it | The members vote for it |
+| 1 | Support Peasful with a small purchase in the iPhone app, without coins | The iPhone app |
+| 2 | Coins to give away, and the community garden | Accounts, a server with the logbook, a security test |
+| 3 | Perhaps the same on a blockchain | A legal person, a lawyer, a vote |
 
 ## Open questions
 
-- [ ] Free to send to anyone, as written here, or only between members? The first is simpler and freer, the second is safer
-- [ ] The name: veggie coin, pea, sprout?
-- [ ] Which organisation issues it?
-- [ ] Which network?
-- [ ] What happens to coins of members who leave?
+- [ ] What does one coin cost, and are there small packs so nobody overspends?
+- [ ] A monthly limit on buying, and a block for children?
+- [ ] How does tax work when people receive coins?

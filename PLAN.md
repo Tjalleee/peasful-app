@@ -231,11 +231,8 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 | Agree on the seven core values, see [GOVERNANCE.md](GOVERNANCE.md) | Founder, then the first users | Next |
 | Ask the first 20 testers and publish the result | Founder, AI counts | With Phase 2 |
 | Collect ideas inside the app, with an answer to each | AI, needs a server | To do |
-| Test season with play coins, confirmed by another person | AI | Done, runs without a server |
-| Try the count at an ordinary table, see [TRUST.md](TRUST.md) | AI builds, Founder tries | Next for coins |
-| One Big Table in one city | Founder, Others, AI needs a server | Later |
-| Leave coins out of the store version | AI | Before 1.0 |
-| Symbolic veggie coin, see [VEGGIECOIN.md](VEGGIECOIN.md) | AI builds, Founder and Others check | After 1.0, in six steps |
+| Support Peasful with a small purchase in the iPhone app | AI, Founder | With the iPhone app, if it is ready in time |
+| Veggie coins to buy and give away, see [VEGGIECOIN.md](VEGGIECOIN.md) | AI builds, Others checks security | After 1.0, needs accounts and a server |
 | Fair voting, one vote per active profile | AI, needs profiles from Phase 8 | Later |
 | Panel of 15 users drawn by lot | Founder, Others | Later |
 | Open the code, with a guide for helpers | AI, Founder | Ready to publish |

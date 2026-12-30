@@ -6,8 +6,8 @@ Three things stay apart, because one kind of point can't be a thank-you, a role 
 
 | | How you get it | Can you give it away? | What it does |
 | --- | --- | --- | --- |
-| **Veggie points**, later perhaps a real coin | The same for everyone at the Big Table, and as a thank-you from others. See [TRUST.md](TRUST.md) | Yes | Say thank you, and share in the Potluck |
-| **Track record** | It grows when different people thank you or confirm your work | No | Opens roles, such as ambassador or host of a country |
+| **Veggie coins** | You buy them to support Peasful, or someone gives them to you | Yes | Say thank you. Nothing else |
+| **Track record** | It grows when others confirm your work. Coins don't count | No | Opens roles, such as ambassador or host of a country |
 | **Strategy points** | Everyone gets the same 100 each season | No | Decide what we build next |
 
 ## Strategy points
@@ -29,26 +29,19 @@ A place to share, named after the dinner where everyone brings something. (Worki
 
 - **Offer:** a cooking lesson, sourdough starter, seeds, spare vegetables, an hour of help
 - **Ask:** the same, or company at the table
-- **Together:** pool points to choose which kitchen or garden is supported from the gifts
 
-Rules: plant-based only, no sale for money, and points can't be exchanged for money. Everyone can offer and ask, also with zero points. It needs profiles, reporting and people who watch over safety, so it comes after version 1.0.
+Rules: plant-based only, no sale for money. Coins are never a price, only a thank-you afterwards. Everyone can offer and ask, also with zero coins. It needs profiles, reporting and people who watch over safety, so it comes after version 1.0.
 
-## Gifts of money
+## Supporting with money
 
-A gift may bring a thank-you, but never influence.
+Someone can support Peasful by buying veggie coins, and give those away. A coin only exists when it was paid for, so nobody can fake one. The plan is in [VEGGIECOIN.md](VEGGIECOIN.md). Real gifts, with nothing in return, stay possible on the web version.
 
-- Everyone who gives gets the same thank-you, whether it is €1 or €500: a name on the wall if they like, and a letter about what it made possible. No veggie points or coins, because then we would be selling them.
-- A gift never brings strategy points, a role or a longer track record.
-- Only on the web version. In a store app it could count as selling points, and Apple and Google have rules for that.
-- An accountant checks first whether a thank-you turns the gift into a sale.
-
-Surplus goes back into the project. Income and spending are public.
+- Money never brings strategy points, a role or a longer track record.
+- Surplus goes back into the project. Income and spending are public.
 
 ## Blockchain
 
-It is a tool, not a goal. We would use it where it removes the need to trust us: for anonymous votes that anyone can count again. That comes with binding votes, after an outside security check.
-
-Veggie points start in a normal, open logbook. After that they may become a **symbolic coin**: real crypto, by choice, without a price. The draft is in [VEGGIECOIN.md](VEGGIECOIN.md).
+It is a tool, not a goal. It could one day replace our own logbook, so nobody has to trust us. That needs a legal person, a lawyer, a security test and a vote by the members first.
 
 ## Earning real money: open question
 
@@ -68,7 +61,7 @@ We suggest the second way:
 - **Earn with your craft.** People may one day offer paid cooking lessons, dinners or produce in ordinary money, with ordinary rules.
 - **Buy together.** A group that orders beans and oats together saves money from day one.
 
-No blockchain has been chosen. The symbolic veggie coin is not meant as a way to earn money, even though people are free to do what they like with their own coins. A coin for sale would need a separate decision by the users, a separate organisation and advice from a lawyer.
+No blockchain has been chosen. Veggie coins are not a way to earn money. A coin for sale would need a separate decision by the users, a separate organisation and advice from a lawyer.
 
 ## When the founder can't go on
 

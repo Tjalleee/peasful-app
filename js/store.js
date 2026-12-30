@@ -3,7 +3,6 @@ import { cleanDishes } from './cookbook.js';
 import { cleanChallenge, cleanDone } from './challenge.js';
 import { cleanTables } from './table.js';
 import { cleanStrategy } from './strategy.js';
-import { cleanPurse, emptyPurse } from './coin.js';
 
 const KEY = 'peasful.v1';
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -26,7 +25,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, strategy: {}, region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, purse: emptyPurse(),
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, strategy: {}, region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {},
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -85,7 +84,6 @@ export function clean(raw) {
   // Days done over all challenges. Older data only knows the running one.
   s.peas = whole(r.peas, 0, 99999, s.pod?.members[s.me.id]?.done.length ?? 0);
   s.early = slugs(r.early, 20);
-  s.purse = cleanPurse(r.purse);
   for (const [id, v] of Object.entries(plain(r.helped)).slice(0, 200)) if (/^[a-z0-9]{1,20}$/.test(id) && ['yes', 'no'].includes(v)) s.helped[id] = v;
   // People who used the app before the welcome screen existed don't need it.
   const used = Object.keys(s.checkins).length || s.saved.length || s.dishes.length || s.pod || s.plan || s.tables.length || s.me.name;
