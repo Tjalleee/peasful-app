@@ -1,0 +1,26 @@
+# Builds the server as a container. Only when a person presses the button. It does not put anything online.
+name: Server image
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm test
+      - name: Build, start once, and check that it answers
+        run: |
+          docker build --platform linux/amd64 -f server/Dockerfile -t ghcr.io/tjalleee/peasful-app:${{ github.sha }} .
+          docker run -d --name test -p 8090:8090 ghcr.io/tjalleee/peasful-app:${{ github.sha }}
+          for i in 1 2 3 4 5 6 7 8 9 10; do curl -fsS http://localhost:8090/api/status && ok=1 && break || sleep 2; done
+          test "$ok" = 1 || { docker logs test; exit 1; }
+      - name: Send it to the registry
+        run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
+          docker push ghcr.io/tjalleee/peasful-app:${{ github.sha }}

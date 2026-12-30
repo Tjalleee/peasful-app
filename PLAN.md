@@ -226,7 +226,7 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 
 | Task | Who | Status |
 | --- | --- | --- |
-| "Help decide" with 100 equal strategy points | AI | Done, advice only |
+| "Help decide": one vote per idea | AI | Done, advice only |
 | Name a successor and a second person with access | Founder | Next, this protects the whole project |
 | Agree on [POINTS.md](POINTS.md): thank-you points, track record, the Potluck | Founder, then the first users | Next |
 | Agree on the seven core values, see [GOVERNANCE.md](GOVERNANCE.md) | Founder, then the first users | Next |

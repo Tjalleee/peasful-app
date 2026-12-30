@@ -23,7 +23,7 @@ The seven core values in `GOVERNANCE.md` come before any feature. If a task clas
 - New links to other websites go in `js/links.js` or `js/content.js`, after a person approved them. `npm run check-links` tests them, and GitHub does that weekly.
 - With every release, change `VERSION` in `sw.js`, and add new files to its list.
 - Controls are at least 44 px high, work with a keyboard and have a label. Nothing may be wider than a 360 px screen.
-- Every new or changed line on the screen needs Dutch and German in `js/text-app.js` or `js/text-people.js`. Words that people wrote go in an element with `translate="no"`.
+- Every new or changed line on the screen needs Dutch and German in one of the `js/text-*.js` files. Words that people wrote go in an element with `translate="no"`.
 - The server never gets the account key or anything personal that isn't locked. Never write internet addresses down. New rules belong on the server, not only on the phone, and need a test.
 - Keep changes small. Fix the cause, not the symptom. Add a test that fails without your change.
 
@@ -38,6 +38,8 @@ The seven core values in `GOVERNANCE.md` come before any feature. If a task clas
 - Recipes never contain animal ingredients. People are welcome whatever they eat, so never ask if someone is vegan.
 - Never copy recipes or photos from websites or books. The one exception is work under a free licence, such as the Wikibooks Cookbook: always with the source and licence on the screen, as plain text, and after the check for animal ingredients.
 - Explain cooking so that someone who never cooked can follow it. No question is too small.
+
+How it looks: [BRAND.md](BRAND.md). What we take from other platforms, and what never: [INSPIRATION.md](INSPIRATION.md).
 
 ## Limits
 

@@ -31,7 +31,7 @@ Every coin was paid for, by a buyer or, after such a refund, by Peasful. Anyone 
 ## What a coin doesn't do
 
 - **No going back to money.** Peasful doesn't buy coins back.
-- **No votes.** Money must never decide where this goes. Everyone keeps the same strategy points, see [POINTS.md](POINTS.md).
+- **No votes.** Money must never decide where this goes. Everyone has one vote per idea, see [POINTS.md](POINTS.md).
 - **No ranking** of who has or gives the most.
 - **It is not a donation.** You get something for it, so it is a purchase, with tax and a receipt. We call it "support Peasful".
 

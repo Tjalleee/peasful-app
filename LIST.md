@@ -1,6 +1,6 @@
-# Two hundred things
+# Everything on our list
 
-What we want to do, in one list. Status on 30 December 2026: **62 done, 99 an AI tool can do, 39 that need a person.**
+What we want to do, in one list. Status on 30 December 2026: **95 done, 99 an AI tool can do, 43 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -10,8 +10,8 @@ What we want to do, in one list. Status on 30 December 2026: **62 done, 99 an AI
 
 ## Accounts and syncing
 
-- [x] 1. Account without email, password or phone number
-- [x] 2. One key that opens the account on every device
+- [x] 1. Account without email or phone number
+- [x] 2. One key plus a code you choose yourself, for every device
 - [x] 3. Typing mistakes in the key are caught
 - [x] 4. Data is locked on the phone before it leaves
 - [x] 5. Phone, tablet and computer stay in step
@@ -27,222 +27,259 @@ What we want to do, in one list. Status on 30 December 2026: **62 done, 99 an AI
 - [ ] 15. Show the key as a picture to scan with a second phone
 - [ ] 16. Print sheet to keep the key on paper
 - [ ] 17. List of signed-in devices
-- [ ] 18. Change the key when someone else has seen it
+- [x] 18. Change the key when someone else has seen it
 - [x] 19. Signing out shows your key first
 - [ ] 20. Smaller copies, so large cookbooks sync faster
 - [x] 21. The server forgets shared pods nobody used for half a year
 - [x] 22. Your language comes along to every device
+- [x] 23. Change your own code, on all devices at once
+- [x] 24. Ten wrong tries, then an hour of rest
 
 ## Forum
 
-- [x] 23. Questions, recipes, challenges, ideas, votes and table talk
-- [x] 24. Read without an account
-- [x] 25. Answers under every post
-- [x] 26. Search
-- [x] 27. Share a link to a post
-- [x] 28. Block someone, without them knowing
-- [x] 29. Report with a reason
-- [x] 30. Three reports hide a post until a person looks
-- [x] 31. The writer sees that something is hidden, and why
-- [x] 32. Limits against spam, stricter on the first day
-- [x] 33. House rules in the app
-- [x] 34. Screen for the team with all reports
-- [x] 35. Stop someone who keeps breaking the rules
-- [ ] 36. See similar questions while you type
-- [ ] 37. Mark the answer that helped
-- [ ] 38. Correct your own post
-- [ ] 39. A way to disagree with a decision of the team
-- [ ] 40. Posts in your own language first
-- [ ] 41. Follow a topic, with one weekly summary
-- [ ] 42. Translate a post on request, without sending it to an ad company
-- [ ] 43. **Person:** Two people who read reports every day
-- [ ] 44. **Person:** Write down what the team does in an emergency
-- [ ] 45. Tell people inside the app when someone answered them
+- [x] 25. Questions, recipes, challenges, ideas, votes and table talk
+- [x] 26. Read without an account
+- [x] 27. Answers under every post
+- [x] 28. Search
+- [x] 29. Share a link to a post
+- [x] 30. Block someone, without them knowing
+- [x] 31. Report with a reason
+- [x] 32. Three reports hide a post until a person looks
+- [x] 33. The writer sees that something is hidden, and why
+- [x] 34. Limits against spam, stricter on the first day
+- [x] 35. House rules in the app
+- [x] 36. Screen for the team with all reports
+- [x] 37. Stop someone who keeps breaking the rules
+- [ ] 38. See similar questions while you type
+- [x] 39. Mark the answer that helped
+- [x] 40. Correct your own post
+- [ ] 41. A way to disagree with a decision of the team
+- [ ] 42. Posts in your own language first
+- [ ] 43. Follow a topic
+- [ ] 44. Translate a post on request, without sending it to an ad company
+- [ ] 45. **Person:** Two people who read reports every day
+- [ ] 46. **Person:** Write down what the team does in an emergency
+- [x] 47. Tell people inside the app when someone answered them
+- [x] 48. Follow people, and only you know it
+- [x] 49. Keep a post for later
+- [x] 50. Dinners in public places, with seats
+- [x] 51. Give and ask, without money
+- [x] 52. Profiles with a few words, and your own choice of layout
+- [x] 53. Text-only posts, without a title
+- [x] 54. Badge for people who give, which they can hide
+- [ ] 55. Usernames that only one person can have
+- [ ] 56. Friends: ask, say yes, and share posts only friends can read
+- [ ] 57. Choose per post: only me, friends or everyone
+- [ ] 58. Choose per post whether others may use your photo
+- [ ] 59. Groups per town or kitchen
+- [ ] 60. Memories, only for you
+- [ ] 61. Polls by anyone
+- [ ] 62. Copies of people you follow, to read offline
+- [ ] 63. Posts signed with your own key
+- [ ] 64. **Person:** Security check of locked posts between friends
 
 ## Deciding together
 
-- [x] 46. The same 100 strategy points for everyone, every three months
-- [x] 47. More votes for one idea cost more and more
-- [x] 48. The server checks the points, not the phone
-- [x] 49. Plain votes: yes, no or no opinion
-- [x] 50. No results until a vote closes
-- [x] 51. Every idea can get a status and an answer
-- [x] 52. No coins or roles count in votes
-- [ ] 53. Ideas that are the same can be merged
-- [ ] 54. Page with all decisions and what became of them
-- [ ] 55. Choose 15 people by lot who want to join a panel
-- [ ] 56. Results as open data
-- [ ] 57. **Person:** Decide how we make sure one person has one vote
-- [ ] 58. **Person:** Let the first users vote on the seven core values
-- [ ] 59. **Person:** Decide which part of the roadmap is binding first
-- [ ] 60. **Person:** Agree on [POINTS.md](POINTS.md) with the first users
+- [x] 65. One vote per person for every idea, post and answer
+- [x] 66. Newest first or most votes first, you choose
+- [x] 67. The server counts the votes, not the phone
+- [x] 68. Plain votes: yes, no or no opinion
+- [x] 69. No results until a vote closes
+- [x] 70. Every idea can get a status and an answer
+- [x] 71. No coins or roles count in votes
+- [ ] 72. Ideas that are the same can be merged
+- [ ] 73. Page with all decisions and what became of them
+- [ ] 74. Choose 15 people by lot who want to join a panel
+- [ ] 75. Results as open data
+- [ ] 76. **Person:** Decide how we make sure one person has one vote
+- [ ] 77. **Person:** Let the first users vote on the seven core values
+- [ ] 78. **Person:** Decide which part of the roadmap is binding first
+- [ ] 79. **Person:** Agree on [POINTS.md](POINTS.md) with the first users
 
 ## Ripe and support
 
-- [x] 61. Ripe: a thank-you that never fades
-- [x] 62. Ripe for every day you did what you planned
-- [x] 63. Thank someone for a post or answer
-- [x] 64. Limits, so thanks can't be farmed with one account
-- [x] 65. Ripe gives no votes, roles or features
-- [ ] 66. Thank someone for a dinner
-- [ ] 67. See what you were thanked for
-- [ ] 68. A page with income and spending
-- [ ] 69. **Person:** Open a payment page for one-time gifts
-- [ ] 70. **Person:** Check tax and consumer rules for gifts
-- [ ] 71. **Person:** Set up the foundation
+- [x] 80. Ripe: a thank-you that never fades
+- [x] 81. Ripe for every day you did what you planned
+- [x] 82. Every vote gives the writer one Ripe
+- [x] 83. A limit on votes per day, against scripts
+- [x] 84. Ripe gives no votes, roles or features
+- [ ] 85. Thank someone for a dinner
+- [ ] 86. See what you were thanked for
+- [ ] 87. A page with income and spending
+- [ ] 88. **Person:** Open a payment page for one-time gifts
+- [ ] 89. **Person:** Check tax and consumer rules for gifts
+- [ ] 90. **Person:** Set up the foundation
+- [x] 91. Page for organisations that promised to help
+- [ ] 92. Letter to ask organisations for help
+- [ ] 93. **Person:** First three organisations
 
 ## Languages
 
-- [x] 72. Dutch for the whole app, except recipes, facts and guide answers
-- [x] 73. German for the whole app, except recipes, facts and guide answers
-- [x] 74. Choose your language on the first screen
-- [x] 75. Dates in your own language
-- [x] 76. Messages to friends in your own language
-- [x] 77. One file with all three languages under each other, easy to check
-- [x] 78. A test that finds missing or damaged translations
-- [ ] 79. Recipes in Dutch and German
-- [ ] 80. Guide answers in Dutch and German
-- [ ] 81. Facts in Dutch and German
-- [ ] 82. First dishes and kitchen words in Dutch and German
-- [ ] 83. Search the guide in Dutch and German
-- [ ] 84. French
-- [ ] 85. Spanish
-- [ ] 86. Danish
-- [ ] 87. Languages that read from right to left
-- [ ] 88. **Person:** Dutch checked by a native speaker
-- [ ] 89. **Person:** German checked by a native speaker
+- [x] 94. Dutch for the whole app, except recipes, facts and guide answers
+- [x] 95. German for the whole app, except recipes, facts and guide answers
+- [x] 96. Choose your language on the first screen
+- [x] 97. Dates in your own language
+- [x] 98. Messages to friends in your own language
+- [x] 99. One file with all three languages under each other, easy to check
+- [x] 100. A test that finds missing or damaged translations
+- [ ] 101. Recipes in Dutch and German
+- [ ] 102. Guide answers in Dutch and German
+- [ ] 103. Facts in Dutch and German
+- [ ] 104. First dishes and kitchen words in Dutch and German
+- [ ] 105. Search the guide in Dutch and German
+- [ ] 106. French
+- [ ] 107. Spanish
+- [ ] 108. Danish
+- [ ] 109. Languages that read from right to left
+- [ ] 110. **Person:** Dutch checked by a native speaker
+- [ ] 111. **Person:** German checked by a native speaker
 
 ## Cooking
 
-- [x] 90. Cook with what you have at home
-- [ ] 91. Your own and friends' recipes in the planner
-- [ ] 92. Breakfast and lunch in the planner
-- [ ] 93. Recipe idea for each day of a challenge
-- [ ] 94. Timers in the step-by-step view
-- [x] 95. Keep the screen on while cooking
-- [ ] 96. Large text while cooking
-- [ ] 97. Listen to the steps
-- [ ] 98. 20 more dinners
-- [ ] 99. 10 breakfasts
-- [ ] 100. 10 baked things
-- [ ] 101. 5 things for the grill
-- [ ] 102. 10 dishes that were always vegan
-- [ ] 103. Full recipe for every dish swap
-- [ ] 104. Fifteen more first dishes, each with one new skill
-- [ ] 105. Drawings of basic skills, such as cutting an onion
-- [ ] 106. Freezing and keeping food
-- [ ] 107. Two things to do with every leftover
-- [ ] 108. A shopping list you share with your pod
-- [ ] 109. A budget per week, once we have good prices
-- [ ] 110. **Person:** Test-cook the five first dishes
-- [ ] 111. **Person:** Test-cook the 12 dinners
-- [ ] 112. **Person:** Find cooks from other kitchens of the world
-- [ ] 113. Your own recipes in "cook with what I have"
+- [x] 112. Cook with what you have at home
+- [ ] 113. Your own and friends' recipes in the planner
+- [ ] 114. Breakfast and lunch in the planner
+- [ ] 115. Recipe idea for each day of a challenge
+- [x] 116. Timers in the step-by-step view
+- [x] 117. Keep the screen on while cooking
+- [ ] 118. Large text while cooking
+- [x] 119. Listen to the steps
+- [ ] 120. 20 more dinners
+- [ ] 121. 10 breakfasts
+- [ ] 122. 10 baked things
+- [ ] 123. 5 things for the grill
+- [ ] 124. 10 dishes that were always vegan
+- [ ] 125. Full recipe for every dish swap
+- [ ] 126. Fifteen more first dishes, each with one new skill
+- [ ] 127. Drawings of basic skills, such as cutting an onion
+- [ ] 128. Freezing and keeping food
+- [ ] 129. Two things to do with every leftover
+- [ ] 130. A shopping list you share with your pod
+- [ ] 131. A budget per week, once we have good prices
+- [ ] 132. **Person:** Test-cook the five first dishes
+- [ ] 133. **Person:** Test-cook the 12 dinners
+- [ ] 134. **Person:** Find cooks from other kitchens of the world
+- [ ] 135. Your own recipes in "cook with what I have"
 
 ## Photos
 
-- [ ] 114. Photos with your own recipe, made small on the phone
-- [ ] 115. Remove the place from every photo
-- [ ] 116. Describe a photo for people who can't see it
-- [ ] 117. Photos in the open cookbook, after a check
-- [ ] 118. Gallery of what people made, without scores
-- [ ] 119. **Person:** Decide who checks photos before they are public
+- [x] 136. Photos with your own recipe, made small on the phone
+- [x] 137. Remove the place from every photo
+- [x] 138. Describe a photo for people who can't see it
+- [ ] 139. Photos in the open cookbook, after a check
+- [ ] 140. Gallery of what people made, without scores
+- [ ] 141. **Person:** Decide who checks photos before they are public
+- [x] 142. Pictures to post on other platforms
+- [x] 143. Your own recipes as a gallery page
 
 ## Doing it together
 
-- [ ] 120. Several challenges at the same time
-- [ ] 121. Change a running challenge together
-- [ ] 122. Look back at a finished challenge
-- [ ] 123. Reminders you set yourself, off by default
-- [ ] 124. A message to the pod inside the app, locked
-- [ ] 125. Find a buddy you don't know yet, safely
-- [ ] 126. A public list of open dinners per area
-- [ ] 127. Ask for a seat inside the app
-- [ ] 128. Repeat a dinner every month
-- [ ] 129. Offer and ask: seeds, leftovers, an hour of help
-- [ ] 130. **Person:** Seven-day challenge with one person you know
-- [ ] 131. **Person:** First open dinner in a community kitchen
-- [ ] 132. **Person:** Legal check of cooking at home for others
+- [ ] 144. Several challenges at the same time
+- [ ] 145. Change a running challenge together
+- [ ] 146. Look back at a finished challenge
+- [ ] 147. Reminders you set yourself, off by default
+- [ ] 148. A message to the pod inside the app, locked
+- [ ] 149. Find a buddy you don't know yet, safely
+- [x] 150. A public list of open dinners per area
+- [x] 151. Ask for a seat inside the app
+- [ ] 152. Repeat a dinner every month
+- [x] 153. Offer and ask: seeds, leftovers, an hour of help
+- [ ] 154. **Person:** Seven-day challenge with one person you know
+- [ ] 155. **Person:** First open dinner in a community kitchen
+- [ ] 156. **Person:** Legal check of cooking at home for others
+- [x] 157. Forty fun challenges in three languages
+- [x] 158. Join from an invitation without knowing the app
+- [x] 159. Surprise me
+- [ ] 160. A hundred fun challenges
+- [ ] 161. Challenges for families, offices and schools
 
 ## Health and guide
 
-- [ ] 133. Grow the guide to 50 answers
-- [ ] 134. Pages for B12, iron, iodine, calcium and omega-3
-- [ ] 135. Page for athletes
-- [ ] 136. Say more clearly how sure each answer is
-- [ ] 137. Send a missing question to the forum
-- [ ] 138. **Person:** Find a dietitian
-- [ ] 139. **Person:** Have all health texts checked
-- [ ] 140. **Person:** Pages for pregnancy, children and older people, led by experts
+- [ ] 162. Grow the guide to 50 answers
+- [ ] 163. Pages for B12, iron, iodine, calcium and omega-3
+- [ ] 164. Page for athletes
+- [ ] 165. Say more clearly how sure each answer is
+- [ ] 166. Send a missing question to the forum
+- [ ] 167. **Person:** Find a dietitian
+- [ ] 168. **Person:** Have all health texts checked
+- [ ] 169. **Person:** Pages for pregnancy, children and older people, led by experts
 
 ## Change in the world
 
-- [ ] 141. Letters in more languages
-- [ ] 142. Find your representative by country
-- [ ] 143. A letter about school and hospital food
-- [ ] 144. Count of people who agree with the statement, on the page
-- [ ] 145. A free community cookbook to print
-- [ ] 146. Page to start a local group
-- [ ] 147. **Person:** Agree on the text of the manifesto
-- [ ] 148. **Person:** Talk to ProVeg, Veganuary and Challenge 22
-- [ ] 149. **Person:** Talk to Way to Vegan about working together
+- [ ] 170. Letters in more languages
+- [ ] 171. Find your representative by country
+- [ ] 172. A letter about school and hospital food
+- [ ] 173. Count of people who agree with the statement, on the page
+- [ ] 174. A free community cookbook to print
+- [ ] 175. Page to start a local group
+- [ ] 176. **Person:** Agree on the text of the manifesto
+- [ ] 177. **Person:** Talk to ProVeg, Veganuary and Challenge 22
+- [ ] 178. **Person:** Talk to Way to Vegan about working together
+- [x] 179. Facts about how many plants go to animals first, with the other side
 
 ## Phone and stores
 
-- [ ] 150. iPhone app around the web app
-- [ ] 151. Android app for Google Play
-- [ ] 152. Sharing straight to other apps from the store version
-- [ ] 153. Screenshots in three languages
-- [ ] 154. Store texts in three languages
-- [ ] 155. Privacy form for the stores
-- [ ] 156. Support page
-- [ ] 157. **Person:** Check the Apple membership for 2027
-- [ ] 158. **Person:** Check the trader details for the EU
-- [ ] 159. **Person:** Try the app on a real iPhone
-- [ ] 160. **Person:** Try the app on a real Android phone
-- [ ] 161. **Person:** Check the name against trademarks
-- [ ] 162. **Person:** Press Submit
+- [ ] 180. iPhone app around the web app
+- [ ] 181. Android app for Google Play
+- [ ] 182. Sharing straight to other apps from the store version
+- [ ] 183. Screenshots in three languages
+- [ ] 184. Store texts in three languages
+- [ ] 185. Privacy form for the stores
+- [ ] 186. Support page
+- [ ] 187. **Person:** Check the Apple membership for 2027
+- [ ] 188. **Person:** Check the trader details for the EU
+- [ ] 189. **Person:** Try the app on a real iPhone
+- [ ] 190. **Person:** Try the app on a real Android phone
+- [ ] 191. **Person:** Check the name against trademarks
+- [ ] 192. **Person:** Press Submit
+- [x] 193. First icons, colours and store pictures
+- [x] 194. First version of the website
+- [ ] 195. **Person:** Choose the icon
+- [ ] 196. **Person:** Register the web addresses
 
 ## Safe, fast and for everyone
 
-- [x] 163. Works at 360 px wide, in three languages
-- [x] 164. Text at 200% without losing anything
-- [x] 165. Automatic accessibility check of the main new screens
-- [x] 166. The server refuses other websites
-- [x] 167. Internet addresses are never written down
-- [x] 168. Load test with 50,000 made-up people
-- [x] 169. Tests for every rule of the server
-- [x] 170. Works without the server when it is down
-- [ ] 171. Faster search on the server
-- [ ] 172. Check for well-known security mistakes on every change
-- [ ] 173. A test that opens a backup every week
-- [ ] 174. A quiet page with the state of the server
-- [ ] 175. Test with a screen reader script
-- [ ] 176. Text spacing and dyslexia-friendly setting
-- [ ] 177. Dark colours
-- [ ] 178. Less movement and simpler screens on request
-- [ ] 179. Check on slow connections and old phones
-- [ ] 180. Publish open data without personal details
-- [ ] 181. **Person:** Choose a hosting company in the EU
-- [ ] 182. **Person:** Choose a web address
-- [ ] 183. **Person:** Outside security check
-- [ ] 184. **Person:** Lawyer checks privacy statement and duties for platforms
-- [ ] 185. **Person:** Someone who uses a screen reader tests the app
-- [ ] 186. **Person:** Someone over 70 tests the app
-- [ ] 187. **Person:** Name a successor with access
-- [ ] 188. Test the server on a small rented machine
-- [ ] 189. The same browser tests for every agent, inside the repository
+- [x] 197. Works at 360 px wide, in three languages
+- [x] 198. Text at 200% without losing anything
+- [x] 199. Automatic accessibility check of the main new screens
+- [x] 200. The server refuses other websites
+- [x] 201. Internet addresses are never written down
+- [x] 202. Load test with 50,000 made-up people
+- [x] 203. Tests for every rule of the server
+- [x] 204. Works without the server when it is down
+- [ ] 205. Faster search on the server
+- [ ] 206. Check for well-known security mistakes on every change
+- [ ] 207. A test that opens a backup every week
+- [ ] 208. A quiet page with the state of the server
+- [ ] 209. Test with a screen reader script
+- [ ] 210. Text spacing and dyslexia-friendly setting
+- [x] 211. Dark colours
+- [ ] 212. Less movement and simpler screens on request
+- [ ] 213. Check on slow connections and old phones
+- [ ] 214. Publish open data without personal details
+- [ ] 215. **Person:** Choose a hosting company in the EU
+- [ ] 216. **Person:** Choose a web address
+- [ ] 217. **Person:** Outside security check
+- [ ] 218. **Person:** Lawyer checks privacy statement and duties for platforms
+- [ ] 219. **Person:** Someone who uses a screen reader tests the app
+- [ ] 220. **Person:** Someone over 70 tests the app
+- [ ] 221. **Person:** Name a successor with access
+- [ ] 222. Test the server on a small rented machine
+- [ ] 223. The same browser tests for every agent, inside the repository
+- [x] 224. Nightly locked backup to another place
+- [x] 225. Guide for hosting on bunny.net
+- [ ] 226. Yearly report on requests from governments and reports about posts
 
 ## Helpers
 
-- [x] 190. A clear guide to running your own server
-- [ ] 191. Test the container for the server, which is written but never started
-- [ ] 192. Move finished tasks out of the help list every week
-- [ ] 193. Example of a good change for new agents
-- [ ] 194. Film or drawing that explains how to help
-- [ ] 195. Thank helpers by name, if they want that
-- [ ] 196. Monthly report in plain words
-- [ ] 197. **Person:** Welcome the first ten helpers
-- [ ] 198. **Person:** Read and decide on changes from others
-- [x] 199. Choose and remove team members from the command line
-- [x] 200. Back up the server while it runs
+- [x] 227. A clear guide to running your own server
+- [ ] 228. Test the container for the server, which is written but never started
+- [ ] 229. Move finished tasks out of the help list every week
+- [ ] 230. Example of a good change for new agents
+- [ ] 231. Film or drawing that explains how to help
+- [ ] 232. Thank helpers by name, if they want that
+- [ ] 233. Monthly report in plain words
+- [ ] 234. **Person:** Welcome the first ten helpers
+- [ ] 235. **Person:** Read and decide on changes from others
+- [x] 236. Choose and remove team members from the command line
+- [x] 237. Back up the server while it runs

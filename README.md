@@ -27,7 +27,7 @@ Accounts, syncing between devices, a forum and votes are built as an optional se
 - **Composting, food waste and local food:** challenges beyond the plate, also as a tip for others
 - **Change:** a letter in your own words, in English, German or Dutch
 - **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
-- **Help decide:** spread 100 strategy points over what we should build next. Everyone gets the same
+- **Help decide:** vote for everything you would like us to build next
 - **Support:** what gifts pay for, ready for a donation link
 - **Your data:** password-locked backups, and delete everything
 
@@ -66,7 +66,13 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/learn.js` | First dishes, kitchen words, quick help and creative ideas |
 | `js/links.js` | Other websites, checked weekly |
 | `js/install.js` | How to install the app on each device |
-| `js/strategy.js` | Equal strategy points |
+| `js/fun.js` | Fun challenges in three languages |
+| `js/gallery.js` | A gallery page of someone's own recipes |
+| `js/picture.js` | Makes photos small and clean, and pictures to share |
+| `js/friends.js` | Organisations that promised to help |
+| `js/text-new.js` | The newest lines in three languages |
+| `site/` | The website, one page |
+| `brand/` | Icons, see [BRAND.md](BRAND.md) |
 | `js/guide.js` | The help guide and its search |
 | `js/rewards.js` | What filled days open, and composting |
 | `js/invite.js` | Challenge tips and calendar files |

@@ -1,28 +1,27 @@
 # Points
 
-A proposal. Strategy points exist in the app today, as advice. Ripe is built and waits for the server to open. The first users decide with us whether this is a good plan.
+A proposal. Voting for ideas exists in the app today, as advice. Ripe is built and waits for the server to open. The first users decide with us whether this is a good plan.
 
 These stay apart, because one kind of point can't be a thank-you, a role and a fair vote at the same time.
 
 | | How you get it | Can you give it away? | What it does |
 | --- | --- | --- | --- |
-| **Ripe** | One for every day you did what you planned, and one for every thank-you from someone else. They never fade | You say thanks, and the other person gets one. It costs you nothing | Say thank you. Nothing else |
+| **Ripe** | One for every day you did what you planned, and one for every vote on something you wrote. They never fade and add up on your profile | Your vote gives the writer one. It costs you nothing | Say thank you. Nothing else |
 | **Veggie coins** (idea, not built) | You buy them to support Peasful, or someone gives them to you | Yes | Say thank you. Nothing else |
 | **Track record** | It grows when others confirm your work. Coins don't count | No | Opens roles, such as ambassador or host of a country |
-| **Strategy points** | Everyone gets the same 100 each season | No | Decide what we build next |
+| **Your vote** | Everyone has one for every post, answer and idea | No | Decide what we build next |
 
-## Strategy points
+## Voting
 
-One vote for an idea costs 1 point, two votes cost 4, three cost 9. Points left over don't carry on to the next season. Changes to the core values are never decided with points, but with one plain vote per person.
+As simple as it can be: like an idea, a recipe or an answer? Vote for it. One vote per person for each. You can take it back.
 
-**Effort should count too, but how?** Two options for the first users to choose from:
+There is no vote against something. If you disagree, say why in an answer. That keeps it friendly, and we learn more from it.
 
-- **A. Effort opens the agenda.** People with a track record can put proposals on the ballot, write them with others and lead a working group. Everyone keeps exactly 100 points.
-- **B. A small extra.** Effort earns up to 20 extra points for one season. On a single idea, that is at most 10% more votes. It doesn't fit the value "one person, one vote" as it is written now, so that would have to change first.
+Big questions, such as a change of the core values, get a plain vote: yes, no or no opinion, with a closing date and no results before that.
 
-We suggest A.
+## Badges
 
-Ideas for effort that counts: a proposal that gets built, a question answered well, a translation checked, a recipe test-cooked, a mistake found, a barrier reported, a newcomer who stayed. Someone else always confirms it. Counting clicks or posts invites spam, so we don't.
+People who give money can get a badge that says Supporter. It shows no amount, you can hide it, and it gives no extra say.
 
 ## The Potluck
 
@@ -37,7 +36,7 @@ Rules: plant-based only, no sale for money. Coins are never a price, only a than
 
 Someone can support Peasful by buying veggie coins, and give those away. A coin only exists when it was paid for, so nobody can fake one. The plan is in [VEGGIECOIN.md](VEGGIECOIN.md). Real gifts, with nothing in return, stay possible on the web version.
 
-- Money never brings strategy points, a role or a longer track record.
+- Money never brings votes, a role or a longer track record.
 - Surplus goes back into the project. Income and spending are public.
 
 ## Blockchain
@@ -66,7 +65,7 @@ No blockchain has been chosen. Veggie coins are not a way to earn money. A coin 
 
 ## When the founder can't go on
 
-A mission should not hang on one person, or on a bag of points that can be lost, stolen or inherited. So the founder gets no extra strategy points, and passes on a **task** instead:
+A mission should not hang on one person, or on a bag of points that can be lost, stolen or inherited. So the founder gets no extra votes, and passes on a **task** instead:
 
 1. **Now:** a named successor who agreed to it, and a second person who can reach the code, the web address and the accounts.
 2. **With the first volunteers:** three stewards. Two of them must agree on big steps.

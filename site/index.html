@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Peasful: eat more plants, together</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free app for eating more plants together. Pick someone you like, pick a fun challenge and start cooking.">
+<style>
+@font-face{font-family:Bricolage;font-weight:600;font-display:swap;src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Bricolage;font-weight:700;font-display:swap;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
+:root{--sky:#9BDCF5;--sun:#FFC72E;--leaf:#2E8B3D;--grass:#7CC142;--tomato:#E9472B;--beet:#A81E63;--aubergine:#40205A;--soil:#5B2D1A;--pea:#C5E86C;--ink:#1B2A14}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--ink);font:1.125rem/1.55 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Bricolage,system-ui,sans-serif;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(3.2rem,12vw,8.5rem);letter-spacing:-.035em}h2{font-size:clamp(2.2rem,6.5vw,4.4rem);letter-spacing:-.025em}
+p{margin:0;max-width:36ch}a{color:inherit}
+:focus-visible{outline:4px solid var(--aubergine);outline-offset:4px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;position:relative;z-index:3}
+header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}.logo{gap:10px;text-decoration:none;font:700 1.5rem Bricolage,sans-serif}.logo svg{width:52px;height:34px}
+.hero{position:relative;overflow:clip;background:var(--sky)}.hero .wrap{position:relative;z-index:2}.hero h1{max-width:9ch}.hero p{margin-top:20px;font-size:1.3rem;max-width:30ch}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 26px;margin-top:26px;border-radius:30px;background:var(--aubergine);color:#fff;font-weight:600;text-decoration:none}
+.scene{display:block;width:100%;height:auto;margin-top:-40px}
+.veg{cursor:pointer;outline:none}.veg:focus-visible .ring{opacity:1}.ring{opacity:0;fill:transparent;pointer-events:all;stroke:var(--aubergine);stroke-width:5;stroke-dasharray:9 7}
+.say{position:relative;z-index:5;width:max-content;max-width:calc(100% - 44px);min-height:54px;margin:0 auto;background:#fff;border-radius:22px 22px 22px 4px;padding:13px 20px;font-weight:600}
+.ground{background:#6DB437;padding:18px 0 26px}.field{background:var(--grass);padding:70px 0 90px}.field .top{display:grid;gap:18px}
+.packets{display:grid;gap:58px 34px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));margin-top:46px}
+.packet{color:#fff;padding:0 0 18px;position:relative;filter:drop-shadow(0 7px 0 rgba(27,42,20,.28));transform:rotate(var(--r))}
+.packet::before{content:"";display:block;height:18px;background:inherit;clip-path:polygon(0 100%,0 40%,4% 0,8% 40%,12% 0,16% 40%,20% 0,24% 40%,28% 0,32% 40%,36% 0,40% 40%,44% 0,48% 40%,52% 0,56% 40%,60% 0,64% 40%,68% 0,72% 40%,76% 0,80% 40%,84% 0,88% 40%,92% 0,96% 40%,100% 0,100% 100%);margin-top:-18px}
+.packet svg{display:block;width:100%;height:150px;background:rgba(255,255,255,.93)}.packet h3{font-size:1.32rem;padding:16px 16px 6px}.packet p{padding:0 16px;font-size:1rem}
+.table{background:var(--sun);padding:80px 0 0}.table .wrap{display:grid;gap:30px}.dishes{list-style:none;margin:0;padding:0;font:600 clamp(1.5rem,4.4vw,2.7rem)/1.16 Bricolage,sans-serif}.dishes li{padding:.26em 0;border-top:3px solid var(--ink)}
+.cloth{height:64px;margin-top:60px;background:repeating-linear-gradient(90deg,var(--tomato) 0 32px,#fff 32px 64px);clip-path:polygon(0 0,100% 0,100% 60%,97.5% 100%,95% 60%,92.5% 100%,90% 60%,87.5% 100%,85% 60%,82.5% 100%,80% 60%,77.5% 100%,75% 60%,72.5% 100%,70% 60%,67.5% 100%,65% 60%,62.5% 100%,60% 60%,57.5% 100%,55% 60%,52.5% 100%,50% 60%,47.5% 100%,45% 60%,42.5% 100%,40% 60%,37.5% 100%,35% 60%,32.5% 100%,30% 60%,27.5% 100%,25% 60%,22.5% 100%,20% 60%,17.5% 100%,15% 60%,12.5% 100%,10% 60%,7.5% 100%,5% 60%,2.5% 100%,0 60%)}
+.animals{background:var(--sun)}.animals>div{background:#2461A6;overflow:clip;color:#fff;padding:70px 0 0}.animals p{margin-top:18px;font-size:1.25rem}.animals svg{display:block;width:100%;height:auto;margin-top:20px}
+.soil{background:var(--soil);color:#fff;padding:0 0 60px}.soil>svg{display:block;width:100%;height:auto}.roots{display:grid;gap:34px;margin-top:44px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.roots h3{font-size:1.7rem;color:var(--pea);margin-bottom:8px}
+footer{padding-top:60px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{min-height:44px;display:inline-flex;align-items:center}
+@keyframes sway{50%{transform:rotate(2.5deg)}}.hop{animation:hop .5s}@keyframes hop{40%{transform:translateY(-22px) rotate(-4deg)}}.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite}.veg g{transform-box:fill-box;transform-origin:50% 100%}
+@media(min-width:820px){.table .wrap{grid-template-columns:1fr 1.25fr}.scene{margin-top:-190px}}
+@media(max-width:600px){.scene{width:190%;margin-left:-42%;margin-top:0}.animals svg{width:150%;margin-left:-22%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="face"><circle cx="-9" cy="0" r="3.6" fill="#1B2A14"/><circle cx="9" cy="0" r="3.6" fill="#1B2A14"/><circle cx="-7.8" cy="-1.3" r="1.2" fill="#fff"/><circle cx="10.2" cy="-1.3" r="1.2" fill="#fff"/><path d="M-7 7Q0 15 7 7" fill="none" stroke="#1B2A14" stroke-width="2.8" stroke-linecap="round"/><ellipse cx="-16" cy="7" rx="4.5" ry="3" fill="#FF8F7A" opacity=".75"/><ellipse cx="16" cy="7" rx="4.5" ry="3" fill="#FF8F7A" opacity=".75"/></g>
+<g id="pod"><path d="M-98-6C-60 52 60 52 98-6 60 22-60 22-98-6Z" fill="#1F6B2C"/><circle cx="-34" cy="2" r="29" fill="#A9D84C"/><circle cx="34" cy="2" r="29" fill="#C5E86C"/><use href="#face" x="-34" y="0"/><use href="#face" x="34" y="0"/><path d="M-98-6C-60 60 60 60 98-6 62 34-62 34-98-6Z" fill="#2E8B3D"/><path d="M96-6q14-8 10-24" fill="none" stroke="#1F6B2C" stroke-width="7" stroke-linecap="round"/></g>
+<g id="carrot"><path d="M0-52c-8-22-26-24-30-40 14 0 24 8 28 20 0-18 4-30 4-38 10 10 10 26 6 38 6-12 16-18 30-16-6 16-24 18-30 36Z" fill="#2E8B3D"/><path d="M-34-40C-36 0-16 58 0 84 16 58 36 0 34-40 26-60-26-60-34-40Z" fill="#FF8A1F"/><path d="M-31-10h20M12 14h13M-20 34h14" stroke="#E06A00" stroke-width="4" stroke-linecap="round"/><use href="#face" y="-22"/></g>
+<g id="tomato"><path d="M-52 8C-56-34-22-46 0-36 22-46 56-34 52 8 48 46 20 54 0 52-20 54-48 46-52 8Z" fill="#E9472B"/><path d="M-36-10q4-18 18-20" stroke="#FF9C86" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M0-34-24-50-10-46-6-66 4-48 22-52 8-38 14-22 0-32-14-22Z" fill="#2E8B3D"/><use href="#face" y="8"/></g>
+<g id="aubergine"><path d="M-6-66C-34-50-52 0-40 40-28 74 32 74 42 38 52-2 30-52 10-66Z" fill="#5A2A82"/><path d="M-30 0q2-26 14-38" stroke="#9A6BC4" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M-26-48C-18-74 22-76 30-48 18-52 14-38 4-48-4-36-14-50-26-48ZM0-66q-2-16 10-22l7 6q-8 4-7 16Z" fill="#2E8B3D"/><use href="#face" y="18"/></g>
+<g id="beet"><path d="M-6-44c-26-16-34-40-28-62 18 8 30 28 32 52 0-28 8-46 24-58 10 22 2 46-14 66Z" fill="#2E8B3D"/><path d="M-4-48-28-96M2-50 18-100" stroke="#E0558F" stroke-width="5" stroke-linecap="round"/><path d="M-46-10C-46-50 46-50 46-10 46 26 14 38 4 78 0 84-4 84-6 78-14 38-46 26-46-10Z" fill="#A81E63"/><use href="#face" y="-8"/></g>
+<g id="pumpkin"><ellipse cx="-40" cy="6" rx="36" ry="46" fill="#F0791B"/><ellipse cx="40" cy="6" rx="36" ry="46" fill="#F0791B"/><ellipse cx="0" cy="4" rx="40" ry="52" fill="#FF9A2E"/><path d="M-6-46q-4-20 14-26l9 9q-10 4-9 18Z" fill="#2E8B3D"/><use href="#face" y="6"/></g>
+<g id="broccoli"><path d="M-20 10h40l8 60q-28 12-56 0Z" fill="#A9D84C"/><circle cx="-34" cy="-6" r="28" fill="#2E8B3D"/><circle cx="34" cy="-6" r="28" fill="#2E8B3D"/><circle cx="-14" cy="-32" r="28" fill="#3BA34B"/><circle cx="18" cy="-32" r="28" fill="#3BA34B"/><circle cx="0" cy="-4" r="30" fill="#3BA34B"/><use href="#face" y="36"/></g>
+<g id="radish"><path d="M0-30c-20-6-30-28-26-46 14 4 24 14 26 30 2-18 10-28 26-32 4 18-6 42-26 48Z" fill="#5DB13B"/><path d="M-32-4C-32-40 32-40 32-4 32 22 8 30 2 60-2 64-4 62-4 58-10 30-32 22-32-4Z" fill="#F04A7C"/><path d="M-20 14C-10 26 0 40-2 62 2 40 10 26 22 14Z" fill="#fff"/><use href="#face" y="-6"/></g>
+<g id="flower"><path d="M0 0v46" stroke="#1F6B2C" stroke-width="5"/><g fill="var(--c,#fff)"><circle cy="-13" r="9"/><circle cx="12" cy="-4" r="9"/><circle cx="8" cy="10" r="9"/><circle cx="-8" cy="10" r="9"/><circle cx="-12" cy="-4" r="9"/></g><circle r="7" fill="#FFC72E"/></g>
+<g id="cow"><path d="M-70 20h130v52h-16V48h-82v24h-16Z" fill="#fff"/><rect x="-74" y="-28" width="140" height="72" rx="32" fill="#fff"/><path d="M-40-28q26-2 30 18t-20 20-28-14ZM20 6q18-8 28 6t-8 26-26-10Z" fill="#40205A"/><path d="M-72-6q-20 10-14 44" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="-85" cy="42" r="7" fill="#40205A"/><g transform="translate(72 -36)"><path d="M-28-26q-12-14-4-24 12 4 14 18ZM28-26q12-14 4-24-12 4-14 18Z" fill="#FFC72E"/><ellipse cx="-38" cy="-10" rx="16" ry="9" fill="#40205A"/><ellipse cx="38" cy="-10" rx="16" ry="9" fill="#40205A"/><path d="M-30-22Q0-42 30-22L25 24Q0 44-25 24Z" fill="#fff"/><ellipse cy="24" rx="25" ry="17" fill="#FFB7A6"/><circle cx="-8" cy="20" r="3" fill="#A8503F"/><circle cx="8" cy="20" r="3" fill="#A8503F"/><circle cx="-12" cy="-6" r="4" fill="#1B2A14"/><circle cx="12" cy="-6" r="4" fill="#1B2A14"/><path d="M-9 29q9 8 18 0" stroke="#A8503F" stroke-width="3" fill="none" stroke-linecap="round"/><g transform="translate(-22 -34) scale(.62)" style="--c:#F04A7C"><use href="#flower"/></g></g></g>
+<g id="pig"><path d="M-44 20h16v34h-16ZM24 20h16v34H24Z" fill="#F58CA5"/><ellipse rx="62" ry="40" fill="#FFA9BD"/><path d="M-60-8q-18-6-14-18t14 0" fill="none" stroke="#F58CA5" stroke-width="6" stroke-linecap="round"/><g transform="translate(48 -14)"><path d="M-24-20-26-44-6-30ZM24-20 26-44 6-30Z" fill="#F58CA5"/><circle r="32" fill="#FFB9CA"/><ellipse cy="8" rx="14" ry="10" fill="#F58CA5"/><circle cx="-5" cy="8" r="2.6" fill="#8E3A55"/><circle cx="5" cy="8" r="2.6" fill="#8E3A55"/><circle cx="-12" cy="-7" r="3.8" fill="#1B2A14"/><circle cx="12" cy="-7" r="3.8" fill="#1B2A14"/><path d="M-9 21q9 7 18 0" stroke="#8E3A55" stroke-width="3" fill="none" stroke-linecap="round"/></g></g>
+<g id="hen"><path d="M-8 34v22M12 34v22M-16 58h14M4 58h14" stroke="#F0791B" stroke-width="5" stroke-linecap="round"/><path d="M-62-24C-46-30-34-4-14-8 0-40 40-44 44-14 50 24 24 40 0 40-36 40-54 14-62-24Z" fill="#fff"/><path d="M-30 6q18 20 40 2" fill="none" stroke="#E5D8C5" stroke-width="6" stroke-linecap="round"/><path d="M14-38q-2-16 8-12 2-14 11-4 10-6 8 10Z" fill="#E9472B"/><path d="M43-18 60-11 43-5Z" fill="#F0791B"/><circle cx="30" cy="-19" r="3.8" fill="#1B2A14"/><ellipse cx="45" cy="2" rx="4" ry="7" fill="#E9472B"/></g>
+<g id="sheep"><path d="M-30 24h12v34h-12ZM18 24h12v34H18Z" fill="#40205A"/><g fill="#FFF6E3"><circle cx="-34" cy="2" r="24"/><circle cx="-14" cy="-18" r="26"/><circle cx="14" cy="-18" r="26"/><circle cx="34" cy="4" r="24"/><circle cx="-12" cy="18" r="24"/><circle cx="14" cy="18" r="24"/><circle r="28"/></g><g transform="translate(46 -12)"><ellipse cx="-20" cy="-8" rx="13" ry="7" fill="#40205A"/><ellipse cx="20" cy="-8" rx="13" ry="7" fill="#40205A"/><ellipse rx="18" ry="24" fill="#5A2A82"/><circle cx="-7" cy="-5" r="4.4" fill="#fff"/><circle cx="7" cy="-5" r="4.4" fill="#fff"/><circle cx="-6" cy="-4" r="2.3" fill="#1B2A14"/><circle cx="8" cy="-4" r="2.3" fill="#1B2A14"/><path d="M-6 9q6 6 12 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><g fill="#FFF6E3"><circle cx="-8" cy="-23" r="9"/><circle cx="6" cy="-25" r="10"/></g></g></g>
+</defs></svg>
+
+<main>
+<div class="hero">
+<header class="wrap"><a class="logo" href="#top" id="top"><svg viewBox="-110 -40 220 90" aria-hidden="true"><use href="#pod"/></svg>Peasful</a><a href="#together">Challenges</a></header>
+<div class="wrap"><h1>Eat more plants. Together.</h1><p>A free app to cook something good, with someone you like. You don't have to be vegan.</p><a class="go" href="#together">Find something fun to do</a></div>
+<svg class="scene" viewBox="0 0 1440 640" role="group" aria-label="A garden with happy vegetables. Choose one to hear what it says.">
+<circle cx="1210" cy="130" r="92" fill="#FFC72E"/><g stroke="#FFC72E" stroke-width="13" stroke-linecap="round"><path d="M1210 8v-34M1332 130h34M1296 44l24-24M1124 44l-24-24M1296 216l24 24M1124 216l-24 24M1088 130h-34"/></g>
+<g fill="#fff"><path d="M770 96q8-34 44-30 18-32 54-14 40-6 38 30 26 4 20 26H760q-14-10 10-12Z"/><path d="M430 180q8-26 34-22 16-24 42-10 30-4 28 22 20 4 14 20H424q-10-8 6-10Z" opacity=".85"/></g>
+<path d="M0 330Q240 210 520 320T1000 290 1440 310V640H0Z" fill="#A6D65C"/><path d="M0 410Q330 310 720 410T1440 380V640H0Z" fill="#7CC142"/>
+<g fill="none" stroke="#5DA62C" stroke-width="10" stroke-linecap="round"><path d="M60 392Q170 350 300 366M880 372q130-30 260 0M1190 350q90-26 200-12"/></g>
+<g transform="translate(1010 318) scale(.8)"><use href="#cow"/></g><g transform="translate(330 318) scale(.62)"><use href="#sheep"/></g><g transform="translate(1290 330) scale(.72)"><use href="#hen"/></g>
+<path d="M0 520Q360 440 760 510T1440 490V640H0Z" fill="#7CC142"/><path d="M0 548Q360 470 760 538T1440 520V640H0Z" fill="#6DB437"/>
+<g class="sway"><use href="#flower" x="88" y="486"/></g><g class="sway" style="--c:#F04A7C;animation-delay:-2s"><use href="#flower" x="560" y="478"/></g><g class="sway" style="--c:#FF8A1F;animation-delay:-3s"><use href="#flower" x="880" y="500"/></g><g class="sway" style="animation-delay:-1s"><use href="#flower" x="1392" y="470"/></g>
+<g class="veg" tabindex="0" role="button" aria-label="Carrot" data-say="Carrot: Roast me until my edges go dark. Trust me." transform="translate(205 505)"><ellipse class="ring" rx="60" ry="108"/><g><use href="#carrot"/></g></g>
+<g class="veg" tabindex="0" role="button" aria-label="Broccoli" data-say="Broccoli: Hot oven, garlic, lemon. Then we talk." transform="translate(402 520)"><ellipse class="ring" rx="76" ry="92"/><g><use href="#broccoli"/></g></g>
+<g class="veg" tabindex="0" role="button" aria-label="Two peas in a pod" data-say="Two peas: Easy peasy. We never do this alone." transform="translate(690 510) scale(1.35)"><ellipse class="ring" rx="118" ry="62"/><g><use href="#pod"/></g></g>
+<g class="veg" tabindex="0" role="button" aria-label="Aubergine" data-say="Aubergine: Give me time and oil. I turn into butter, without the cow." transform="translate(975 530)"><ellipse class="ring" rx="68" ry="98"/><g><use href="#aubergine"/></g></g>
+<g class="veg" tabindex="0" role="button" aria-label="Tomato" data-say="Tomato: Keep me out of the fridge, please. I like it warm." transform="translate(1130 556)"><ellipse class="ring" rx="70" ry="74"/><g><use href="#tomato"/></g></g>
+<g class="veg" tabindex="0" role="button" aria-label="Pumpkin" data-say="Pumpkin: One of me feeds the whole street." transform="translate(1310 548) scale(1.1)"><ellipse class="ring" rx="92" ry="76"/><g><use href="#pumpkin"/></g></g>
+</svg>
+<div class="ground"><p class="say" role="status" id="say">Tap a vegetable. They like to talk.</p></div>
+</div>
+
+<section class="field" id="together"><div class="wrap"><div class="top"><h2>Pick a seed, pick a friend</h2><p>Choose a small challenge and send it to someone. They join from your link. Miss a day? Nothing happens. Tomorrow is a new one.</p></div>
+<div class="packets">
+<article class="packet" style="background:#C4321B;--r:-1.6deg"><svg viewBox="0 0 210 150" aria-hidden="true"><use href="#tomato" x="62" y="82"/><use href="#carrot" x="150" y="74"/></svg><h3>A different colour on the plate each day</h3><p>7 days</p></article>
+<article class="packet" style="background:#A81E63;--r:1.2deg"><svg viewBox="0 0 210 150" aria-hidden="true"><g transform="translate(105 82) scale(.92)"><use href="#beet"/></g></svg><h3>Cook the same dish, each at home, on a call</h3><p>3 days</p></article>
+<article class="packet" style="background:#1F6B2C;--r:-.6deg"><svg viewBox="0 0 210 150" aria-hidden="true"><g transform="translate(105 78) scale(.95)"><use href="#pod"/></g></svg><h3>One picks the vegetable, the other the dish</h3><p>7 days</p></article>
+<article class="packet" style="background:#40205A;--r:1.8deg"><svg viewBox="0 0 210 150" aria-hidden="true"><use href="#aubergine" x="105" y="80"/></svg><h3>Name every dish like a fancy restaurant</h3><p>3 days</p></article>
+<article class="packet" style="background:#B0480A;--r:-1.2deg"><svg viewBox="0 0 210 150" aria-hidden="true"><use href="#pumpkin" x="105" y="84"/></svg><h3>Soup from everything that is left</h3><p>3 days</p></article>
+<article class="packet" style="background:#B3134B;--r:.8deg"><svg viewBox="0 0 210 150" aria-hidden="true"><use href="#radish" x="60" y="84"/><g transform="translate(145 82)"><use href="#radish"/></g></svg><h3>Grow one herb from seed</h3><p>30 days</p></article>
+</div></div></section>
+
+<section class="table"><div class="wrap"><div><h2>Then sit down and eat</h2><p style="margin-top:18px">Recipes for people who love food, and for people who never cook. Tap what you have at home and see what it can become.</p></div>
+<ul class="dishes"><li>Creamy chickpea curry</li><li>Bright pink beetroot pasta</li><li>Deep, dark lentil bolognese</li><li>Crispy potatoes with smoky tofu</li><li>Sticky peanut noodles</li></ul></div><div class="cloth"></div></section>
+
+<section class="animals"><div><div class="wrap"><h2>They're glad you came</h2><p>Every dinner made of plants is one they get to walk away from.</p></div>
+<svg viewBox="0 0 1440 300" role="img" aria-label="A cow, a pig, a hen and a sheep in the grass, smiling"><path d="M0 190Q360 120 760 180T1440 160V300H0Z" fill="#2E8B3D"/><g transform="translate(280 128) scale(1.25)"><use href="#cow"/></g><g transform="translate(610 164) scale(1.15)"><use href="#pig"/></g><g transform="translate(850 158) scale(1.05)"><use href="#hen"/></g><g transform="translate(1120 138) scale(1.3)"><use href="#sheep"/></g><path d="M0 250Q400 190 800 240T1440 226V300H0Z" fill="#3BA34B"/><use href="#flower" x="120" y="228"/><g style="--c:#FFC72E"><use href="#flower" x="480" y="224"/></g><g style="--c:#F04A7C"><use href="#flower" x="985" y="230"/></g><use href="#flower" x="1330" y="220"/></svg></div></section>
+
+<section class="soil"><svg viewBox="0 0 1440 210" aria-hidden="true"><path d="M0 0H1440V30Q1080 70 720 34T0 44Z" fill="#3BA34B"/><g fill="none" stroke="#8A5236" stroke-width="7" stroke-linecap="round"><path d="M250 40q10 60-30 100M250 70q30 30 34 76M252 100q-10 40 10 80M1010 44q-8 60 30 110M1012 84q-34 30-36 80M1008 110q14 40 4 76"/></g><g transform="translate(640 96) scale(.95)"><use href="#radish"/></g><g transform="translate(810 88)"><use href="#beet"/></g><circle cx="420" cy="150" r="9" fill="#8A5236"/><circle cx="1240" cy="130" r="13" fill="#8A5236"/><circle cx="90" cy="120" r="12" fill="#8A5236"/><path d="M1300 176q16-18 32 0t32 0 30-2" fill="none" stroke="#FFA9BD" stroke-width="13" stroke-linecap="round"/></svg>
+<div class="wrap"><h2>What it grows from</h2><div class="roots">
+<div><h3>Free, for everyone</h3><p>No ads and nothing locked away. A gift is welcome and never needed.</p></div>
+<div><h3>Yours alone</h3><p>It works without an account. If you make one, your notes are locked before they leave your phone.</p></div>
+<div><h3>Made by all of us</h3><p>The recipes belong to everyone. One person, one vote on what we build next.</p></div>
+<div><h3>Honest</h3><p>Every fact has a source, also the ones that don't flatter us.</p></div></div>
+<footer><p>The first version is being tested. It opens to everyone soon.</p><a href="https://github.com/Tjalleee/peasful-app">See how it is made</a></footer></div></section>
+</main>
+<script>
+const say = document.getElementById('say');
+function talk(v) { say.textContent = v.dataset.say; const g = v.querySelector('g'); g.classList.remove('hop'); void g.getBoundingClientRect(); g.classList.add('hop'); }
+for (const v of document.querySelectorAll('.veg')) { v.addEventListener('click', () => talk(v)); v.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); talk(v); } }); }
+</script>
+</body>
+</html>
