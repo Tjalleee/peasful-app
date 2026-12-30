@@ -1,0 +1,46 @@
+# Peasful
+
+A free, private and friendly app for eating more plants together. "Peasful" is a working title.
+
+It is an installable web app. It has no account, no server, no trackers and no dependencies, and it works offline.
+
+## What works now
+
+- **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
+- **Cook:** 12 recipes with filters for season, cost and time, for any number of people
+- **Planner:** choose days, people, wishes and things to leave out, and get meals and one shopping list
+- **Make my dish vegan:** 12 favourite dishes, swapped by what people love about them
+- **Eat out for less:** vegan options and community kitchens near an area, from OpenStreetMap
+- **Together:** pods with a shared goal, without a server. Friends send each other updates
+- **Change:** a letter in your own words, in English, German or Dutch
+- **How you feel:** private notes, vitamin B12 and clear signs for seeing a doctor
+- **Your data:** password-locked backups, and delete everything
+
+## Run it
+
+You need Node 20 or newer.
+
+    npm start    # then open http://localhost:8080
+    npm test
+
+There is nothing to install or build. To put it online, serve this folder over HTTPS.
+
+## Where things are
+
+| Path | What it is |
+| --- | --- |
+| `js/app.js` | Screens and actions |
+| `js/content.js` | Recipes, swaps, facts and seasons |
+| `js/planner.js` | Meal planner and shopping list |
+| `js/store.js` | What is saved on the phone |
+| `js/pod.js` | Pods and update messages |
+| `js/backup.js` | Locked backup files |
+| `sw.js` | Offline use. Change `VERSION` with every release |
+| `PLAN.md` | What is done, what is next and who does it |
+
+## Good to know
+
+- The recipes and swaps have not been test-cooked yet, and no dietitian has reviewed the health texts.
+- The Eat out search has only been tested with sample data, not the live map service.
+- No open-source licence has been chosen yet, so the code is not open for reuse until there is one.
+- The fonts are under the SIL Open Font License, see `fonts/`. Place data is © OpenStreetMap contributors, ODbL.

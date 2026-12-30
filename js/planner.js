@@ -1,0 +1,78 @@
+// Picks meals for a few days and adds everything up into one shopping list.
+import { RECIPES } from './content.js';
+
+export const WANTS = [['quick', 'Under 30 min'], ['season', 'In season'], ['pulses', 'Beans and lentils'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['soup', 'Soup and stew'], ['tofu', 'Tofu']];
+export const AVOID = [['nuts', 'Nuts and peanuts'], ['soy', 'Soy'], ['gluten', 'Gluten']];
+
+export const byId = (id) => RECIPES.find((r) => r.id === id);
+export const inSeason = (r, month) => r.season.includes(month);
+
+const fits = (r, want, month) => (want === 'quick' ? r.min <= 30 : want === 'season' ? inSeason(r, month) : r.tags.includes(want));
+
+// Best matches first. Allergies are strict, wishes are not. Off-season dishes go last.
+export function rank({ wants, avoid, month }, random = Math.random) {
+  return RECIPES.filter((r) => !r.tags.includes('breakfast') && !r.has.some((h) => avoid.includes(h)))
+    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, month)).length + (inSeason(r, month) ? 0.5 : -2) + random() * 0.4 }))
+    .sort((a, b) => b.score - a.score).map((x) => x.r);
+}
+
+export function makePlan({ days, people, wants, avoid, twice, month }, random = Math.random) {
+  const pool = rank({ wants, avoid, month }, random);
+  const meals = [];
+  for (let left = days, i = 0; left > 0 && pool.length; i++) {
+    const d = twice ? Math.min(2, left) : 1;
+    meals.push({ id: pool[i % pool.length].id, days: d });
+    left -= d;
+  }
+  return { people, wants, avoid, twice, meals, ticked: [] };
+}
+
+export function changeMeal(plan, index, month, random = Math.random) {
+  const used = plan.meals.map((m) => m.id);
+  const next = rank({ ...plan, month }, random).find((r) => !used.includes(r.id));
+  return next ? { ...plan, meals: plan.meals.map((m, i) => (i === index ? { ...m, id: next.id } : m)) } : plan;
+}
+
+export function amount(n, unit) {
+  if (!n) return '';
+  let v;
+  if (unit === 'g' || unit === 'ml') v = Math.ceil(n / 5) * 5;
+  else if (unit === 'tbsp' || unit === 'tsp') v = Math.round(n * 2) / 2 || 0.5;
+  else v = Math.ceil(n * 2 - 0.01) / 2;
+  if (unit === 'tin') return `${v} ${v > 1 ? 'tins' : 'tin'}`;
+  if (unit === 'cloves') return `${v} ${v > 1 ? 'cloves' : 'clove'}`;
+  return `${v}${unit ? ` ${unit}` : ''}`;
+}
+
+const HOME = /^(oil|olive oil|ground cumin|cumin seeds|smoked paprika|curry powder|turmeric|dried oregano|sugar|cinnamon|soy sauce|water|vegetable stock)$/;
+const CHILL = /tofu|soy milk/;
+const DRY = /lentils|beans(?!.*green)|chickpeas|chopped tomatoes|pasta|noodles|rice|barley|oats|coconut milk|tomato paste|peanut butter|walnuts|linseed|bread/;
+const GROUPS = ['Fruit and vegetables', 'Chilled', 'Tins and dry goods', 'You may have this at home'];
+const groupOf = (name) => (HOME.test(name) ? 3 : CHILL.test(name) ? 1 : DRY.test(name) ? 2 : 0);
+// The same thing under one name, so it shows up once.
+const SAME = { 'onion': 'onions', 'lemon juice': 'lemon', 'lemon juice and salt': 'lemon' };
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
+
+export function shoppingList(plan) {
+  const sums = new Map();
+  for (const { id, days } of plan.meals) {
+    const r = byId(id);
+    if (!r) continue;
+    for (const [n, unit, raw] of r.items) {
+      if (raw === 'water') continue;
+      const name = SAME[raw] ?? raw;
+      // Lemon is bought whole, however the recipe measures it.
+      const u = name === 'lemon' ? '' : unit;
+      const need = name === 'lemon' ? (unit === '' && n ? n : 0.5) : n;
+      const key = `${name}|${u}`;
+      const old = sums.get(key) ?? { name, unit: u, n: 0 };
+      old.n += (need * plan.people * days) / 2;
+      sums.set(key, old);
+    }
+  }
+  const whole = (i) => (['', 'tin', 'slice', 'stick'].includes(i.unit) ? { ...i, n: Math.ceil(i.n - 0.01) } : i);
+  const items = [...sums.values()].map(whole).map((i) => ({ key: slug(`${i.name} ${i.unit}`), label: `${amount(i.n, i.unit)} ${i.name}`.trim(), group: groupOf(i.name), name: i.name }));
+  return GROUPS.map((title, g) => ({ title, items: items.filter((i) => i.group === g).sort((a, b) => a.name.localeCompare(b.name)) })).filter((g) => g.items.length);
+}
+
+export const listAsText = (groups) => groups.map((g) => `${g.title}\n${g.items.map((i) => `- ${i.label}`).join('\n')}`).join('\n\n');

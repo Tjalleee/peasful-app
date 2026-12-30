@@ -1,0 +1,94 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
+import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
+import { lock, unlock } from '../js/backup.js';
+import { writeLetter } from '../js/letter.js';
+import { findPlaces, readPlaces } from '../js/places.js';
+import { FACTS, GROWING, RECIPES, SWAPS } from '../js/content.js';
+import { amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
+
+const me = { id: 'aaaaaaaa11111111', name: 'Mira' }, friend = { id: 'bbbbbbbb22222222', name: 'Jonas 🌱' };
+
+test('damaged saved data never breaks the app', () => {
+  for (const bad of [null, 5, 'x', [], { checkins: { '2026-01-01': 'nope', x: 'all' }, saved: [1, null, 'ok'], places: [null, { name: '' }], pod: { id: '<b>' }, plan: { meals: [null] }, feel: { '2026-01-01': null } }]) {
+    const s = clean(bad);
+    assert.deepEqual(s.checkins, {}); assert.deepEqual(s.places, []); assert.equal(s.pod, null); assert.equal(s.plan, null);
+  }
+  const store = createStore({ getItem: () => '{broken', setItem() { throw new Error(); }, removeItem() {} });
+  assert.equal(store.works(), false);
+});
+test('two low weeks', () => {
+  const now = new Date(2026, 0, 20), feel = {};
+  for (let i = 0; i < 14; i++) feel[dayKey(new Date(2026, 0, 20 - i))] = { Mood: 'Low' };
+  assert.equal(lowForTwoWeeks(feel, now), true);
+  delete feel['2026-01-12'];
+  assert.equal(lowForTwoWeeks(feel, now), false);
+});
+test('pods travel between phones and add up', () => {
+  const mine = createPod('Sunday Soup Club', 50, me);
+  let theirs = joinPod(decodePod(`Hi! https://x.org/#pod-${encodePod(mine)}`), friend);
+  theirs.members[friend.id].meals = 4; theirs.members[me.id].meals = 999; theirs.members[me.id].at += 5;
+  mine.members[me.id].meals = 3;
+  const merged = mergePods(mine, decodePod(encodePod(theirs)), me.id);
+  assert.equal(merged.members[me.id].meals, 3, 'a friend cannot change my number');
+  assert.equal(merged.members[friend.id].name, 'Jonas 🌱');
+  assert.equal(podTotal(merged), 7);
+  for (const bad of ['', 'hello', '#pod-abc', `#pod-${'a'.repeat(9000)}`]) assert.equal(decodePod(bad), null);
+});
+test('a clock in the future cannot freeze a friend', () => {
+  const p = createPod('A', 5, me);
+  p.members[friend.id] = { name: 'J', meals: 1, at: Date.now() * 2 };
+  assert.ok(decodePod(encodePod(p)).members[friend.id].at <= Date.now());
+});
+test('backups open only with the right password', async () => {
+  const s = empty(); s.me.name = 'Zoë';
+  const file = await lock(s, 'a long password');
+  assert.ok(!file.includes('Zo'));
+  assert.deepEqual(await unlock(file, 'a long password'), s);
+  await assert.rejects(unlock(file, 'another password'), /wrong-password/);
+  await assert.rejects(unlock('{}', 'x'), /not-a-backup/);
+});
+test('letters hold the person’s words and only what they ask for', () => {
+  const l = writeLetter({ lang: 'de', why: ' Mein Einkauf wird teuer. ', asks: ['veg'], name: 'Mira' });
+  assert.match(l.body, /Mein Einkauf wird teuer\./); assert.match(l.body, /Mehrwertsteuer/); assert.doesNotMatch(l.body, /Fleisch/); assert.match(l.body, /Mira$/);
+});
+test('plans keep allergies out, for every choice', () => {
+  for (let month = 1; month <= 12; month++) for (const avoid of [['nuts'], ['soy'], ['gluten'], ['nuts', 'soy', 'gluten']]) for (let days = 1; days <= 7; days++) {
+    const p = makePlan({ days, people: 4, wants: ['pasta', 'tofu'], avoid, twice: days % 2 === 0, month });
+    assert.equal(p.meals.reduce((n, m) => n + m.days, 0), days);
+    for (const m of [...p.meals, ...changeMeal(p, 0, month).meals]) assert.ok(!RECIPES.find((r) => r.id === m.id).has.some((x) => avoid.includes(x)));
+  }
+});
+test('shopping list adds up the same thing once', () => {
+  const list = shoppingList({ people: 4, meals: [{ id: 'lentil-soup', days: 1 }, { id: 'pumpkin-dal', days: 2 }] }).flatMap((g) => g.items);
+  assert.ok(list.some((i) => i.label === '900 g red lentils'), JSON.stringify(list)); // 300 + 600
+  assert.ok(list.some((i) => i.label === '6 onions'));
+  assert.equal(new Set(list.map((i) => i.key)).size, list.length);
+  assert.equal(amount(1, 'tin'), '1 tin'); assert.equal(amount(0, ''), '');
+});
+test('content is complete and honest', () => {
+  for (let m = 1; m <= 12; m++) { assert.ok(GROWING[m]); assert.ok(RECIPES.filter((r) => r.season.includes(m)).length >= 5); }
+  const animal = /\b(milk|butter|cheese|cream|egg|eggs|honey|chicken|beef|pork|fish|yoghurt)\b/i, fine = /(soy|oat|coconut) milk|peanut butter|without egg/gi;
+  for (const r of RECIPES) {
+    const all = [...r.items.map((i) => i[2]), ...r.steps].join(' ');
+    assert.doesNotMatch(r.items.map((i) => i[2]).join(' ').replace(fine, ''), animal, r.id);
+    assert.equal(/pasta|noodles|barley|oats/.test(all) , r.has.includes('gluten'), `${r.id} gluten`);
+    assert.equal(/tofu|soy/.test(all), r.has.includes('soy'), `${r.id} soy`);
+    assert.equal(/walnut|peanut|cashew/.test(all), r.has.includes('nuts'), `${r.id} nuts`);
+  }
+  for (const s of SWAPS) if (s.recipe) assert.ok(RECIPES.some((r) => r.id === s.recipe));
+  for (const f of FACTS) assert.ok(f.u.startsWith('https://') && f.s && f.k);
+});
+test('places: map data is read safely', async () => {
+  const json = { elements: [{ type: 'node', id: 1, lat: 52.501, lon: 13.4, tags: { name: 'Küfa', social_facility: 'soup_kitchen' } }, { type: 'way', id: 2, center: { lat: 52.5, lon: 13.4 }, tags: { name: 'Green', 'diet:vegan': 'only', check_date: '2026-11-02' } }, { type: 'node', id: 3, tags: { name: 'No spot' } }, { type: 'node', id: 4, lat: 1, lon: 1 }] };
+  const list = readPlaces(json, 52.5, 13.4);
+  assert.deepEqual(list.map((p) => [p.name, p.kind, p.metres]), [['Green', 'vegan', 0], ['Küfa', 'kitchen', 111]]);
+  assert.deepEqual(readPlaces(null, 0, 0), []);
+  await assert.rejects(findPlaces('nowhere', async () => ({ ok: true, json: async () => [] })), /unknown-area/);
+});
+test('every app file is available offline', () => {
+  const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
+  for (const f of readdirSync(new URL('../js/', import.meta.url))) assert.ok(sw.includes(`'${f.replace('.js', '')}'`), f);
+});

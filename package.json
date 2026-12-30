@@ -1,0 +1,11 @@
+{
+  "name": "peasful",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A free, private, friendly app for eating more plants together.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.js"
+  }
+}

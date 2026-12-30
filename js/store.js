@@ -1,0 +1,100 @@
+// Everything the app remembers lives here, in this browser only.
+const KEY = 'peasful.v1';
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const ID = /^[a-z0-9]{8,32}$/;
+const EATEN = ['all', 'some', 'no'];
+const LEVELS = ['Low', 'Okay', 'Good'];
+export const FEELINGS = ['Energy', 'Mood', 'Digestion'];
+export const MAX_MEMBERS = 30;
+
+export const newId = () =>
+  Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, '0')).join('');
+
+export const dayKey = (d = new Date()) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+export const text = (v, max) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, max) : '');
+const whole = (v, min, max, or) => (Number.isInteger(v) && v >= min && v <= max ? v : or);
+const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+
+export const empty = () => ({
+  v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
+  saved: [], places: [], pod: null, voice: false, plan: null,
+});
+
+export function cleanPod(raw, now = Date.now()) {
+  const p = plain(raw);
+  if (!ID.test(p.id) || !text(p.name, 40)) return null;
+  const members = {};
+  for (const [id, m] of Object.entries(plain(p.members)).slice(0, MAX_MEMBERS)) {
+    const name = text(plain(m).name, 24);
+    if (!ID.test(id) || !name) continue;
+    // A clock set in the future must not block later updates.
+    members[id] = { name, meals: whole(m.meals, 0, 9999, 0), at: Math.min(whole(m.at, 0, 8.64e15, 0), now) };
+  }
+  return { id: p.id, name: text(p.name, 40), goal: whole(p.goal, 1, 9999, 50), members };
+}
+
+const slugs = (v, max) => (Array.isArray(v) ? [...new Set(v.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,80}$/.test(x)))].slice(0, max) : []);
+
+export function cleanPlan(raw) {
+  const p = plain(raw);
+  const meals = (Array.isArray(p.meals) ? p.meals : []).slice(0, 7)
+    .map((m) => ({ id: slugs([plain(m).id], 1)[0], days: whole(plain(m).days, 1, 2, 1) })).filter((m) => m.id);
+  if (!meals.length) return null;
+  return { people: whole(p.people, 1, 12, 2), wants: slugs(p.wants, 10), avoid: slugs(p.avoid, 10), twice: p.twice === true, meals, ticked: slugs(p.ticked, 200) };
+}
+
+// Used for saved data and for backups, so a damaged file can't break the app.
+export function clean(raw) {
+  const r = plain(raw), s = empty();
+  const me = plain(r.me);
+  if (ID.test(me.id)) s.me.id = me.id;
+  s.me.name = text(me.name, 24);
+  for (const [d, v] of Object.entries(plain(r.checkins))) if (DATE.test(d) && EATEN.includes(v)) s.checkins[d] = v;
+  for (const [d, v] of Object.entries(plain(r.feel))) {
+    if (!DATE.test(d)) continue;
+    const day = {};
+    for (const f of FEELINGS) if (LEVELS.includes(plain(v)[f])) day[f] = v[f];
+    if (Object.keys(day).length) s.feel[d] = day;
+  }
+  s.b12 = r.b12 === true;
+  s.voice = r.voice === true;
+  if (Array.isArray(r.saved)) s.saved = [...new Set(r.saved.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,40}$/.test(x)))];
+  if (Array.isArray(r.places)) {
+    s.places = r.places.slice(0, 200).map(plain)
+      .map((p) => ({ id: ID.test(p.id) ? p.id : newId(), name: text(p.name, 60), note: text(p.note, 160) }))
+      .filter((p) => p.name);
+  }
+  s.pod = r.pod ? cleanPod(r.pod) : null;
+  s.plan = r.plan ? cleanPlan(r.plan) : null;
+  return s;
+}
+
+export function createStore(storage) {
+  let state, works = true;
+  try {
+    const raw = storage.getItem(KEY);
+    state = raw ? clean(JSON.parse(raw)) : empty();
+  } catch { state = empty(); }
+  const save = () => {
+    try { storage.setItem(KEY, JSON.stringify(state)); works = true; } catch { works = false; }
+  };
+  save();
+  return {
+    get: () => state,
+    works: () => works,
+    update(fn) { fn(state); save(); },
+    replace(raw) { state = clean(raw); save(); },
+    wipe() { state = empty(); try { storage.removeItem(KEY); } catch { /* nothing stored */ } },
+  };
+}
+
+// True after 14 days in a row with at least one "Low".
+export function lowForTwoWeeks(feel, today = new Date()) {
+  for (let i = 0; i < 14; i++) {
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i);
+    if (!Object.values(feel[dayKey(d)] ?? {}).includes('Low')) return false;
+  }
+  return true;
+}
