@@ -56,7 +56,7 @@ export const HELP = [
   ['It is stuck or burnt', 'Turn off the heat. Move the good part to another pot and don\'t scrape the bottom. Taste it: often it is still fine. Soak the pan.'],
   ['Still hard inside', 'Add some water, put a lid on, and give it 5 more minutes. Then check again.'],
   ['Oil is on fire', 'Turn off the heat if you can reach it safely. Never use water. Get everyone out, close the door and call the fire brigade.'],
-  ['I have leftovers', 'Let them cool and put them in the fridge soon. Rice needs more care: cool it within an hour, eat it within a day, and heat it once, until it steams.', 'https://www.food.gov.uk/safety-hygiene/home-food-fact-checker', 'Food Standards Agency'],
+  ['I have leftovers', 'Let them cool and put them in the fridge soon. Rice needs more care: cool it within an hour, eat it within a day, and heat it once, until it steams.', 'https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker', 'UK food safety advice'],
 ];
 
 // Food as something to make, not only something to eat. No scores and no right answer.

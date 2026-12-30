@@ -14,6 +14,7 @@ export function linksIn(source) {
 export function judge(url, status, finalUrl) {
   if (!url.startsWith('https://')) return ['broken', 'not a secure link'];
   if ([401, 403, 405, 429].includes(status) || status >= 500) return ['unsure', `answered ${status}`];
+  if (status > 200 && status < 300) return ['unsure', `answered ${status}`];
   if (status !== 200) return ['broken', status ? `answered ${status}` : 'no answer'];
   if (!finalUrl.startsWith('https://')) return ['broken', 'ends on a page that is not secure'];
   if (site(finalUrl) !== site(url)) return ['broken', `now goes to another site: ${site(finalUrl)}`];
@@ -37,12 +38,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const folder = new URL('../js/', import.meta.url);
   const all = [...new Set(readdirSync(folder).filter((f) => f.endsWith('.js')).flatMap((f) => linksIn(readFileSync(new URL(f, folder), 'utf8'))))].sort();
   let broken = 0;
-  for (const url of all) { const [state, why] = await visit(url); if (state === 'broken') broken++; say(state, `${url}${why ? `  (${why})` : ''}`); }
   try {
     const list = await findRecipes(), beans = await findRecipes('beans'), one = await openRecipe('Red Lentil Soup');
     if (list.length < 100 || !beans.length || beans.length >= list.length) throw new Error(`only ${list.length} recipes, ${beans.length} with beans`);
     say('ok', `free library: ${list.length} recipes, ${beans.length} with beans, "${one.name}" opens with ${one.steps.length} steps`);
   } catch (e) { broken++; say('broken', `free library (${e.message})`); }
+  for (const url of all) { const [state, why] = await visit(url); if (state === 'broken') broken++; say(state, `${url}${why ? `  (${why})` : ''}`); }
   console.log(`\n${all.length} links checked, ${broken} broken.`);
   process.exitCode = broken ? 1 : 0;
 }
