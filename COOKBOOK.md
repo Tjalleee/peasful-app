@@ -1,6 +1,6 @@
 # The open cookbook
 
-The aim: the world's largest **open vegan** cookbook. Anyone can add a dish, improve it, cook it and say what they think. Nobody owns it, and nobody can take it away.
+The aim: the world's largest **open vegan** cookbook. Anyone can add a dish, improve it, cook it and say what they think. It belongs to everyone. Peasful has no special rights to it, and nobody can take it away.
 
 For scale: Cookpad, for all food, reports 6.5 million recipes and 100 million monthly users ([Cookpad](https://apply.workable.com/cookpad/llms.txt)). Being bigger than that is not a useful first goal. Being the best open place for plant-based cooking is.
 

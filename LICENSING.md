@@ -19,9 +19,16 @@ These licences don't cover the name Peasful or its logo. You may say that your v
 
 Some people believe app store terms clash with this kind of licence. As an additional permission under section 7 of the AGPL, you may distribute the app through app stores, even where store terms conflict with the licence, as long as the complete source code stays available to everyone under the AGPL.
 
-## Recipes from users
+## What you share belongs to everyone
 
-A recipe you write in the app is yours. Sending it to a friend changes nothing. Only when you choose to add it to the open cookbook, and agree on that screen, does it become CC BY-SA 4.0. That part is not built yet.
+The open cookbook belongs to everyone who uses it, and not to Peasful or Gala Apps.
+
+- **Free to use.** Anyone may cook, copy, change and share a recipe, also outside Peasful, with credit and under the same licence.
+- **No special rights for us.** We get the same rights as everyone else. The collection as a whole has the same licence, so we can't lock it up or sell it exclusively.
+- **Always available as a whole.** Anyone will be able to download the complete open cookbook, so it can live on without us.
+- **You keep the credit.** Your name stays with your recipe, or a nickname if you prefer.
+
+This is only about what you choose to add to the open cookbook, after a clear question on the screen. That part is not built yet. Your notes, plans, check-ins and pods stay yours and private. A recipe you send to a friend stays yours too.
 
 ## Why not something else?
 
