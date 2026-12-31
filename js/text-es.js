@@ -13193,4 +13193,115 @@ Recetas con valoración, de uso libre
 
 Loved recipes on other sites, only linked
 Recetas favoritas en otras páginas, solo enlazadas
+
+Find a recipe
+Busca una receta
+
+{} found
+{} resultados
+
+Nothing found. Try one word, like beans or soup.
+No hay resultados. Prueba con una palabra, como alubias o sopa.
+
+Rated by people
+Valoradas por la gente
+
+Rated highest, on other sites
+Las mejor valoradas, en otras páginas
+
+Written with AI help, not rated yet
+Escritas con ayuda de IA, aún sin valorar
+
+There are more dishes. Add a word to find yours.
+Hay más platos. Añade una palabra para encontrar el tuyo.
+
+Look in the free library too
+Buscar también en la biblioteca libre
+
+Your word then goes to Wikibooks. Everything else is searched on this phone.
+Tu palabra va entonces a Wikibooks. Todo lo demás se busca en este teléfono.
+
+In English. Opens their site.
+En inglés. Abre su página.
+
+In Spanish. Opens their site.
+En español. Abre su página.
+
+In German. Opens their site.
+En alemán. Abre su página.
+
+Lentil soup
+Sopa de lentejas
+
+Spicy black bean soup
+Sopa picante de alubias negras
+
+Peanut soup from West Africa
+Sopa de cacahuete de África occidental
+
+Creamy stew with mushrooms and lentils
+Guiso cremoso de champiñones y lentejas
+
+Chilli with pumpkin and avocado
+Chili con calabaza y aguacate
+
+Tomato soup
+Sopa de tomate
+
+Pasta with lentil bolognese
+Pasta con boloñesa de lentejas
+
+Creamy pasta with mushrooms
+Pasta cremosa con champiñones
+
+Gnocchi from Tuscany
+Ñoquis de la Toscana
+
+Red lentil curry
+Curry de lentejas rojas
+
+Curry with cauliflower and lentils
+Curry de coliflor y lentejas
+
+Quick red lentil dal
+Dal rápido de lentejas rojas
+
+Coconut curry with mushrooms and kidney beans
+Curry de coco con champiñones y alubias rojas
+
+Dal makhani, creamy black lentils and beans
+Dal makhani, lentejas negras y alubias cremosas
+
+Chickpea curry
+Curry de garbanzos
+
+Lentils in curry sauce
+Lentejas en salsa de curry
+
+Crispy filled tortilla wrap
+Wrap de tortilla crujiente y relleno
+
+Spicy tofu with garlic
+Tofu picante con ajo
+
+Rice bowl with sweet potato
+Bol de arroz con boniato
+
+Creamy chickpeas with tomato
+Garbanzos cremosos con tomate
+
+Banana bread with chocolate
+Pan de plátano con chocolate
+
+Chocolate cake from a mug
+Bizcocho de chocolate en taza
+
+Chocolate cake
+Tarta de chocolate
+
+Banana bread
+Pan de plátano
+
+We can't filter other sites. Check there for your allergies.
+No podemos filtrar otras páginas. Revisa allí tus alergias.
 `;

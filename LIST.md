@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **251 done, 104 an AI tool can do, 76 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **252 done, 104 an AI tool can do, 77 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -529,3 +529,5 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 426. **Person:** Talk with the first partners
 - [x] 427. Recipes that people made and rated: 13 free ones in the app, 25 loved ones as a link
 - [ ] 428. **Person:** Bring and test-cook new recipes, so the ones written with AI help can go
+- [x] 429. One search for every recipe, in your own language, on the phone
+- [ ] 430. **Person:** Ask makers of top-rated recipes if their recipes may be in the app in full

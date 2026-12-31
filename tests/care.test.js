@@ -57,3 +57,9 @@ test('recipes with a rating name their maker, their licence holds and they come 
   const [first] = rank({ wants: [], avoid: [], month: 11, region: 'other' }, () => 0); assert.ok(first.rated);
   assert.ok(!rank({ wants: [], avoid: [], month: 5, region: 'nw' }).some((r) => r.tags.includes('side')));
 });
+test('one search finds recipes everywhere, in your own language, and leaves allergies out', async () => {
+  const { createLoved } = await import('../js/loved.js'), id = (x) => x, nl = { 'Lentil soup': 'Linzensoep' }; let avoid = [];
+  const { find } = createLoved({ h: id, press: id, ui: {}, locale: () => 'nl', tr: (x) => nl[x] ?? x, recipeCard: id, lang: () => 'nl', world: [...COOKED.values()], card: id, leave: () => avoid, fits: (r, a) => !r.has.some((x) => a.includes(x)), worldFits: () => true });
+  assert.ok(find('linzensoep').liked.some((x) => x[0] === 'Best Lentil Soup')); assert.ok(find('lentil soup').own.length && find('tofu').far.length); assert.ok(find('rice tofu').own.some((r) => r.id === 'crusty-rice'));
+  avoid = ['soy']; assert.ok(!find('tofu').own.some((r) => r.has.includes('soy'))); const none = find('zzzz'); assert.equal(none.own.length + none.far.length + none.liked.length, 0);
+});

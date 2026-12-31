@@ -13193,4 +13193,115 @@ Recettes notées, libres d’usage
 
 Loved recipes on other sites, only linked
 Recettes aimées sur d’autres sites, seulement en lien
+
+Find a recipe
+Trouver une recette
+
+{} found
+{} trouvées
+
+Nothing found. Try one word, like beans or soup.
+Rien trouvé. Essaie un seul mot, comme haricots ou soupe.
+
+Rated by people
+Notées par des gens
+
+Rated highest, on other sites
+Les mieux notées, sur d’autres sites
+
+Written with AI help, not rated yet
+Écrites avec l’aide de l’IA, pas encore notées
+
+There are more dishes. Add a word to find yours.
+Il y a d’autres plats. Ajoute un mot pour trouver le tien.
+
+Look in the free library too
+Chercher aussi dans la bibliothèque libre
+
+Your word then goes to Wikibooks. Everything else is searched on this phone.
+Ton mot part alors chez Wikibooks. Tout le reste est cherché sur ce téléphone.
+
+In English. Opens their site.
+En anglais. Ouvre leur site.
+
+In Spanish. Opens their site.
+En espagnol. Ouvre leur site.
+
+In German. Opens their site.
+En allemand. Ouvre leur site.
+
+Lentil soup
+Soupe de lentilles
+
+Spicy black bean soup
+Soupe épicée aux haricots noirs
+
+Peanut soup from West Africa
+Soupe à la cacahuète d’Afrique de l’Ouest
+
+Creamy stew with mushrooms and lentils
+Ragoût crémeux aux champignons et lentilles
+
+Chilli with pumpkin and avocado
+Chili à la courge et à l’avocat
+
+Tomato soup
+Soupe à la tomate
+
+Pasta with lentil bolognese
+Pâtes à la bolognaise de lentilles
+
+Creamy pasta with mushrooms
+Pâtes crémeuses aux champignons
+
+Gnocchi from Tuscany
+Gnocchis de Toscane
+
+Red lentil curry
+Curry de lentilles corail
+
+Curry with cauliflower and lentils
+Curry de chou-fleur et lentilles
+
+Quick red lentil dal
+Dal rapide de lentilles corail
+
+Coconut curry with mushrooms and kidney beans
+Curry coco aux champignons et haricots rouges
+
+Dal makhani, creamy black lentils and beans
+Dal makhani, lentilles noires et haricots crémeux
+
+Chickpea curry
+Curry de pois chiches
+
+Lentils in curry sauce
+Lentilles en sauce curry
+
+Crispy filled tortilla wrap
+Wrap de tortilla croustillant et garni
+
+Spicy tofu with garlic
+Tofu épicé à l’ail
+
+Rice bowl with sweet potato
+Bol de riz à la patate douce
+
+Creamy chickpeas with tomato
+Pois chiches crémeux à la tomate
+
+Banana bread with chocolate
+Pain à la banane au chocolat
+
+Chocolate cake from a mug
+Gâteau au chocolat dans une tasse
+
+Chocolate cake
+Gâteau au chocolat
+
+Banana bread
+Pain à la banane
+
+We can't filter other sites. Check there for your allergies.
+Nous ne pouvons pas filtrer les autres sites. Vérifie tes allergies là-bas.
 `;

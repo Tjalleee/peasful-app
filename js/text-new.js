@@ -6475,4 +6475,152 @@ Rezepte mit Bewertung, frei nutzbar
 Loved recipes on other sites, only linked
 Geliefde recepten op andere sites, alleen een link
 Beliebte Rezepte auf anderen Seiten, nur verlinkt
+
+Find a recipe
+Zoek een recept
+Ein Rezept finden
+
+{} found
+{} gevonden
+{} gefunden
+
+Nothing found. Try one word, like beans or soup.
+Niets gevonden. Probeer één woord, zoals bonen of soep.
+Nichts gefunden. Versuch es mit einem Wort, wie Bohnen oder Suppe.
+
+Rated by people
+Door mensen beoordeeld
+Von Menschen bewertet
+
+Rated highest, on other sites
+Het hoogst beoordeeld, op andere sites
+Am besten bewertet, auf anderen Seiten
+
+Written with AI help, not rated yet
+Geschreven met hulp van AI, nog niet beoordeeld
+Mit KI-Hilfe geschrieben, noch nicht bewertet
+
+There are more dishes. Add a word to find yours.
+Er zijn meer gerechten. Voeg een woord toe om dat van jou te vinden.
+Es gibt noch mehr Gerichte. Füge ein Wort hinzu, um deins zu finden.
+
+Look in the free library too
+Zoek ook in de vrije bibliotheek
+Auch in der freien Bibliothek suchen
+
+Your word then goes to Wikibooks. Everything else is searched on this phone.
+Je zoekwoord gaat dan naar Wikibooks. Al het andere wordt op deze telefoon doorzocht.
+Dein Wort geht dann an Wikibooks. Alles andere wird auf diesem Handy durchsucht.
+
+In English. Opens their site.
+In het Engels. Opent hun site.
+Auf Englisch. Öffnet ihre Seite.
+
+In Spanish. Opens their site.
+In het Spaans. Opent hun site.
+Auf Spanisch. Öffnet ihre Seite.
+
+In German. Opens their site.
+In het Duits. Opent hun site.
+Auf Deutsch. Öffnet ihre Seite.
+
+Lentil soup
+Linzensoep
+Linsensuppe
+
+Spicy black bean soup
+Pittige soep van zwarte bonen
+Scharfe Suppe aus schwarzen Bohnen
+
+Peanut soup from West Africa
+Pindasoep uit West-Afrika
+Erdnusssuppe aus Westafrika
+
+Creamy stew with mushrooms and lentils
+Romige stoofpot met champignons en linzen
+Cremiger Eintopf mit Pilzen und Linsen
+
+Chilli with pumpkin and avocado
+Chili met pompoen en avocado
+Chili mit Kürbis und Avocado
+
+Tomato soup
+Tomatensoep
+Tomatensuppe
+
+Pasta with lentil bolognese
+Pasta met linzenbolognese
+Pasta mit Linsenbolognese
+
+Creamy pasta with mushrooms
+Romige pasta met champignons
+Cremige Pasta mit Pilzen
+
+Gnocchi from Tuscany
+Gnocchi uit Toscane
+Gnocchi aus der Toskana
+
+Red lentil curry
+Rodelinzencurry
+Rote-Linsen-Curry
+
+Curry with cauliflower and lentils
+Curry met bloemkool en linzen
+Curry mit Blumenkohl und Linsen
+
+Quick red lentil dal
+Snelle dal van rode linzen
+Schnelles Dal aus roten Linsen
+
+Coconut curry with mushrooms and kidney beans
+Kokoscurry met champignons en kidneybonen
+Kokoscurry mit Pilzen und Kidneybohnen
+
+Dal makhani, creamy black lentils and beans
+Dal makhani, romige zwarte linzen en bonen
+Dal Makhani, cremige schwarze Linsen und Bohnen
+
+Chickpea curry
+Kikkererwtencurry
+Kichererbsencurry
+
+Lentils in curry sauce
+Linzen in currysaus
+Linsen in Currysoße
+
+Crispy filled tortilla wrap
+Knapperige gevulde tortillawrap
+Knuspriger gefüllter Tortilla-Wrap
+
+Spicy tofu with garlic
+Pittige tofu met knoflook
+Scharfer Tofu mit Knoblauch
+
+Rice bowl with sweet potato
+Rijstkom met zoete aardappel
+Reisschüssel mit Süßkartoffel
+
+Creamy chickpeas with tomato
+Romige kikkererwten met tomaat
+Cremige Kichererbsen mit Tomate
+
+Banana bread with chocolate
+Bananenbrood met chocolade
+Bananenbrot mit Schokolade
+
+Chocolate cake from a mug
+Chocoladecake uit een mok
+Schokokuchen aus der Tasse
+
+Chocolate cake
+Chocoladetaart
+Schokoladenkuchen
+
+Banana bread
+Bananenbrood
+Bananenbrot
+
+We can't filter other sites. Check there for your allergies.
+Andere sites kunnen we niet filteren. Kijk daar zelf of je ergens allergisch voor bent.
+Andere Seiten können wir nicht filtern. Prüfe dort selbst auf deine Allergien.
 `;
