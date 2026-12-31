@@ -1325,3 +1325,51 @@ ko|저는 비건이에요. 고기, 생선, 우유, 달걀, 꿀을 먹지 않아�
 sw|Ninakula vyakula vya mimea tu: bila nyama, samaki, maziwa, mayai au asali.|Je, kuna mchuzi wa nyama au samaki ndani?|Inawezekana bila jibini na siagi?|Kilikuwa kitamu sana, asante!
 en|I eat vegan: no meat, fish, milk, eggs or honey.|Is there meat or fish stock in it?|Can it be made without cheese and butter?|It was delicious, thank you!
 `;
+// Things for the kitchen. The same shape as FOODS.
+export const TOOLS_TEXT = `
+=cut|Cutting and grating|Snijden en raspen|Schneiden und reiben
+chef's knife|koksmes|Kochmesser|One good one does almost everything. A sharp knife slips less than a blunt one.|Eén goed mes doet bijna alles. Een scherp mes glijdt minder snel weg dan een bot mes.|Ein gutes kann fast alles. Ein scharfes Messer rutscht weniger ab als ein stumpfes.
+paring knife|schilmesje|Schälmesser|For small things: garlic, strawberries, potato eyes.|Voor klein werk: knoflook, aardbeien, pitten in aardappels.|Für Kleines: Knoblauch, Erdbeeren, Kartoffelaugen.
+bread knife|broodmes|Brotmesser|Also great for tomatoes and big pumpkins. Saw, don't press.|Ook fijn voor tomaten en grote pompoenen. Zagen, niet drukken.|Auch gut für Tomaten und große Kürbisse. Sägen, nicht drücken.
+cutting board|snijplank|Schneidebrett|Put a damp cloth under it, then it stays still.|Leg er een vochtige doek onder, dan ligt hij stil.|Ein feuchtes Tuch darunter, dann rutscht es nicht.
+vegetable peeler|dunschiller|Sparschäler|Makes ribbons of carrot and courgette too.|Maakt ook linten van wortel en courgette.|Macht auch Streifen aus Möhre und Zucchini.
+box grater|rasp|Vierkantreibe|Stop before the last bit, your fingers are close.|Stop voor het laatste stukje, je vingers zijn dichtbij.|Hör vor dem letzten Stück auf, deine Finger sind nah.
+fine grater|fijne rasp|feine Reibe|For lemon zest, ginger, nutmeg and garlic.|Voor citroenschil, gember, nootmuskaat en knoflook.|Für Zitronenschale, Ingwer, Muskat und Knoblauch.
+kitchen scissors|keukenschaar|Küchenschere|Cut herbs, pizza and dried mushrooms straight into the pan.|Knip kruiden, pizza en gedroogde paddenstoelen zo in de pan.|Kräuter, Pizza und getrocknete Pilze direkt in die Pfanne schneiden.
+sharpening stone|slijpsteen|Schleifstein|A few minutes each month keeps a knife good for years.|Een paar minuten per maand houdt een mes jaren goed.|Ein paar Minuten im Monat halten ein Messer jahrelang gut.
+=heat|Pots and pans|Potten en pannen|Töpfe und Pfannen
+frying pan|koekenpan|Bratpfanne|Heat the pan first, then the oil, then the food.|Eerst de pan heet, dan de olie, dan het eten.|Erst die Pfanne heiß, dann Öl, dann das Essen.
+cast-iron pan|gietijzeren pan|Gusseisenpfanne|Dry it well and rub in a drop of oil. It gets better with age.|Droog hem goed en wrijf er een druppel olie in. Hij wordt steeds beter.|Gut trocknen und einen Tropfen Öl einreiben. Sie wird mit den Jahren besser.
+saucepan|steelpan|Stieltopf|For porridge, sauce and one portion of rice.|Voor pap, saus en één portie rijst.|Für Porridge, Sauce und eine Portion Reis.
+big soup pot|grote soeppan|großer Suppentopf|Cook double and invite someone, or freeze half.|Kook dubbel en nodig iemand uit, of vries de helft in.|Doppelt kochen und jemanden einladen, oder die Hälfte einfrieren.
+wok|wok|Wok|Very hot, small amounts, keep it moving.|Heel heet, kleine beetjes, blijf bewegen.|Sehr heiß, kleine Mengen, in Bewegung bleiben.
+casserole pot|braadpan|Schmortopf|Starts on the stove and finishes slowly in the oven.|Begint op het vuur en gaat langzaam verder in de oven.|Beginnt auf dem Herd und gart langsam im Ofen weiter.
+steamer basket|stoommandje|Dämpfkorb|Fits in a pan with a little water. Good for dumplings and broccoli.|Past in een pan met een laagje water. Goed voor deegkussentjes en broccoli.|Passt in einen Topf mit etwas Wasser. Gut für Teigtaschen und Brokkoli.
+pressure cooker|snelkookpan|Schnellkochtopf|Beans in a fraction of the time. Let the pressure out before you open it, as its manual says.|Bonen in een fractie van de tijd. Laat de druk eraf voor je hem opent, zoals in de handleiding staat.|Bohnen in einem Bruchteil der Zeit. Vor dem Öffnen den Druck ablassen, wie in der Anleitung.
+rice cooker|rijstkoker|Reiskocher|Also cooks lentils, barley and porridge while you do something else.|Kookt ook linzen, gort en pap terwijl jij iets anders doet.|Kocht auch Linsen, Graupen und Brei, während du etwas anderes machst.
+baking tray|bakplaat|Backblech|Give vegetables room. Crowded ones steam and stay soft.|Geef groenten ruimte. Op elkaar worden ze gestoomd en blijven ze zacht.|Gib dem Gemüse Platz. Zu eng dampft es und bleibt weich.
+oven dish|ovenschaal|Auflaufform|For lasagne and crumble. Put it on something heatproof when it comes out.|Voor lasagne en crumble. Zet hem op iets dat tegen hitte kan als hij uit de oven komt.|Für Lasagne und Crumble. Nach dem Ofen auf etwas Hitzefestes stellen.
+kettle|waterkoker|Wasserkocher|Boil water in it for pasta. It is quicker than a cold pan.|Kook er water in voor pasta. Dat gaat sneller dan een koude pan.|Darin Wasser für Pasta kochen. Das geht schneller als im kalten Topf.
+=mix|Mixing and blending|Mengen en pureren|Mischen und pürieren
+stick blender|staafmixer|Stabmixer|Soup in the pan, mayonnaise in a tall cup. Unplug it before you clean it.|Soep in de pan, mayonaise in een hoge beker. Trek de stekker eruit voor je hem schoonmaakt.|Suppe im Topf, Mayonnaise im hohen Becher. Vor dem Reinigen den Stecker ziehen.
+blender|blender|Standmixer|Leave the lid ajar with a cloth over it when the soup is hot, or it bursts out.|Laat bij hete soep het deksel op een kier met een doek erover, anders spuit hij eruit.|Bei heißer Suppe den Deckel einen Spalt offen lassen, mit Tuch darüber, sonst spritzt sie heraus.
+food processor|keukenmachine|Küchenmaschine|Hummus, pesto, burgers and grated carrot in seconds.|Hummus, pesto, burgers en geraspte wortel in een paar tellen.|Hummus, Pesto, Bratlinge und geriebene Möhren in Sekunden.
+whisk|garde|Schneebesen|For smooth sauce and pancakes. A fork works too.|Voor gladde saus en pannenkoeken. Een vork kan ook.|Für glatte Sauce und Pfannkuchen. Eine Gabel geht auch.
+mortar|vijzel|Mörser|Crush toasted spices in it. The smell is half the fun.|Stamp er geroosterde specerijen in. De geur is het halve plezier.|Geröstete Gewürze darin zerstoßen. Der Duft ist der halbe Spaß.
+potato masher|pureestamper|Kartoffelstampfer|Also for beans in burgers and avocado on bread.|Ook voor bonen in burgers en avocado op brood.|Auch für Bohnen in Bratlingen und Avocado aufs Brot.
+wooden spoon|houten lepel|Holzlöffel|Kind to your pans and to your ears.|Lief voor je pannen en je oren.|Sanft zu Pfannen und Ohren.
+silicone spatula|pannenlikker|Teigschaber|Gets the last spoon of batter out of the bowl.|Haalt het laatste beslag uit de kom.|Holt den letzten Löffel Teig aus der Schüssel.
+rolling pin|deegroller|Nudelholz|A clean bottle does the same job.|Een schone fles doet hetzelfde.|Eine saubere Flasche kann das auch.
+=measure|Measuring, straining and keeping|Meten, zeven en bewaren|Messen, sieben und aufbewahren
+kitchen scale|keukenweegschaal|Küchenwaage|The easiest way to make bread and cake work twice.|De makkelijkste manier om brood en taart twee keer te laten lukken.|Der leichteste Weg, damit Brot und Kuchen zweimal gelingen.
+measuring jug|maatbeker|Messbecher|Put it on the table and look at eye height.|Zet hem op tafel en kijk op ooghoogte.|Auf den Tisch stellen und auf Augenhöhe ablesen.
+measuring spoons|maatlepels|Messlöffel|A tablespoon is 15 ml, a teaspoon 5 ml.|Een eetlepel is 15 ml, een theelepel 5 ml.|Ein Esslöffel sind 15 ml, ein Teelöffel 5 ml.
+sieve|zeef|Sieb|Rinse lentils and rice in it, or sift flour.|Spoel er linzen en rijst in, of zeef bloem.|Linsen und Reis darin waschen oder Mehl sieben.
+colander|vergiet|Abtropfsieb|Set it in the sink and pour away from you. Steam burns.|Zet hem in de gootsteen en giet van je af. Stoom brandt.|In die Spüle stellen und von dir weg gießen. Dampf verbrennt.
+salad spinner|slacentrifuge|Salatschleuder|Dry leaves hold dressing better.|Droge blaadjes houden dressing beter vast.|Trockene Blätter halten das Dressing besser.
+tofu press|tofupers|Tofupresse|Handy, but two plates and a heavy book do it too.|Handig, maar twee borden en een zwaar boek kunnen het ook.|Praktisch, aber zwei Teller und ein schweres Buch gehen auch.
+nut milk bag|notenmelkzak|Nussmilchbeutel|For oat drink. A clean thin cloth works as well.|Voor haverdrink. Een schone dunne doek werkt ook.|Für Haferdrink. Ein sauberes dünnes Tuch geht auch.
+glass jar|glazen pot|Schraubglas|For rice, sprouts of ideas and shaken dressing. Leave room at the top if you freeze it.|Voor rijst, invallen en geschudde dressing. Laat bovenin ruimte als je hem invriest.|Für Reis, Einfälle und geschütteltes Dressing. Beim Einfrieren oben Platz lassen.
+tea towel|theedoek|Geschirrtuch|Dries tofu, covers dough and holds hot things. Only when it is dry.|Droogt tofu, dekt deeg af en pakt hete dingen. Alleen als hij droog is.|Trocknet Tofu, deckt Teig ab und hält Heißes. Nur wenn es trocken ist.
+oven gloves|ovenwanten|Ofenhandschuhe|Hang them where you see them.|Hang ze waar je ze ziet.|Häng sie dorthin, wo du sie siehst.
+`;

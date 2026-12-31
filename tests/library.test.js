@@ -122,7 +122,7 @@ test('every recipe, fact and answer can be read in Dutch and German', async () =
 });
 test('the food guide is whole: every word leads somewhere, in three languages', async () => {
   const f = await import('../js/food.js'), full = (row, n) => assert.ok(row.length === n && row.every((x) => x.trim()), JSON.stringify(row));
-  assert.equal(new Set(f.ALL.map((x) => x.id)).size, f.ALL.length); for (const x of f.ALL) { full(x.name, 3); full(x.tip, 3); }
+  assert.equal(new Set(f.ALL.map((x) => x.id)).size, f.ALL.length); for (const x of [...f.ALL, ...f.TOOLS]) { full(x.name, 3); full(x.tip, 3); } assert.equal(new Set(f.TOOLS.map((x) => x.id)).size, f.TOOLS.length);
   for (const c of [...f.COMBOS, ...f.IDEAS.map((m) => m.list)]) for (const x of c) assert.ok(!x.missing, x.missing);
   assert.equal(new Set(f.IDEAS.map((m) => m.list.map((x) => x.id).sort().join())).size, f.IDEAS.length, 'every meal once'); assert.equal(new Set(f.COMBOS.map((c) => c.map((x) => x.id).sort().join())).size, f.COMBOS.length, 'every pair once');
   for (const g of f.WORLD) for (const d of g.list) { assert.match(d.land, /^[A-Z]{2}$/); full(d.what, 3); } for (const g of f.SWAPS) for (const s of g.list) { full(s.from, 3); full(s.to, 3); }

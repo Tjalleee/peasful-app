@@ -107,3 +107,7 @@ One database on one server is enough to start. If that gets too small, the next 
 - [ ] House rules and the minimum age of 16, checked by a lawyer
 - [ ] Automatic backups, and one test that a backup really opens
 - [ ] A decision about people with several accounts. Until then, votes are advice
+
+## The food guide of everyone
+
+People send in a tip, a better text, a combination, an ingredient or a kitchen thing. A line goes in with three more yes than no, from accounts at least one day old. Nobody votes on their own line. Lines about allergies, health or safety are found by a word list or marked by the writer, and wait for someone from the team. The word list misses things, so reports matter: three reports hide a line until the team has looked. If a writer deletes their account, the text stays without a name.

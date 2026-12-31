@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 30 December 2026: **155 done, 87 an AI tool can do, 51 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **160 done, 87 an AI tool can do, 52 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -330,7 +330,7 @@ The food guide, made to be corrected by everyone. It is written with AI help and
 - [x] 271. Events in any town, in eight kinds, open to everyone
 - [x] 272. Tags on posts, and following a tag
 - [x] 273. An event in your own calendar
-- [ ] 274. People add and correct lines in the food guide themselves, with votes
+- [x] 274. People add and correct lines in the food guide themselves, with votes
 - [ ] 275. **Person:** Native speakers check the phrases
 - [ ] 276. **Person:** Cooks from each region check the dishes
 - [ ] 277. Events that repeat every week or month
@@ -352,3 +352,15 @@ The food guide, made to be corrected by everyone. It is written with AI help and
 - [ ] 290. **Person:** Follow a Peasful account from a real Mastodon account, before opening it to writers
 - [ ] 291. **Person:** Point peasful.org at the server
 - [ ] 292. **Person:** Let an outside expert check the locks, signatures and the Fediverse door
+
+## Added in version 0.28.0
+
+The food guide becomes an encyclopedia of ingredients, kitchen things and recipes that everyone can improve.
+
+- [x] 293. 41 things for the kitchen, with a tip each, in three languages
+- [x] 294. Add a tip, a better text, a combination, an ingredient or a kitchen thing
+- [x] 295. Say if a line is right: three more yes than no, and it goes in
+- [x] 296. Lines about allergies, health or safety also wait for the team
+- [x] 297. Accepted lines stay on the phone and work offline
+- [ ] 298. Translate an accepted line into another language
+- [ ] 299. **Person:** Cooks check the texts about kitchen things

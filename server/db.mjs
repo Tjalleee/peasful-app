@@ -43,6 +43,11 @@ export function openDb(file = ':memory:') {
   const has = (t, c) => db.prepare(`SELECT 1 FROM pragma_table_info('${t}') WHERE name = ?`).get(c);
   for (const [t, c, how] of COLUMNS) if (!has(t, c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} ${how}`);
   db.exec(`
+    CREATE TABLE IF NOT EXISTS guide(id TEXT PRIMARY KEY, kind TEXT NOT NULL, about TEXT NOT NULL, lang TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, more TEXT NOT NULL, author TEXT REFERENCES users(id) ON DELETE SET NULL, created INTEGER NOT NULL, changed INTEGER NOT NULL, state TEXT NOT NULL DEFAULT 'open', careful INTEGER NOT NULL DEFAULT 0, yes INTEGER NOT NULL DEFAULT 0, no INTEGER NOT NULL DEFAULT 0, hidden TEXT NOT NULL DEFAULT '', checked INTEGER NOT NULL DEFAULT 0) STRICT;
+    CREATE INDEX IF NOT EXISTS guide_changed ON guide(changed, id);
+    CREATE INDEX IF NOT EXISTS guide_open ON guide(state, lang, created);
+    CREATE INDEX IF NOT EXISTS guide_author ON guide(author, created);
+    CREATE TABLE IF NOT EXISTS guidevotes(line TEXT NOT NULL REFERENCES guide(id) ON DELETE CASCADE, user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, ok INTEGER NOT NULL, PRIMARY KEY(line, user)) STRICT, WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS fkeys(user TEXT PRIMARY KEY, pub TEXT NOT NULL, priv TEXT NOT NULL, actor TEXT NOT NULL, created INTEGER NOT NULL) STRICT;
     CREATE TABLE IF NOT EXISTS followers(user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, actor TEXT NOT NULL, inbox TEXT NOT NULL, shared TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(user, actor)) STRICT, WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS likes(post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, actor TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(post, actor)) STRICT, WITHOUT ROWID;

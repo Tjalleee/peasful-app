@@ -1623,4 +1623,252 @@ Bitte bestätige, dass du weißt, dass andere eine Kopie behalten können.
 This is an action, so we ask once more. Tick the box if it may go to the Fediverse too.
 Dit is een actie, dus we vragen het nog een keer. Vink het vakje aan als het ook naar de Fediverse mag.
 Das ist eine Aktion, deshalb fragen wir noch einmal. Setz das Häkchen, wenn es auch ins Fediverse darf.
+
+Things for the kitchen
+Spullen voor de keuken
+Dinge für die Küche
+
+What each one is good for, and what works just as well
+Waar alles goed voor is, en wat net zo goed werkt
+Wofür alles gut ist, und was genauso gut geht
+
+Ours, and tips from everyone to make them better
+Die van ons, en tips van iedereen om ze beter te maken
+Unsere, und Tipps von allen, um sie besser zu machen
+
+Check what others wrote
+Kijk na wat anderen schreven
+Prüf, was andere geschrieben haben
+
+You need less than you think: a knife, a board, a pan and a pot.
+Je hebt minder nodig dan je denkt: een mes, een plank, een koekenpan en een kookpan.
+Du brauchst weniger, als du denkst: ein Messer, ein Brett, eine Pfanne und einen Topf.
+
+Add it
+Voeg toe
+Hinzufügen
+
+A tip
+Een tip
+Ein Tipp
+
+A better text
+Een betere tekst
+Ein besserer Text
+
+Tastes good together
+Samen lekker
+Schmeckt gut zusammen
+
+Something new
+Iets nieuws
+Etwas Neues
+
+A tip, {}
+Een tip, {}
+Ein Tipp, {}
+
+A better text, {}
+Een betere tekst, {}
+Ein besserer Text, {}
+
+Tastes good together, {}
+Samen lekker, {}
+Schmeckt gut zusammen, {}
+
+Something new, {}
+Iets nieuws, {}
+Etwas Neues, {}
+
+Tips from everyone
+Tips van iedereen
+Tipps von allen
+
+No tips yet. Do you know one?
+Nog geen tips. Weet jij er een?
+Noch keine Tipps. Kennst du einen?
+
+In other languages
+In andere talen
+In anderen Sprachen
+
+Add a tip
+Geef een tip
+Einen Tipp geben
+
+Something is wrong here
+Hier klopt iets niet
+Hier stimmt etwas nicht
+
+Add what it tastes good with
+Zeg waar het lekker bij is
+Sag, wozu es gut schmeckt
+
+Someone adds or corrects a line.
+Iemand voegt een regel toe of verbetert er een.
+Jemand ergänzt oder verbessert eine Zeile.
+
+Others say if it is right. Three more yes than no, and it goes in, with the name of the writer.
+Anderen zeggen of het klopt. Drie keer meer ja dan nee, en het gaat erin, met de naam van de schrijver.
+Andere sagen, ob es stimmt. Dreimal mehr Ja als Nein, und es kommt hinein, mit dem Namen der Person.
+
+Lines about allergies, health or safety also need a yes from the team.
+Regels over allergie, gezondheid of veiligheid hebben ook een ja van het team nodig.
+Zeilen über Allergien, Gesundheit oder Sicherheit brauchen auch ein Ja vom Team.
+
+Every text can be improved again later.
+Elke tekst kan later weer beter.
+Jeder Text kann später wieder besser werden.
+
+This is about what is right. What we build next has its own votes.
+Dit gaat over wat klopt. Over wat we hierna bouwen, stem je ergens anders.
+Hier geht es darum, was stimmt. Was wir als Nächstes bauen, hat eigene Abstimmungen.
+
+Now it says:
+Nu staat er:
+Jetzt steht da:
+
+Someone from the team looks at this one too.
+Iemand van het team kijkt hier ook naar.
+Jemand vom Team schaut hier auch darauf.
+
+This is right, #
+Dit klopt, #
+Das stimmt, #
+
+This isn't right, #
+Dit klopt niet, #
+Das stimmt nicht, #
+
+I don't know
+Weet ik niet
+Weiß ich nicht
+
+You need an account to help decide.
+Je hebt een account nodig om mee te beslissen.
+Du brauchst ein Konto, um mitzuentscheiden.
+
+Team: take it in
+Team: neem het op
+Team: aufnehmen
+
+Team: leave it out
+Team: laat het weg
+Team: weglassen
+
+Is this right?
+Klopt dit?
+Stimmt das?
+
+Soon everyone can add to the food guide and check what others wrote. It opens together with the community.
+Binnenkort kan iedereen iets toevoegen aan de eetgids en nakijken wat anderen schreven. Dat opent samen met de community.
+Bald können alle etwas zum Essensführer beitragen und prüfen, was andere geschrieben haben. Das öffnet zusammen mit der Community.
+
+Say yes only if you know it from your own kitchen or a good source.
+Zeg alleen ja als je het weet uit je eigen keuken of een goede bron.
+Sag nur Ja, wenn du es aus deiner eigenen Küche oder einer guten Quelle weißt.
+
+<0>All checked.</0> Do you know something that is missing?
+<0>Alles is nagekeken.</0> Weet jij iets wat ontbreekt?
+<0>Alles geprüft.</0> Fehlt etwas, das du kennst?
+
+Add something new
+Voeg iets nieuws toe
+Etwas Neues hinzufügen
+
+Make this text better
+Maak deze tekst beter
+Diesen Text verbessern
+
+What does it taste good with?
+Waar is het lekker bij?
+Wozu schmeckt es gut?
+
+An ingredient
+Een ingrediënt
+Eine Zutat
+
+Something for the kitchen
+Iets voor de keuken
+Etwas für die Küche
+
+What is it called?
+Hoe heet het?
+Wie heißt es?
+
+Where does it belong?
+Waar hoort het bij?
+Wohin gehört es?
+
+And with (optional)
+En bij (als je wilt)
+Und mit (freiwillig)
+
+How should it read?
+Hoe moet het er staan?
+Wie soll es heißen?
+
+One good tip about it
+Eén goede tip erover
+Ein guter Tipp dazu
+
+Your tip
+Jouw tip
+Dein Tipp
+
+In <0>{}</0>. Short and in your own words. Don't copy from books or websites.
+In het <0>{}</0>. Kort en in je eigen woorden. Schrijf niets over uit boeken of van websites.
+Auf <0>{}</0>. Kurz und in deinen eigenen Worten. Nichts aus Büchern oder von Websites abschreiben.
+
+This is about an allergy, health or safety
+Dit gaat over een allergie, gezondheid of veiligheid
+Hier geht es um Allergie, Gesundheit oder Sicherheit
+
+Everyone may use this under CC BY-SA 4.0, with my name
+Iedereen mag dit gebruiken onder CC BY-SA 4.0, met mijn naam
+Alle dürfen das unter CC BY-SA 4.0 mit meinem Namen nutzen
+
+Send it in
+Stuur het in
+Einsenden
+
+It is in the food guide now.
+Het staat nu in de eetgids.
+Es steht jetzt im Essensführer.
+
+Thank you. That helps.
+Dank je. Dat helpt.
+Danke. Das hilft.
+
+Thank you. Others can now say if it is right.
+Dank je. Anderen kunnen nu zeggen of het klopt.
+Danke. Andere können jetzt sagen, ob es stimmt.
+
+Keep it in the food guide
+Laat het in de eetgids
+Im Essensführer lassen
+
+Take it out
+Haal het eruit
+Herausnehmen
+
+We already have that one.
+Die hebben we al.
+Den haben wir schon.
+
+Pick ingredients from the list. Is one missing? Add that first.
+Kies ingrediënten uit de lijst. Ontbreekt er een? Voeg die eerst toe.
+Wähl Zutaten aus der Liste. Fehlt eine? Füg sie zuerst hinzu.
+
+You can help decide one day after you made your account.
+Je kunt meebeslissen vanaf een dag nadat je je account maakte.
+Du kannst mitentscheiden, einen Tag nachdem du dein Konto angelegt hast.
+
+Please leave links out.
+Laat links alsjeblieft weg.
+Bitte lass Links weg.
+
+What you add to the food guide is public, with your name. If you delete your account, the text stays and your name goes.
+Wat je aan de eetgids toevoegt is openbaar, met je naam. Verwijder je je account, dan blijft de tekst en verdwijnt je naam.
+Was du zum Essensführer beiträgst, ist öffentlich, mit deinem Namen. Löschst du dein Konto, bleibt der Text und dein Name verschwindet.
 `;
