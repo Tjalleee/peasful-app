@@ -51,3 +51,5 @@ How it looks: [BRAND.md](BRAND.md). What we take from other platforms, and what 
 - Read text aloud only with `sayAloud()` in `js/fit.js`: other voices can send words to a company.
 - Test new screens with letters at 175% on a width of 320 pixels. Never make sound, colour, swiping, speed or a phone call the only way.
 - A plan in `js/plans-data.js` says what research found, with a source, also when it doesn't help our cause.
+- Wild food: never add mushrooms, wild garlic, the carrot family, or any plant whose double can kill. Each plant names what looks like it. Wild dishes stay in `WILD`, apart from what the app suggests.
+- New screens where people decide what to eat go in `NEEDS_LINE` in `js/wild.js`.

@@ -2,17 +2,23 @@
 import { COOK, VERBS } from './cook-data.js';
 import { ALL, WORLD, food } from './food.js';
 import { BASIC, FACT, findFood } from './facts.js';
+import { WILD_COOK, WILD_FOODS } from './wild-data.js';
 import { inLang } from './words.js';
 
 export const KINDS = [['s', 'Soup and stew'], ['c', 'Curry'], ['n', 'Pasta and noodles'], ['r', 'Rice and grains'], ['m', 'Main dishes'], ['o', 'From the oven'], ['b', 'Bread and pancakes'], ['l', 'Salads'], ['d', 'Vegetables and dips'], ['k', 'Small bites and wraps'], ['w', 'Something sweet']];
 const CURRY = /^(in|lk|bd|pk|np)-/, dishes = new Map(WORLD.flatMap((g) => g.list.map((d) => [d.id, { ...d, region: g.name }])));
 const SAY = new Map(VERBS.trim().split('\n').map((l) => { const [k, en, nl, de, es, fr] = l.split('|'), row = [en, nl, de]; row.es = es; row.fr = fr; return [k, row]; }));
-export const COOKED = new Map(COOK.trim().split('\n').map((l) => {
-  const [id, min, kind, items, steps] = l.split('|'), d = dishes.get(id);
-  const list = items.split(',').map((x) => { const [f, a] = x.split(' '), [, n, unit] = /^([\d.]+)([a-z]*)$/i.exec(a); return { f: food(f), n: Number(n), unit }; });
+const five = (l) => { const [en, nl, de, es, fr] = l.split('|'), row = [en, nl, de]; row.es = es; row.fr = fr; return row; };
+const FOUND = new Map(Object.entries(WILD_FOODS).map(([id, l]) => [id, { id, name: five(l), wild: true }]));
+const parse = (id, min, kind, items, steps) => {
+  const list = items.split(',').map((x) => { const [f, a] = x.split(' '), [, n, unit] = /^([\d.]+)([a-z]*)$/i.exec(a); return { f: food(f) ?? FOUND.get(f), n: Number(n), unit }; });
   const parts = steps.split(' ').map((s) => { const [, k, who, n] = /^(\w)(\d*)(?::(\d+))?$/.exec(s); return { k, who: [...who].map((i) => list[i - 1].f), n: Number(n ?? 0) }; });
-  return [id, { id, name: d.name, land: d.land, what: d.what, region: d.region, min: Number(min), kind: kind === 's' && CURRY.test(id) ? 'c' : kind, list, steps: parts, foods: list.map((x) => x.f), oven: parts.some((p) => 'oOI'.includes(p.k)), blend: parts.some((p) => p.k === 'u') }];
-}));
+  return { id, min: Number(min), kind: kind === 's' && CURRY.test(id) ? 'c' : kind, list, steps: parts, foods: list.map((x) => x.f), oven: parts.some((p) => 'oOI'.includes(p.k)), blend: parts.some((p) => p.k === 'u') };
+};
+export const COOKED = new Map(COOK.trim().split('\n').map((l) => { const [id, ...rest] = l.split('|'), d = dishes.get(id); return [id, { ...parse(id, ...rest), name: d.name, land: d.land, what: d.what, region: d.region }]; }));
+// Dishes with wild plants stand apart, so nothing ever suggests one to someone who didn't go and look for it.
+export const WILD = new Map(WILD_COOK.trim().split('\n').map((l) => { const [id, min, kind, items, steps, ...name] = l.split('|'); return [id, { ...parse(id, min, kind, items, steps), names: five(name.join('|')) }]; }));
+
 
 // Units: teaspoon, tablespoon, tin, handful, bunch, slice, leaf, clove. One word for one, one for more.
 const UNIT = { t: 'tsp|tl|TL|cdta|c. à c.', T: 'tbsp|el|EL|cda|c. à s.', tin: 'tin/tins|blik/blikken|Dose/Dosen|lata/latas|boîte/boîtes', h: 'handful/handfuls|handje/handjes|Handvoll|puñado/puñados|poignée/poignées', b: 'bunch/bunches|bosje/bosjes|Bund|manojo/manojos|botte/bottes', s: 'slice/slices|plak/plakken|Scheibe/Scheiben|rebanada/rebanadas|tranche/tranches', l: 'leaf/leaves|blad/bladeren|Blatt/Blätter|hoja/hojas|feuille/feuilles', c: 'clove/cloves|teen/tenen|Zehe/Zehen|diente/dientes|gousse/gousses' };
@@ -34,10 +40,10 @@ export function inGrams(x, people) {
 export const shopping = (c, people, lang) => c.list.map((x) => { const g = inGrams(x, people); return { id: x.f.id, n: g ?? 0, note: g === null ? howMuch(x, people, lang) : '' }; });
 
 export function recipeOf(id, people, lang) {
-  const c = COOKED.get(id); if (!c) return null;
+  const c = COOKED.get(id) ?? WILD.get(id); if (!c) return null;
   const say = (f) => inLang(f.name, lang), names = (l) => l.map(say).join(', ');
   const steps = c.steps.map((s) => inLang(SAY.get(s.k), lang).replace('{x}', () => names(s.who)).replace('{y}', () => (s.who.length ? `${lang === 'fr' ? ' ' : ''}: ${names(s.who)}` : '')).replace('{m}', s.n).replace('{w}', Math.round((s.n * people) / 20) * 10));
-  return { name: c.name, min: c.min, items: c.list.map((x) => `${howMuch(x, people, lang)} ${say(x.f)}`), steps };
+  return { name: c.names ? say({ name: c.names }) : c.name, min: c.min, items: c.list.map((x) => `${howMuch(x, people, lang)} ${say(x.f)}`), steps };
 }
 
 // What you would still have to buy, not counting what most kitchens have.

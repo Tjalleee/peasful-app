@@ -12335,4 +12335,292 @@ Who can get in and join in? Tick only what is sure
 
 The community isn't open yet, so there is nothing to count.
 La comunidad aún no está abierta, así que no hay nada que contar.
+
+<0>Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.</0> In the EU that is <1>{}</1>.
+<0>¿Te cuesta respirar, se te hincha la boca o la garganta o te mareas después de comer? Llama enseguida a emergencias.</0> En la UE es el <1>{}</1>.
+
+Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.
+¿Te cuesta respirar, se te hincha la boca o la garganta o te mareas después de comer? Llama enseguida a emergencias.
+
+<0>Often holds:</0> <1>{}</1>. Always check the packets.
+<0>Suele contener:</0> <1>{}</1>. Mira siempre los envases.
+
+Often holds:
+Suele contener:
+
+A child, pregnant, ill or over 65? Ask a dietitian or doctor first.
+¿Es para un niño, o hay embarazo, enfermedad o más de 65 años? Pregunta antes a un dietista o médico.
+
+A second study with young women and men found the same after ten weeks.
+Un segundo estudio, con mujeres y hombres jóvenes, encontró lo mismo tras diez semanas.
+
+Adults can eat only plants and be well, if they plan it a little.
+Una persona adulta puede comer solo plantas y estar bien, si lo planifica un poco.
+
+Allergies and safety
+Alergias y seguridad
+
+Also good to know
+También conviene saber
+
+Are plant burgers and meat substitutes healthy?
+¿Son sanas las hamburguesas vegetales y los sustitutos de carne?
+
+Beans and lentils weighed after cooking. Rounded, and brands differ. No need to count: it only shows how quickly it adds up.
+Legumbres pesadas ya cocidas. Redondeado, y cambia según la marca. No hace falta contar: solo muestra lo rápido que suma.
+
+Before you cook
+Antes de cocinar
+
+Best of all: cook for them. A full, happy belly explains more than numbers.
+Lo mejor de todo: cocina para ellos. Una barriga llena y contenta explica más que los números.
+
+Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.
+Moras aún tibias por el sol, sopa de ortigas tiernas, castañas del suelo del bosque. Elegimos ocho plantas difíciles de confundir.
+
+Can I get strong on plants?
+¿Puedo ponerme fuerte comiendo plantas?
+
+Choose what to leave out
+Elige qué dejar fuera
+
+Did you find a mistake that can hurt someone? Tell us right away. That goes before everything else.
+¿Has visto un error que puede hacer daño a alguien? Dínoslo enseguida. Eso va antes que todo.
+
+Did you pick it yourself? Then only use what you are completely sure of. If not, buy it.
+¿Lo has recogido tú? Usa solo lo que conozcas con total seguridad. Si no, cómpralo.
+
+Dishes with plenty of it
+Platos con mucha proteína
+
+Do they have a point? Then say so, and look it up together. Every health answer here has its source.
+¿Tienen razón en algo? Dilo, y miradlo juntos. Aquí cada respuesta sobre salud lleva su fuente.
+
+Do you take medicine for your thyroid, or do you have a soy allergy? Ask your doctor.
+¿Tomas medicación para el tiroides o tienes alergia a la soja? Consulta a tu médico.
+
+Eating only plants? Then take vitamin B12. Always.
+¿Comes solo plantas? Entonces toma vitamina B12. Siempre.
+
+Eight plants that are hard to mistake, and ten dishes
+Ocho plantas difíciles de confundir y diez platos
+
+Eight rules before you pick
+Ocho reglas antes de recoger
+
+Fair questions. Almost everyone asks them.
+Buenas preguntas. Casi todo el mundo las hace.
+
+For adults it can be, if you plan it a little. That is what the American organisation of dietitians says, after looking at the research.
+Para personas adultas puede serlo, si lo planificas un poco. Lo dice la organización estadounidense de dietistas tras revisar los estudios.
+
+For each ingredient we note whether it often holds nuts, soy, gluten, sesame, mustard, celery, lupin or sulphites. You can leave those out everywhere.
+En cada ingrediente anotamos si suele contener frutos secos, soja, gluten, sésamo, mostaza, apio, altramuz o sulfitos. Puedes dejarlos fuera en toda la app.
+
+For protein: beans, lentils, tofu or soy at every main meal.
+Para la proteína: alubias, lentejas, tofu o soja en cada comida principal.
+
+Health and protein
+Salud y proteína
+
+How to pick it
+Cómo recogerla
+
+How you know it
+Cómo reconocerla
+
+I am over 65. What should I watch for?
+Tengo más de 65 años. ¿Qué debo vigilar?
+
+If you eat only plants, the advice in the Netherlands is about 30% more protein than other adults, because your body uses it a little less well. A bigger spoon of beans, twice a day, goes a long way.
+Si comes solo plantas, en los Países Bajos se aconseja un 30% más de proteína que a otros adultos, porque el cuerpo la aprovecha un poco menos. Una cucharada grande más de alubias, dos veces al día, ayuda mucho.
+
+If you have an allergy
+Si tienes una alergia
+
+In both studies everyone ate a lot of protein. So eat well, and have some after training: a soy shake, tofu, or beans on toast.
+En los dos estudios todos comieron mucha proteína. Así que come bien, y toma algo después de entrenar: un batido de soja, tofu o alubias con pan.
+
+In short
+En resumen
+
+Is it healthy to eat only plants?
+¿Es sano comer solo plantas?
+
+Is it healthy, and where is the protein?
+¿Es sano? ¿Y dónde está la proteína?
+
+Is it healthy? And protein?
+¿Es sano? ¿Y la proteína?
+
+Is soy bad for me?
+¿Es mala la soja?
+
+Keep your medicine with you.
+Lleva siempre tu medicación.
+
+Later in the year
+Más adelante en el año
+
+Little to pick this month. A good time to learn how to know them.
+Este mes hay poco que recoger. Buen momento para aprender a reconocerlas.
+
+Most studies follow people who chose to eat this way. They often smoke less and move more, and that makes it hard to say what the food did. Studies that lasted a lifetime don't exist.
+La mayoría de los estudios siguen a personas que eligieron comer así. Suelen fumar menos y moverse más, y por eso es difícil saber qué hizo la comida. No hay estudios que duren toda una vida.
+
+Nice for a barbecue or a busy evening. For every day, beans, lentils and tofu are cheaper and simpler.
+Ricos para una barbacoa o una noche con prisa. Para el día a día, alubias, lentejas y tofu son más baratos y sencillos.
+
+Not as far as we know. 41 studies together found no change in the hormones of men, whatever the amount.
+Que sepamos, no. 41 estudios juntos no encontraron cambios en las hormonas de los hombres, fuera cual fuera la cantidad.
+
+Not everything is in favour. In a large British study, vegetarians and vegans had heart disease less often: about 10 fewer in every 1000 people over ten years. They had a stroke a little more often: about 3 more in every 1000.
+No todo está a favor. En un gran estudio británico, las personas vegetarianas y veganas tuvieron menos enfermedades del corazón: unas 10 menos por cada 1000 personas en diez años. Tuvieron algo más de ictus: unos 3 más por cada 1000.
+
+Not sure? Then don't eat it.
+¿Dudas? Entonces no lo comas.
+
+Our notes can hold mistakes. Nobody who knows allergies has checked them yet, and nobody has test-cooked the recipes.
+Nuestras notas pueden tener errores. Nadie que sepa de alergias las ha revisado aún, y nadie ha probado las recetas.
+
+Peasful can't tell you which plant is in front of you. Only you, a good book and someone who knows can.
+Peasful no puede decirte qué planta tienes delante. Solo podéis tú, un buen libro y alguien que sepa.
+
+Protein from: <0>{}</0>.
+Proteína según: <0>{}</0>.
+
+Protein on your plate
+Proteína en tu plato
+
+Questions about health and protein
+Preguntas sobre salud y proteína
+
+Read every packet, every time. Makers change what is in it.
+Lee cada envase, cada vez. Los fabricantes cambian los ingredientes.
+
+Read the label: look for enough protein, not too much salt, and added iron and B12.
+Lee la etiqueta: suficiente proteína, no demasiada sal, y hierro y B12 añadidos.
+
+Show what you eat on a normal day, and tell them that you take B12.
+Enseña lo que comes un día normal, y cuéntales que tomas B12.
+
+So don't just leave the meat out. Put beans, tofu or soy in every meal, breakfast too, and use your muscles.
+Así que no quites solo la carne. Pon alubias, tofu o soja en cada comida, también en el desayuno, y usa los músculos.
+
+Some of this research was done by people who work with the soy industry. That is good to know.
+Parte de estos estudios los hicieron personas que trabajan con la industria de la soja. Conviene saberlo.
+
+Someone worries about my health
+Alguien se preocupa por mi salud
+
+Such a study can't prove that the food was the cause. And chips with cola are plants too.
+Un estudio así no puede demostrar que la causa fuera la comida. Y las patatas fritas con refresco de cola también son plantas.
+
+Tell us
+Dínoslo
+
+Tell whoever cooks, before you come, and ask again at the table.
+Díselo a quien cocina antes de ir, y vuelve a preguntar en la mesa.
+
+These were small studies with healthy young people. For top sport, ask a sports dietitian.
+Fueron estudios pequeños con gente joven y sana. Para deporte de alto nivel, pregunta a un dietista deportivo.
+
+They differ a lot. In studies of up to eight weeks, people who swapped meat for them had lower cholesterol. Longer studies are missing, and some were paid for by makers.
+Son muy distintas entre sí. En estudios de hasta ocho semanas, quienes las tomaron en vez de carne tenían el colesterol más bajo. Faltan estudios más largos, y algunos los pagaron los fabricantes.
+
+They worry because they care. Start there, and thank them.
+Se preocupan porque les importas. Empieza por ahí, y dales las gracias.
+
+Two American cancer organisations say that women with breast cancer can eat soy foods safely.
+Dos organizaciones estadounidenses contra el cáncer dicen que las mujeres con cáncer de mama pueden comer soja sin riesgo.
+
+Vegan doesn't mean safe with a milk, egg or fish allergy. Traces can still be in there.
+Vegano no significa seguro si tienes alergia a la leche, al huevo o al pescado. Puede haber trazas.
+
+Watch out
+Atención
+
+We don't check what people write in the community, or what they cook for a table or an event. Ask the person who made it.
+No revisamos lo que la gente escribe en la comunidad ni lo que cocina para una mesa o un evento. Pregunta a quien lo hizo.
+
+We don't mark other things people react to, such as peas, kiwi, corn or garlic.
+No marcamos otras cosas que dan reacción, como guisantes, kiwi, maíz o ajo.
+
+We don't see your packets, your pan or your kitchen, so we can't promise that a dish is safe for you.
+No vemos tus envases, tu sartén ni tu cocina, así que no podemos prometer que un plato sea seguro para ti.
+
+We left out dishes with something you don't eat.
+Hemos quitado platos con algo que no comes.
+
+We want everyone to eat well here, also if some food can make you ill. So this is what we do, and what we can't do.
+Queremos que todo el mundo coma bien aquí, también si alguna comida te sienta mal. Esto es lo que hacemos y lo que no podemos hacer.
+
+What always counts: vitamin B12, and enough protein, calcium and iodine.
+Lo que siempre cuenta: vitamina B12, y suficiente proteína, calcio y yodo.
+
+What is true, and what to watch
+Qué es cierto y qué vigilar
+
+What looks like it
+Qué se le parece
+
+What people ask most
+Lo que más se pregunta
+
+What to cook with it
+Qué cocinar con ello
+
+What we can't do
+Lo que no podemos hacer
+
+What we check, and what we can't
+Qué revisamos y qué no podemos
+
+What we do
+Lo que hacemos
+
+What we leave out on purpose
+Lo que dejamos fuera a propósito
+
+What we say about health is general information, not advice from a doctor. Pregnant, ill, taking medicine, or cooking for a small child? Ask someone who knows you.
+Lo que decimos sobre salud es información general, no consejo médico. ¿Embarazo, enfermedad, medicación, o cocinas para un niño pequeño? Pregunta a un profesional que te conozca.
+
+When: <0>{}</0>
+Cuándo: <0>{}</0>
+
+Who is responsible?
+¿Quién es responsable?
+
+Wild food
+Comida silvestre
+
+With a menu that was well planned, their bodies built as much muscle as with meat. That study lasted ten days.
+Con un menú bien planificado, su cuerpo formó tanto músculo como con carne. Ese estudio duró diez días.
+
+With wild plants, not sure means no.
+Con las plantas silvestres, dudar es no.
+
+Written with AI help and official advice. No botanist has checked it yet. Good for north-western Europe; elsewhere other plants grow, with other doubles.
+Escrito con ayuda de IA y consejos oficiales. Ningún botánico lo ha revisado aún. Vale para el noroeste de Europa; en otros lugares crecen otras plantas, con otros dobles.
+
+Yes, if you eat enough protein. In one study 38 young men did strength training for twelve weeks. The vegans gained as much muscle and strength as the others.
+Sí, si comes suficiente proteína. En un estudio, 38 hombres jóvenes entrenaron fuerza durante doce semanas. Los veganos ganaron tanto músculo y fuerza como los demás.
+
+You can also buy most of these, and then you don't have to be sure of anything.
+Casi todo esto también se puede comprar, y así no tienes que estar seguro de nada.
+
+You decide what you eat, and what you serve to others. We do our best to be right, and we say it when we don't know. This page explains that; it takes away none of the rights the law gives you. A lawyer still has to read it.
+Tú decides qué comes y qué sirves a los demás. Hacemos lo posible por acertar, y decimos cuándo no sabemos algo. Esta página lo explica; no te quita ningún derecho que te dé la ley. Un jurista todavía tiene que leerla.
+
+You don't have to do it all at once. A dietitian can help you plan it.
+No hace falta hacerlo todo de golpe. Un dietista puede ayudarte a planificarlo.
+
+You may find this now
+Esto lo puedes encontrar ahora
+
+Your muscles. In a Dutch study, people over 65 who put together their own vegan menu for twelve weeks ate much less protein, and lost muscle.
+Los músculos. En un estudio neerlandés, personas de más de 65 años que se hicieron su propio menú vegano durante doce semanas comieron mucha menos proteína y perdieron músculo.
+
+This one deserves attention. In a large British study vegans broke bones more often: about 20 more in every 1000 people over ten years. With more calcium, more protein and a weight that wasn't too low, the difference was smaller.
+Esto merece atención. En un gran estudio británico, las personas veganas se rompieron más huesos: unas 20 más por cada 1000 en diez años. Con más calcio, más proteína y un peso no demasiado bajo, la diferencia era menor.
 `;

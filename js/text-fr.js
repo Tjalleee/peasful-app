@@ -12335,4 +12335,292 @@ Qui peut entrer et participer ? Coche seulement ce qui est sûr
 
 The community isn't open yet, so there is nothing to count.
 La communauté n'est pas encore ouverte, il n'y a donc rien à compter.
+
+<0>Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.</0> In the EU that is <1>{}</1>.
+<0>Du mal à respirer, la bouche ou la gorge qui gonfle, ou des vertiges après avoir mangé ? Appelle tout de suite les urgences.</0> Dans l'UE, c'est le <1>{}</1>.
+
+Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.
+Du mal à respirer, la bouche ou la gorge qui gonfle, ou des vertiges après avoir mangé ? Appelle tout de suite les urgences.
+
+<0>Often holds:</0> <1>{}</1>. Always check the packets.
+<0>Contient souvent :</0> <1>{}</1>. Vérifie toujours les emballages.
+
+Often holds:
+Contient souvent :
+
+A child, pregnant, ill or over 65? Ask a dietitian or doctor first.
+Un enfant, une grossesse, une maladie, ou plus de 65 ans ? Demande d'abord à un diététicien ou un médecin.
+
+A second study with young women and men found the same after ten weeks.
+Une deuxième étude, avec de jeunes femmes et hommes, a trouvé la même chose après dix semaines.
+
+Adults can eat only plants and be well, if they plan it a little.
+Un adulte peut manger seulement des plantes et bien se porter, s'il s'organise un peu.
+
+Allergies and safety
+Allergies et sécurité
+
+Also good to know
+Bon à savoir aussi
+
+Are plant burgers and meat substitutes healthy?
+Les burgers végétaux et substituts de viande sont-ils sains ?
+
+Beans and lentils weighed after cooking. Rounded, and brands differ. No need to count: it only shows how quickly it adds up.
+Légumes secs pesés après cuisson. Arrondi, et les marques diffèrent. Pas besoin de compter : cela montre juste que ça va vite.
+
+Before you cook
+Avant de cuisiner
+
+Best of all: cook for them. A full, happy belly explains more than numbers.
+Le mieux : cuisine pour eux. Un ventre plein et content en dit plus que des chiffres.
+
+Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.
+Des mûres encore chaudes de soleil, une soupe de jeunes orties, des châtaignes ramassées en forêt. Nous avons choisi huit plantes difficiles à confondre.
+
+Can I get strong on plants?
+Peut-on devenir fort avec des plantes ?
+
+Choose what to leave out
+Choisis ce qu'il faut laisser de côté
+
+Did you find a mistake that can hurt someone? Tell us right away. That goes before everything else.
+Tu as trouvé une erreur qui peut nuire à quelqu'un ? Dis-le-nous tout de suite. Cela passe avant tout le reste.
+
+Did you pick it yourself? Then only use what you are completely sure of. If not, buy it.
+Cueilli par toi ? N'utilise que ce dont tu es complètement sûr·e. Sinon, achète-le.
+
+Dishes with plenty of it
+Des plats qui en contiennent beaucoup
+
+Do they have a point? Then say so, and look it up together. Every health answer here has its source.
+Ont-ils raison sur un point ? Dis-le, et cherchez ensemble. Ici, chaque réponse sur la santé a sa source.
+
+Do you take medicine for your thyroid, or do you have a soy allergy? Ask your doctor.
+Tu prends un traitement pour la thyroïde, ou tu es allergique au soja ? Demande à ton médecin.
+
+Eating only plants? Then take vitamin B12. Always.
+Tu manges seulement des plantes ? Alors prends de la vitamine B12. Toujours.
+
+Eight plants that are hard to mistake, and ten dishes
+Huit plantes difficiles à confondre, et dix plats
+
+Eight rules before you pick
+Huit règles avant de cueillir
+
+Fair questions. Almost everyone asks them.
+De bonnes questions. Presque tout le monde les pose.
+
+For adults it can be, if you plan it a little. That is what the American organisation of dietitians says, after looking at the research.
+Pour un adulte, cela peut l'être, avec un peu d'organisation. C'est ce que dit l'organisation américaine des diététiciens, après examen des études.
+
+For each ingredient we note whether it often holds nuts, soy, gluten, sesame, mustard, celery, lupin or sulphites. You can leave those out everywhere.
+Pour chaque ingrédient, nous notons s'il contient souvent noix, soja, gluten, sésame, moutarde, céleri, lupin ou sulfites. Tu peux les écarter partout.
+
+For protein: beans, lentils, tofu or soy at every main meal.
+Pour les protéines : haricots, lentilles, tofu ou soja à chaque repas principal.
+
+Health and protein
+Santé et protéines
+
+How to pick it
+Comment la cueillir
+
+How you know it
+Comment la reconnaître
+
+I am over 65. What should I watch for?
+J'ai plus de 65 ans. À quoi faire attention ?
+
+If you eat only plants, the advice in the Netherlands is about 30% more protein than other adults, because your body uses it a little less well. A bigger spoon of beans, twice a day, goes a long way.
+Si tu manges seulement des plantes, on conseille aux Pays-Bas environ 30% de protéines en plus, car le corps les utilise un peu moins bien. Une plus grande cuillère de haricots, deux fois par jour, aide beaucoup.
+
+If you have an allergy
+Si tu as une allergie
+
+In both studies everyone ate a lot of protein. So eat well, and have some after training: a soy shake, tofu, or beans on toast.
+Dans les deux études, tout le monde mangeait beaucoup de protéines. Mange donc bien, et prends-en après l'effort : un shake au soja, du tofu ou des haricots sur du pain.
+
+In short
+En bref
+
+Is it healthy to eat only plants?
+Est-ce sain de manger seulement des plantes ?
+
+Is it healthy, and where is the protein?
+Est-ce sain, et où sont les protéines ?
+
+Is it healthy? And protein?
+Est-ce sain ? Et les protéines ?
+
+Is soy bad for me?
+Le soja est-il mauvais pour moi ?
+
+Keep your medicine with you.
+Garde ton médicament sur toi.
+
+Later in the year
+Plus tard dans l'année
+
+Little to pick this month. A good time to learn how to know them.
+Peu à cueillir ce mois-ci. Un bon moment pour apprendre à les reconnaître.
+
+Most studies follow people who chose to eat this way. They often smoke less and move more, and that makes it hard to say what the food did. Studies that lasted a lifetime don't exist.
+La plupart des études suivent des gens qui ont choisi de manger ainsi. Souvent ils fument moins et bougent plus, alors il est difficile de dire ce que la nourriture a fait. Aucune étude n'a duré toute une vie.
+
+Nice for a barbecue or a busy evening. For every day, beans, lentils and tofu are cheaper and simpler.
+Bien pour un barbecue ou un soir chargé. Au quotidien, haricots, lentilles et tofu sont moins chers et plus simples.
+
+Not as far as we know. 41 studies together found no change in the hormones of men, whatever the amount.
+Pas à notre connaissance. 41 études réunies n'ont trouvé aucun changement des hormones chez les hommes, quelle que soit la quantité.
+
+Not everything is in favour. In a large British study, vegetarians and vegans had heart disease less often: about 10 fewer in every 1000 people over ten years. They had a stroke a little more often: about 3 more in every 1000.
+Tout n'est pas favorable. Dans une grande étude britannique, les végétariens et véganes avaient moins de maladies du cœur : environ 10 de moins pour 1000 personnes en dix ans. Ils avaient un peu plus d'AVC : environ 3 de plus pour 1000.
+
+Not sure? Then don't eat it.
+Un doute ? Alors n'en mange pas.
+
+Our notes can hold mistakes. Nobody who knows allergies has checked them yet, and nobody has test-cooked the recipes.
+Nos notes peuvent contenir des erreurs. Aucun spécialiste des allergies ne les a encore vérifiées, et personne n'a testé les recettes.
+
+Peasful can't tell you which plant is in front of you. Only you, a good book and someone who knows can.
+Peasful ne peut pas te dire quelle plante tu as devant toi. Seuls toi, un bon livre et quelqu'un qui sait le peuvent.
+
+Protein from: <0>{}</0>.
+Protéines d'après : <0>{}</0>.
+
+Protein on your plate
+Des protéines dans ton assiette
+
+Questions about health and protein
+Questions sur la santé et les protéines
+
+Read every packet, every time. Makers change what is in it.
+Lis chaque emballage, à chaque fois. Les fabricants changent les recettes.
+
+Read the label: look for enough protein, not too much salt, and added iron and B12.
+Lis l'étiquette : assez de protéines, pas trop de sel, et du fer et de la B12 ajoutés.
+
+Show what you eat on a normal day, and tell them that you take B12.
+Montre ce que tu manges un jour normal, et dis que tu prends de la B12.
+
+So don't just leave the meat out. Put beans, tofu or soy in every meal, breakfast too, and use your muscles.
+N'enlève donc pas seulement la viande. Mets haricots, tofu ou soja à chaque repas, au petit-déjeuner aussi, et fais travailler tes muscles.
+
+Some of this research was done by people who work with the soy industry. That is good to know.
+Une partie de ces études vient de personnes qui travaillent avec l'industrie du soja. C'est bon à savoir.
+
+Someone worries about my health
+Quelqu'un s'inquiète pour ma santé
+
+Such a study can't prove that the food was the cause. And chips with cola are plants too.
+Une telle étude ne peut pas prouver que la nourriture en est la cause. Et des frites avec un cola, c'est végétal aussi.
+
+Tell us
+Dis-le-nous
+
+Tell whoever cooks, before you come, and ask again at the table.
+Dis-le à la personne qui cuisine avant de venir, et redemande à table.
+
+These were small studies with healthy young people. For top sport, ask a sports dietitian.
+C'étaient de petites études avec des jeunes en bonne santé. Pour le sport de haut niveau, demande à un diététicien du sport.
+
+They differ a lot. In studies of up to eight weeks, people who swapped meat for them had lower cholesterol. Longer studies are missing, and some were paid for by makers.
+Ils sont très différents. Dans des études de huit semaines au plus, les personnes qui remplaçaient la viande avaient moins de cholestérol. Il manque des études plus longues, et certaines ont été payées par des fabricants.
+
+They worry because they care. Start there, and thank them.
+Ils s'inquiètent parce qu'ils tiennent à toi. Commence par là, et remercie-les.
+
+Two American cancer organisations say that women with breast cancer can eat soy foods safely.
+Deux organisations américaines contre le cancer disent que les femmes ayant un cancer du sein peuvent manger du soja sans danger.
+
+Vegan doesn't mean safe with a milk, egg or fish allergy. Traces can still be in there.
+Végane ne veut pas dire sûr en cas d'allergie au lait, à l'œuf ou au poisson. Il peut rester des traces.
+
+Watch out
+Attention
+
+We don't check what people write in the community, or what they cook for a table or an event. Ask the person who made it.
+Nous ne vérifions pas ce que les gens écrivent dans la communauté, ni ce qu'ils cuisinent pour une table ou un événement. Demande à la personne qui l'a préparé.
+
+We don't mark other things people react to, such as peas, kiwi, corn or garlic.
+Nous ne signalons pas d'autres choses qui font réagir, comme les petits pois, le kiwi, le maïs ou l'ail.
+
+We don't see your packets, your pan or your kitchen, so we can't promise that a dish is safe for you.
+Nous ne voyons ni tes emballages, ni ta poêle, ni ta cuisine. Nous ne pouvons donc pas promettre qu'un plat est sûr pour toi.
+
+We left out dishes with something you don't eat.
+Nous avons retiré les plats contenant quelque chose que tu ne manges pas.
+
+We want everyone to eat well here, also if some food can make you ill. So this is what we do, and what we can't do.
+Nous voulons que tout le monde mange bien ici, même si certains aliments peuvent te rendre malade. Voici ce que nous faisons, et ce que nous ne pouvons pas faire.
+
+What always counts: vitamin B12, and enough protein, calcium and iodine.
+Ce qui compte toujours : la vitamine B12, et assez de protéines, de calcium et d'iode.
+
+What is true, and what to watch
+Ce qui est vrai, et à quoi veiller
+
+What looks like it
+Ce qui lui ressemble
+
+What people ask most
+Ce qu'on demande le plus
+
+What to cook with it
+Que cuisiner avec
+
+What we can't do
+Ce que nous ne pouvons pas faire
+
+What we check, and what we can't
+Ce que nous vérifions, et ce que nous ne pouvons pas
+
+What we do
+Ce que nous faisons
+
+What we leave out on purpose
+Ce que nous laissons de côté exprès
+
+What we say about health is general information, not advice from a doctor. Pregnant, ill, taking medicine, or cooking for a small child? Ask someone who knows you.
+Ce que nous disons sur la santé est une information générale, pas un avis médical. Enceinte, malade, sous traitement, ou tu cuisines pour un petit enfant ? Demande à un professionnel qui te connaît.
+
+When: <0>{}</0>
+Quand : <0>{}</0>
+
+Who is responsible?
+Qui est responsable ?
+
+Wild food
+Cueillette sauvage
+
+With a menu that was well planned, their bodies built as much muscle as with meat. That study lasted ten days.
+Avec un menu bien préparé, leur corps fabriquait autant de muscle qu'avec de la viande. Cette étude a duré dix jours.
+
+With wild plants, not sure means no.
+Avec les plantes sauvages, le doute veut dire non.
+
+Written with AI help and official advice. No botanist has checked it yet. Good for north-western Europe; elsewhere other plants grow, with other doubles.
+Écrit avec l'aide d'une IA et des conseils officiels. Aucun botaniste ne l'a encore vérifié. Pour le nord-ouest de l'Europe ; ailleurs poussent d'autres plantes, avec d'autres sosies.
+
+Yes, if you eat enough protein. In one study 38 young men did strength training for twelve weeks. The vegans gained as much muscle and strength as the others.
+Oui, si tu manges assez de protéines. Dans une étude, 38 jeunes hommes ont fait de la musculation pendant douze semaines. Les véganes ont gagné autant de muscle et de force que les autres.
+
+You can also buy most of these, and then you don't have to be sure of anything.
+Presque tout cela s'achète aussi, et alors tu n'as plus besoin d'être sûr·e de rien.
+
+You decide what you eat, and what you serve to others. We do our best to be right, and we say it when we don't know. This page explains that; it takes away none of the rights the law gives you. A lawyer still has to read it.
+Tu décides de ce que tu manges et de ce que tu sers aux autres. Nous faisons de notre mieux pour être justes, et nous disons quand nous ne savons pas. Cette page l'explique ; elle ne retire aucun droit que la loi te donne. Un juriste doit encore la lire.
+
+You don't have to do it all at once. A dietitian can help you plan it.
+Pas besoin de tout faire d'un coup. Un diététicien peut t'aider à t'organiser.
+
+You may find this now
+Tu peux en trouver maintenant
+
+Your muscles. In a Dutch study, people over 65 who put together their own vegan menu for twelve weeks ate much less protein, and lost muscle.
+À tes muscles. Dans une étude néerlandaise, des personnes de plus de 65 ans qui composaient elles-mêmes leur menu végane pendant douze semaines mangeaient bien moins de protéines, et ont perdu du muscle.
+
+This one deserves attention. In a large British study vegans broke bones more often: about 20 more in every 1000 people over ten years. With more calcium, more protein and a weight that wasn't too low, the difference was smaller.
+Cela mérite l'attention. Dans une grande étude britannique, les véganes se cassaient plus souvent des os : environ 20 de plus pour 1000 personnes en dix ans. Avec plus de calcium, plus de protéines et un poids pas trop bas, l'écart était plus petit.
 `;

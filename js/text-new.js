@@ -5327,4 +5327,392 @@ Wer kann hinein und mitmachen? Kreuz nur an, was sicher ist
 The community isn't open yet, so there is nothing to count.
 De community is nog niet open, dus er valt nog niets te tellen.
 Die Community ist noch nicht offen, also gibt es nichts zu zählen.
+
+<0>Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.</0> In the EU that is <1>{}</1>.
+<0>Moeite met ademen, een dikke mond of keel, of duizelig na het eten? Bel meteen het alarmnummer.</0> In de EU is dat <1>{}</1>.
+<0>Atemnot, Schwellung in Mund oder Hals oder Schwindel nach dem Essen? Sofort den Notruf wählen.</0> In der EU ist das <1>{}</1>.
+
+Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.
+Moeite met ademen, een dikke mond of keel, of duizelig na het eten? Bel meteen het alarmnummer.
+Atemnot, Schwellung in Mund oder Hals oder Schwindel nach dem Essen? Sofort den Notruf wählen.
+
+<0>Often holds:</0> <1>{}</1>. Always check the packets.
+<0>Bevat vaak:</0> <1>{}</1>. Kijk altijd op de verpakking.
+<0>Enthält oft:</0> <1>{}</1>. Immer die Packungen prüfen.
+
+Often holds:
+Bevat vaak:
+Enthält oft:
+
+A child, pregnant, ill or over 65? Ask a dietitian or doctor first.
+Een kind, zwanger, ziek of ouder dan 65? Vraag eerst een diëtist of arts.
+Ein Kind, schwanger, krank oder über 65? Frag zuerst in einer Ernährungsberatung oder Arztpraxis.
+
+A second study with young women and men found the same after ten weeks.
+Een tweede onderzoek, met jonge vrouwen en mannen, vond na tien weken hetzelfde.
+Eine zweite Studie mit jungen Frauen und Männern fand nach zehn Wochen dasselbe.
+
+Adults can eat only plants and be well, if they plan it a little.
+Volwassenen kunnen gezond leven op alleen planten, als ze er een beetje op letten.
+Erwachsene können nur von Pflanzen gut leben, wenn sie es ein wenig planen.
+
+Allergies and safety
+Allergieën en veiligheid
+Allergien und Sicherheit
+
+Also good to know
+Ook goed om te weten
+Auch gut zu wissen
+
+Are plant burgers and meat substitutes healthy?
+Zijn plantaardige burgers en vleesvervangers gezond?
+Sind pflanzliche Burger und Fleischersatz gesund?
+
+Beans and lentils weighed after cooking. Rounded, and brands differ. No need to count: it only shows how quickly it adds up.
+Bonen en linzen gewogen na het koken. Afgerond, en merken verschillen. Tellen hoeft niet: het laat alleen zien hoe snel het optelt.
+Bohnen und Linsen nach dem Kochen gewogen. Gerundet, und Marken unterscheiden sich. Zählen ist nicht nötig: Es zeigt nur, wie schnell es zusammenkommt.
+
+Before you cook
+Voor je kookt
+Bevor du kochst
+
+Best of all: cook for them. A full, happy belly explains more than numbers.
+Het allerbeste: kook voor ze. Een volle, blije buik zegt meer dan cijfers.
+Am besten: Koch für sie. Ein voller, zufriedener Bauch erklärt mehr als Zahlen.
+
+Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.
+Bramen nog warm van de zon, soep van jonge brandnetels, kastanjes van de bosgrond. We kozen acht planten waarbij je je moeilijk vergist.
+Brombeeren noch warm von der Sonne, Suppe aus jungen Brennnesseln, Kastanien vom Waldboden. Wir haben acht Pflanzen gewählt, die man kaum verwechselt.
+
+Can I get strong on plants?
+Kan ik sterk worden van planten?
+Kann ich mit Pflanzen stark werden?
+
+Choose what to leave out
+Kies wat je weglaat
+Wähle, was wegbleibt
+
+Did you find a mistake that can hurt someone? Tell us right away. That goes before everything else.
+Vond je een fout waar iemand ziek van kan worden? Zeg het ons meteen. Dat gaat voor alles.
+Hast du einen Fehler gefunden, der jemandem schaden kann? Sag es uns sofort. Das geht allem anderen vor.
+
+Did you pick it yourself? Then only use what you are completely sure of. If not, buy it.
+Zelf geplukt? Gebruik dan alleen wat je helemaal zeker weet. Anders koop je het.
+Selbst gepflückt? Dann nimm nur, was du ganz sicher kennst. Sonst kauf es.
+
+Dishes with plenty of it
+Gerechten met veel eiwit
+Gerichte mit viel Eiweiß
+
+Do they have a point? Then say so, and look it up together. Every health answer here has its source.
+Hebben ze een punt? Zeg dat dan, en zoek het samen op. Bij elk antwoord over gezondheid staat hier de bron.
+Haben sie recht? Dann sag es, und schaut es zusammen nach. Bei jeder Antwort zur Gesundheit steht hier die Quelle.
+
+Do you take medicine for your thyroid, or do you have a soy allergy? Ask your doctor.
+Slik je medicijnen voor je schildklier, of heb je een soja-allergie? Vraag je arts.
+Nimmst du Medikamente für die Schilddrüse, oder hast du eine Sojaallergie? Frag ärztlich nach.
+
+Eating only plants? Then take vitamin B12. Always.
+Eet je alleen planten? Slik dan vitamine B12. Altijd.
+Isst du nur Pflanzen? Dann nimm Vitamin B12. Immer.
+
+Eight plants that are hard to mistake, and ten dishes
+Acht planten waarbij je je moeilijk vergist, en tien gerechten
+Acht Pflanzen, die man kaum verwechselt, und zehn Gerichte
+
+Eight rules before you pick
+Acht regels voor je plukt
+Acht Regeln, bevor du pflückst
+
+Fair questions. Almost everyone asks them.
+Terechte vragen. Bijna iedereen stelt ze.
+Berechtigte Fragen. Fast alle stellen sie.
+
+For adults it can be, if you plan it a little. That is what the American organisation of dietitians says, after looking at the research.
+Voor volwassenen kan het, als je er een beetje op let. Dat zegt de Amerikaanse organisatie van diëtisten, na een blik op het onderzoek.
+Für Erwachsene kann es das sein, wenn man es ein wenig plant. Das sagt der amerikanische Fachverband für Ernährung nach Durchsicht der Forschung.
+
+For each ingredient we note whether it often holds nuts, soy, gluten, sesame, mustard, celery, lupin or sulphites. You can leave those out everywhere.
+Bij elk ingrediënt noteren we of er vaak noten, soja, gluten, sesam, mosterd, selderij, lupine of sulfiet in zit. Je kunt die overal weglaten.
+Bei jeder Zutat notieren wir, ob sie oft Nüsse, Soja, Gluten, Sesam, Senf, Sellerie, Lupine oder Sulfite enthält. Du kannst das überall ausschließen.
+
+For protein: beans, lentils, tofu or soy at every main meal.
+Voor eiwit: bonen, linzen, tofu of soja bij elke hoofdmaaltijd.
+Für Eiweiß: Bohnen, Linsen, Tofu oder Soja zu jeder Hauptmahlzeit.
+
+Health and protein
+Gezondheid en eiwit
+Gesundheit und Eiweiß
+
+How to pick it
+Hoe je het plukt
+So pflückst du sie
+
+How you know it
+Waaraan je het herkent
+Daran erkennst du sie
+
+I am over 65. What should I watch for?
+Ik ben ouder dan 65. Waar moet ik op letten?
+Ich bin über 65. Worauf muss ich achten?
+
+If you eat only plants, the advice in the Netherlands is about 30% more protein than other adults, because your body uses it a little less well. A bigger spoon of beans, twice a day, goes a long way.
+Eet je alleen planten, dan is het advies in Nederland ongeveer 30% meer eiwit dan andere volwassenen, omdat je lichaam het iets minder goed benut. Met twee keer per dag een extra schep bonen kom je een heel eind.
+Wenn du nur Pflanzen isst, rät man in den Niederlanden zu etwa 30% mehr Eiweiß als bei anderen Erwachsenen, weil der Körper es etwas schlechter nutzt. Ein größerer Löffel Bohnen, zweimal am Tag, hilft viel.
+
+If you have an allergy
+Als je een allergie hebt
+Wenn du eine Allergie hast
+
+In both studies everyone ate a lot of protein. So eat well, and have some after training: a soy shake, tofu, or beans on toast.
+In beide onderzoeken at iedereen veel eiwit. Eet dus goed, en neem wat na het trainen: een sojashake, tofu of bonen op brood.
+In beiden Studien aßen alle viel Eiweiß. Iss also gut, und nimm etwas nach dem Training: einen Sojashake, Tofu oder Bohnen auf Brot.
+
+In short
+In het kort
+Kurz gesagt
+
+Is it healthy to eat only plants?
+Is het gezond om alleen planten te eten?
+Ist es gesund, nur Pflanzen zu essen?
+
+Is it healthy, and where is the protein?
+Is het gezond, en waar zit het eiwit?
+Ist es gesund, und wo steckt das Eiweiß?
+
+Is it healthy? And protein?
+Is het gezond? En eiwit?
+Ist es gesund? Und Eiweiß?
+
+Is soy bad for me?
+Is soja slecht voor me?
+Ist Soja schlecht für mich?
+
+Keep your medicine with you.
+Hou je medicijn bij je.
+Hab dein Medikament bei dir.
+
+Later in the year
+Later in het jaar
+Später im Jahr
+
+Little to pick this month. A good time to learn how to know them.
+Deze maand valt er weinig te plukken. Een goed moment om ze te leren herkennen.
+Diesen Monat gibt es wenig zu pflücken. Eine gute Zeit, sie kennenzulernen.
+
+Most studies follow people who chose to eat this way. They often smoke less and move more, and that makes it hard to say what the food did. Studies that lasted a lifetime don't exist.
+De meeste onderzoeken volgen mensen die zelf kozen om zo te eten. Zij roken vaak minder en bewegen meer, en dan is moeilijk te zeggen wat het eten deed. Onderzoek van een heel leven lang bestaat niet.
+Die meisten Studien begleiten Menschen, die selbst so essen wollten. Sie rauchen oft weniger und bewegen sich mehr, darum ist schwer zu sagen, was das Essen bewirkt hat. Studien über ein ganzes Leben gibt es nicht.
+
+Nice for a barbecue or a busy evening. For every day, beans, lentils and tofu are cheaper and simpler.
+Lekker voor de barbecue of een drukke avond. Voor elke dag zijn bonen, linzen en tofu goedkoper en eenvoudiger.
+Gut zum Grillen oder an einem vollen Abend. Für jeden Tag sind Bohnen, Linsen und Tofu günstiger und einfacher.
+
+Not as far as we know. 41 studies together found no change in the hormones of men, whatever the amount.
+Voor zover we weten niet. 41 onderzoeken samen vonden geen verandering in de hormonen van mannen, hoeveel ze ook aten.
+Soweit wir wissen, nicht. 41 Studien zusammen fanden keine Veränderung der Hormone bei Männern, egal bei welcher Menge.
+
+Not everything is in favour. In a large British study, vegetarians and vegans had heart disease less often: about 10 fewer in every 1000 people over ten years. They had a stroke a little more often: about 3 more in every 1000.
+Niet alles is gunstig. In een groot Brits onderzoek kregen vegetariërs en veganisten minder vaak een hartziekte: zo'n 10 minder op elke 1000 mensen in tien jaar. Ze kregen iets vaker een beroerte: zo'n 3 meer op elke 1000.
+Nicht alles spricht dafür. In einer großen britischen Studie hatten Menschen, die vegetarisch oder vegan essen, seltener Herzkrankheiten: etwa 10 weniger je 1000 Menschen in zehn Jahren. Schlaganfälle hatten sie etwas öfter: etwa 3 mehr je 1000.
+
+Not sure? Then don't eat it.
+Twijfel je? Eet het dan niet.
+Nicht sicher? Dann iss es nicht.
+
+Our notes can hold mistakes. Nobody who knows allergies has checked them yet, and nobody has test-cooked the recipes.
+In onze notities kunnen fouten zitten. Nog niemand met verstand van allergieën keek ze na, en niemand heeft de recepten proefgekookt.
+Unsere Hinweise können Fehler enthalten. Noch hat niemand mit Fachwissen zu Allergien sie geprüft, und niemand hat die Rezepte probegekocht.
+
+Peasful can't tell you which plant is in front of you. Only you, a good book and someone who knows can.
+Peasful kan niet zien welke plant er voor je staat. Dat kunnen alleen jij, een goed boek en iemand die het weet.
+Peasful kann dir nicht sagen, welche Pflanze vor dir steht. Das können nur du, ein gutes Buch und jemand, der sich auskennt.
+
+Protein from: <0>{}</0>.
+Eiwit uit: <0>{}</0>.
+Eiweiß aus: <0>{}</0>.
+
+Protein on your plate
+Eiwit op je bord
+Eiweiß auf deinem Teller
+
+Questions about health and protein
+Vragen over gezondheid en eiwit
+Fragen zu Gesundheit und Eiweiß
+
+Read every packet, every time. Makers change what is in it.
+Lees elke verpakking, elke keer. Makers veranderen wat erin zit.
+Lies jede Packung, jedes Mal. Hersteller ändern die Zutaten.
+
+Read the label: look for enough protein, not too much salt, and added iron and B12.
+Lees het etiket: let op genoeg eiwit, niet te veel zout, en toegevoegd ijzer en B12.
+Lies das Etikett: genug Eiweiß, nicht zu viel Salz und zugesetztes Eisen und B12.
+
+Show what you eat on a normal day, and tell them that you take B12.
+Laat zien wat je op een gewone dag eet, en vertel dat je B12 slikt.
+Zeig, was du an einem normalen Tag isst, und erzähl, dass du B12 nimmst.
+
+So don't just leave the meat out. Put beans, tofu or soy in every meal, breakfast too, and use your muscles.
+Laat dus niet alleen het vlees weg. Doe bonen, tofu of soja in elke maaltijd, ook bij het ontbijt, en gebruik je spieren.
+Lass also nicht nur das Fleisch weg. Nimm Bohnen, Tofu oder Soja zu jeder Mahlzeit, auch zum Frühstück, und benutz deine Muskeln.
+
+Some of this research was done by people who work with the soy industry. That is good to know.
+Een deel van dit onderzoek is gedaan door mensen die met de soja-industrie werken. Dat is goed om te weten.
+Ein Teil dieser Forschung stammt von Menschen, die mit der Sojabranche arbeiten. Das ist gut zu wissen.
+
+Someone worries about my health
+Iemand maakt zich zorgen om mijn gezondheid
+Jemand sorgt sich um meine Gesundheit
+
+Such a study can't prove that the food was the cause. And chips with cola are plants too.
+Zo'n onderzoek kan niet bewijzen dat het door het eten komt. En friet met cola is ook plantaardig.
+So eine Studie kann nicht beweisen, dass das Essen die Ursache war. Und Pommes mit Cola sind auch pflanzlich.
+
+Tell us
+Vertel het ons
+Sag es uns
+
+Tell whoever cooks, before you come, and ask again at the table.
+Zeg het tegen wie kookt voor je komt, en vraag het aan tafel nog eens.
+Sag es vorher denen, die kochen, und frag am Tisch noch einmal nach.
+
+These were small studies with healthy young people. For top sport, ask a sports dietitian.
+Dit waren kleine onderzoeken met gezonde jonge mensen. Voor topsport vraag je een sportdiëtist.
+Das waren kleine Studien mit gesunden jungen Menschen. Für Leistungssport frag in einer Sporternährungsberatung.
+
+They differ a lot. In studies of up to eight weeks, people who swapped meat for them had lower cholesterol. Longer studies are missing, and some were paid for by makers.
+Ze verschillen erg. In onderzoeken van hooguit acht weken kregen mensen die vlees ervoor inruilden een lager cholesterol. Langere onderzoeken ontbreken, en sommige zijn betaald door makers.
+Sie sind sehr verschieden. In Studien von bis zu acht Wochen hatten Menschen, die Fleisch dagegen tauschten, niedrigeres Cholesterin. Längere Studien fehlen, und manche wurden von Herstellern bezahlt.
+
+They worry because they care. Start there, and thank them.
+Ze maken zich zorgen omdat ze om je geven. Begin daar, en bedank ze.
+Sie sorgen sich, weil du ihnen wichtig bist. Fang damit an, und dank ihnen.
+
+Through the year
+Door het jaar heen
+Durch das Jahr
+
+Two American cancer organisations say that women with breast cancer can eat soy foods safely.
+Twee Amerikaanse kankerorganisaties zeggen dat vrouwen met borstkanker veilig soja kunnen eten.
+Zwei amerikanische Krebsorganisationen sagen, dass Frauen mit Brustkrebs Sojaprodukte ohne Bedenken essen können.
+
+Vegan doesn't mean safe with a milk, egg or fish allergy. Traces can still be in there.
+Veganistisch betekent niet veilig bij een allergie voor melk, ei of vis. Er kunnen sporen in zitten.
+Vegan heißt nicht sicher bei einer Allergie gegen Milch, Ei oder Fisch. Spuren können trotzdem enthalten sein.
+
+Watch out
+Let op
+Achtung
+
+We don't check what people write in the community, or what they cook for a table or an event. Ask the person who made it.
+We controleren niet wat mensen in de community schrijven, of wat ze koken voor een tafel of een evenement. Vraag het aan wie het maakte.
+Wir prüfen nicht, was Menschen in der Community schreiben oder für einen Tisch oder eine Veranstaltung kochen. Frag die Person, die es gemacht hat.
+
+We don't mark other things people react to, such as peas, kiwi, corn or garlic.
+Andere dingen waar mensen op reageren geven we niet aan, zoals erwten, kiwi, mais of knoflook.
+Anderes, worauf Menschen reagieren, kennzeichnen wir nicht, etwa Erbsen, Kiwi, Mais oder Knoblauch.
+
+We don't see your packets, your pan or your kitchen, so we can't promise that a dish is safe for you.
+We zien je verpakkingen, je pan en je keuken niet. Daarom kunnen we niet beloven dat een gerecht veilig is voor jou.
+Wir sehen deine Packungen, deine Pfanne und deine Küche nicht. Darum können wir nicht versprechen, dass ein Gericht für dich sicher ist.
+
+We left out dishes with something you don't eat.
+We lieten gerechten weg met iets wat jij niet eet.
+Gerichte mit etwas, das du nicht isst, haben wir weggelassen.
+
+We want everyone to eat well here, also if some food can make you ill. So this is what we do, and what we can't do.
+We willen dat iedereen hier lekker kan eten, ook als je van sommig eten ziek kunt worden. Dit doen we, en dit kunnen we niet.
+Wir wollen, dass hier alle gut essen, auch wenn dich manches krank machen kann. Das tun wir, und das können wir nicht.
+
+What always counts: vitamin B12, and enough protein, calcium and iodine.
+Wat altijd telt: vitamine B12, en genoeg eiwit, calcium en jodium.
+Was immer zählt: Vitamin B12 und genug Eiweiß, Kalzium und Jod.
+
+What is true, and what to watch
+Wat klopt, en waar je op let
+Was stimmt und worauf du achtest
+
+What looks like it
+Wat erop lijkt
+Was ihr ähnlich sieht
+
+What people ask most
+Wat mensen het meest vragen
+Was am häufigsten gefragt wird
+
+What to cook with it
+Wat je ermee kookt
+Was du damit kochst
+
+What we can't do
+Wat we niet kunnen
+Was wir nicht können
+
+What we check, and what we can't
+Wat we nakijken, en wat we niet kunnen
+Was wir prüfen und was wir nicht können
+
+What we do
+Wat we doen
+Was wir tun
+
+What we leave out on purpose
+Wat we met opzet weglaten
+Was wir mit Absicht weglassen
+
+What we say about health is general information, not advice from a doctor. Pregnant, ill, taking medicine, or cooking for a small child? Ask someone who knows you.
+Wat we over gezondheid zeggen is algemene informatie, geen advies van een arts. Zwanger, ziek, aan de medicijnen, of kook je voor een klein kind? Vraag iemand die je kent.
+Was wir über Gesundheit sagen, ist allgemeine Information, kein ärztlicher Rat. Schwanger, krank, mit Medikamenten, oder kochst du für ein kleines Kind? Frag jemanden, der dich kennt.
+
+When: <0>{}</0>
+Wanneer: <0>{}</0>
+Wann: <0>{}</0>
+
+Who is responsible?
+Wie is verantwoordelijk?
+Wer ist verantwortlich?
+
+Wild food
+Eten uit het wild
+Essen aus der Natur
+
+With a menu that was well planned, their bodies built as much muscle as with meat. That study lasted ten days.
+Met een goed gepland menu maakte hun lichaam evenveel spier aan als met vlees. Dat onderzoek duurde tien dagen.
+Mit einem gut geplanten Menü baute der Körper so viel Muskel auf wie mit Fleisch. Diese Studie dauerte zehn Tage.
+
+With wild plants, not sure means no.
+Bij wilde planten is twijfel altijd nee.
+Bei Wildpflanzen heißt unsicher immer nein.
+
+Written with AI help and official advice. No botanist has checked it yet. Good for north-western Europe; elsewhere other plants grow, with other doubles.
+Geschreven met hulp van AI en officieel advies. Nog geen plantenkenner keek het na. Voor Noordwest-Europa; elders groeien andere planten, met andere dubbelgangers.
+Mit KI-Hilfe und amtlichen Hinweisen geschrieben. Noch hat keine Fachperson für Pflanzen es geprüft. Für Nordwesteuropa; anderswo wachsen andere Pflanzen mit anderen Doppelgängern.
+
+Yes, if you eat enough protein. In one study 38 young men did strength training for twelve weeks. The vegans gained as much muscle and strength as the others.
+Ja, als je genoeg eiwit eet. In één onderzoek deden 38 jonge mannen twaalf weken krachttraining. De veganisten kregen er evenveel spier en kracht bij als de anderen.
+Ja, wenn du genug Eiweiß isst. In einer Studie machten 38 junge Männer zwölf Wochen Krafttraining. Die Veganer gewannen so viel Muskel und Kraft wie die anderen.
+
+You can also buy most of these, and then you don't have to be sure of anything.
+Het meeste hiervan kun je ook kopen, dan hoef je nergens zeker van te zijn.
+Das meiste davon kannst du auch kaufen, dann musst du dir bei nichts sicher sein.
+
+You decide what you eat, and what you serve to others. We do our best to be right, and we say it when we don't know. This page explains that; it takes away none of the rights the law gives you. A lawyer still has to read it.
+Jij beslist wat je eet, en wat je anderen voorzet. Wij doen ons best om het goed te hebben, en zeggen het als we iets niet weten. Deze pagina legt dat uit; hij neemt je geen rechten af die de wet je geeft. Een jurist moet hem nog lezen.
+Du entscheidest, was du isst und was du anderen servierst. Wir bemühen uns, richtig zu liegen, und sagen es, wenn wir etwas nicht wissen. Diese Seite erklärt das; sie nimmt dir keine Rechte, die dir das Gesetz gibt. Eine Fachperson für Recht muss sie noch lesen.
+
+You don't have to do it all at once. A dietitian can help you plan it.
+Je hoeft het niet in één keer te doen. Een diëtist kan je helpen met plannen.
+Du musst nicht alles auf einmal ändern. Eine Ernährungsfachkraft kann beim Planen helfen.
+
+You may find this now
+Dit kun je nu vinden
+Das findest du vielleicht jetzt
+
+Your muscles. In a Dutch study, people over 65 who put together their own vegan menu for twelve weeks ate much less protein, and lost muscle.
+Op je spieren. In een Nederlands onderzoek aten 65-plussers die twaalf weken zelf hun veganistische menu samenstelden veel minder eiwit, en ze verloren spier.
+Auf deine Muskeln. In einer niederländischen Studie aßen Menschen über 65, die zwölf Wochen lang selbst vegan planten, viel weniger Eiweiß und verloren Muskeln.
+
+This one deserves attention. In a large British study vegans broke bones more often: about 20 more in every 1000 people over ten years. With more calcium, more protein and a weight that wasn't too low, the difference was smaller.
+Dit verdient aandacht. In een groot Brits onderzoek braken veganisten vaker een bot: zo'n 20 meer op elke 1000 mensen in tien jaar. Met meer calcium, meer eiwit en een gewicht dat niet te laag was, werd het verschil kleiner.
+Das verdient Aufmerksamkeit. In einer großen britischen Studie brachen sich Menschen, die vegan essen, öfter Knochen: etwa 20 mehr je 1000 in zehn Jahren. Mit mehr Kalzium, mehr Eiweiß und einem nicht zu niedrigen Gewicht war der Unterschied kleiner.
 `;

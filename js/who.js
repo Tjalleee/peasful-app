@@ -18,7 +18,7 @@ export const SCREENS = Object.fromEntries(Object.entries({
   known: list('account news notify my-people move letters'),
   team: list('help-ask team team-help'),
   all: list('post community write join person profile add-line lines fediverse'),
-  '': list('guide answer host_country rewards compost economy canteen learn install support friends privacy rules food-guide tools foods ripe keep abroad sauces rescue meals world instead say find taste colours sums ready who-sees help open-book privacy-statement for-everyone our-way'),
+  '': list('guide answer host_country rewards compost economy canteen learn install support friends privacy rules food-guide tools foods ripe keep abroad sauces rescue meals world instead say find taste colours sums ready who-sees help open-book privacy-statement for-everyone our-way wild wild-plant wild-dish safety health'),
 }).flatMap(([k, l]) => l.map((x) => [x, k])));
 const ICON = ['<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'];
 // A closed lock, an open eye or a globe, always with words: a sign alone is never clear enough.

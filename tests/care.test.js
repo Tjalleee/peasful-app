@@ -1,0 +1,29 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { LEFT_OUT, PLANTS, SAFE, SOURCES, plantsIn } from '../js/wild.js';
+import { COOKED, WILD, recipeOf } from '../js/world-cook.js';
+import { PORTIONS, PROTEIN, filling } from '../js/health.js';
+import { GUIDE, findAnswers } from '../js/guide.js';
+import { food } from '../js/food.js';
+
+const whole = (r, id) => assert.ok(r.length === 3 && r.every((x) => x.trim()) && r.es.trim() && r.fr.trim(), id);
+test('every wild plant says how to know it and what looks like it, in every language', () => {
+  assert.equal(PLANTS.length, 8); assert.equal(SAFE.length, 8); assert.match(SAFE[0][0], /not completely sure/);
+  for (const p of PLANTS) { for (const k of ['name', 'know', 'double', 'pick', 'watch']) whole(p[k], `${p.id} ${k}`); assert.ok(p.from >= 1 && p.to <= 12 && p.from <= p.to); }
+  for (const p of [...LEFT_OUT.flatMap((x) => [x.name, x.why]), ...SAFE]) whole(p, 'rule'); for (const [, u] of SOURCES) assert.match(u, /^https:/);
+});
+test('nothing that people die of, and nothing that is unsafe raw', () => {
+  const text = [...PLANTS.map((p) => p.name[0]), ...[...WILD.values()].flatMap((c) => c.foods.map((f) => f.id))].join(' ').toLowerCase();
+  assert.ok(!/mushroom|wild garlic|ramson|elder|carrot|parsnip|parsley root|hogweed|angelica|bilberr|sorrel/.test(text), text);
+  const step = (id, k, f) => WILD.get(id).steps.some((s) => k.includes(s.k) && s.who.some((x) => x.id === f) && (!s.n || s.n >= 3));
+  for (const c of WILD.values()) for (const f of c.foods) { if (f.id === 'nettle') assert.ok(step(c.id, 'B', 'nettle') || c.steps.some((s, i) => s.k === 'a' && s.who.includes(f) && c.steps[i + 1].k === 'm'), `${c.id}: nettles must be cooked`); if (f.id === 'rosehip') assert.ok(step(c.id, 'e', 'rosehip')); if (f.id === 'chestnut') assert.equal(c.steps[0].k, '_'); }
+  assert.match(PLANTS.find((p) => p.id === 'chestnut').double[0], /horse chestnut is poisonous/i);
+});
+test('wild dishes stay apart from what the app suggests', () => {
+  assert.equal(WILD.size, 10); for (const c of WILD.values()) { assert.ok(!COOKED.has(c.id)); assert.ok(plantsIn(c).length, c.id); whole(c.names, c.id); assert.ok(c.list.every((x) => x.f), c.id); for (const l of ['en', 'nl', 'de', 'es', 'fr']) { const r = recipeOf(c.id, 3, l); assert.ok(r.steps.length > 2 && r.steps.every((s) => s && !/undefined|\{/.test(s)), `${c.id} ${l}`); } }
+});
+test('health answers have a source and say what is against us too', () => {
+  const top = (q) => findAnswers(q)[0]?.id; for (const [q, id] of [['is vegan food healthy', 'healthy'], ['build muscle', 'sport'], ['soy hormones', 'soy'], ['my grandmother is old', 'older'], ['are fake meat burgers ok', 'substitutes'], ['my mother is worried', 'worried']]) assert.equal(top(q), id, q);
+  const say = (id) => GUIDE.find((g) => g.id === id).a.join(' '); assert.match(say('healthy'), /stroke/); assert.match(say('older'), /lost muscle/); assert.match(say('calcium'), /broke bones more often/); assert.match(say('healthy'), /B12/);
+  for (const [id, g, n] of PORTIONS) { assert.ok(food(id), id); assert.ok(n > 0 && n < g / 3); } for (const id of PROTEIN) assert.ok(food(id), id); assert.ok([...COOKED.values()].filter(filling).length > 60);
+});

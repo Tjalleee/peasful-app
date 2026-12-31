@@ -260,6 +260,8 @@ ws-fa-alifu-fa-i|30|w|banana 4,coconut-milk 1tin,onion 0.25,lime 0.5|p1 B1:12 h3
 `;
 // The sentence for each letter: English, Dutch, German, Spanish, French. {x} ingredients, {y} the same but may be left out, {m} minutes, {w} water.
 export const VERBS = `
+_|Cut a cross in the shell of each one: {x}.|Snijd een kruis in de schil van elke: {x}.|Die Schale von jeder kreuzweise einschneiden: {x}.|Haz un corte en cruz en la cáscara de cada una: {x}.|Entaille en croix la peau de chacune : {x}.
+e|Press through a clean cloth, wash the cloth and do it again, so no hairs are left: {x}.|Druk door een schone doek, was de doek en doe het nog eens, zodat er geen haartjes overblijven: {x}.|Durch ein sauberes Tuch drücken, das Tuch waschen und wiederholen, damit keine Härchen bleiben: {x}.|Pasa por un paño limpio, lava el paño y repite, para que no quede ningún pelillo: {x}.|Passe dans un linge propre, lave le linge et recommence, pour qu'il ne reste aucun poil : {x}.
 c|Cut into bite-size pieces: {x}.|Snijd in hapklare stukken: {x}.|In mundgerechte Stücke schneiden: {x}.|Corta en trozos de un bocado: {x}.|Coupe en bouchées : {x}.
 s|Slice thinly: {x}.|Snijd in dunne plakjes: {x}.|In dünne Scheiben schneiden: {x}.|Corta en láminas finas: {x}.|Coupe en fines tranches : {x}.
 h|Chop finely: {x}.|Hak fijn: {x}.|Fein hacken: {x}.|Pica fino: {x}.|Hache finement : {x}.

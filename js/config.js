@@ -17,4 +17,4 @@ export const SUPPORT_EMAIL = '';
 // Every euro that comes in or goes out, from the bank: { on: '2027-01-31', eur: -12.5, what: 'Web address, one year' }. Never an estimate, never a name.
 export const LEDGER = [];
 // The same as in package.json.
-export const APP = '0.35.0';
+export const APP = '0.36.0';

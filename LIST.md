@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **229 done, 99 an AI tool can do, 71 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **238 done, 99 an AI tool can do, 74 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -196,8 +196,8 @@ What we want to do, in one list. Status on 31 December 2026: **229 done, 99 an A
 ## Health and guide
 
 - [ ] 162. Grow the guide to 50 answers
-- [ ] 163. Pages for B12, iron, iodine, calcium and omega-3
-- [ ] 164. Page for athletes
+- [x] 163. Pages for B12, iron, iodine, calcium and omega-3
+- [x] 164. Page for athletes
 - [ ] 165. Say more clearly how sure each answer is
 - [ ] 166. Send a missing question to the forum
 - [ ] 167. **Person:** Find a dietitian
@@ -491,3 +491,16 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 397. **Person:** Try it with VoiceOver, TalkBack and NVDA
 - [ ] 398. **Person:** Sign language films, made by deaf people
 - [ ] 399. **Person:** Someone who knows research on social change checks the twelve plans
+
+## Added in version 0.36.0
+
+- [x] 400. Wild food: eight plants that are hard to mistake, with what looks like them, when, how to pick and what to watch
+- [x] 401. Eight rules before you pick, and what we leave out on purpose: all mushrooms, wild garlic, the carrot family, elder, loose berries
+- [x] 402. Ten dishes with wild plants, in five languages, never suggested unasked
+- [x] 403. Allergies and safety: what we do, what we can't do, who is responsible, linked from every dish, table and community post
+- [x] 404. Health and protein: the short answer, protein in everyday portions, dishes with plenty of it, what people ask most
+- [x] 405. Seven new answers, on health, strength training, people over 65, soy, meat substitutes, protein and worried family, with sources and with what is against us
+- [ ] 406. **Person:** A botanist or experienced forager checks the wild plants, before release
+- [ ] 407. **Person:** A lawyer reads the page on allergies and safety
+- [ ] 408. Wild plants for other parts of the world, each with someone who lives there
+

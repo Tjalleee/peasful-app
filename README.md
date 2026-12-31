@@ -66,6 +66,8 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/social.js`, `js/social-data.js` | Private messages, help, privacy statement, the open book |
 | `js/fit.js` | Accessibility settings, reading aloud, what a screen reader hears |
 | `js/plans.js`, `js/plans-data.js` | The Change screen: plans, research and what changed |
+| `js/wild.js`, `js/wild-data.js` | Wild food, and the page about allergies and safety |
+| `js/health.js` | Health and protein; the answers are in `js/guide.js` |
 | `js/who.js` | Who can see what, for every screen |
 | `js/text-es.js`, `js/text-fr.js` | The same lines in Spanish and French, loaded only when chosen |
 | `server/` | The optional server |
