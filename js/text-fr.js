@@ -11861,4 +11861,478 @@ disparaît le {}
 
 To <0>{}</0>. The team reads it, and we see your email address.
 À <0>{}</0>. L'équipe le lit, et nous voyons ton adresse e-mail.
+
+All plans
+Tous les plans
+
+What can we do together?
+Que pouvons-nous faire ensemble ?
+
+One person can cook a good meal. Ten people can change a menu. A thousand can change a rule. We hope for a world where nobody uses animals, and nobody knows for sure how to get there. So here are plans, and what we know about each of them.
+Une personne peut cuisiner un bon repas. Dix peuvent changer un menu. Mille peuvent changer une règle. Nous espérons un monde où personne n'utilise d'animaux, et personne ne sait vraiment comment y arriver. Voici donc des plans, et ce que nous savons de chacun.
+
+What suits you?
+Qu'est-ce qui te convient ?
+
+From home
+Depuis chez moi
+
+In writing
+Par écrit
+
+Without talking to strangers
+Sans parler à des inconnus
+
+Ten minutes
+Dix minutes
+
+On my own
+Seul·e
+
+With others
+Avec d'autres
+
+1 plan
+1 plan
+
+# plans
+# plans
+
+No plan fits all of that. Choose fewer.
+Aucun plan ne correspond à tout. Choisis-en moins.
+
+We don't know if it works
+Nous ne savons pas si ça marche
+
+Some research
+Quelques recherches
+
+Tested in real life
+Testé dans la vraie vie
+
+On the plate
+Dans l'assiette
+
+People taste that it can be good.
+Les gens goûtent que ça peut être bon.
+
+In places
+Dans les lieux
+
+The kind choice becomes the easy one, for everyone who comes there.
+Le choix bienveillant devient le plus facile, pour tous ceux qui y viennent.
+
+In rules
+Dans les règles
+
+What is fair becomes normal, also for people who never think about it.
+Ce qui est juste devient normal, même pour ceux qui n'y pensent jamais.
+
+On farms
+Dans les fermes
+
+The people who grow our food can live from plants.
+Ceux qui cultivent notre nourriture peuvent vivre des plantes.
+
+In stories
+Dans les histoires
+
+Animals are seen as someone, not something.
+Les animaux sont vus comme quelqu'un, pas comme quelque chose.
+
+How we think the world can change
+Comment nous pensons que le monde peut changer
+
+How the world can change
+Comment le monde peut changer
+
+Five things that push each other along. Good food makes people open, open people change places, places make rules possible, rules make it safe for farmers, and all of it changes the story.
+Cinq choses qui s'entraînent. La bonne cuisine ouvre les gens, des gens ouverts changent des lieux, les lieux rendent des règles possibles, les règles rassurent les fermes, et tout cela change l'histoire.
+
+Write to someone who decides
+Écris à quelqu'un qui décide
+
+Small things that help
+De petites choses qui aident
+
+What to say when people ask
+Que dire quand on te demande
+
+My plans
+Mes plans
+
+What do we know?
+Que savons-nous ?
+
+Read the source
+Lire la source
+
+The steps
+Les étapes
+
+It worked when:
+C'est réussi quand :
+
+<0>It worked when:</0> <0>{}</0>
+<0>C'est réussi quand :</0> <0>{}</0>
+
+<0>You did all of it.</0> Whatever came of it, thank you.
+<0>Tu as tout fait.</0> Quel que soit le résultat, merci.
+
+I'll do this
+Je vais le faire
+
+Take the next step
+Passer à l'étape suivante
+
+What you can use for it
+Ce que tu peux utiliser pour ça
+
+Ask someone to join
+Invite quelqu'un à participer
+
+Stop this plan
+Arrêter ce plan
+
+You can stop at any time. Never do anything that puts you or someone else in danger, and keep to the law where you live.
+Tu peux arrêter à tout moment. Ne fais jamais rien qui te mette en danger, toi ou quelqu'un d'autre, et respecte la loi là où tu vis.
+
+Did something change? Write it down
+Quelque chose a changé ? Note-le
+
+Small counts: a dish on a menu, a neighbour who came back, an answer to a letter.
+Les petites choses comptent : un plat sur un menu, un voisin revenu, une réponse à une lettre.
+
+What changed
+Ce qui a changé
+
+What changed: #
+Ce qui a changé : #
+
+We often forget what we have done already. This is your own list.
+On oublie souvent ce qu'on a déjà fait. Voici ta propre liste.
+
+Write about it for everyone
+Écrire à ce sujet pour tout le monde
+
+Nothing yet. It will come.
+Rien encore. Ça viendra.
+
+Written down. Well done.
+C'est noté. Bravo.
+
+It is in your plans. One step at a time.
+C'est dans tes plans. Une étape à la fois.
+
+Stopped. That is fine.
+Arrêté. Ce n'est pas grave.
+
+What we don't know
+Ce que nous ne savons pas
+
+A review of 41 trials says that lowering meat eating is still an unsolved problem. Many things that feel right were never tested. So we try small, write down what happens, and change our mind when we are wrong.
+Une revue de 41 essais dit que réduire la consommation de viande reste un problème non résolu. Beaucoup de choses qui semblent justes n'ont jamais été testées. Alors nous essayons en petit, notons ce qui se passe, et changeons d'avis quand nous avons tort.
+
+How we do it
+Comment nous faisons
+
+We never shame, threaten or trick anyone.
+Nous n'humilions, ne menaçons et ne trompons jamais personne.
+
+We don't break things, and we don't go where we may not be.
+Nous ne cassons rien, et n'allons pas là où nous n'avons pas le droit d'être.
+
+We talk with farmers and butchers, not only about them.
+Nous parlons avec les fermiers et les bouchers, pas seulement d'eux.
+
+We say it when research doesn't agree with us.
+Nous le disons quand la recherche ne nous donne pas raison.
+
+We rest. Someone who is worn out can't change anything.
+Nous nous reposons. Quelqu'un d'épuisé ne peut rien changer.
+
+Do you have a better plan?
+Tu as un meilleur plan ?
+
+Bring it, and let others vote on it.
+Apporte-le, et laisse les autres voter.
+
+Suggest a plan
+Proposer un plan
+
+Make it fit you
+Adapte-la à toi
+
+Bigger letters, more contrast, reading aloud, calmer screens
+Lettres plus grandes, plus de contraste, lecture à voix haute, écrans plus calmes
+
+Bigger letters, more contrast, or read to me
+Lettres plus grandes, plus de contraste, ou lecture à voix haute
+
+Start with what sounds like you, then change what you like. We don't ask why, and nobody sees it.
+Commence par ce qui te ressemble, puis change ce que tu veux. Nous ne demandons pas pourquoi, et personne ne le voit.
+
+Quick start
+Démarrage rapide
+
+I don't see well
+Je ne vois pas bien
+
+I use a screen reader
+J'utilise un lecteur d'écran
+
+I don't hear well
+Je n'entends pas bien
+
+My hands are unsteady
+Mes mains tremblent
+
+I like it calm and simple
+J'aime que ce soit calme et simple
+
+Size of the letters
+Taille des lettres
+
+Normal
+Normale
+
+Bigger
+Plus grande
+
+Big
+Grande
+
+Very big
+Très grande
+
+What helps you?
+Qu'est-ce qui t'aide ?
+
+Stronger contrast
+Contraste renforcé
+
+Black on white, or white on black, with clear edges
+Noir sur blanc, ou blanc sur noir, avec des bords nets
+
+Easier to follow, also with dyslexia
+Plus facile à suivre, aussi en cas de dyslexie
+
+Bigger buttons
+Boutons plus grands
+
+And a second tap by accident does nothing
+Et un deuxième appui par erreur ne fait rien
+
+Fewer things at once
+Moins de choses à la fois
+
+Only what you need most on each screen
+Seulement l'essentiel sur chaque écran
+
+A button that reads the screen to me
+Un bouton qui me lit l'écran
+
+With a voice that is on this device
+Avec une voix présente sur cet appareil
+
+Messages stay until I close them
+Les messages restent jusqu'à ce que je les ferme
+
+Instead of going away after a few seconds
+Au lieu de disparaître après quelques secondes
+
+Nothing moves
+Rien ne bouge
+
+Also when your device allows it
+Même si ton appareil l'autorise
+
+Set it up for someone else
+Le régler pour quelqu'un d'autre
+
+Send your set-up as a link. They open it, look at it and press one button.
+Envoie tes réglages par lien. L'autre personne l'ouvre, regarde et appuie sur un bouton.
+
+Send this set-up
+Envoyer ces réglages
+
+Light or dark, language and more
+Clair ou sombre, langue et plus
+
+What works, and what doesn't yet
+Ce qui marche, et ce qui ne marche pas encore
+
+Someone made this set-up for you
+Quelqu'un a fait ces réglages pour toi
+
+Letters: <0>{}</0>
+Lettres : <0>{}</0>
+
+Use this
+Utiliser ceci
+
+No, keep mine
+Non, garder les miens
+
+Changed. Look below to see what is on.
+C'est changé. Regarde plus bas ce qui est activé.
+
+Back to normal.
+Retour à la normale.
+
+Done. You can change it at any time.
+C'est fait. Tu peux le changer à tout moment.
+
+This is Peasful, set up so it is easy to read and use. Open it and press "Use this":
+Voici Peasful, réglé pour être facile à lire et à utiliser. Ouvre-le et appuie sur "Utiliser ceci" :
+
+Read this screen to me
+Lis-moi cet écran
+
+Stop reading
+Arrêter la lecture
+
+There is no voice for this language on your device. You can add one in its settings, under accessibility or speech.
+Il n'y a pas de voix pour cette langue sur ton appareil. Tu peux en ajouter une dans les réglages, sous accessibilité ou voix.
+
+Close
+Fermer
+
+OK, I saw it
+OK, j'ai vu
+
+For everyone
+Pour tout le monde
+
+If you can't take part because of how we built something, that is our mistake, not yours.
+Si tu ne peux pas participer à cause de la façon dont nous avons fait les choses, c'est notre erreur, pas la tienne.
+
+If you don't see, or not well
+Si tu ne vois pas, ou pas bien
+
+Every screen has a title, and a screen reader hears what changes
+Chaque écran a un titre, et un lecteur d'écran entend ce qui change
+
+Photos in the community need a description
+Les photos de la communauté doivent avoir une description
+
+Letters up to 175%, and your own zoom works too
+Lettres jusqu'à 175%, et ton propre zoom marche aussi
+
+Recipes, step by step, can be read to you
+Les recettes peuvent t'être lues étape par étape
+
+Every timer says its name when it is done
+Chaque minuteur dit son nom quand il a fini
+
+If you don't hear, or not well
+Si tu n'entends pas, ou pas bien
+
+Nothing in Peasful needs sound
+Rien dans Peasful n'a besoin de son
+
+A timer fills the screen until you press OK, and vibrates on phones that can
+Un minuteur remplit l'écran jusqu'à ce que tu appuies sur OK, et vibre sur les téléphones qui le peuvent
+
+Plans can be done in writing, without a phone call
+Des plans peuvent se faire par écrit, sans téléphoner
+
+Hosts can say if there is sign language, captions or a hearing loop
+Les hôtes peuvent dire s'il y a langue des signes, sous-titres ou boucle magnétique
+
+Films open on another website, and we can't promise captions there
+Les films s'ouvrent sur un autre site, où nous ne pouvons pas promettre de sous-titres
+
+If moving is hard
+Si bouger est difficile
+
+Everything works with a keyboard, a switch or one finger
+Tout marche avec un clavier, un contacteur ou un doigt
+
+Nothing asks you to swipe, drag, shake or be fast
+Rien ne te demande de glisser, tirer, secouer ou aller vite
+
+Hosts can say if there are steps, a toilet you can use and places to sit
+Les hôtes peuvent dire s'il y a des marches, des toilettes adaptées et des places assises
+
+If remembering or reading is hard
+Si se souvenir ou lire est difficile
+
+One thing at a time while cooking, and your place is kept
+Une chose à la fois en cuisine, et ta place est gardée
+
+Short sentences, and no time limits
+Des phrases courtes, et pas de limite de temps
+
+Nothing gets lost when you miss a day
+Rien ne se perd si tu manques un jour
+
+Checklists, so you don't have to remember
+Des listes à cocher, pour ne rien devoir retenir
+
+What is not good enough yet
+Ce qui n'est pas encore assez bien
+
+No blind, deaf or older person has tested it yet. We checked with a computer program, and that finds only part of the problems
+Aucune personne aveugle, sourde ou âgée ne l'a encore testé. Nous avons vérifié avec un programme, qui ne trouve qu'une partie des problèmes
+
+Nobody has tried it with VoiceOver, TalkBack or NVDA
+Personne ne l'a essayé avec VoiceOver, TalkBack ou NVDA
+
+There is no sign language version
+Il n'y a pas de version en langue des signes
+
+There is no version in easy language yet
+Il n'y a pas encore de version en langage facile
+
+Some names of dishes and people are read in the wrong language
+Certains noms de plats et de personnes sont lus dans la mauvaise langue
+
+Our goal is WCAG 2.2, level AA.
+Notre but est WCAG 2.2, niveau AA.
+
+Tell us what is in your way
+Dis-nous ce qui te bloque
+
+I want to test it
+Je veux le tester
+
+Something is in my way
+Quelque chose me bloque
+
+No steps, or a ramp or lift
+Pas de marches, ou une rampe ou un ascenseur
+
+A toilet for wheelchairs
+Des toilettes pour fauteuils roulants
+
+Enough places to sit
+Assez de places assises
+
+A quiet place to rest
+Un endroit calme pour se reposer
+
+Sign language
+Langue des signes
+
+Captions or a text to read along
+Des sous-titres ou un texte à suivre
+
+A hearing loop
+Une boucle magnétique
+
+Assistance dogs are welcome
+Les chiens d'assistance sont bienvenus
+
+Getting in and joining in
+Entrer et participer
+
+The host has not said anything about this. Ask below what you need.
+L'hôte n'a rien dit à ce sujet. Demande plus bas ce dont tu as besoin.
+
+Who can get in and join in? Tick only what is sure
+Qui peut entrer et participer ? Coche seulement ce qui est sûr
+
+The community isn't open yet, so there is nothing to count.
+La communauté n'est pas encore ouverte, il n'y a donc rien à compter.
 `;

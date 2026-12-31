@@ -8,6 +8,7 @@ import { dayKey } from './store.js';
 import { between } from './kitchen.js';
 import { inLang } from './words.js';
 import { PARTS, REF } from './plus-data.js';
+import { sayAloud } from './fit.js';
 
 const five = (l) => { const [en, nl, de, es, fr] = l.split('|'), row = [en, nl, de]; row.es = es; row.fr = fr; return row; };
 export const LISTS = CHECKS.trim().split(/^=/m).filter((x) => x.trim()).map((b) => { const [top, ...rest] = b.trim().split('\n'), at = top.indexOf('|'); return { id: top.slice(0, at), name: five(top.slice(at + 1)), list: rest.map(five) }; });
@@ -114,7 +115,7 @@ export function createPlus({ h, press, ui, lang, locale, tr, store, send, toast,
   };
   const order = () => { const o = P().order; return [...o, ...PARTS.map(([k]) => k).filter((k) => !o.includes(k))]; };
   // On Today: only what you chose, in your order.
-  const arrange = (parts) => order().filter((k) => !P().off.includes(k)).map((k) => parts[k] ?? extra[k]?.() ?? '').join('');
+  const arrange = (parts) => order().filter((k) => !P().off.includes(k) && (!store.get().fit.simple || ['eat', 'dinner', 'plan'].includes(k))).map((k) => parts[k] ?? extra[k]?.() ?? '').join('');
   const extra = { riddle: () => `<a class="door" href="#riddle"><b>The riddle of the day</b><span>${today().done ? 'Solved. See you tomorrow, or not.' : 'Which ingredient is this?'}</span></a>`, dish: () => { const c = dishOf(dayKey()); return c ? `<section class="stack"><p class="small"><b>A dish to discover</b></p>${card(c)}</section>` : ''; } };
   // A dish you stopped halfway, earlier today or yesterday.
   const goOn = () => { const g = P().going; if (!g || between(g.on, dayKey()) > 1 || !nameOf(g.ref)) return ''; return `<section class="good"><h2>Still cooking?</h2><p translate="no">${h(nameOf(g.ref))}</p><button class="plain" data-act="go-on">Go on with step ${g.i + 1}</button><button class="link" data-act="go-off">No, I'm done</button></section>`; };
@@ -131,6 +132,7 @@ export function createPlus({ h, press, ui, lang, locale, tr, store, send, toast,
     part: (v) => { set((p) => { p.off = p.off.includes(v) ? p.off.filter((x) => x !== v) : [...p.off, v]; }); }, 'part-up': (v) => { const o = order(), i = o.indexOf(v); if (i > 0) { [o[i - 1], o[i]] = [o[i], o[i - 1]]; set((p) => { p.order = o; }); } }, 'parts-reset': () => { set((p) => { p.off = []; p.order = []; }); },
     'riddle-clue': () => { const r = today(); set((p) => { p.riddle = { ...r, clues: r.clues + 1 }; }); }, 'riddle-tell': () => { const r = today(); set((p) => { p.riddle = { ...r, done: true }; }); }, 'riddle-send': () => { const r = today(); send(`${tr('Guess the ingredient of the day with me on Peasful.', false)} ${tr(r.clues === 1 ? 'I needed one clue.' : `I needed ${r.clues} clues.`, false)}`, '#riddle'); },
     'learn-lang': (v) => { if (LEARN.includes(v)) { ui.learnLang = v; ui.shown = ''; } }, 'learn-show': (v) => { ui.shown = v; }, 'learn-say': (v) => { const [id, ok] = v.split(' '), l = ui.learnLang ?? LEARN.find((x) => x !== lang()), k = `${l}:${id}`; set((p) => { const was = p.boxes[k]?.[0] ?? 0; p.boxes[k] = [ok === '1' ? Math.min(4, was + 1) : 0, dayKey()]; }); ui.shown = ''; ui.lastCard = id; },
+    'say-word': (v) => { if (!sayAloud(v, ui.learnLang ?? LEARN.find((x) => x !== lang()))) toast('There is no voice for this language on your device. You can add one in its settings, under accessibility or speech.'); },
     check: (v) => { set((p) => { p.checks = p.checks.includes(v) ? p.checks.filter((x) => x !== v) : [...p.checks, v]; }); }, 'check-clear': (v) => { set((p) => { p.checks = p.checks.filter((x) => !x.startsWith(`${v}-`)); }); }, 'check-send': (v) => { const c = LISTS.find((x) => x.id === v); if (c) send(`${say(c.name)}\n${c.list.map((x) => `- ${say(x)}`).join('\n')}`, `#checks-${v}`); },
     quiet: () => { ui.quiet = true; setTimeout(() => { ui.quiet = false; toast('That was a minute. Enjoy your food.'); }, 60000); },
     'go-on': () => { const g = P().going; if (g) cook(g.ref, g.i); }, 'go-off': () => { set((p) => { p.going = null; }); },

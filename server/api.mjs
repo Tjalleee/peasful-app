@@ -18,9 +18,11 @@ export const LIMITS = { copy: 1500000, room: 60000, posts: 5, firstDayPosts: 2, 
 const CAREFUL = /alerg|celía|cœliaque|coeliaque|veneno|tóxic|toxique|\bcrud[oa]|\bcrue?s?\b|beb[eé]|niñ[oa]|enfant|embaraz|enceinte|lactan|allait|medicamento|médicament|salud|santé|\bcura|guéri|enferm|malad|segur|sécurité|danger|conserv|cáncer|sangre|\bsang\b|corazón|cœur|hierro|\bfer\b|proteín|protéin|calcio|yodo|\biode|silvestre|sauvage|moho|moisi|fuego|\bfeu\b|nuez|nueces|noix|cacahu|allerg|intoler|gluten|coeliac|celia|zöliak|poison|toxic|giftig|vergift|\braw\b|rauw|\broh|baby|child|\bkind(er|ern|eren|je|jes)\b|\b(je|jouw|een|het|ein|dein|das|dem) kind\b|pregnan|zwanger|schwanger|breastfe|borstvoed|stillen|medicin|medicijn|medikament|health|gezond|gesund|\bcure|genees|heil|vitamin|disease|illness|ziek|krank|\bsafe|unsafe|veilig|sicher|botul|preserv|\bcann|inmaak|einmach|wecken|ferment|diabet|suikerziek|cancer|kanker|krebs|blood|bloed|\bblut|heart|\bhart|herz|\biron|ijzer|eisen|protein|eiwit|eiweiß|calci|iod|jood|\bjod|wild|forag|pluk|sammel|mould|mold|schimmel|fire|brand|\bnuts?\b|noten|nüsse|soja|\bsoy/i;
 // What people can organise. Food is in it for the first two only.
 export const EVENTS = ['eat', 'cook', 'garden', 'walk', 'market', 'film', 'help', 'action'];
+// What a host can say about getting in and joining in.
+export const ACCESS = ['level', 'toilet', 'seat', 'quiet', 'sign', 'caption', 'loop', 'dog'];
 export const KINDS = ['talk', 'question', 'idea', 'recipe', 'challenge', 'vote', 'event', 'share', 'poll'];
 // What someone can ask the team about. An appeal is about something the team hid or someone it stopped.
-export const TOPICS = ['question', 'broken', 'account', 'safety', 'appeal', 'privacy', 'money', 'hands', 'other'];
+export const TOPICS = ['question', 'broken', 'account', 'safety', 'appeal', 'privacy', 'money', 'access', 'hands', 'other'];
 const STATUS = ['', 'looking', 'planned', 'built', 'no'];
 const REASONS = ['unkind', 'animals', 'unsafe', 'spam', 'private', 'illegal', 'other'];
 const hash = (v) => createHash('sha256').update(v).digest('hex');
@@ -329,7 +331,7 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
         if (!area || !town || (food && !contains) || !Number.isInteger(seats) || seats < 0 || seats > 5000) no(400, 'bad-dinner');
         if (body.public !== true) no(400, 'public-place'); // strangers meet in public places, never at someone's home
         if (food && animalWords([title, contains.replace(/[^,.]*(traces|spuren|sporen)[^,.]*/gi, '')]).length) no(422, 'animals');
-        data = JSON.stringify({ what, date, time, contains, seats }); closes = at + 3 * 3600000;
+        const access = ACCESS.filter((x) => Array.isArray(d.access) && d.access.includes(x)); data = JSON.stringify({ what, date, time, contains, seats, ...(access.length ? { access } : {}) }); closes = at + 3 * 3600000;
       }
       if (kind === 'share') { area = line(body.area, 60); if (!area) no(400, 'no-area'); if (/[€$£]\s?\d|\d\s?(€|euro|eur|usd|dollar|pounds?)\b/i.test(`${title} ${text}`)) no(422, 'no-money'); if (!['offer', 'ask'].includes(body.data?.way)) no(400, 'empty'); data = JSON.stringify({ way: body.data.way }); }
       // Just a thought needs no title. The first words do that job in lists.

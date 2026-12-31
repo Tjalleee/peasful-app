@@ -3,6 +3,8 @@ import { cleanDishes } from './cookbook.js';
 import { cleanChallenge, cleanDone } from './challenge.js';
 import { cleanKitchen } from './kitchen.js';
 import { cleanPlus } from './plus-data.js';
+import { cleanFit } from './fit.js';
+import { cleanPlans } from './plans.js';
 import { cleanTables } from './table.js';
 
 const KEY = 'peasful.v1';
@@ -26,7 +28,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), plus: cleanPlus(null), read: {}, mute: [], draft: null, since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), plus: cleanPlus(null), fit: cleanFit(null), plans: cleanPlans(null), read: {}, mute: [], draft: null, since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -78,7 +80,7 @@ export function clean(raw) {
   s.dishes = cleanDishes(r.dishes);
   s.tables = cleanTables(r.tables);
   s.tried = slugs(r.tried, 2000); s.have = slugs(r.have, 300); s.leave = slugs(r.leave, 20).filter((x) => ['nuts', 'soy', 'gluten', 'sesame', 'mustard', 'celery', 'lupin', 'sulphites'].includes(x));
-  s.kitchen = cleanKitchen(r.kitchen); s.plus = cleanPlus(r.plus);
+  s.kitchen = cleanKitchen(r.kitchen); s.plus = cleanPlus(r.plus); s.fit = cleanFit(r.fit, r); s.plans = cleanPlans(r.plans);
   s.basket = (Array.isArray(r.basket) ? r.basket : []).map(plain).filter((x, i, l) => typeof x.id === 'string' && /^[a-z0-9-]{1,60}$/.test(x.id) && l.findIndex((y) => y.id === x.id) === i).slice(0, 200).map((x) => ({ id: x.id, own: text(x.own, 60), n: whole(x.n, 0, 99999, 0), done: x.done === true, note: text(x.note, 60), price: whole(x.price, 0, 999999, 0), star: x.star === true, shop: text(x.shop, 24) })).filter((x) => x.own || !x.id.startsWith('own-'));
   // A date in the future would silence or repeat the question forever.
   if (typeof r.since === 'string' && DATE.test(r.since) && r.since <= s.since) s.since = r.since;

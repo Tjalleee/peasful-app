@@ -16,7 +16,9 @@
 <body>
 <div id="app"><main id="view"></main></div>
 <nav aria-label="Main"><div><a href="#today">Today</a><a href="#cook">Cook</a><a href="#together">Together</a><a href="#change">Change</a></div></nav>
-<div id="toast" class="toast" role="status" hidden></div>
+<div id="toast" class="toast" role="status" hidden><span></span><button class="chip" type="button" hidden>Close</button></div>
+<div id="say" class="unseen" aria-live="polite"></div>
+<div id="ring" class="ring" role="alert" hidden><b translate="no"></b><p></p><button class="main" type="button">OK</button></div>
 <noscript>Peasful needs JavaScript. It runs on your phone only.</noscript>
 <script type="module" src="js/app.js"></script>
 </body>

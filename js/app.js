@@ -29,6 +29,8 @@ import { createFood } from './food.js';
 import { createKitchen } from './kitchen-view.js';
 import { createPlus } from './plus.js';
 import { createSocial } from './social.js';
+import { createFit, decodeFit, hush, live, sayAloud, whatChanged } from './fit.js';
+import { createPlans } from './plans.js';
 import { COOKED, recipeOf } from './world-cook.js';
 import { inStep } from './kitchen.js';
 import { LABEL_WORDS } from './kitchen-data.js';
@@ -103,6 +105,7 @@ const views = {
       <button class="door" data-act="start-tonight"><b>Something good for tonight</b><span>One recipe, one tap</span></button>
       <button class="door" data-act="start" data-v="recipes"><b>Just great recipes</b><span>Cook, plan and shop. Nothing else needed.</span></button>
       <button class="door" data-act="start" data-v="learn"><b>I never really cook</b><span>Start from scratch. Every step explained.</span></button></div>
+      <a class="back" href="#fit">Bigger letters, more contrast, or read to me</a>
       <p class="small">You can do all of it later too. Everything stays on this phone. We hope for a world where nobody uses animals for food, and you're welcome here whatever you eat.</p>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}${languageForm()}`, 'today'];
   },
   // One question, one recipe. For people who just want to eat.
@@ -136,7 +139,7 @@ const views = {
       ${s.pod?.challenge && dayOf(s.pod.challenge) < s.pod.challenge.days ? challengeCard(s) : ''}${s.pod?.challenge ? '' : quiet ? suggest({ made: s.made, saved: s.saved, avoid: s.plan?.avoid, ...now() }).slice(0, 1).map((t) => recipeCard(t.r, t.why)).join('') : `<section class="deep"><p><b>${s.pod ? `Your pod: ${h(s.pod.name)}` : 'Your pod is just you, for now'}</b></p>${podPicture(s.pod, s.me.id)}${s.pod ? '' : '<p><a href="#together">Start a pod with a friend</a></p>'}</section>`}
       ${plus.goOn()}${timeToAsk(s, canGive) ? `<section class="card" aria-label="A question about supporting Peasful"><h2>Enjoying Peasful?</h2><p>You can support it once with ${AMOUNT}. It keeps the app free for everyone, without ads. If you'd rather not, nothing changes.</p><a class="plain" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Yes, give ${AMOUNT} once</a><button class="plain" data-act="not-now">No, continue for free</button><button class="link" data-act="gave">I already gave, don't ask again</button></section>` : ''}
       ${plus.arrange(parts)}
-      <a class="dark" href="#help">Help</a><details><summary>More to do here</summary><a class="back" href="#front">Choose what you see here</a><a class="back" href="#checks">Checklists</a><a class="back" href="#quiet">A quiet minute</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}</details>
+      <a class="dark" href="#help">Help</a><details><summary>More to do here</summary><a class="back" href="#fit">Make it fit you</a><a class="back" href="#front">Choose what you see here</a><a class="back" href="#checks">Checklists</a><a class="back" href="#quiet">A quiet minute</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}</details>
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
@@ -147,11 +150,11 @@ const views = {
     const list = RECIPES.filter((r) => hit(r) && (!ui.dishKind || r.tags.includes(ui.dishKind)) && on.every((k) => tests[k](r))).sort(({ quick: (a, b) => a.min - b.min, name: (a, b) => tr(a.name, false).localeCompare(tr(b.name, false)), old: (a, b) => lastMade(a).localeCompare(lastMade(b)) })[ui.cookSort] ?? (() => 0));
     const names = [['cheap', 'Low cost'], ['season', 'In season'], ['quick', 'Under 30 min'], ['pot', 'One pot'], ['saved', 'Saved'], ['again', 'Cook again'], ['cold', 'Without an oven'], ['plain', 'Without a blender']];
     return ['Cook', `<h1 tabindex="-1">What's growing now</h1><p>${fresh ? `${MONTHS[month - 1]}: ${fresh.join(', ')}.` : "We don't know yet what grows where you live. Your local market does."}</p><details><summary>${h(REGIONS[region].name)}. Change this</summary><div class="field"><label for="region">Where do you live?</label><select id="region" data-in="region">${Object.entries(REGIONS).map(([k, r]) => `<option value="${k}" ${k === region ? 'selected' : ''}>${h(r.name)}</option>`).join('')}</select></div><p class="small">${s.region ? '' : "We guessed this from your phone's clock. "}A rough guide. It stays on this phone.</p></details>
-      <a class="main" href="#tonight">Something good for tonight</a><a class="door" href="#cook-world"><b>Cook the world</b><span>${COOKED.size} dishes from ${new Set(plus.all.map((c) => c.land)).size} countries, with amounts and steps</span></a><a class="door" href="#choose"><b>Choose together</b><span>Everyone says yes or no, and you see what you all want</span></a><div class="two"><a class="dark" href="#home">Cook with what I have</a><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#basket">My shopping list</a><a class="dark" href="#week">My week</a></div><a class="door" href="#food-guide"><b>The food guide</b><span>Ingredients, meal ideas, dishes from around the world and phrases for eating out</span></a><details><summary>More in the kitchen</summary><div class="two"><a class="dark" href="#plan">Plan my cooking and shopping</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#kept">What I kept</a><a class="dark" href="#new-dish">Share my recipe</a><a class="dark" href="#eat-out">Eat out for less</a></div><a class="door" href="#learn"><b>New to cooking? Start here</b><span>Five first dishes, from toast to curry. Every step explained.</span></a><a class="door" href="#free"><b>The free recipe library</b><span>Hundreds of vegan recipes from all over the world, opened right here.</span></a></details>
+      <a class="main" href="#tonight">Something good for tonight</a><a class="door" href="#cook-world"><b>Cook the world</b><span>${COOKED.size} dishes from ${new Set(plus.all.map((c) => c.land)).size} countries, with amounts and steps</span></a><a class="door extra" href="#choose"><b>Choose together</b><span>Everyone says yes or no, and you see what you all want</span></a><div class="two"><a class="dark" href="#home">Cook with what I have</a><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#basket">My shopping list</a><a class="dark" href="#week">My week</a></div><a class="door" href="#food-guide"><b>The food guide</b><span>Ingredients, meal ideas, dishes from around the world and phrases for eating out</span></a><details><summary>More in the kitchen</summary><div class="two"><a class="dark" href="#plan">Plan my cooking and shopping</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#kept">What I kept</a><a class="dark" href="#new-dish">Share my recipe</a><a class="dark" href="#eat-out">Eat out for less</a></div><a class="door" href="#learn"><b>New to cooking? Start here</b><span>Five first dishes, from toast to curry. Every step explained.</span></a><a class="door" href="#free"><b>The free recipe library</b><span>Hundreds of vegan recipes from all over the world, opened right here.</span></a></details>
       ${tips.length ? `<h2>Tips for you</h2><div class="list">${tips.map((t) => recipeCard(t.r, t.why)).join('')}</div><p class="small">Worked out on this phone, from what you saved and would cook again.</p><h2>All recipes</h2>` : ''}
       <div class="field" role="search"><label for="cooktext">Search recipes</label><input id="cooktext" data-in="cookText" value="${h(ui.cookText)}" maxlength="60" autocomplete="off" placeholder="A dish or an ingredient"></div><div class="chips" role="group" aria-label="Kind of dish">${DISHES.map(([k, l]) => press('dish-kind', k, l, ui.dishKind === k)).join('')}</div>
-      <div class="chips" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
-      <div class="field"><label for="cooksort">In which order?</label><select id="cooksort" data-in="cookSort">${[['', 'As they come'], ['quick', 'Quickest first'], ['name', 'A to Z'], ['old', 'Not cooked for a long time']].map(([k, l]) => `<option value="${k}" ${(ui.cookSort ?? '') === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div><button class="plain" data-act="any-recipe">Surprise me with a recipe</button>
+      <div class="chips extra" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
+      <div class="field extra"><label for="cooksort">In which order?</label><select id="cooksort" data-in="cookSort">${[['', 'As they come'], ['quick', 'Quickest first'], ['name', 'A to Z'], ['old', 'Not cooked for a long time']].map(([k, l]) => `<option value="${k}" ${(ui.cookSort ?? '') === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div><button class="plain" data-act="any-recipe">Surprise me with a recipe</button>
       <p class="small" aria-live="polite">${list.length === 1 ? '1 recipe' : `${list.length} recipes`}</p><div class="list">${list.map((r) => recipeCard(r)).join('') || '<p>Nothing fits all of that. Try fewer filters.</p>'}</div>`, 'cook'];
   },
   lists(id) {
@@ -425,10 +428,10 @@ const views = {
       <div class="field"><label for="gn">How many people?</label><input id="gn" name="n" type="number" inputmode="numeric" min="1" max="${MAX_GROUP}" value="1" required></div><div class="field"><label for="gdiet">Allergies the host must know about (optional)</label><input id="gdiet" name="diet" maxlength="120"></div>
       ${t.kind === 'home' ? '<label class="check"><input type="checkbox" name="adult" required>Everyone in my group is 18 or older</label>' : ''}<button class="main">Make my request</button><p class="small">This makes a message for you to send back to the host. Only they get it.</p></form>${SAFE}`, 'together'];
   },
-  change(topic = '') {
+  letter(topic = '') {
     if (ui.topic !== topic) { ui.topic = topic; ui.letter = null; }
     const l = ui.letter, animals = topic === 'animals', asks = animals ? ANIMAL_ASKS : ASKS;
-    return ['Change', `${animals ? '<a class="back" href="#rewards">Rewards</a>' : ''}<h1 tabindex="-1">${animals ? 'A letter for the animals' : 'Make vegetables cheaper'}</h1>${animals ? '<p>In December 2026, the European Commission <a href="https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en" target="_blank" rel="noreferrer">proposed a ban on cages for poultry</a>. The European Parliament and the member states decide what becomes of it.</p>' : ''}<p>Write to your representative in your own words. Personal letters carry more weight than copied ones.</p>
+    return ['Write to someone who decides', `<a class="back" href="#change">Change</a><h1 tabindex="-1">${animals ? 'A letter for the animals' : 'Make vegetables cheaper'}</h1>${animals ? '<p>In December 2026, the European Commission <a href="https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en" target="_blank" rel="noreferrer">proposed a ban on cages for poultry</a>. The European Parliament and the member states decide what becomes of it.</p>' : ''}<p>Write to your representative in your own words. Personal letters carry more weight than copied ones.</p>
       <form class="card" data-form="letter"><div class="field"><label for="why">Why does this matter to you?</label><textarea id="why" data-in="why" rows="4" required maxlength="1500" placeholder="${animals ? 'For example, an animal you knew' : 'For example, what your weekly shop costs'}">${h(ui.why)}</textarea></div>
       <fieldset><legend>What would you like to ask for?</legend>${asks.map(([k, t]) => `<label class="check"><input type="checkbox" id="ask-${k}" data-act="ask" data-v="${k}" ${ui.asks.includes(k) ? 'checked' : ''}>${t}</label>`).join('')}</fieldset>
       <div class="field"><label for="lang">Language of the letter</label><select id="lang" data-in="lang">${LANGUAGES.map(([c, n]) => `<option value="${c}" ${c === ui.lang ? 'selected' : ''}>${n}</option>`).join('')}</select></div><button class="main">Write my letter</button></form>
@@ -453,7 +456,7 @@ const views = {
     const s = store.get();
     return ['Your data', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Your data, your way</h1><p>${net.on() ? 'Your data is on this device, and a locked copy is in your account.' : 'Everything is on this phone only. There is no tracking.'}</p>${languageForm()}${store.works() ? '' : '<p class="alert">This browser won\'t let us save. Your progress disappears when you close the page.</p>'}
       <section class="card"><h2>Light or dark</h2><div class="three">${[['', 'As my phone'], ['light', 'Light'], ['dark', 'Dark']].map(([k, l]) => press('look', k, l, s.look === k, 'pick')).join('')}</div></section>
-      <section class="card"><h2>Bigger letters and more space</h2><label class="check"><input type="checkbox" id="set-big" data-act="set" data-v="big" ${s.big ? 'checked' : ''}>Bigger letters</label><label class="check"><input type="checkbox" id="set-airy" data-act="set" data-v="airy" ${s.airy ? 'checked' : ''}>More space between letters and lines</label></section>
+      <a class="door" href="#fit"><b>Make it fit you</b><span>Bigger letters, more contrast, reading aloud, calmer screens</span></a>
       <form class="card" data-form="name"><div class="field"><label for="myname">What should we call you?</label><input id="myname" name="name" maxlength="24" value="${h(s.me.name)}"></div><button class="plain">Save name</button></form>
       <form class="card" data-form="backup"><h2>Make a backup</h2><p>You get a locked file for a new phone, or in case you lose this one.</p><div class="field"><label for="pw">Choose a password, at least 10 characters</label><input id="pw" name="pw" type="password" minlength="10" required autocomplete="new-password"></div><button class="main">Make my backup</button><p class="small">We can't recover this password. Please write it down.</p></form>
       <form class="card" data-form="restore"><h2>Open a backup</h2><div class="field"><label for="file">Backup file</label><input id="file" name="file" type="file" accept=".peasful,application/json" required></div><div class="field"><label for="pw2">Its password</label><input id="pw2" name="pw" type="password" required autocomplete="off"></div><button class="plain">Open it</button><p class="small">This replaces what is on this phone now.</p></form>
@@ -512,6 +515,7 @@ async function send(words, link, done) {
 // Dirty hands can't tap a screen that went dark.
 let awake = null;
 async function stayAwake(on) { try { if (on && !awake) { awake = await navigator.wakeLock?.request('screen'); awake?.addEventListener('release', () => { awake = null; }); } else if (!on && awake) await awake.release(); } catch { /* not possible here */ } }
+const NO_VOICE = 'There is no voice for this language on your device. You can add one in its settings, under accessibility or speech.';
 const page = () => `${location.origin}${location.pathname}`;
 const onTable = (v, fn) => { const [tid, gid] = v.split(':'); store.update((s) => { s.tables = s.tables.map((t) => (t.id === tid ? fn(t, gid) : t)); }); };
 function route() {
@@ -540,7 +544,11 @@ function route() {
   if (hash === 'events') { ui.club.kind = 'event'; ui.club.list = null; ui.club.tag = ''; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
   if (hash === 'ideas') { ui.club.kind = 'idea'; ui.club.sort = 'top'; ui.club.list = null; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
   if (hash.startsWith('person-')) return ['person', hash.slice(7)];
-  if (hash === 'for-animals') return ['change', 'animals'];
+  if (hash === 'for-animals') return ['letter', 'animals'];
+  if (hash === 'letter-food') return ['letter'];
+  if (/^plan-[a-z]+$/.test(hash)) return ['one-plan', hash.slice(5)];
+  if (/^fit-[0-3][a-z]{0,7}$/.test(hash)) { ui.gotFit = decodeFit(hash); history.replaceState(null, '', '#fit'); return ['fit']; }
+  if (/^write-(talk|event)$/.test(hash)) { ui.club.write = hash.slice(6); if (hash === 'write-talk') ui.club.aud = 'all'; history.replaceState(null, '', '#write'); return ['write']; }
   if (hash === 'my-country') return ['host_country'];
   if (hash.startsWith('guide-')) return ['answer', hash.slice(6)];
   if (hash.startsWith('try-')) { openIdea(hash); return ['buddy']; }
@@ -562,21 +570,29 @@ function render(moved = false) {
   const [title, html, tab] = views[name](arg, more);
   setLanguage(store.get().lang || 'en');
   document.title = `${tr(title)} | Peasful`;
+  const said = live($('#view')), inside = $('#view').contains(el);
   $('#view').innerHTML = html + plus.foot(name, arg); { const top = $('#view h1')?.closest('#view > *'); top?.insertAdjacentHTML('afterend', social.label(name, arg)); } if (fresh) plus.visit(name, arg);
-  document.documentElement.dataset.look = store.get().look; document.documentElement.classList.toggle('big-text', store.get().big); document.documentElement.classList.toggle('airy', store.get().airy); tick();
+  document.documentElement.dataset.look = store.get().look; fit.wear(document.documentElement); tick();
   translate($('#view')); translate($('nav')); stayAwake(name === 'steps' || (name === 'basket' && ui.shopMode));
   for (const a of document.querySelectorAll('nav a')) if (a.hash === `#${tab}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-  if (fresh) { scrollTo(0, 0); if (!first) $('h1')?.focus({ preventScroll: true }); } else if (back) $(`#view ${back}`)?.focus({ preventScroll: true });
+  if (fresh) { hush(); ui.reading = false; } else { const now = whatChanged(said, live($('#view'))); if (now) tell(now); }
+  if (store.get().fit.read && ui.canSay) { const top = $('#view h1')?.closest('#view > *'), at = $('#view > .who') ?? top; at?.insertAdjacentHTML('afterend', `<button class="plain aloud" data-act="aloud" aria-pressed="${!!ui.reading}">${h(tr(ui.reading ? 'Stop reading' : 'Read this screen to me', false))}</button>`); }
+  if (fresh) { scrollTo(0, 0); if (!first) $('h1')?.focus({ preventScroll: true }); } else if (inside) (back && $(`#view ${back}`) || $('#view h1'))?.focus({ preventScroll: true });
 }
 const speak = () => loadLanguage(store.get().lang || 'en').then((x) => { if (x) render(); }).catch(() => {}); // without a connection it stays English
 let timer;
-function toast(msg) { const t = $('#toast'); t.textContent = tr(msg); t.hidden = false; clearTimeout(timer); timer = setTimeout(() => { t.hidden = true; }, 4000); }
+// Long enough to read, or until you close it. The words are in a place that screen readers follow.
+function toast(msg) { const t = $('#toast'), words = tr(msg); t.hidden = false; $('#toast span').textContent = words; $('#toast button').hidden = !store.get().fit.stay; $('#toast button').textContent = tr('Close', false); clearTimeout(timer); if (!store.get().fit.stay) timer = setTimeout(() => { t.hidden = true; }, Math.max(4500, words.length * 90)); }
+let telling; const tell = (words) => { const s = $('#say'); s.textContent = ''; clearTimeout(telling); telling = setTimeout(() => { s.textContent = words; }, 80); };
+// A timer that is done stays on the screen until you say you saw it: not everyone hears it, and not everyone is looking.
+let buzz; const ring = (name) => { const r = $('#ring'); $('#ring b').textContent = name; $('#ring p').textContent = tr('Time is up. Have a look at the pan.', false); $('#ring button').textContent = tr('OK, I saw it', false); r.hidden = false; let n = 0; clearInterval(buzz); const go1 = () => { navigator.vibrate?.([300, 150, 300]); if (++n >= 20) clearInterval(buzz); }; go1(); buzz = setInterval(go1, 3000); };
+
 function tick() {
   for (const t of ui.timers ?? []) {
     const left = Math.max(0, Math.ceil((t.end - Date.now()) / 1000)), el = $(`[data-clock="${t.id}"]`);
     if (el) el.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
     if (!left) {
-      ui.timers = ui.timers.filter((x) => x !== t); toast(`${t.name}: ${tr('Time is up. Have a look at the pan.', false)}`); navigator.vibrate?.([300, 150, 300]);
+      ui.timers = ui.timers.filter((x) => x !== t); ring(t.name);
       try { const a = ui.sound; for (const at of [0, 0.4, 0.8]) { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.value = 0.15; o.connect(g).connect(a.destination); o.start(a.currentTime + at); o.stop(a.currentTime + at + 0.2); } } catch { /* no sound here */ }
       if (/^(steps|times|food)\//.test(here)) render();
     }
@@ -661,8 +677,8 @@ const acts = {
   },
   'any-recipe': () => { const a = kitchen.avoid(), l = RECIPES.filter((r) => fits(r, a)); go(`recipe-${l[Math.floor(Math.random() * l.length)].id}`); }, 'place-been': (v) => store.update((s) => { const p = s.places.find((x) => x.id === v); if (p) p.been = !p.been; }),
   timer: (v) => { startTimer(Number(v), `${tr(ui.steps.name, false)}, ${ui.steps.i + 1}`); },
-  read: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(tr(ui.steps.steps[ui.steps.i], false)); u.lang = locale(); u.rate = 0.95; speechSynthesis.speak(u); },
-  set: (v) => store.update((s) => { if (v === 'big' || v === 'airy') s[v] = !s[v]; }),
+  read: () => { if (!sayAloud(tr(ui.steps.steps[ui.steps.i], false), locale())) toast(NO_VOICE); },
+  aloud: () => { if (ui.reading) { hush(); ui.reading = false; return; } const text = [...$('#view').querySelectorAll('h1, h2, h3, p, li, dt, dd, label, summary, .door, .recipe')].filter((e) => !e.closest('.who, [hidden]') && !e.parentElement.closest('p, li, label, .door, .recipe') && e.offsetParent).map((e) => e.innerText.replace(/\n+/g, '. ').trim()).filter(Boolean).map((x) => (/[.!?:]$/.test(x) ? x : `${x}.`)).join('\n'); ui.reading = sayAloud(text, locale(), () => { ui.reading = false; render(); }); if (!ui.reading) toast(NO_VOICE); },
   print: () => { window.print(); },
   'dish-kind': (v) => { ui.dishKind = ui.dishKind === v ? '' : v; if (ui.dishKind) ui.filters = ui.filters.filter((x) => x !== 'season'); },
   'send-idea': (v) => { const [g, i] = v.split(':'); return send(pick(LISTS.find((x) => x.id === g).list[i], store.get().lang || 'en'), '', 'Copied. Paste it to someone.'); },
@@ -859,10 +875,13 @@ const near = (r) => { const ids = (x) => new Set(x.items.map((i) => findFood(i[2
 const kitchen = createKitchen({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, toast, go, download, page, month: () => now().month, amount, plan: () => { const a = [...kitchen.avoid(), ...kitchen.nope()]; return rank({ wants: [], avoid: a, ...now() }).filter((r) => fits(r, a)); } });
 const plus = createPlus({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send: (words, to) => send(words, to ? page(to.slice(1)) : undefined), toast, go, leave: () => [...kitchen.avoid(), ...kitchen.nope()], kitchen: () => kitchen, recipeCard, inSeason: (f) => seasonal(f, now().month, now().region), cook: (ref, i) => { acts['cook-along'](ref.replace(/^my:/, 'dish:')); if (ui.steps) ui.steps.i = Math.min(i, ui.steps.steps.length - 1); } });
 ui.fitsRecipe = fits; ui.canSay = 'speechSynthesis' in window;
+const linked = (words, to) => send(words, to ? page(to.slice(1)) : undefined);
+const fit = createFit({ h, press, ui, store, send: (w, to) => send(tr(w, false), page(to.slice(1))), toast, go });
+const plans = createPlans({ h, press, ui, store, send: linked, toast, go, lang: () => store.get().lang || 'en', locale, newId, today: () => dayKey(), share: (body) => { Object.assign(ui.club, { write: 'talk', aud: 'all', draft: { body } }); go('write'); } });
 const helper = createHelper({ avoid: () => [...kitchen.avoid(), ...kitchen.nope()], order: () => store.get().kitchen.order, h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, copy, toast, go, startTimer, clock, month: () => now().month, region: () => now().region, planItems: () => (store.get().plan ? shoppingList(store.get().plan).flatMap((g) => g.items).filter((i) => !store.get().plan.ticked.includes(i.key)) : []) });
 const guide = createFood({ helper: { ...helper, howTo: (id) => plus.howTo(id) }, leave: () => [...kitchen.avoid(), ...kitchen.nope()], region: () => now().region, wiki, h, press, ui, lang: () => store.get().lang || 'en', locale, tr, recipeCard, send, toast });
 const social = createSocial({ net, store, h, press, tr, ui, render, toast, go, lang: () => store.get().lang || 'en', locale, copy, version: () => APP, club, date: (ms) => shortDate(dayKey(new Date(ms))) });
-for (const [to, from] of [[views, social.views], [acts, social.acts], [forms, social.forms], [views, plus.views], [acts, plus.acts], [forms, plus.forms]]) Object.assign(to, from);
+for (const [to, from] of [[views, fit.views], [acts, fit.acts], [views, plans.views], [acts, plans.acts], [forms, plans.forms], [views, social.views], [acts, social.acts], [forms, social.forms], [views, plus.views], [acts, plus.acts], [forms, plus.forms]]) Object.assign(to, from);
 Object.assign(views, kitchen.views, helper.views, guide.views, wiki.views, club.views); Object.assign(acts, kitchen.acts, helper.acts, wiki.acts); Object.assign(forms, kitchen.forms, helper.forms); Object.assign(forms, wiki.forms); Object.assign(acts, guide.acts); Object.assign(acts, club.acts); Object.assign(forms, club.forms);
 
 document.addEventListener('click', async (e) => {
@@ -900,6 +919,10 @@ document.addEventListener('input', (e) => {
   if (k === 'swapText' || k === 'guideText' || k === 'cookText' || ['labelText', 'findText', 'timeText', 'measureFood', 'measureN', 'foodText', 'toolText', 'sauceText', 'rescueText', 'abroadText', 'mealText', 'dishText', 'worldText', 'insteadText'].includes(k)) { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
 });
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ui.installer = e; if (route()[0] === 'install') render(); });
+document.addEventListener('click', (e) => { if (e.target.closest('#toast button')) $('#toast').hidden = true; if (e.target.closest('#ring button')) { $('#ring').hidden = true; clearInterval(buzz); } });
+// For unsteady hands: the same button twice within a moment counts once.
+let lastTap = { el: '', at: 0 };
+document.addEventListener('click', (e) => { if (!store.get().fit.hands || !e.isTrusted || e.detail === 0) return; const b = e.target.closest('[data-act], button, .check'), key = b ? `${b.dataset?.act ?? b.textContent}|${b.dataset?.v ?? ''}` : ''; if (key && key === lastTap.el && Date.now() - lastTap.at < 600) { e.preventDefault(); e.stopImmediatePropagation(); } lastTap = { el: key, at: Date.now() }; }, true);
 addEventListener('hashchange', () => { ui.hint = null; ui.draft = ui.nextDraft ?? null; ui.nextDraft = null; ui.drop = ''; ui.asked = ''; club.reset(); render(true); });
 addEventListener('online', () => syncSoon(500));
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { syncSoon(200); stayAwake(here.startsWith('steps/')); } });

@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **215 done, 96 an AI tool can do, 67 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **229 done, 99 an AI tool can do, 71 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -467,3 +467,27 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 376. **Person:** A lawyer reads the privacy statement, and the registration number, address and host go in
 - [ ] 377. **Person:** An outside expert checks the locks of the messages
 - [ ] 378. **Person:** Two people for the team, so nobody judges an appeal about their own decision
+
+## Added in version 0.35.0
+
+- [x] 379. Make it fit you: four sizes of letters, stronger contrast, more space, bigger buttons, fewer things, calm, messages that stay
+- [x] 380. A quick start: I don't see well, I use a screen reader, I don't hear well, my hands are unsteady, I like it calm
+- [x] 381. Set it up for someone else, with a link
+- [x] 382. Read this screen to me, only with a voice on the device itself
+- [x] 383. A screen reader hears what changed after every press
+- [x] 384. A timer that fills the screen, for people who don't hear it
+- [x] 385. A second tap by accident counts once
+- [x] 386. Events say if there are steps, sign language, captions, a hearing loop, seats and a quiet place
+- [x] 387. An honest page about what works and what doesn't yet
+- [x] 388. Forty screens checked with letters of 175% on a screen of 320 pixels, light and dark
+- [x] 389. Change is now a place with twelve plans, in five languages
+- [x] 390. Each plan says what research found, also when that is nothing or not what we hoped
+- [x] 391. Choose a plan by what suits you: from home, in writing, without talking to strangers, ten minutes
+- [x] 392. What changed: your own list, and a button to write about it
+- [ ] 393. Easy language as a sixth language
+- [ ] 394. Names of dishes read in their own language
+- [ ] 395. Doing a plan with a group, with who does what
+- [ ] 396. **Person:** Blind, deaf and older people test it, and are paid for their time
+- [ ] 397. **Person:** Try it with VoiceOver, TalkBack and NVDA
+- [ ] 398. **Person:** Sign language films, made by deaf people
+- [ ] 399. **Person:** Someone who knows research on social change checks the twelve plans

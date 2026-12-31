@@ -5,6 +5,7 @@ import { MADE_OF, NAMES2, PAIRS3, SOUTH, WITH, WORDS } from './links-data.js';
 import { MEALS3 } from './meals-data.js';
 import { DISHES2, MEALS2, PAIRS2, RESCUE, SAUCES } from './more-data.js';
 import { KEEP, SHELF } from './shelf-data.js';
+import { sayAloud } from './fit.js';
 import { inLang } from './words.js';
 import { RECIPES } from './content.js';
 
@@ -174,7 +175,7 @@ export function createFood({ h, press, ui, lang, locale, tr, recipeCard, send, t
     'any-meal': () => { const l = mealsFor({ words: ui.mealText ?? '', kind: ui.mealKind ?? '', avoid: leave() }); if (!l.length) { toast('Nothing fits all of that. Try fewer filters.'); return; } ui.mealPick = l[Math.floor(Math.random() * l.length)].id; },
     'meal-kind': (v) => { ui.mealKind = ui.mealKind === v ? '' : v; ui.mealMore = 30; ui.mealPick = ''; },
     'more-food': (v) => { ui[v] = (ui[v] ?? 30) + 30; },
-    speak: (v) => { const [code, i] = v.split(':'), u = new SpeechSynthesisUtterance(SAY.find((x) => x.lang === code).list[i]); u.lang = code; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); },
+    speak: (v) => { const [code, i] = v.split(':'), words = SAY.find((x) => x.lang === code).list[i]; if (!sayAloud(words, code)) toast('There is no voice for this language on your device. You can add one in its settings, under accessibility or speech.'); },
   };
   return { views, acts };
 }

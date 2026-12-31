@@ -4695,4 +4695,636 @@ weg am {}
 To <0>{}</0>. The team reads it, and we see your email address.
 Naar <0>{}</0>. Het team leest het, en we zien je e-mailadres.
 An <0>{}</0>. Das Team liest es, und wir sehen deine E-Mail-Adresse.
+
+All plans
+Alle plannen
+Alle Pläne
+
+What can we do together?
+Wat kunnen we samen doen?
+Was können wir zusammen tun?
+
+One person can cook a good meal. Ten people can change a menu. A thousand can change a rule. We hope for a world where nobody uses animals, and nobody knows for sure how to get there. So here are plans, and what we know about each of them.
+Eén mens kan lekker koken. Tien mensen kunnen een menu veranderen. Duizend kunnen een regel veranderen. We hopen op een wereld waarin niemand dieren gebruikt, en niemand weet zeker hoe je daar komt. Dus hier zijn plannen, en wat we over elk plan weten.
+Ein Mensch kann gut kochen. Zehn können eine Speisekarte ändern. Tausend können eine Regel ändern. Wir hoffen auf eine Welt, in der niemand Tiere benutzt, und niemand weiß sicher, wie man dorthin kommt. Hier sind also Pläne, und was wir über jeden wissen.
+
+What suits you?
+Wat past bij jou?
+Was passt zu dir?
+
+From home
+Vanuit huis
+Von zu Hause
+
+In writing
+Schriftelijk
+Schriftlich
+
+Without talking to strangers
+Zonder met onbekenden te praten
+Ohne mit Fremden zu reden
+
+Ten minutes
+Tien minuten
+Zehn Minuten
+
+On my own
+Alleen
+Allein
+
+With others
+Met anderen
+Mit anderen
+
+1 plan
+1 plan
+1 Plan
+
+# plans
+# plannen
+# Pläne
+
+No plan fits all of that. Choose fewer.
+Geen plan past bij alles. Kies er minder.
+Kein Plan passt zu allem. Wähl weniger.
+
+We don't know if it works
+We weten niet of het werkt
+Wir wissen nicht, ob es wirkt
+
+Some research
+Enig onderzoek
+Etwas Forschung
+
+Tested in real life
+Getest in het echte leven
+Im echten Leben getestet
+
+On the plate
+Op het bord
+Auf dem Teller
+
+People taste that it can be good.
+Mensen proeven dat het lekker kan zijn.
+Menschen schmecken, dass es gut sein kann.
+
+In places
+Op plekken
+An Orten
+
+The kind choice becomes the easy one, for everyone who comes there.
+De vriendelijke keuze wordt de makkelijke, voor iedereen die er komt.
+Die freundliche Wahl wird die einfache, für alle, die dort hinkommen.
+
+In rules
+In regels
+In Regeln
+
+What is fair becomes normal, also for people who never think about it.
+Wat eerlijk is wordt normaal, ook voor mensen die er nooit over nadenken.
+Was fair ist, wird normal, auch für Menschen, die nie darüber nachdenken.
+
+On farms
+Op boerderijen
+Auf Höfen
+
+The people who grow our food can live from plants.
+De mensen die ons eten telen, kunnen van planten leven.
+Die Menschen, die unser Essen anbauen, können von Pflanzen leben.
+
+In stories
+In verhalen
+In Geschichten
+
+Animals are seen as someone, not something.
+Dieren worden gezien als iemand, niet als iets.
+Tiere werden als jemand gesehen, nicht als etwas.
+
+How we think the world can change
+Hoe wij denken dat de wereld kan veranderen
+Wie sich die Welt ändern kann, denken wir
+
+How the world can change
+Hoe de wereld kan veranderen
+Wie sich die Welt ändern kann
+
+Five things that push each other along. Good food makes people open, open people change places, places make rules possible, rules make it safe for farmers, and all of it changes the story.
+Vijf dingen die elkaar vooruithelpen. Lekker eten maakt mensen open, open mensen veranderen plekken, plekken maken regels mogelijk, regels geven boeren zekerheid, en samen verandert dat het verhaal.
+Fünf Dinge, die sich gegenseitig anschieben. Gutes Essen macht offen, offene Menschen verändern Orte, Orte machen Regeln möglich, Regeln geben Höfen Sicherheit, und alles zusammen ändert die Geschichte.
+
+Write to someone who decides
+Schrijf aan iemand die beslist
+Schreib jemandem, der entscheidet
+
+Small things that help
+Kleine dingen die helpen
+Kleine Dinge, die helfen
+
+What to say when people ask
+Wat je kunt zeggen als mensen ernaar vragen
+Was du sagen kannst, wenn Leute fragen
+
+My plans
+Mijn plannen
+Meine Pläne
+
+What do we know?
+Wat weten we?
+Was wissen wir?
+
+Read the source
+Lees de bron
+Quelle lesen
+
+The steps
+De stappen
+Die Schritte
+
+It worked when:
+Het is gelukt als:
+Es hat geklappt, wenn:
+
+<0>It worked when:</0> <0>{}</0>
+<0>Het is gelukt als:</0> <0>{}</0>
+<0>Es hat geklappt, wenn:</0> <0>{}</0>
+
+<0>You did all of it.</0> Whatever came of it, thank you.
+<0>Je hebt alles gedaan.</0> Wat er ook van kwam, dank je wel.
+<0>Du hast alles gemacht.</0> Was auch daraus wurde, danke.
+
+I'll do this
+Ik ga dit doen
+Das mache ich
+
+Take the next step
+Zet de volgende stap
+Den nächsten Schritt gehen
+
+What you can use for it
+Wat je ervoor kunt gebruiken
+Was du dafür nutzen kannst
+
+Ask someone to join
+Vraag iemand mee
+Jemanden dazu einladen
+
+Stop this plan
+Stop met dit plan
+Diesen Plan beenden
+
+You can stop at any time. Never do anything that puts you or someone else in danger, and keep to the law where you live.
+Je kunt altijd stoppen. Doe nooit iets waarmee jij of een ander gevaar loopt, en houd je aan de wet waar je woont.
+Du kannst jederzeit aufhören. Tu nie etwas, das dich oder andere in Gefahr bringt, und halte dich an die Gesetze vor Ort.
+
+Did something change? Write it down
+Is er iets veranderd? Schrijf het op
+Hat sich etwas geändert? Schreib es auf
+
+Small counts: a dish on a menu, a neighbour who came back, an answer to a letter.
+Klein telt ook: een gerecht op een menu, een buur die terugkwam, een antwoord op een brief.
+Kleines zählt: ein Gericht auf der Karte, ein Nachbar, der wiederkam, eine Antwort auf einen Brief.
+
+What changed
+Wat er veranderde
+Was sich geändert hat
+
+What changed: #
+Wat er veranderde: #
+Was sich geändert hat: #
+
+We often forget what we have done already. This is your own list.
+We vergeten vaak wat we al gedaan hebben. Dit is je eigen lijst.
+Wir vergessen oft, was wir schon getan haben. Das ist deine eigene Liste.
+
+Write about it for everyone
+Schrijf erover voor iedereen
+Für alle darüber schreiben
+
+Nothing yet. It will come.
+Nog niets. Dat komt wel.
+Noch nichts. Das kommt.
+
+Written down. Well done.
+Opgeschreven. Goed gedaan.
+Aufgeschrieben. Gut gemacht.
+
+It is in your plans. One step at a time.
+Het staat bij je plannen. Stap voor stap.
+Es ist bei deinen Plänen. Schritt für Schritt.
+
+Stopped. That is fine.
+Gestopt. Dat is prima.
+Beendet. Das ist in Ordnung.
+
+What we don't know
+Wat we niet weten
+Was wir nicht wissen
+
+A review of 41 trials says that lowering meat eating is still an unsolved problem. Many things that feel right were never tested. So we try small, write down what happens, and change our mind when we are wrong.
+Een overzicht van 41 proeven zegt dat minder vlees eten nog steeds een onopgelost probleem is. Veel wat goed voelt, is nooit getest. Dus proberen we klein, schrijven we op wat er gebeurt, en veranderen we van mening als we het mis hebben.
+Eine Übersicht über 41 Versuche sagt, dass weniger Fleischkonsum noch ein ungelöstes Problem ist. Vieles, was sich richtig anfühlt, wurde nie getestet. Also probieren wir im Kleinen, schreiben auf, was passiert, und ändern unsere Meinung, wenn wir falsch liegen.
+
+How we do it
+Hoe we het doen
+Wie wir es machen
+
+We never shame, threaten or trick anyone.
+We beschamen, bedreigen of misleiden nooit iemand.
+Wir beschämen, bedrohen und täuschen niemanden.
+
+We don't break things, and we don't go where we may not be.
+We maken niets kapot, en komen niet waar we niet mogen zijn.
+Wir machen nichts kaputt und gehen nicht dorthin, wo wir nicht sein dürfen.
+
+We talk with farmers and butchers, not only about them.
+We praten met boeren en slagers, niet alleen over hen.
+Wir reden mit Bauern und Metzgern, nicht nur über sie.
+
+We say it when research doesn't agree with us.
+We zeggen het als onderzoek ons tegenspreekt.
+Wir sagen es, wenn Forschung uns widerspricht.
+
+We rest. Someone who is worn out can't change anything.
+We rusten. Wie op is, kan niets veranderen.
+Wir ruhen uns aus. Wer erschöpft ist, kann nichts ändern.
+
+Do you have a better plan?
+Heb jij een beter plan?
+Hast du einen besseren Plan?
+
+Bring it, and let others vote on it.
+Breng het in en laat anderen erover stemmen.
+Bring ihn ein und lass andere darüber abstimmen.
+
+Suggest a plan
+Stel een plan voor
+Einen Plan vorschlagen
+
+Make it fit you
+Maak het passend voor jou
+Mach es passend für dich
+
+Bigger letters, more contrast, reading aloud, calmer screens
+Grotere letters, meer contrast, voorlezen, rustiger schermen
+Größere Schrift, mehr Kontrast, Vorlesen, ruhigere Bildschirme
+
+Bigger letters, more contrast, or read to me
+Grotere letters, meer contrast, of voorlezen
+Größere Schrift, mehr Kontrast oder Vorlesen
+
+Start with what sounds like you, then change what you like. We don't ask why, and nobody sees it.
+Begin met wat op jou lijkt en verander dan wat je wilt. We vragen niet waarom, en niemand ziet het.
+Fang mit dem an, was nach dir klingt, und ändere dann, was du magst. Wir fragen nicht warum, und niemand sieht es.
+
+Quick start
+Snel beginnen
+Schnellstart
+
+I don't see well
+Ik zie niet goed
+Ich sehe nicht gut
+
+I use a screen reader
+Ik gebruik een schermlezer
+Ich nutze einen Screenreader
+
+I don't hear well
+Ik hoor niet goed
+Ich höre nicht gut
+
+My hands are unsteady
+Mijn handen trillen
+Meine Hände sind unruhig
+
+I like it calm and simple
+Ik houd het graag rustig en simpel
+Ich mag es ruhig und einfach
+
+Size of the letters
+Grootte van de letters
+Größe der Schrift
+
+Normal
+Gewoon
+Normal
+
+Bigger
+Groter
+Größer
+
+Big
+Groot
+Groß
+
+Very big
+Heel groot
+Sehr groß
+
+What helps you?
+Wat helpt jou?
+Was hilft dir?
+
+Stronger contrast
+Sterker contrast
+Stärkerer Kontrast
+
+Black on white, or white on black, with clear edges
+Zwart op wit of wit op zwart, met duidelijke randen
+Schwarz auf Weiß oder Weiß auf Schwarz, mit klaren Rändern
+
+Easier to follow, also with dyslexia
+Makkelijker te volgen, ook met dyslexie
+Leichter zu folgen, auch mit Legasthenie
+
+Bigger buttons
+Grotere knoppen
+Größere Knöpfe
+
+And a second tap by accident does nothing
+En een tweede tik per ongeluk doet niets
+Und ein zweites versehentliches Tippen tut nichts
+
+Fewer things at once
+Minder tegelijk
+Weniger auf einmal
+
+Only what you need most on each screen
+Alleen het nodigste op elk scherm
+Nur das Wichtigste auf jedem Bildschirm
+
+A button that reads the screen to me
+Een knop die het scherm voorleest
+Ein Knopf, der mir den Bildschirm vorliest
+
+With a voice that is on this device
+Met een stem die op dit apparaat staat
+Mit einer Stimme, die auf diesem Gerät ist
+
+Messages stay until I close them
+Meldingen blijven tot ik ze sluit
+Meldungen bleiben, bis ich sie schließe
+
+Instead of going away after a few seconds
+In plaats van na een paar seconden te verdwijnen
+Statt nach ein paar Sekunden zu verschwinden
+
+Nothing moves
+Niets beweegt
+Nichts bewegt sich
+
+Also when your device allows it
+Ook als je apparaat het toestaat
+Auch wenn dein Gerät es erlaubt
+
+Set it up for someone else
+Stel het in voor iemand anders
+Für jemand anderen einrichten
+
+Send your set-up as a link. They open it, look at it and press one button.
+Stuur je instelling als link. De ander opent die, kijkt ernaar en drukt op één knop.
+Schick deine Einstellung als Link. Die andere Person öffnet ihn, schaut und drückt einen Knopf.
+
+Send this set-up
+Stuur deze instelling
+Diese Einstellung senden
+
+Light or dark, language and more
+Licht of donker, taal en meer
+Hell oder dunkel, Sprache und mehr
+
+What works, and what doesn't yet
+Wat werkt, en wat nog niet
+Was geht und was noch nicht
+
+Someone made this set-up for you
+Iemand maakte deze instelling voor je
+Jemand hat das für dich eingestellt
+
+Letters: <0>{}</0>
+Letters: <0>{}</0>
+Schrift: <0>{}</0>
+
+Use this
+Gebruik dit
+Das nehmen
+
+No, keep mine
+Nee, houd de mijne
+Nein, meine behalten
+
+Changed. Look below to see what is on.
+Aangepast. Kijk hieronder wat er aan staat.
+Geändert. Schau unten, was an ist.
+
+Back to normal.
+Terug naar normaal.
+Zurück auf normal.
+
+Done. You can change it at any time.
+Klaar. Je kunt het altijd wijzigen.
+Fertig. Du kannst es jederzeit ändern.
+
+This is Peasful, set up so it is easy to read and use. Open it and press "Use this":
+Dit is Peasful, zo ingesteld dat het makkelijk te lezen en te gebruiken is. Open het en druk op "Gebruik dit":
+Das ist Peasful, so eingestellt, dass es leicht zu lesen und zu bedienen ist. Öffne es und drück auf "Das nehmen":
+
+Read this screen to me
+Lees dit scherm voor
+Lies mir diesen Bildschirm vor
+
+Stop reading
+Stop met voorlezen
+Vorlesen stoppen
+
+There is no voice for this language on your device. You can add one in its settings, under accessibility or speech.
+Er staat geen stem voor deze taal op je apparaat. Je kunt er een toevoegen in de instellingen, bij toegankelijkheid of spraak.
+Auf deinem Gerät ist keine Stimme für diese Sprache. Du kannst eine in den Einstellungen hinzufügen, unter Bedienungshilfen oder Sprache.
+
+Close
+Sluiten
+Schließen
+
+OK, I saw it
+Oké, gezien
+OK, gesehen
+
+For everyone
+Voor iedereen
+Für alle
+
+If you can't take part because of how we built something, that is our mistake, not yours.
+Kun je niet meedoen door hoe wij iets gemaakt hebben, dan is dat onze fout, niet de jouwe.
+Wenn du wegen unserer Bauweise nicht mitmachen kannst, ist das unser Fehler, nicht deiner.
+
+If you don't see, or not well
+Als je niet of niet goed ziet
+Wenn du nicht oder nicht gut siehst
+
+Every screen has a title, and a screen reader hears what changes
+Elk scherm heeft een titel, en een schermlezer hoort wat er verandert
+Jeder Bildschirm hat einen Titel, und ein Screenreader hört, was sich ändert
+
+Photos in the community need a description
+Foto's in de community hebben een beschrijving nodig
+Fotos in der Community brauchen eine Beschreibung
+
+Letters up to 175%, and your own zoom works too
+Letters tot 175%, en je eigen zoom werkt ook
+Schrift bis 175%, und dein eigener Zoom geht auch
+
+Recipes, step by step, can be read to you
+Recepten kunnen stap voor stap worden voorgelezen
+Rezepte können dir Schritt für Schritt vorgelesen werden
+
+Every timer says its name when it is done
+Elke timer zegt zijn naam als die klaar is
+Jeder Timer sagt seinen Namen, wenn er fertig ist
+
+If you don't hear, or not well
+Als je niet of niet goed hoort
+Wenn du nicht oder nicht gut hörst
+
+Nothing in Peasful needs sound
+Niets in Peasful heeft geluid nodig
+Nichts in Peasful braucht Ton
+
+A timer fills the screen until you press OK, and vibrates on phones that can
+Een timer vult het scherm tot je op oké drukt, en trilt op telefoons die dat kunnen
+Ein Timer füllt den Bildschirm, bis du auf OK drückst, und vibriert auf Handys, die das können
+
+Plans can be done in writing, without a phone call
+Plannen kunnen schriftelijk, zonder te bellen
+Pläne gehen schriftlich, ohne Telefonat
+
+Hosts can say if there is sign language, captions or a hearing loop
+Wie iets organiseert kan aangeven of er gebarentaal, ondertiteling of een ringleiding is
+Gastgeber können sagen, ob es Gebärdensprache, Untertitel oder eine Hörschleife gibt
+
+Films open on another website, and we can't promise captions there
+Films openen op een andere website, en daar kunnen we geen ondertiteling beloven
+Filme öffnen auf einer anderen Website, dort können wir keine Untertitel versprechen
+
+If moving is hard
+Als bewegen moeilijk is
+Wenn Bewegung schwerfällt
+
+Everything works with a keyboard, a switch or one finger
+Alles werkt met een toetsenbord, een schakelaar of één vinger
+Alles geht mit Tastatur, Schalter oder einem Finger
+
+Nothing asks you to swipe, drag, shake or be fast
+Je hoeft nergens te vegen, slepen, schudden of snel te zijn
+Nirgends musst du wischen, ziehen, schütteln oder schnell sein
+
+Hosts can say if there are steps, a toilet you can use and places to sit
+Wie iets organiseert kan aangeven of er treden, een geschikt toilet en zitplaatsen zijn
+Gastgeber können sagen, ob es Stufen, eine passende Toilette und Sitzplätze gibt
+
+If remembering or reading is hard
+Als onthouden of lezen moeilijk is
+Wenn Merken oder Lesen schwerfällt
+
+One thing at a time while cooking, and your place is kept
+Eén ding tegelijk bij het koken, en we onthouden waar je was
+Beim Kochen eins nach dem anderen, und deine Stelle bleibt gemerkt
+
+Short sentences, and no time limits
+Korte zinnen en geen tijdslimiet
+Kurze Sätze und kein Zeitdruck
+
+Nothing gets lost when you miss a day
+Er gaat niets verloren als je een dag mist
+Nichts geht verloren, wenn du einen Tag auslässt
+
+Checklists, so you don't have to remember
+Checklijstjes, zodat je niets hoeft te onthouden
+Checklisten, damit du dir nichts merken musst
+
+What is not good enough yet
+Wat nog niet goed genoeg is
+Was noch nicht gut genug ist
+
+No blind, deaf or older person has tested it yet. We checked with a computer program, and that finds only part of the problems
+Nog geen blinde, dove of oudere heeft het getest. We controleerden met een computerprogramma, en dat vindt maar een deel van de problemen
+Noch hat keine blinde, gehörlose oder ältere Person es getestet. Wir haben mit einem Programm geprüft, und das findet nur einen Teil der Probleme
+
+Nobody has tried it with VoiceOver, TalkBack or NVDA
+Nog niemand heeft het geprobeerd met VoiceOver, TalkBack of NVDA
+Noch hat es niemand mit VoiceOver, TalkBack oder NVDA ausprobiert
+
+There is no sign language version
+Er is geen versie in gebarentaal
+Es gibt keine Fassung in Gebärdensprache
+
+There is no version in easy language yet
+Er is nog geen versie in eenvoudige taal
+Es gibt noch keine Fassung in Leichter Sprache
+
+Some names of dishes and people are read in the wrong language
+Sommige namen van gerechten en mensen worden in de verkeerde taal voorgelezen
+Manche Namen von Gerichten und Menschen werden in der falschen Sprache vorgelesen
+
+Our goal is WCAG 2.2, level AA.
+Ons doel is WCAG 2.2, niveau AA.
+Unser Ziel ist WCAG 2.2, Stufe AA.
+
+Tell us what is in your way
+Vertel ons wat je in de weg zit
+Sag uns, was dir im Weg ist
+
+I want to test it
+Ik wil het testen
+Ich möchte es testen
+
+Something is in my way
+Iets zit me in de weg
+Etwas ist mir im Weg
+
+No steps, or a ramp or lift
+Geen treden, of een helling of lift
+Keine Stufen, oder Rampe oder Aufzug
+
+A toilet for wheelchairs
+Een rolstoeltoilet
+Eine rollstuhlgerechte Toilette
+
+Enough places to sit
+Genoeg zitplaatsen
+Genug Sitzplätze
+
+A quiet place to rest
+Een rustige plek
+Ein ruhiger Ort zum Ausruhen
+
+Sign language
+Gebarentaal
+Gebärdensprache
+
+Captions or a text to read along
+Ondertiteling of een tekst om mee te lezen
+Untertitel oder ein Text zum Mitlesen
+
+A hearing loop
+Een ringleiding
+Eine Hörschleife
+
+Assistance dogs are welcome
+Hulphonden zijn welkom
+Assistenzhunde sind willkommen
+
+Getting in and joining in
+Binnenkomen en meedoen
+Hineinkommen und mitmachen
+
+The host has not said anything about this. Ask below what you need.
+De organisator heeft hier niets over gezegd. Vraag hieronder wat je nodig hebt.
+Dazu wurde nichts gesagt. Frag unten nach dem, was du brauchst.
+
+Who can get in and join in? Tick only what is sure
+Wie kan er binnen en meedoen? Vink alleen aan wat zeker is
+Wer kann hinein und mitmachen? Kreuz nur an, was sicher ist
+
+The community isn't open yet, so there is nothing to count.
+De community is nog niet open, dus er valt nog niets te tellen.
+Die Community ist noch nicht offen, also gibt es nichts zu zählen.
 `;

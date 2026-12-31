@@ -11861,4 +11861,478 @@ desaparece el {}
 
 To <0>{}</0>. The team reads it, and we see your email address.
 A <0>{}</0>. Lo lee el equipo, y vemos tu dirección de correo.
+
+All plans
+Todos los planes
+
+What can we do together?
+¿Qué podemos hacer en común?
+
+One person can cook a good meal. Ten people can change a menu. A thousand can change a rule. We hope for a world where nobody uses animals, and nobody knows for sure how to get there. So here are plans, and what we know about each of them.
+Una persona puede cocinar una buena comida. Diez pueden cambiar un menú. Mil pueden cambiar una norma. Esperamos un mundo donde nadie use animales, y nadie sabe con certeza cómo llegar. Aquí van planes, y lo que sabemos de cada uno.
+
+What suits you?
+¿Qué va contigo?
+
+From home
+Desde casa
+
+In writing
+Por escrito
+
+Without talking to strangers
+Sin hablar con desconocidos
+
+Ten minutes
+Diez minutos
+
+On my own
+A solas
+
+With others
+Con más gente
+
+1 plan
+1 plan
+
+# plans
+# planes
+
+No plan fits all of that. Choose fewer.
+Ningún plan cumple todo. Elige menos.
+
+We don't know if it works
+No sabemos si funciona
+
+Some research
+Algo de investigación
+
+Tested in real life
+Probado en la vida real
+
+On the plate
+En el plato
+
+People taste that it can be good.
+La gente prueba que puede estar rico.
+
+In places
+En los lugares
+
+The kind choice becomes the easy one, for everyone who comes there.
+La opción amable se vuelve la fácil, para quien pase por allí.
+
+In rules
+En las normas
+
+What is fair becomes normal, also for people who never think about it.
+Lo justo se vuelve normal, también para quien nunca lo piensa.
+
+On farms
+En las granjas
+
+The people who grow our food can live from plants.
+Quienes cultivan nuestra comida pueden vivir de las plantas.
+
+In stories
+En las historias
+
+Animals are seen as someone, not something.
+Los animales se ven como alguien, no como algo.
+
+How we think the world can change
+Cómo creemos que puede cambiar el mundo
+
+How the world can change
+Cómo puede cambiar el mundo
+
+Five things that push each other along. Good food makes people open, open people change places, places make rules possible, rules make it safe for farmers, and all of it changes the story.
+Cinco cosas que se empujan entre sí. La buena comida abre a la gente, la gente abierta cambia lugares, los lugares hacen posibles las normas, las normas dan seguridad al campo, y todo ello cambia la historia.
+
+Write to someone who decides
+Escribe a quien decide
+
+Small things that help
+Pequeñas cosas que ayudan
+
+What to say when people ask
+Qué decir cuando preguntan
+
+My plans
+Mis planes
+
+What do we know?
+¿Qué sabemos?
+
+Read the source
+Leer la fuente
+
+The steps
+Los pasos
+
+It worked when:
+Ha funcionado cuando:
+
+<0>It worked when:</0> <0>{}</0>
+<0>Ha funcionado cuando:</0> <0>{}</0>
+
+<0>You did all of it.</0> Whatever came of it, thank you.
+<0>Lo has hecho todo.</0> Saliera lo que saliera, gracias.
+
+I'll do this
+Voy a hacerlo
+
+Take the next step
+Dar el siguiente paso
+
+What you can use for it
+Lo que puedes usar para ello
+
+Ask someone to join
+Invita a alguien a unirse
+
+Stop this plan
+Dejar este plan
+
+You can stop at any time. Never do anything that puts you or someone else in danger, and keep to the law where you live.
+Puedes parar cuando quieras. No hagas nada que te ponga en peligro a ti o a otra persona, y respeta la ley de donde vives.
+
+Did something change? Write it down
+¿Ha cambiado algo? Apúntalo
+
+Small counts: a dish on a menu, a neighbour who came back, an answer to a letter.
+Lo pequeño cuenta: un plato en un menú, un vecino que volvió, una respuesta a una carta.
+
+What changed
+Qué cambió
+
+What changed: #
+Qué cambió: #
+
+We often forget what we have done already. This is your own list.
+A menudo olvidamos lo que ya hemos hecho. Esta es tu lista.
+
+Write about it for everyone
+Escribir sobre ello para todo el mundo
+
+Nothing yet. It will come.
+Nada todavía. Ya llegará.
+
+Written down. Well done.
+Apuntado. Bien hecho.
+
+It is in your plans. One step at a time.
+Está en tus planes. Paso a paso.
+
+Stopped. That is fine.
+Parado. No pasa nada.
+
+What we don't know
+Lo que no sabemos
+
+A review of 41 trials says that lowering meat eating is still an unsolved problem. Many things that feel right were never tested. So we try small, write down what happens, and change our mind when we are wrong.
+Una revisión de 41 ensayos dice que reducir el consumo de carne sigue siendo un problema sin resolver. Muchas cosas que parecen acertadas nunca se han probado. Así que probamos en pequeño, apuntamos lo que pasa y cambiamos de opinión cuando nos equivocamos.
+
+How we do it
+Cómo lo hacemos
+
+We never shame, threaten or trick anyone.
+Nunca avergonzamos, amenazamos ni engañamos a nadie.
+
+We don't break things, and we don't go where we may not be.
+No rompemos nada ni entramos donde no podemos estar.
+
+We talk with farmers and butchers, not only about them.
+Hablamos con agricultores y carniceros, no solo de ellos.
+
+We say it when research doesn't agree with us.
+Lo decimos cuando la investigación no nos da la razón.
+
+We rest. Someone who is worn out can't change anything.
+Descansamos. Quien está agotado no puede cambiar nada.
+
+Do you have a better plan?
+¿Tienes un plan mejor?
+
+Bring it, and let others vote on it.
+Tráelo y deja que otras personas lo voten.
+
+Suggest a plan
+Proponer un plan
+
+Make it fit you
+Adáptalo a ti
+
+Bigger letters, more contrast, reading aloud, calmer screens
+Letra más grande, más contraste, lectura en voz alta, pantallas más tranquilas
+
+Bigger letters, more contrast, or read to me
+Letra más grande, más contraste o lectura en voz alta
+
+Start with what sounds like you, then change what you like. We don't ask why, and nobody sees it.
+Empieza por lo que se parezca a ti y luego cambia lo que quieras. No preguntamos por qué, y nadie lo ve.
+
+Quick start
+Empezar rápido
+
+I don't see well
+No veo bien
+
+I use a screen reader
+Uso un lector de pantalla
+
+I don't hear well
+No oigo bien
+
+My hands are unsteady
+Me tiemblan las manos
+
+I like it calm and simple
+Me gusta tranquilo y sencillo
+
+Size of the letters
+Tamaño de la letra
+
+Normal
+Normal
+
+Bigger
+Más grande
+
+Big
+Grande
+
+Very big
+Muy grande
+
+What helps you?
+¿Qué te ayuda?
+
+Stronger contrast
+Más contraste
+
+Black on white, or white on black, with clear edges
+Negro sobre blanco o blanco sobre negro, con bordes claros
+
+Easier to follow, also with dyslexia
+Más fácil de seguir, también con dislexia
+
+Bigger buttons
+Botones más grandes
+
+And a second tap by accident does nothing
+Y un segundo toque sin querer no hace nada
+
+Fewer things at once
+Menos cosas a la vez
+
+Only what you need most on each screen
+Solo lo más necesario en cada pantalla
+
+A button that reads the screen to me
+Un botón que me lee la pantalla
+
+With a voice that is on this device
+Con una voz que está en este dispositivo
+
+Messages stay until I close them
+Los avisos se quedan hasta que los cierro
+
+Instead of going away after a few seconds
+En vez de irse a los pocos segundos
+
+Nothing moves
+Nada se mueve
+
+Also when your device allows it
+También si tu dispositivo lo permite
+
+Set it up for someone else
+Prepararlo para otra persona
+
+Send your set-up as a link. They open it, look at it and press one button.
+Envía tus ajustes como enlace. La otra persona lo abre, lo mira y pulsa un botón.
+
+Send this set-up
+Enviar estos ajustes
+
+Light or dark, language and more
+Claro u oscuro, idioma y más
+
+What works, and what doesn't yet
+Qué funciona y qué todavía no
+
+Someone made this set-up for you
+Alguien preparó estos ajustes para ti
+
+Letters: <0>{}</0>
+Letra: <0>{}</0>
+
+Use this
+Usar esto
+
+No, keep mine
+No, dejar los míos
+
+Changed. Look below to see what is on.
+Cambiado. Mira abajo qué está activado.
+
+Back to normal.
+De vuelta a lo normal.
+
+Done. You can change it at any time.
+Listo. Puedes cambiarlo cuando quieras.
+
+This is Peasful, set up so it is easy to read and use. Open it and press "Use this":
+Esto es Peasful, ajustado para que sea fácil de leer y usar. Ábrelo y pulsa "Usar esto":
+
+Read this screen to me
+Léeme esta pantalla
+
+Stop reading
+Dejar de leer
+
+There is no voice for this language on your device. You can add one in its settings, under accessibility or speech.
+No hay ninguna voz para este idioma en tu dispositivo. Puedes añadir una en los ajustes, en accesibilidad o voz.
+
+Close
+Cerrar
+
+OK, I saw it
+Vale, visto
+
+For everyone
+Para todo el mundo
+
+If you can't take part because of how we built something, that is our mistake, not yours.
+Si no puedes participar por cómo hemos hecho algo, es fallo nuestro, no tuyo.
+
+If you don't see, or not well
+Si no ves, o no ves bien
+
+Every screen has a title, and a screen reader hears what changes
+Cada pantalla tiene un título, y un lector de pantalla oye lo que cambia
+
+Photos in the community need a description
+Las fotos de la comunidad necesitan una descripción
+
+Letters up to 175%, and your own zoom works too
+Letra hasta el 175%, y tu propio zoom también funciona
+
+Recipes, step by step, can be read to you
+Las recetas se pueden leer en voz alta paso a paso
+
+Every timer says its name when it is done
+Cada temporizador dice su nombre al terminar
+
+If you don't hear, or not well
+Si no oyes, o no oyes bien
+
+Nothing in Peasful needs sound
+Nada en Peasful necesita sonido
+
+A timer fills the screen until you press OK, and vibrates on phones that can
+Un temporizador llena la pantalla hasta que pulsas vale, y vibra en los teléfonos que pueden
+
+Plans can be done in writing, without a phone call
+Los planes se pueden hacer por escrito, sin llamar
+
+Hosts can say if there is sign language, captions or a hearing loop
+Quien organiza puede decir si hay lengua de signos, subtítulos o bucle magnético
+
+Films open on another website, and we can't promise captions there
+Los vídeos se abren en otra web, y allí no podemos prometer subtítulos
+
+If moving is hard
+Si moverte es difícil
+
+Everything works with a keyboard, a switch or one finger
+Todo funciona con teclado, un pulsador o un dedo
+
+Nothing asks you to swipe, drag, shake or be fast
+Nada te pide deslizar, arrastrar, agitar ni ir rápido
+
+Hosts can say if there are steps, a toilet you can use and places to sit
+Quien organiza puede decir si hay escalones, un baño adaptado y sitios para sentarse
+
+If remembering or reading is hard
+Si recordar o leer es difícil
+
+One thing at a time while cooking, and your place is kept
+Una cosa a la vez al cocinar, y se guarda por dónde ibas
+
+Short sentences, and no time limits
+Frases cortas y sin límite de tiempo
+
+Nothing gets lost when you miss a day
+No se pierde nada si te saltas un día
+
+Checklists, so you don't have to remember
+Listas de control, para no tener que recordar
+
+What is not good enough yet
+Lo que aún no es suficiente
+
+No blind, deaf or older person has tested it yet. We checked with a computer program, and that finds only part of the problems
+Ninguna persona ciega, sorda o mayor lo ha probado aún. Lo revisamos con un programa, que solo encuentra parte de los problemas
+
+Nobody has tried it with VoiceOver, TalkBack or NVDA
+Nadie lo ha probado con VoiceOver, TalkBack o NVDA
+
+There is no sign language version
+No hay versión en lengua de signos
+
+There is no version in easy language yet
+Aún no hay versión en lectura fácil
+
+Some names of dishes and people are read in the wrong language
+Algunos nombres de platos y personas se leen en el idioma equivocado
+
+Our goal is WCAG 2.2, level AA.
+Nuestra meta es WCAG 2.2, nivel AA.
+
+Tell us what is in your way
+Cuéntanos qué te lo impide
+
+I want to test it
+Quiero probarlo
+
+Something is in my way
+Algo me lo impide
+
+No steps, or a ramp or lift
+Sin escalones, o con rampa o ascensor
+
+A toilet for wheelchairs
+Un baño para sillas de ruedas
+
+Enough places to sit
+Suficientes sitios para sentarse
+
+A quiet place to rest
+Un lugar tranquilo para descansar
+
+Sign language
+Lengua de signos
+
+Captions or a text to read along
+Subtítulos o un texto para seguir
+
+A hearing loop
+Un bucle magnético
+
+Assistance dogs are welcome
+Los perros de asistencia son bienvenidos
+
+Getting in and joining in
+Entrar y participar
+
+The host has not said anything about this. Ask below what you need.
+Quien organiza no ha dicho nada sobre esto. Pregunta abajo lo que necesites.
+
+Who can get in and join in? Tick only what is sure
+¿Quién puede entrar y participar? Marca solo lo seguro
+
+The community isn't open yet, so there is nothing to count.
+La comunidad aún no está abierta, así que no hay nada que contar.
 `;

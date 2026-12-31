@@ -8,7 +8,7 @@ import { inLang } from './words.js';
 import { LEDGER, MAKER, SOURCE_URL, SUPPORT_EMAIL } from './config.js';
 import { say as trouble } from './community.js';
 
-export const TOPICS = { question: 'A question', broken: 'Something doesn\'t work', account: 'My account', safety: 'I don\'t feel safe', appeal: 'I don\'t agree with a decision', privacy: 'My data', money: 'Money or gifts', hands: 'I want to help', other: 'Something else' };
+export const TOPICS = { question: 'A question', broken: 'Something doesn\'t work', account: 'My account', safety: 'I don\'t feel safe', appeal: 'I don\'t agree with a decision', privacy: 'My data', money: 'Money or gifts', access: 'Something is in my way', hands: 'I want to help', other: 'Something else' };
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').match(/[\p{L}\p{N}]+/gu) ?? [];
 // The help bot. No AI: it looks for answers that people wrote, and says so when it has none.
 export function ask(q, lang) {
