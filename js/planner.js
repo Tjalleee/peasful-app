@@ -5,16 +5,16 @@ import { inSeason } from './season.js';
 export const WANTS = [['quick', 'Under 30 min'], ['season', 'In season'], ['pulses', 'Beans and lentils'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['soup', 'Soup and stew'], ['tofu', 'Tofu']];
 export const AVOID = [['nuts', 'Nuts and peanuts'], ['soy', 'Soy'], ['gluten', 'Gluten']];
 
-const NOT_DINNER = ['breakfast', 'sweet', 'snack', 'bake'];
+const NOT_DINNER = ['breakfast', 'sweet', 'snack', 'bake', 'side'];
 export const byId = (id) => RECIPES.find((r) => r.id === id);
 
 const fits = (r, want, when) => (want === 'quick' ? r.min <= 30 : want === 'season' ? inSeason(r, when) === true : r.tags.includes(want));
 
-// Best matches first. Allergies are strict, wishes are not. Off-season dishes go last.
+// Best matches first, and what people rated before what we wrote. Allergies are strict, wishes are not. Off-season dishes go last.
 export function rank({ wants, avoid, month, region }, random = Math.random) {
   const when = { month, region };
   return RECIPES.filter((r) => !r.tags.some((t) => NOT_DINNER.includes(t)) && !r.has.some((h) => avoid.includes(h)))
-    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, when)).length + (inSeason(r, when) === false ? -2 : 0.5) + random() * 0.4 }))
+    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, when)).length + (inSeason(r, when) === false ? -2 : 0.5) + (r.rated ? 0.5 : 0) + random() * 0.4 }))
     .sort((a, b) => b.score - a.score).map((x) => x.r);
 }
 
@@ -46,9 +46,9 @@ export function amount(n, unit) {
   return `${v}${unit ? ` ${unit}` : ''}`;
 }
 
-const HOME = /^(oil|olive oil|ground cumin|cumin seeds|smoked paprika|curry powder|turmeric|dried oregano|sugar|cinnamon|soy sauce|water|vegetable stock|flour|baking powder|vinegar|mustard|cocoa powder|tahini)$/;
-const CHILL = /tofu|soy milk|soy cream|frozen berries/;
-const DRY = /lentils|beans(?!.*green)|chickpeas|chopped tomatoes|pasta|noodles|rice|barley|oats|coconut milk|tomato paste|peanut butter|walnuts|linseed|bread|couscous|tortillas|chocolate/;
+const HOME = /^(oil|olive oil|ground cumin|cumin seeds|smoked paprika|curry powder|turmeric|dried oregano|sugar|cinnamon|soy sauce|water|vegetable stock|flour|baking powder|vinegar|mustard|cocoa powder|tahini|caraway seeds|bay leaf|dried thyme|dried sage|mixed dried herbs.*|a pinch of.*|chilli flakes.*|salt and pepper)$/;
+const CHILL = /tofu|soy milk|soy cream|^frozen/;
+const DRY = /lentils|beans(?!.*green)|chickpeas|chopped tomatoes|pasta|noodles|rice|barley|oats|coconut milk|tomato paste|peanut butter|walnuts|linseed|bread|couscous|tortillas|chocolate|breadcrumbs|dried tomatoes|dried cranberries/;
 const GROUPS = ['Fruit and vegetables', 'Chilled', 'Tins and dry goods', 'You may have this at home'];
 const groupOf = (name) => (HOME.test(name) ? 3 : CHILL.test(name) ? 1 : DRY.test(name) ? 2 : 0);
 // The same thing under one name, so it shows up once.
@@ -80,7 +80,7 @@ export function shoppingList(plan) {
 export const listAsText = (groups) => groups.map((g) => `${g.title}\n${g.items.map((i) => `- ${i.label}`).join('\n')}`).join('\n\n');
 
 // "Cook with what I have": everyday things most kitchens have don't count as missing.
-const BASICS = /\b(oil|salt|water|sugar|garlic|cumin|paprika|turmeric|curry powder|oregano|cinnamon|stock|soy sauce|lemon juice|lime juice|herbs|chives|linseed|quick vegetables|flour|baking powder|vinegar|mustard|cocoa powder)\b/;
+const BASICS = /\b(oil|salt|water|sugar|garlic|cumin|paprika|turmeric|curry powder|oregano|cinnamon|stock|soy sauce|lemon juice|lime juice|herbs|chives|linseed|quick vegetables|flour|baking powder|vinegar|mustard|cocoa powder|caraway|bay leaf|thyme|sage|salt|dressing|parsley|coriander|basil)\b/;
 const mainPart = (x) => x.replace(/,.*$/, '').replace(/\b(red|brown|white|dried|fresh|green|cooked|firm|smoked|old|chopped|ground|pearl|rolled|wheat|ripe|frozen|dark|pure|toasted sandwich|without egg|or squash)\b/g, '').replace(/ with .*$/, '').replace(/\s+/g, ' ').trim();
 const one = (x) => x.replace(/ies$/, 'y').replace(/(ch|sh|to)es$/, '$1').replace(/([^su])s$/, '$1');
 export const needsOf = (r) => [...new Set(r.items.map((i) => (Array.isArray(i) ? i[2] : i)).filter((x) => !BASICS.test(x)).map(mainPart).filter(Boolean))];

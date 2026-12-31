@@ -187,7 +187,7 @@ test('content is complete and honest', () => {
   for (const r of RECIPES) {
     const all = [...r.items.map((i) => i[2]), ...r.steps].join(' ');
     assert.doesNotMatch(r.items.map((i) => i[2]).join(' ').replace(fine, ''), animal, r.id);
-    assert.equal(/pasta|noodles|barley|oats|flour|couscous|sandwich bread/.test(all) , r.has.includes('gluten'), `${r.id} gluten`);
+    assert.equal(/pasta|noodles|barley|oats|flour|couscous|sandwich bread|breadcrumbs/.test(all) , r.has.includes('gluten'), `${r.id} gluten`);
     assert.equal(/tofu|soy|chocolate/.test(all), r.has.includes('soy'), `${r.id} soy`);
     assert.equal(/walnut|peanut|cashew/.test(all), r.has.includes('nuts'), `${r.id} nuts`);
   }
@@ -229,7 +229,7 @@ test('every list of ideas is complete, in three languages, and asks for nothing 
   assert.notEqual(questionOf('2026-12-30'), questionOf('2026-12-31')); assert.equal(say(questionOf('2026-12-30'), 'xx'), questionOf('2026-12-30')[0]);
 });
 test('sweet things and breakfast never end up in the dinner plan', () => {
-  for (let i = 0; i < 60; i++) for (const m of makePlan({ days: 7, people: 2, wants: [], avoid: [], twice: false, month: 6, region: 'nw' }).meals) assert.ok(!RECIPES.find((r) => r.id === m.id).tags.some((t) => ['breakfast', 'sweet', 'snack', 'bake'].includes(t)));
+  for (let i = 0; i < 60; i++) for (const m of makePlan({ days: 7, people: 2, wants: [], avoid: [], twice: false, month: 6, region: 'nw' }).meals) assert.ok(!RECIPES.find((r) => r.id === m.id).tags.some((t) => ['breakfast', 'sweet', 'snack', 'bake', 'side'].includes(t)));
 });
 test('a reminder rings once a day for as long as the challenge lasts', async () => {
   const { reminderFile } = await import('../js/invite.js'), f = reminderFile({ id: 'x1', title: 'Soup, together; yes', start: '2027-01-02', days: 7, time: '17:30' });
@@ -241,5 +241,5 @@ test('no part of the app takes over a screen, button or form of another part', a
   const keys = (name) => new Set([...block(name).matchAll(/^  (?:async )?(?:'([\w-]+)'|([\w-]+))(?=\(|:)/gm)].map((m) => m[1] ?? m[2]).concat([...block(name).matchAll(/[,}] '?([\w-]+)'?: (?:async )?\(/g)].map((m) => m[1])));
   const none = new Proxy(function () {}, { get: (t, k) => (k === Symbol.toPrimitive ? () => '' : none), apply: () => none }), seen = { views: keys('views'), acts: keys('acts'), forms: keys('forms') };
   assert.ok(seen.views.has('dish') && seen.views.has('cookbook') && seen.acts.has('share-dish') && seen.forms.has('dish'));
-  for (const [file, make] of [['food', 'createFood'], ['helper', 'createHelper'], ['wiki', 'createWiki'], ['kitchen-view', 'createKitchen'], ['plus', 'createPlus'], ['wild', 'createWild'], ['health', 'createHealth'], ['sources', 'createSources'], ['learned', 'createLearned'], ['social', 'createSocial'], ['community', 'createCommunity'], ['fit', 'createFit'], ['plans', 'createPlans']]) { const made = (await import(`../js/${file}.js`))[make](file === 'food' ? { helper: { HOLD: {} } } : { storage: { getItem: () => null }, net: {}, ui: {}, store: none }); for (const kind of ['views', 'acts', 'forms']) for (const k of Object.keys(made[kind] ?? {})) { assert.ok(!seen[kind].has(k), `${file} takes over ${kind} "${k}"`); seen[kind].add(k); } }
+  for (const [file, make] of [['food', 'createFood'], ['helper', 'createHelper'], ['wiki', 'createWiki'], ['kitchen-view', 'createKitchen'], ['plus', 'createPlus'], ['wild', 'createWild'], ['health', 'createHealth'], ['loved', 'createLoved'], ['sources', 'createSources'], ['learned', 'createLearned'], ['social', 'createSocial'], ['community', 'createCommunity'], ['fit', 'createFit'], ['plans', 'createPlans']]) { const made = (await import(`../js/${file}.js`))[make](file === 'food' ? { helper: { HOLD: {} } } : { storage: { getItem: () => null }, net: {}, ui: {}, store: none }); for (const kind of ['views', 'acts', 'forms']) for (const k of Object.keys(made[kind] ?? {})) { assert.ok(!seen[kind].has(k), `${file} takes over ${kind} "${k}"`); seen[kind].add(k); } }
 });

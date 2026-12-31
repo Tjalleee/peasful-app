@@ -12797,4 +12797,400 @@ Añade a OpenStreetMap un sitio para comer que falte
 
 Anyone who likes to walk
 Cualquiera a quien le guste pasear
+
+Spring vegetables from the pan
+Verduras de primavera a la sartén
+
+small new potatoes
+patatas nuevas pequeñas
+
+sugar snap peas
+tirabeques
+
+a pinch of dried dill, salt and pepper
+una pizca de eneldo seco, sal y pimienta
+
+Cut the potatoes and carrots small, and the asparagus and radishes into bites. Slice the onion.
+Corta las patatas y las zanahorias en trozos pequeños, y los espárragos y los rábanos en bocados. Corta la cebolla en rodajas.
+
+Fry the onion in the oil for 2 minutes. Add the chopped garlic for 1 minute more.
+Sofríe la cebolla en el aceite 2 minutos. Añade el ajo picado y sofríe 1 minuto más.
+
+Add the potatoes and carrots. Put the lid on, turn the heat down and cook until almost tender. Small pieces need about 4 minutes. Is it getting brown? Add a spoonful of water.
+Añade las patatas y las zanahorias. Tapa, baja el fuego y cocina hasta que estén casi tiernas. Los trozos pequeños necesitan unos 4 minutos. ¿Se está dorando? Añade una cucharada de agua.
+
+Add the asparagus, sugar snaps, radishes, dill, salt and pepper. Stir often for about 4 minutes, until everything is just tender. Eat right away.
+Añade los espárragos, los tirabeques, los rábanos, el eneldo, sal y pimienta. Remueve a menudo unos 4 minutos, hasta que todo esté justo tierno. Cómelo enseguida.
+
+New Orleans red beans
+Alubias rojas de Nueva Orleans
+
+Celery.
+Apio.
+
+We added the soaking and the hard boil, because that is safer.
+El remojo y el hervor fuerte los hemos añadido nosotros, porque es más seguro.
+
+dried red kidney beans
+alubias rojas secas
+
+bay leaf
+hoja de laurel
+
+green pepper
+pimiento verde
+
+chopped parsley
+perejil picado
+
+dried thyme
+tomillo seco
+
+salt and pepper
+sal y pimienta
+
+cooked rice, to serve
+arroz cocido, para acompañar
+
+Soak the beans overnight in plenty of water. Throw that water away and rinse them.
+Deja las alubias en remojo toda la noche en abundante agua. Tira esa agua y acláralas.
+
+Bring the beans to the boil in the fresh water and let them boil hard for 30 minutes. Never skip this: beans that are not cooked through can make you ill.
+Lleva las alubias a ebullición en el agua limpia y deja que hiervan fuerte 30 minutos. No te lo saltes nunca: las alubias poco cocidas pueden sentarte muy mal.
+
+Add the chopped onion and celery and the bay leaf. Simmer with the lid on for 1 to 1.5 hours, until the beans are completely soft. Add water when it gets dry.
+Añade la cebolla y el apio picados y la hoja de laurel. Cocina a fuego lento con tapa de 1 a 1,5 horas, hasta que las alubias estén del todo blandas. Añade agua si se seca.
+
+Crush some of the beans against the side of the pan.
+Aplasta parte de las alubias contra la pared de la olla.
+
+Stir in the chopped green pepper, garlic, parsley, thyme, salt and pepper. Simmer without the lid for 30 minutes, until creamy. Take out the bay leaf and serve with rice.
+Incorpora el pimiento verde picado, el ajo, el perejil, el tomillo, sal y pimienta. Cocina sin tapa 30 minutos a fuego lento, hasta que quede cremoso. Saca el laurel y sirve con arroz.
+
+Soft cabbage with onion and caraway
+Col tierna con cebolla y alcaravea
+
+caraway seeds
+semillas de alcaravea
+
+Slice the onion and the cabbage.
+Corta la cebolla y la col en tiras.
+
+Fry the onion in the oil on medium heat for 5 to 6 minutes, until light brown.
+Sofríe la cebolla en el aceite a fuego medio de 5 a 6 minutos, hasta que se dore un poco.
+
+Add the cabbage, caraway, salt and pepper. Cook for 30 minutes and stir now and then, until soft and sweet. Add a spoonful of water if it sticks.
+Añade la col, la alcaravea, sal y pimienta. Cocina 30 minutos, removiendo de vez en cuando, hasta que esté tierna y dulce. Si se pega, añade una cucharada de agua.
+
+Curtido, cabbage salad from El Salvador
+Curtido, ensalada de repollo de El Salvador
+
+a pinch of dried oregano, sugar and salt
+una pizca de orégano seco, azúcar y sal
+
+chilli flakes, if you like
+copos de chile, si quieres
+
+Chop the cabbage. Pour boiling water over it, wait 1 minute and drain it well.
+Pica el repollo. Échale agua hirviendo por encima, espera 1 minuto y escúrrelo bien.
+
+Grate the carrot and slice the onion thinly.
+Ralla la zanahoria y corta la cebolla en rodajas finas.
+
+Mix everything with the vinegar, water, oil, oregano, sugar, salt and chilli.
+Mézclalo todo con el vinagre, el agua, el aceite, el orégano, el azúcar, la sal y el chile.
+
+Leave it in the fridge for at least 2 hours. It gets better with time.
+Déjalo en la nevera al menos 2 horas. Mejora con el tiempo.
+
+Mushrooms stuffed with chickpeas and herbs
+Champiñones rellenos de garbanzos y hierbas
+
+Breadcrumbs (wheat, and some hold milk). Dried tomatoes can hold sulphites.
+Pan rallado (trigo, y a veces lleva leche). Los tomates secos pueden llevar sulfitos.
+
+large mushrooms
+champiñones grandes
+
+mixed dried herbs: parsley, sage, rosemary, thyme
+hierbas secas mezcladas: perejil, salvia, romero, tomillo
+
+vegan breadcrumbs
+pan rallado vegano
+
+dried tomatoes
+tomates secos
+
+cooked chickpeas
+garbanzos cocidos
+
+Heat the oven to 190 °C. Wipe the mushrooms and take out the stems. Put the caps in the oven for 10 minutes, open side down.
+Calienta el horno a 190 °C. Limpia los champiñones y quítales el pie. Mete los sombreros al horno 10 minutos, con el hueco hacia abajo.
+
+Chop the garlic, onion, stems and dried tomatoes small.
+Pica finos el ajo, la cebolla, los pies y los tomates secos.
+
+Fry the garlic and onion in a third of the oil until soft. Add the herbs for the last minute.
+Sofríe el ajo y la cebolla en un tercio del aceite hasta que estén blandos. Añade las hierbas en el último minuto.
+
+Mash the stems and chickpeas in a bowl. Mix in everything else.
+Aplasta los pies y los garbanzos en un bol. Mezcla con todo lo demás.
+
+Fill the caps and bake them for 15 to 18 minutes, until golden brown.
+Rellena los sombreros y hornéalos de 15 a 18 minutos, hasta que se doren.
+
+Crusty rice with tofu and vegetables
+Arroz crujiente con tofu y verduras
+
+We say to cool the rice quickly, because warm rice that stands around can make you ill.
+Añadimos que el arroz se enfríe rápido, porque el arroz templado que se queda fuera puede sentar mal.
+
+brown rice
+arroz integral
+
+frozen sweetcorn
+maíz congelado
+
+frozen peas
+guisantes congelados
+
+a few basil leaves
+unas hojas de albahaca
+
+Cook the rice as the packet says. Spread it on a plate so it cools quickly and dries a little.
+Cuece el arroz como dice el paquete. Extiéndelo en un plato para que se enfríe rápido y se seque un poco.
+
+Crumble the tofu. Slice the spring onions, white and green, and grate the carrot.
+Desmenuza el tofu. Corta las cebolletas, lo blanco y lo verde, y ralla la zanahoria.
+
+Mix the tofu with the vegetables, the basil and some salt. Then mix in the cold rice.
+Mezcla el tofu con las verduras, la albahaca y un poco de sal. Después añade el arroz frío.
+
+Heat the oil in a wide pan. Press the rice flat in it, put the lid on and cook on low heat for 10 minutes.
+Calienta el aceite en una sartén ancha. Aplasta el arroz en ella, tapa y cocina 10 minutos a fuego bajo.
+
+Press again, then turn the rice over in pieces. Cook for up to 20 minutes more, until you have crisp golden chunks and everything is hot.
+Aplasta otra vez y dale la vuelta al arroz por trozos. Cocina hasta 20 minutos más, hasta tener trozos dorados y crujientes y que todo esté muy caliente.
+
+Lemon potatoes from the oven
+Patatas al limón al horno
+
+Heat the oven to 190 °C. Peel the potatoes and cut them into cubes of 2 to 3 cm.
+Calienta el horno a 190 °C. Pela las patatas y córtalas en dados de 2 a 3 cm.
+
+Mix the lemon juice, chopped garlic and oil. Keep half a spoonful apart.
+Mezcla el zumo de limón, el ajo picado y el aceite. Reserva media cucharada.
+
+Toss the potatoes in it in an oven dish. Bake for about 30 minutes, until tender.
+Mezcla las patatas con ello en una fuente de horno. Hornea unos 30 minutos, hasta que estén tiernas.
+
+Brush them with the rest of the lemon oil. Eat them warm.
+Úntalas con el resto del aceite de limón. Cómelas calientes.
+
+Red beans and rice with avocado
+Alubias rojas y arroz con aguacate
+
+kidney beans
+alubias rojas
+
+a pinch of ground cumin and salt
+una pizca de comino molido y sal
+
+fresh coriander, if you like
+cilantro fresco, si quieres
+
+Cook the rice as the packet says. Brown rice often needs 30 to 45 minutes.
+Cuece el arroz como dice el paquete. El integral suele necesitar de 30 a 45 minutos.
+
+Fry the chopped garlic, onion and pepper in the oil with a spoonful of water for about 10 minutes, until golden.
+Sofríe el ajo, la cebolla y el pimiento picados en el aceite con una cucharada de agua unos 10 minutos, hasta que se doren.
+
+Add the chopped tomato, drained beans, cumin, salt and water. Simmer for 20 to 30 minutes, until the beans are very soft.
+Añade el tomate picado, las alubias escurridas, el comino, la sal y el agua. Cocina a fuego lento de 20 a 30 minutos, hasta que las alubias estén muy blandas.
+
+Spoon it over the rice. Top with avocado and coriander.
+Sírvelo sobre el arroz. Pon encima aguacate y cilantro.
+
+Julia's garlicky greens
+Las hojas verdes con ajo de Julia
+
+collard greens or spring greens
+berza o repollo de primavera
+
+a pinch of chilli flakes
+una pizca de copos de chile
+
+a pinch of dried herbs
+una pizca de hierbas secas
+
+Cut off the thick stems. Wash the leaves, cut them into bites and let them drip dry. A little water may stay on them.
+Quita los tallos gruesos. Lava las hojas, córtalas en bocados y déjalas escurrir. Puede quedar un poco de agua.
+
+Heat the oil in a wide pan on high heat. Turn the leaves in it for 1 minute.
+Calienta el aceite en una sartén ancha a fuego fuerte. Dales vueltas a las hojas durante 1 minuto.
+
+Add the chopped garlic, chilli and herbs. Put the lid on until the leaves are half as high.
+Añade el ajo picado, el chile y las hierbas. Tapa hasta que las hojas bajen a la mitad.
+
+Turn the heat down and let them steam until tender.
+Baja el fuego y deja que se hagan al vapor hasta que estén tiernas.
+
+Potato cakes from leftover mash
+Tortitas de patata con puré sobrante
+
+Wheat. Mash from a packet can hold milk or sulphites.
+Trigo. El puré de sobre puede llevar leche o sulfitos.
+
+plain cold mashed potato
+puré de patata frío, sin nada más
+
+Chop the onion very small. Mix it with the mash and the flour.
+Pica la cebolla muy fina. Mézclala con el puré y la harina.
+
+Pat it out on a floured board, about 1 cm thick. Cut out rounds with a glass.
+Extiéndelo sobre una tabla enharinada, de 1 cm de grosor. Corta círculos con un vaso.
+
+Fry them in the oil on medium heat until both sides are brown. Eat them hot.
+Fríelas en el aceite a fuego medio hasta que estén doradas por los dos lados. Cómelas calientes.
+
+Chickpeas with spinach and tomato
+Garbanzos con espinacas y tomate
+
+frozen spinach
+espinacas congeladas
+
+Chop the onion, garlic, celery and carrot. Fry them in the oil for about 15 minutes, until soft and lightly browned.
+Pica la cebolla, el ajo, el apio y la zanahoria. Sofríelos en el aceite unos 15 minutos, hasta que estén blandos y algo dorados.
+
+Turn up the heat. Add the tomatoes, drained chickpeas and water, and cook for 5 minutes.
+Sube el fuego. Añade los tomates, los garbanzos escurridos y el agua, y cocina 5 minutos.
+
+Turn the heat down and lay the spinach on top. Lid on for 10 minutes, until it is thawed and hot.
+Baja el fuego y pon las espinacas encima. Tapa 10 minutos, hasta que estén descongeladas y calientes.
+
+Stir in the lemon juice and chilli. Good with rice or quinoa.
+Incorpora el zumo de limón y el chile. Rico con arroz o quinoa.
+
+Apple and cranberry salad with walnuts
+Ensalada de manzana y arándanos rojos con nueces
+
+Walnuts. A bought dressing can hold mustard, sulphites or honey.
+Nueces. Un aliño comprado puede llevar mostaza, sulfitos o miel.
+
+lettuce
+lechuga
+
+dried cranberries
+arándanos rojos secos
+
+dressing of oil and vinegar
+aliño de aceite y vinagre
+
+Tear the lettuce. Slice the apple and the spring onion, and chop the walnuts.
+Trocea la lechuga con las manos. Corta la manzana y la cebolleta en láminas y pica las nueces.
+
+Mix it all in a big bowl with the cranberries.
+Mézclalo todo en un bol grande con los arándanos.
+
+Toss with the dressing and eat right away.
+Mezcla con el aliño y cómela enseguida.
+
+Autumn succotash with corn and beans
+Succotash de otoño con maíz y alubias
+
+frozen lima beans, or large white beans from a tin
+habas de Lima congeladas, o judiones de bote
+
+dried sage
+salvia seca
+
+Cut all the vegetables into small cubes.
+Corta todas las verduras en dados pequeños.
+
+Fry the onion in the oil for 2 minutes, until glassy.
+Sofríe la cebolla en el aceite 2 minutos, hasta que esté transparente.
+
+Add the garlic, pepper, courgette, beans and corn. Cook for at least 10 minutes and stir often, until tender. Frozen beans need as long as their packet says.
+Añade el ajo, el pimiento, el calabacín, las alubias y el maíz. Cocina al menos 10 minutos removiendo a menudo, hasta que esté tierno. Las alubias congeladas necesitan el tiempo que diga el paquete.
+
+Stir in the sage, salt and pepper.
+Incorpora la salvia, la sal y la pimienta.
+
+Side dishes
+Guarniciones
+
+{} out of 5, {} ratings
+{} de 5, {} valoraciones
+
+Loved by many
+Las favoritas de muchos
+
+Loved by many cooks
+Favoritas de mucha gente que cocina
+
+Recipes with the best ratings we could find
+Recetas con las mejores valoraciones que hemos encontrado
+
+Recipes that people really made, and rated very highly.
+Recetas que la gente ha hecho de verdad y ha valorado muy bien.
+
+More for dinner
+Más para cenar
+
+By <0>{}</0>
+De <0>{}</0>
+
+In English
+En inglés
+
+In Spanish
+En español
+
+In German
+En alemán
+
+Why do these open on another site?
+¿Por qué se abren en otra página?
+
+These recipes belong to the people who made them, so we don't copy them. On their sites you may see adverts and cookies.
+Estas recetas son de quienes las crearon, así que no las copiamos. En sus páginas puede haber anuncios y cookies.
+
+Ratings read on 31 December 2026. They change, and people who like a recipe rate it more often. We have not cooked these ourselves. Check the ingredients for your allergies.
+Valoraciones leídas el 31 de diciembre de 2026. Cambian, y quien disfruta una receta la valora más a menudo. No las hemos cocinado nosotros. Revisa los ingredientes por si tienes alergias.
+
+Free to use, right here
+De uso libre, aquí mismo
+
+Made by the American government and rated by visitors of their site. Their ratings are lower: 3.6 to 4.2 out of 5.
+Hechas por el gobierno de Estados Unidos y valoradas por quienes visitaban su página. Las notas son más bajas: de 3,6 a 4,2 de 5.
+
+Rated by people first
+Primero las valoradas por la gente
+
+Made by <0>{}</0>, part of the American government. Its recipes are free for everyone.
+Hecha por <0>{}</0>, parte del gobierno de Estados Unidos. Sus recetas son libres para todos.
+
+Visitors rated it on MyPlate Kitchen, the government's recipe site, until that closed in January 2026.
+Los visitantes la valoraron en MyPlate Kitchen, la página de recetas del gobierno, hasta que cerró en enero de 2026.
+
+We changed cups to grams, made it for two and wrote the steps in our own words. We have not cooked it ourselves yet.
+Hemos pasado las tazas a gramos, la hemos ajustado para dos y hemos escrito los pasos con nuestras palabras. Todavía no la hemos cocinado nosotros.
+
+See the original on MyPlate.food
+Ver el original en MyPlate.food
+
+Written by us, with AI help. Nobody has cooked or rated it yet, so taste as you go and tell us what to improve.
+Escrita por nosotros, con ayuda de IA. Nadie la ha cocinado ni valorado todavía, así que ve probando y cuéntanos qué mejorar.
+
+Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Las recetas sin valoración, los platos del mundo y su origen, ingredientes, tiempos de cocción, temporadas, conservación, cultivo, frases y traducciones. Vienen del saber general, no de una fuente que podamos nombrar, y nadie los ha revisado todos todavía. Tómalos como un comienzo.
+
+Recipes with a rating: made by the American government (USDA, NIH and CDC), public domain. Ratings from MyPlate Kitchen, read on MyPlate.food
+Recetas con valoración: hechas por el gobierno de Estados Unidos (USDA, NIH y CDC), dominio público. Valoraciones de MyPlate Kitchen, leídas en MyPlate.food
+
+Recipes with a rating, free to use
+Recetas con valoración, de uso libre
+
+Loved recipes on other sites, only linked
+Recetas favoritas en otras páginas, solo enlazadas
 `;

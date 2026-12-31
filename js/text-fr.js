@@ -12797,4 +12797,400 @@ Ajoute à OpenStreetMap un endroit où manger qui manque
 
 Anyone who likes to walk
 Toute personne qui aime marcher
+
+Spring vegetables from the pan
+Légumes de printemps à la poêle
+
+small new potatoes
+petites pommes de terre nouvelles
+
+sugar snap peas
+pois gourmands
+
+a pinch of dried dill, salt and pepper
+une pincée d’aneth séché, sel et poivre
+
+Cut the potatoes and carrots small, and the asparagus and radishes into bites. Slice the onion.
+Coupe les pommes de terre et les carottes en petits morceaux, les asperges et les radis en bouchées. Émince l’oignon.
+
+Fry the onion in the oil for 2 minutes. Add the chopped garlic for 1 minute more.
+Fais revenir l’oignon 2 minutes dans l’huile. Ajoute l’ail haché pour 1 minute de plus.
+
+Add the potatoes and carrots. Put the lid on, turn the heat down and cook until almost tender. Small pieces need about 4 minutes. Is it getting brown? Add a spoonful of water.
+Ajoute les pommes de terre et les carottes. Couvre, baisse le feu et cuis jusqu’à ce qu’elles soient presque tendres. Les petits morceaux demandent environ 4 minutes. Ça brunit ? Ajoute une cuillerée d’eau.
+
+Add the asparagus, sugar snaps, radishes, dill, salt and pepper. Stir often for about 4 minutes, until everything is just tender. Eat right away.
+Ajoute les asperges, les pois gourmands, les radis, l’aneth, le sel et le poivre. Remue souvent pendant environ 4 minutes, jusqu’à ce que tout soit juste tendre. Mange tout de suite.
+
+New Orleans red beans
+Haricots rouges de La Nouvelle-Orléans
+
+Celery.
+Céleri.
+
+We added the soaking and the hard boil, because that is safer.
+Nous avons ajouté le trempage et la forte ébullition, car c’est plus sûr.
+
+dried red kidney beans
+haricots rouges secs
+
+bay leaf
+feuille de laurier
+
+green pepper
+poivron vert
+
+chopped parsley
+persil haché
+
+dried thyme
+thym séché
+
+salt and pepper
+sel et poivre
+
+cooked rice, to serve
+riz cuit, pour servir
+
+Soak the beans overnight in plenty of water. Throw that water away and rinse them.
+Fais tremper les haricots toute la nuit dans beaucoup d’eau. Jette cette eau et rince-les.
+
+Bring the beans to the boil in the fresh water and let them boil hard for 30 minutes. Never skip this: beans that are not cooked through can make you ill.
+Porte les haricots à ébullition dans l’eau fraîche et laisse-les bouillir fort 30 minutes. Ne saute jamais cette étape : des haricots mal cuits peuvent rendre malade.
+
+Add the chopped onion and celery and the bay leaf. Simmer with the lid on for 1 to 1.5 hours, until the beans are completely soft. Add water when it gets dry.
+Ajoute l’oignon et le céleri hachés et la feuille de laurier. Laisse mijoter à couvert de 1 à 1,5 heure, jusqu’à ce que les haricots soient tout à fait tendres. Ajoute de l’eau si ça sèche.
+
+Crush some of the beans against the side of the pan.
+Écrase une partie des haricots contre la paroi de la casserole.
+
+Stir in the chopped green pepper, garlic, parsley, thyme, salt and pepper. Simmer without the lid for 30 minutes, until creamy. Take out the bay leaf and serve with rice.
+Incorpore le poivron vert haché, l’ail, le persil, le thym, le sel et le poivre. Laisse mijoter 30 minutes sans couvercle, jusqu’à ce que ce soit crémeux. Retire le laurier et sers avec du riz.
+
+Soft cabbage with onion and caraway
+Chou fondant à l’oignon et au carvi
+
+caraway seeds
+graines de carvi
+
+Slice the onion and the cabbage.
+Émince l’oignon et le chou.
+
+Fry the onion in the oil on medium heat for 5 to 6 minutes, until light brown.
+Fais revenir l’oignon dans l’huile à feu moyen 5 à 6 minutes, jusqu’à ce qu’il blondisse.
+
+Add the cabbage, caraway, salt and pepper. Cook for 30 minutes and stir now and then, until soft and sweet. Add a spoonful of water if it sticks.
+Ajoute le chou, le carvi, le sel et le poivre. Cuis 30 minutes en remuant de temps en temps, jusqu’à ce qu’il soit fondant et doux. Si ça colle, ajoute une cuillerée d’eau.
+
+Curtido, cabbage salad from El Salvador
+Curtido, salade de chou du Salvador
+
+a pinch of dried oregano, sugar and salt
+une pincée d’origan séché, de sucre et de sel
+
+chilli flakes, if you like
+flocons de piment, si tu veux
+
+Chop the cabbage. Pour boiling water over it, wait 1 minute and drain it well.
+Hache le chou. Verse de l’eau bouillante dessus, attends 1 minute et égoutte-le bien.
+
+Grate the carrot and slice the onion thinly.
+Râpe la carotte et émince finement l’oignon.
+
+Mix everything with the vinegar, water, oil, oregano, sugar, salt and chilli.
+Mélange le tout avec le vinaigre, l’eau, l’huile, l’origan, le sucre, le sel et le piment.
+
+Leave it in the fridge for at least 2 hours. It gets better with time.
+Laisse au frigo au moins 2 heures. C’est meilleur avec le temps.
+
+Mushrooms stuffed with chickpeas and herbs
+Champignons farcis aux pois chiches et aux herbes
+
+Breadcrumbs (wheat, and some hold milk). Dried tomatoes can hold sulphites.
+Chapelure (blé, et parfois du lait). Les tomates séchées peuvent contenir des sulfites.
+
+large mushrooms
+gros champignons
+
+mixed dried herbs: parsley, sage, rosemary, thyme
+herbes séchées mélangées : persil, sauge, romarin, thym
+
+vegan breadcrumbs
+chapelure végane
+
+dried tomatoes
+tomates séchées
+
+cooked chickpeas
+pois chiches cuits
+
+Heat the oven to 190 °C. Wipe the mushrooms and take out the stems. Put the caps in the oven for 10 minutes, open side down.
+Chauffe le four à 190 °C. Essuie les champignons et retire les pieds. Mets les chapeaux au four 10 minutes, côté creux vers le bas.
+
+Chop the garlic, onion, stems and dried tomatoes small.
+Hache finement l’ail, l’oignon, les pieds et les tomates séchées.
+
+Fry the garlic and onion in a third of the oil until soft. Add the herbs for the last minute.
+Fais fondre l’ail et l’oignon dans un tiers de l’huile. Ajoute les herbes pour la dernière minute.
+
+Mash the stems and chickpeas in a bowl. Mix in everything else.
+Écrase les pieds et les pois chiches dans un bol. Mélange avec tout le reste.
+
+Fill the caps and bake them for 15 to 18 minutes, until golden brown.
+Garnis les chapeaux et enfourne 15 à 18 minutes, jusqu’à ce qu’ils soient dorés.
+
+Crusty rice with tofu and vegetables
+Riz croustillant au tofu et aux légumes
+
+We say to cool the rice quickly, because warm rice that stands around can make you ill.
+Nous précisons de refroidir vite le riz, car du riz tiède qui traîne peut rendre malade.
+
+brown rice
+riz complet
+
+frozen sweetcorn
+maïs surgelé
+
+frozen peas
+petits pois surgelés
+
+a few basil leaves
+quelques feuilles de basilic
+
+Cook the rice as the packet says. Spread it on a plate so it cools quickly and dries a little.
+Cuis le riz comme indiqué sur le paquet. Étale-le sur une assiette pour qu’il refroidisse vite et sèche un peu.
+
+Crumble the tofu. Slice the spring onions, white and green, and grate the carrot.
+Émiette le tofu. Émince les oignons nouveaux, blanc et vert, et râpe la carotte.
+
+Mix the tofu with the vegetables, the basil and some salt. Then mix in the cold rice.
+Mélange le tofu avec les légumes, le basilic et un peu de sel. Ajoute ensuite le riz froid.
+
+Heat the oil in a wide pan. Press the rice flat in it, put the lid on and cook on low heat for 10 minutes.
+Chauffe l’huile dans une grande poêle. Tasse le riz dedans, couvre et cuis 10 minutes à feu doux.
+
+Press again, then turn the rice over in pieces. Cook for up to 20 minutes more, until you have crisp golden chunks and everything is hot.
+Tasse encore, puis retourne le riz par morceaux. Cuis jusqu’à 20 minutes de plus, pour avoir des morceaux dorés et croustillants et que tout soit bien chaud.
+
+Lemon potatoes from the oven
+Pommes de terre au citron au four
+
+Heat the oven to 190 °C. Peel the potatoes and cut them into cubes of 2 to 3 cm.
+Chauffe le four à 190 °C. Épluche les pommes de terre et coupe-les en cubes de 2 à 3 cm.
+
+Mix the lemon juice, chopped garlic and oil. Keep half a spoonful apart.
+Mélange le jus de citron, l’ail haché et l’huile. Mets une demi-cuillerée de côté.
+
+Toss the potatoes in it in an oven dish. Bake for about 30 minutes, until tender.
+Enrobe les pommes de terre dans un plat à four. Enfourne environ 30 minutes, jusqu’à ce qu’elles soient tendres.
+
+Brush them with the rest of the lemon oil. Eat them warm.
+Badigeonne-les du reste d’huile au citron. Mange-les chaudes.
+
+Red beans and rice with avocado
+Haricots rouges et riz à l’avocat
+
+kidney beans
+haricots rouges
+
+a pinch of ground cumin and salt
+une pincée de cumin moulu et de sel
+
+fresh coriander, if you like
+coriandre fraîche, si tu veux
+
+Cook the rice as the packet says. Brown rice often needs 30 to 45 minutes.
+Cuis le riz comme indiqué sur le paquet. Le riz complet demande souvent 30 à 45 minutes.
+
+Fry the chopped garlic, onion and pepper in the oil with a spoonful of water for about 10 minutes, until golden.
+Fais revenir l’ail, l’oignon et le poivron hachés dans l’huile avec une cuillerée d’eau environ 10 minutes, jusqu’à ce qu’ils soient dorés.
+
+Add the chopped tomato, drained beans, cumin, salt and water. Simmer for 20 to 30 minutes, until the beans are very soft.
+Ajoute la tomate hachée, les haricots égouttés, le cumin, le sel et l’eau. Laisse mijoter 20 à 30 minutes, jusqu’à ce que les haricots soient très tendres.
+
+Spoon it over the rice. Top with avocado and coriander.
+Verse sur le riz. Ajoute l’avocat et la coriandre par-dessus.
+
+Julia's garlicky greens
+Les feuilles vertes à l’ail de Julia
+
+collard greens or spring greens
+chou cavalier ou chou de printemps
+
+a pinch of chilli flakes
+une pincée de flocons de piment
+
+a pinch of dried herbs
+une pincée d’herbes séchées
+
+Cut off the thick stems. Wash the leaves, cut them into bites and let them drip dry. A little water may stay on them.
+Retire les grosses tiges. Lave les feuilles, coupe-les en bouchées et laisse-les égoutter. Un peu d’eau peut rester dessus.
+
+Heat the oil in a wide pan on high heat. Turn the leaves in it for 1 minute.
+Chauffe l’huile dans une grande poêle à feu vif. Retourne les feuilles dedans pendant 1 minute.
+
+Add the chopped garlic, chilli and herbs. Put the lid on until the leaves are half as high.
+Ajoute l’ail haché, le piment et les herbes. Couvre jusqu’à ce que les feuilles aient réduit de moitié.
+
+Turn the heat down and let them steam until tender.
+Baisse le feu et laisse-les cuire à la vapeur jusqu’à ce qu’elles soient tendres.
+
+Potato cakes from leftover mash
+Galettes de pommes de terre avec un reste de purée
+
+Wheat. Mash from a packet can hold milk or sulphites.
+Blé. La purée en sachet peut contenir du lait ou des sulfites.
+
+plain cold mashed potato
+purée de pommes de terre froide, nature
+
+Chop the onion very small. Mix it with the mash and the flour.
+Hache l’oignon très finement. Mélange-le à la purée et à la farine.
+
+Pat it out on a floured board, about 1 cm thick. Cut out rounds with a glass.
+Étale la pâte sur une planche farinée, sur 1 cm d’épaisseur. Découpe des ronds avec un verre.
+
+Fry them in the oil on medium heat until both sides are brown. Eat them hot.
+Fais-les dorer des deux côtés dans l’huile à feu moyen. Mange-les bien chaudes.
+
+Chickpeas with spinach and tomato
+Pois chiches aux épinards et à la tomate
+
+frozen spinach
+épinards surgelés
+
+Chop the onion, garlic, celery and carrot. Fry them in the oil for about 15 minutes, until soft and lightly browned.
+Hache l’oignon, l’ail, le céleri et la carotte. Fais-les revenir dans l’huile environ 15 minutes, jusqu’à ce qu’ils soient tendres et légèrement dorés.
+
+Turn up the heat. Add the tomatoes, drained chickpeas and water, and cook for 5 minutes.
+Monte le feu. Ajoute les tomates, les pois chiches égouttés et l’eau, et cuis 5 minutes.
+
+Turn the heat down and lay the spinach on top. Lid on for 10 minutes, until it is thawed and hot.
+Baisse le feu et pose les épinards dessus. Couvre 10 minutes, jusqu’à ce qu’ils soient décongelés et chauds.
+
+Stir in the lemon juice and chilli. Good with rice or quinoa.
+Incorpore le jus de citron et le piment. Très bon avec du riz ou du quinoa.
+
+Apple and cranberry salad with walnuts
+Salade de pomme et cranberries aux noix
+
+Walnuts. A bought dressing can hold mustard, sulphites or honey.
+Noix. Une sauce du commerce peut contenir de la moutarde, des sulfites ou du miel.
+
+lettuce
+laitue
+
+dried cranberries
+cranberries séchées
+
+dressing of oil and vinegar
+vinaigrette simple, huile et vinaigre
+
+Tear the lettuce. Slice the apple and the spring onion, and chop the walnuts.
+Déchire la laitue. Émince la pomme et l’oignon nouveau, et hache les noix.
+
+Mix it all in a big bowl with the cranberries.
+Mélange le tout dans un grand saladier avec les cranberries.
+
+Toss with the dressing and eat right away.
+Mélange avec la sauce et mange tout de suite.
+
+Autumn succotash with corn and beans
+Succotash d’automne au maïs et aux haricots
+
+frozen lima beans, or large white beans from a tin
+haricots de Lima surgelés, ou gros haricots blancs en boîte
+
+dried sage
+sauge séchée
+
+Cut all the vegetables into small cubes.
+Coupe tous les légumes en petits cubes.
+
+Fry the onion in the oil for 2 minutes, until glassy.
+Fais revenir l’oignon 2 minutes dans l’huile, jusqu’à ce qu’il soit translucide.
+
+Add the garlic, pepper, courgette, beans and corn. Cook for at least 10 minutes and stir often, until tender. Frozen beans need as long as their packet says.
+Ajoute l’ail, le poivron, la courgette, les haricots et le maïs. Cuis au moins 10 minutes en remuant souvent, jusqu’à ce que ce soit tendre. Les haricots surgelés demandent le temps indiqué sur le paquet.
+
+Stir in the sage, salt and pepper.
+Incorpore la sauge, le sel et le poivre.
+
+Side dishes
+Accompagnements
+
+{} out of 5, {} ratings
+{} sur 5, {} avis
+
+Loved by many
+Aimées de tous
+
+Loved by many cooks
+Aimées de beaucoup de cuisiniers
+
+Recipes with the best ratings we could find
+Les recettes les mieux notées que nous ayons trouvées
+
+Recipes that people really made, and rated very highly.
+Des recettes que des gens ont vraiment faites, et très bien notées.
+
+More for dinner
+D’autres idées pour le dîner
+
+By <0>{}</0>
+Par <0>{}</0>
+
+In English
+En anglais
+
+In Spanish
+En espagnol
+
+In German
+En allemand
+
+Why do these open on another site?
+Pourquoi s’ouvrent-elles sur un autre site ?
+
+These recipes belong to the people who made them, so we don't copy them. On their sites you may see adverts and cookies.
+Ces recettes appartiennent à ceux qui les ont créées, donc nous ne les copions pas. Sur leurs sites, il peut y avoir de la publicité et des cookies.
+
+Ratings read on 31 December 2026. They change, and people who like a recipe rate it more often. We have not cooked these ourselves. Check the ingredients for your allergies.
+Notes relevées le 31 décembre 2026. Elles changent, et ceux qui aiment une recette la notent plus souvent. Nous ne les avons pas cuisinées nous-mêmes. Vérifie les ingrédients si tu as des allergies.
+
+Free to use, right here
+Libres d’usage, ici même
+
+Made by the American government and rated by visitors of their site. Their ratings are lower: 3.6 to 4.2 out of 5.
+Créées par le gouvernement américain et notées par les visiteurs de son site. Les notes sont plus basses : de 3,6 à 4,2 sur 5.
+
+Rated by people first
+D’abord celles notées par des gens
+
+Made by <0>{}</0>, part of the American government. Its recipes are free for everyone.
+Créée par <0>{}</0>, qui fait partie du gouvernement américain. Ses recettes sont libres pour tous.
+
+Visitors rated it on MyPlate Kitchen, the government's recipe site, until that closed in January 2026.
+Les visiteurs l’ont notée sur MyPlate Kitchen, le site de recettes du gouvernement, jusqu’à sa fermeture en janvier 2026.
+
+We changed cups to grams, made it for two and wrote the steps in our own words. We have not cooked it ourselves yet.
+Nous avons converti les tasses en grammes, adapté pour deux et réécrit les étapes avec nos mots. Nous ne l’avons pas encore cuisinée nous-mêmes.
+
+See the original on MyPlate.food
+Voir l’original sur MyPlate.food
+
+Written by us, with AI help. Nobody has cooked or rated it yet, so taste as you go and tell us what to improve.
+Écrite par nous, avec l’aide de l’IA. Personne ne l’a encore cuisinée ni notée, alors goûte en chemin et dis-nous quoi améliorer.
+
+Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Les recettes sans note, les plats du monde et leur origine, les ingrédients, temps de cuisson, saisons, conservation, culture, phrases et traductions. Ils viennent de connaissances générales, pas d’une source que nous pouvons nommer, et personne ne les a encore tous vérifiés. Prends-les comme un début.
+
+Recipes with a rating: made by the American government (USDA, NIH and CDC), public domain. Ratings from MyPlate Kitchen, read on MyPlate.food
+Recettes notées : créées par le gouvernement américain (USDA, NIH et CDC), domaine public. Notes de MyPlate Kitchen, lues sur MyPlate.food
+
+Recipes with a rating, free to use
+Recettes notées, libres d’usage
+
+Loved recipes on other sites, only linked
+Recettes aimées sur d’autres sites, seulement en lien
 `;

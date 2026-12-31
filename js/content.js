@@ -1,5 +1,6 @@
-// Recipes, swaps and facts. Recipes were written for this app and still need
-// test-cooking by people: see PLAN.md.
+// Recipes, swaps and facts. The recipes that people rated come first (js/loved-data.js). The others were written
+// for this app with AI help and still need test-cooking by people. Don't add more of those: see AGENTS.md.
+import { RATED } from './loved-data.js';
 
 export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -26,6 +27,7 @@ export const REGIONS = {
 
 // Amounts are for two people. [amount, unit, ingredient]; amount 0 = no number.
 export const RECIPES = [
+  ...RATED,
   { id: 'lentil-soup', has: [], tags: ['pulses', 'soup'], name: 'Red lentil and carrot soup', min: 30, pots: 1, cost: 1, needs: ['carrots'], look: 'orange', allergens: 'None in the basic recipe. Check your stock cube for celery.',
     items: [[150, 'g', 'red lentils'], [3, '', 'carrots'], [1, '', 'onion'], [2, 'cloves', 'garlic'], [1, 'tsp', 'ground cumin'], [800, 'ml', 'vegetable stock'], [1, 'tbsp', 'oil'], [0, '', 'lemon juice and salt']],
     steps: ['Chop the onion, garlic and carrots. Fry gently in the oil for 5 minutes.', 'Stir in the cumin for half a minute, until it smells warm.', 'Rinse the lentils and add them with the stock. Simmer for 15 to 20 minutes, until everything is soft.', 'Blend, or leave it chunky. Finish with lemon juice and salt.'] },

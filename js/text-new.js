@@ -5947,4 +5947,532 @@ Trag einen fehlenden Ort zum Essen bei OpenStreetMap ein
 Anyone who likes to walk
 Iedereen die graag wandelt
 Alle, die gern spazieren gehen
+
+Spring vegetables from the pan
+Lentegroenten uit de pan
+Frühlingsgemüse aus der Pfanne
+
+small new potatoes
+kleine nieuwe aardappels
+kleine neue Kartoffeln
+
+sugar snap peas
+sugarsnaps
+Zuckerschoten
+
+a pinch of dried dill, salt and pepper
+een snuf gedroogde dille, zout en peper
+eine Prise getrockneter Dill, Salz und Pfeffer
+
+Cut the potatoes and carrots small, and the asparagus and radishes into bites. Slice the onion.
+Snijd de aardappels en wortels klein, en de asperges en radijsjes in hapklare stukken. Snijd de ui in ringen.
+Schneide die Kartoffeln und Karotten klein, den Spargel und die Radieschen in Happen. Schneide die Zwiebel in Ringe.
+
+Fry the onion in the oil for 2 minutes. Add the chopped garlic for 1 minute more.
+Bak de ui 2 minuten in de olie. Bak de gehakte knoflook nog 1 minuut mee.
+Brate die Zwiebel 2 Minuten im Öl. Gib den gehackten Knoblauch für 1 weitere Minute dazu.
+
+Add the potatoes and carrots. Put the lid on, turn the heat down and cook until almost tender. Small pieces need about 4 minutes. Is it getting brown? Add a spoonful of water.
+Doe de aardappels en wortels erbij. Leg het deksel erop, zet het vuur laag en gaar tot ze bijna zacht zijn. Kleine stukjes hebben ongeveer 4 minuten nodig. Wordt het bruin? Doe er een lepel water bij.
+Gib die Kartoffeln und Karotten dazu. Deckel drauf, Hitze herunterdrehen und garen, bis sie fast weich sind. Kleine Stücke brauchen etwa 4 Minuten. Wird es braun? Gib einen Löffel Wasser dazu.
+
+Add the asparagus, sugar snaps, radishes, dill, salt and pepper. Stir often for about 4 minutes, until everything is just tender. Eat right away.
+Doe de asperges, sugarsnaps, radijsjes, dille, zout en peper erbij. Roer ongeveer 4 minuten vaak, tot alles net gaar is. Eet het meteen.
+Gib Spargel, Zuckerschoten, Radieschen, Dill, Salz und Pfeffer dazu. Rühre etwa 4 Minuten lang oft um, bis alles gerade gar ist. Iss es sofort.
+
+New Orleans red beans
+Rode bonen uit New Orleans
+Rote Bohnen aus New Orleans
+
+Celery.
+Selderij.
+Sellerie.
+
+We added the soaking and the hard boil, because that is safer.
+Het weken en hard koken hebben wij toegevoegd, omdat dat veiliger is.
+Das Einweichen und das kräftige Kochen haben wir ergänzt, weil es sicherer ist.
+
+dried red kidney beans
+gedroogde rode kidneybonen
+getrocknete rote Kidneybohnen
+
+bay leaf
+laurierblad
+Lorbeerblatt
+
+green pepper
+groene paprika
+grüne Paprika
+
+chopped parsley
+gehakte peterselie
+gehackte Petersilie
+
+dried thyme
+gedroogde tijm
+getrockneter Thymian
+
+salt and pepper
+zout en peper
+Salz und Pfeffer
+
+cooked rice, to serve
+gekookte rijst, voor erbij
+gekochter Reis, zum Servieren
+
+Soak the beans overnight in plenty of water. Throw that water away and rinse them.
+Week de bonen een nacht in ruim water. Gooi dat water weg en spoel ze af.
+Weiche die Bohnen über Nacht in viel Wasser ein. Gieße das Wasser weg und spüle sie ab.
+
+Bring the beans to the boil in the fresh water and let them boil hard for 30 minutes. Never skip this: beans that are not cooked through can make you ill.
+Breng de bonen aan de kook in het verse water en laat ze 30 minuten hard koken. Sla dit nooit over: van bonen die niet gaar zijn, kun je ziek worden.
+Bring die Bohnen im frischen Wasser zum Kochen und lass sie 30 Minuten kräftig kochen. Lass das nie aus: Bohnen, die nicht durchgegart sind, können krank machen.
+
+Add the chopped onion and celery and the bay leaf. Simmer with the lid on for 1 to 1.5 hours, until the beans are completely soft. Add water when it gets dry.
+Doe de gehakte ui en selderij en het laurierblad erbij. Laat 1 tot 1,5 uur pruttelen met het deksel erop, tot de bonen helemaal zacht zijn. Voeg water toe als het droog wordt.
+Gib die gehackte Zwiebel, den Sellerie und das Lorbeerblatt dazu. Lass alles zugedeckt 1 bis 1,5 Stunden köcheln, bis die Bohnen ganz weich sind. Gib Wasser dazu, wenn es trocken wird.
+
+Crush some of the beans against the side of the pan.
+Plet een deel van de bonen tegen de rand van de pan.
+Zerdrücke einen Teil der Bohnen am Topfrand.
+
+Stir in the chopped green pepper, garlic, parsley, thyme, salt and pepper. Simmer without the lid for 30 minutes, until creamy. Take out the bay leaf and serve with rice.
+Roer de gehakte groene paprika, knoflook, peterselie, tijm, zout en peper erdoor. Laat 30 minuten pruttelen zonder deksel, tot het romig is. Haal het laurierblad eruit en eet het met rijst.
+Rühre die gehackte grüne Paprika, Knoblauch, Petersilie, Thymian, Salz und Pfeffer unter. Lass es ohne Deckel 30 Minuten köcheln, bis es cremig ist. Nimm das Lorbeerblatt heraus und iss es mit Reis.
+
+Soft cabbage with onion and caraway
+Zachte kool met ui en karwij
+Weicher Kohl mit Zwiebel und Kümmel
+
+caraway seeds
+karwijzaad
+Kümmel
+
+Slice the onion and the cabbage.
+Snijd de ui en de kool in repen.
+Schneide die Zwiebel und den Kohl in Streifen.
+
+Fry the onion in the oil on medium heat for 5 to 6 minutes, until light brown.
+Bak de ui 5 tot 6 minuten in de olie op middelhoog vuur, tot hij lichtbruin is.
+Brate die Zwiebel bei mittlerer Hitze 5 bis 6 Minuten im Öl, bis sie hellbraun ist.
+
+Add the cabbage, caraway, salt and pepper. Cook for 30 minutes and stir now and then, until soft and sweet. Add a spoonful of water if it sticks.
+Doe de kool, karwij, zout en peper erbij. Bak 30 minuten en roer af en toe, tot de kool zacht en zoet is. Plakt het? Doe er een lepel water bij.
+Gib Kohl, Kümmel, Salz und Pfeffer dazu. Gare alles 30 Minuten und rühre ab und zu um, bis der Kohl weich und süß ist. Klebt es an? Gib einen Löffel Wasser dazu.
+
+Curtido, cabbage salad from El Salvador
+Curtido, koolsalade uit El Salvador
+Curtido, Krautsalat aus El Salvador
+
+a pinch of dried oregano, sugar and salt
+een snuf gedroogde oregano, suiker en zout
+eine Prise getrockneter Oregano, Zucker und Salz
+
+chilli flakes, if you like
+chilivlokken, als je wilt
+Chiliflocken, wenn du magst
+
+Chop the cabbage. Pour boiling water over it, wait 1 minute and drain it well.
+Hak de kool. Giet er kokend water over, wacht 1 minuut en laat hem goed uitlekken.
+Hacke den Kohl. Übergieße ihn mit kochendem Wasser, warte 1 Minute und lass ihn gut abtropfen.
+
+Grate the carrot and slice the onion thinly.
+Rasp de wortel en snijd de ui in dunne ringen.
+Reibe die Karotte und schneide die Zwiebel in dünne Ringe.
+
+Mix everything with the vinegar, water, oil, oregano, sugar, salt and chilli.
+Meng alles met de azijn, het water, de olie, oregano, suiker, zout en chili.
+Mische alles mit Essig, Wasser, Öl, Oregano, Zucker, Salz und Chili.
+
+Leave it in the fridge for at least 2 hours. It gets better with time.
+Zet het minstens 2 uur in de koelkast. Het wordt lekkerder met de tijd.
+Stell ihn mindestens 2 Stunden in den Kühlschrank. Mit der Zeit wird er besser.
+
+Mushrooms stuffed with chickpeas and herbs
+Champignons gevuld met kikkererwten en kruiden
+Champignons, gefüllt mit Kichererbsen und Kräutern
+
+Breadcrumbs (wheat, and some hold milk). Dried tomatoes can hold sulphites.
+Paneermeel (tarwe, en soms zit er melk in). In gedroogde tomaten kan sulfiet zitten.
+Paniermehl (Weizen, manche enthalten Milch). Getrocknete Tomaten können Sulfite enthalten.
+
+large mushrooms
+grote champignons
+große Champignons
+
+mixed dried herbs: parsley, sage, rosemary, thyme
+gemengde gedroogde kruiden: peterselie, salie, rozemarijn, tijm
+gemischte getrocknete Kräuter: Petersilie, Salbei, Rosmarin, Thymian
+
+vegan breadcrumbs
+vegan paneermeel
+veganes Paniermehl
+
+dried tomatoes
+gedroogde tomaten
+getrocknete Tomaten
+
+cooked chickpeas
+gekookte kikkererwten
+gekochte Kichererbsen
+
+Heat the oven to 190 °C. Wipe the mushrooms and take out the stems. Put the caps in the oven for 10 minutes, open side down.
+Verwarm de oven op 190 °C. Veeg de champignons schoon en haal de steeltjes eruit. Zet de hoedjes 10 minuten in de oven, met de open kant naar beneden.
+Heize den Ofen auf 190 °C vor. Wische die Champignons ab und löse die Stiele heraus. Gib die Hüte 10 Minuten in den Ofen, offene Seite nach unten.
+
+Chop the garlic, onion, stems and dried tomatoes small.
+Hak de knoflook, ui, steeltjes en gedroogde tomaten klein.
+Hacke Knoblauch, Zwiebel, Stiele und getrocknete Tomaten klein.
+
+Fry the garlic and onion in a third of the oil until soft. Add the herbs for the last minute.
+Bak de knoflook en ui zacht in een derde van de olie. Bak de kruiden de laatste minuut mee.
+Brate Knoblauch und Zwiebel in einem Drittel des Öls weich. Gib in der letzten Minute die Kräuter dazu.
+
+Mash the stems and chickpeas in a bowl. Mix in everything else.
+Prak de steeltjes en kikkererwten in een kom. Meng al het andere erdoor.
+Zerdrücke Stiele und Kichererbsen in einer Schüssel. Mische alles andere darunter.
+
+Fill the caps and bake them for 15 to 18 minutes, until golden brown.
+Vul de hoedjes en bak ze 15 tot 18 minuten, tot ze goudbruin zijn.
+Fülle die Hüte und backe sie 15 bis 18 Minuten goldbraun.
+
+Crusty rice with tofu and vegetables
+Knapperige rijst met tofu en groenten
+Knuspriger Reis mit Tofu und Gemüse
+
+We say to cool the rice quickly, because warm rice that stands around can make you ill.
+Wij zeggen erbij dat de rijst snel moet afkoelen, want van warme rijst die blijft staan, kun je ziek worden.
+Wir sagen dazu, den Reis schnell abzukühlen, denn warmer Reis, der herumsteht, kann krank machen.
+
+brown rice
+zilvervliesrijst
+Naturreis
+
+frozen sweetcorn
+mais uit de vriezer
+Mais aus dem Gefrierfach
+
+frozen peas
+doperwten uit de vriezer
+Erbsen aus dem Gefrierfach
+
+a few basil leaves
+een paar blaadjes basilicum
+ein paar Basilikumblätter
+
+Cook the rice as the packet says. Spread it on a plate so it cools quickly and dries a little.
+Kook de rijst zoals op het pak staat. Spreid hem uit op een bord, zodat hij snel afkoelt en wat opdroogt.
+Koche den Reis nach Packungsangabe. Verteile ihn auf einem Teller, damit er schnell abkühlt und etwas trocknet.
+
+Crumble the tofu. Slice the spring onions, white and green, and grate the carrot.
+Verkruimel de tofu. Snijd de lente-uitjes, wit en groen, in ringetjes en rasp de wortel.
+Zerbrösle den Tofu. Schneide die Frühlingszwiebeln, Weiß und Grün, in Ringe und reibe die Karotte.
+
+Mix the tofu with the vegetables, the basil and some salt. Then mix in the cold rice.
+Meng de tofu met de groenten, het basilicum en wat zout. Meng daarna de koude rijst erdoor.
+Mische den Tofu mit dem Gemüse, dem Basilikum und etwas Salz. Mische dann den kalten Reis darunter.
+
+Heat the oil in a wide pan. Press the rice flat in it, put the lid on and cook on low heat for 10 minutes.
+Verhit de olie in een brede pan. Druk de rijst er plat in, leg het deksel erop en bak 10 minuten op laag vuur.
+Erhitze das Öl in einer weiten Pfanne. Drücke den Reis darin flach, Deckel drauf und 10 Minuten bei kleiner Hitze braten.
+
+Press again, then turn the rice over in pieces. Cook for up to 20 minutes more, until you have crisp golden chunks and everything is hot.
+Druk nog eens aan en keer de rijst dan in stukken om. Bak nog tot 20 minuten, tot je knapperige gouden brokken hebt en alles heet is.
+Drücke noch einmal an und wende den Reis dann in Stücken. Brate bis zu 20 Minuten weiter, bis du knusprige goldene Stücke hast und alles heiß ist.
+
+Lemon potatoes from the oven
+Citroenaardappels uit de oven
+Zitronenkartoffeln aus dem Ofen
+
+Heat the oven to 190 °C. Peel the potatoes and cut them into cubes of 2 to 3 cm.
+Verwarm de oven op 190 °C. Schil de aardappels en snijd ze in blokjes van 2 tot 3 cm.
+Heize den Ofen auf 190 °C vor. Schäle die Kartoffeln und schneide sie in Würfel von 2 bis 3 cm.
+
+Mix the lemon juice, chopped garlic and oil. Keep half a spoonful apart.
+Meng het citroensap, de gehakte knoflook en de olie. Houd een halve lepel apart.
+Mische Zitronensaft, gehackten Knoblauch und Öl. Stell einen halben Löffel beiseite.
+
+Toss the potatoes in it in an oven dish. Bake for about 30 minutes, until tender.
+Schep de aardappels er in een ovenschaal doorheen. Bak ze ongeveer 30 minuten, tot ze gaar zijn.
+Wende die Kartoffeln darin in einer Ofenform. Backe sie etwa 30 Minuten, bis sie weich sind.
+
+Brush them with the rest of the lemon oil. Eat them warm.
+Bestrijk ze met de rest van de citroenolie. Eet ze warm.
+Bestreiche sie mit dem restlichen Zitronenöl. Iss sie warm.
+
+Red beans and rice with avocado
+Rode bonen en rijst met avocado
+Rote Bohnen und Reis mit Avocado
+
+kidney beans
+kidneybonen
+Kidneybohnen
+
+a pinch of ground cumin and salt
+een snuf gemalen komijn en zout
+eine Prise gemahlener Kreuzkümmel und Salz
+
+fresh coriander, if you like
+verse koriander, als je wilt
+frischer Koriander, wenn du magst
+
+Cook the rice as the packet says. Brown rice often needs 30 to 45 minutes.
+Kook de rijst zoals op het pak staat. Zilvervliesrijst heeft vaak 30 tot 45 minuten nodig.
+Koche den Reis nach Packungsangabe. Naturreis braucht oft 30 bis 45 Minuten.
+
+Fry the chopped garlic, onion and pepper in the oil with a spoonful of water for about 10 minutes, until golden.
+Bak de gehakte knoflook, ui en paprika met een lepel water ongeveer 10 minuten in de olie, tot ze goudbruin zijn.
+Brate gehackten Knoblauch, Zwiebel und Paprika mit einem Löffel Wasser etwa 10 Minuten im Öl, bis sie goldgelb sind.
+
+Add the chopped tomato, drained beans, cumin, salt and water. Simmer for 20 to 30 minutes, until the beans are very soft.
+Doe de gehakte tomaat, uitgelekte bonen, komijn, zout en water erbij. Laat 20 tot 30 minuten pruttelen, tot de bonen heel zacht zijn.
+Gib gehackte Tomate, abgetropfte Bohnen, Kreuzkümmel, Salz und Wasser dazu. Lass alles 20 bis 30 Minuten köcheln, bis die Bohnen sehr weich sind.
+
+Spoon it over the rice. Top with avocado and coriander.
+Schep het over de rijst. Leg er avocado en koriander op.
+Gib es über den Reis. Avocado und Koriander kommen obendrauf.
+
+Julia's garlicky greens
+Julia’s bladgroente met knoflook
+Julias Blattgemüse mit Knoblauch
+
+collard greens or spring greens
+bladkool of spitskool
+Blattkohl oder Spitzkohl
+
+a pinch of chilli flakes
+een snuf chilivlokken
+eine Prise Chiliflocken
+
+a pinch of dried herbs
+een snuf gedroogde kruiden
+eine Prise getrocknete Kräuter
+
+Cut off the thick stems. Wash the leaves, cut them into bites and let them drip dry. A little water may stay on them.
+Snijd de dikke stelen eraf. Was de bladeren, snijd ze in hapklare stukken en laat ze uitlekken. Er mag wat water aan blijven.
+Schneide die dicken Stiele ab. Wasche die Blätter, schneide sie in Happen und lass sie abtropfen. Etwas Wasser darf daran bleiben.
+
+Heat the oil in a wide pan on high heat. Turn the leaves in it for 1 minute.
+Verhit de olie in een brede pan op hoog vuur. Schep de bladeren er 1 minuut in om.
+Erhitze das Öl in einer weiten Pfanne bei großer Hitze. Wende die Blätter 1 Minute darin.
+
+Add the chopped garlic, chilli and herbs. Put the lid on until the leaves are half as high.
+Doe de gehakte knoflook, chili en kruiden erbij. Leg het deksel erop tot de bladeren half zo hoog zijn.
+Gib gehackten Knoblauch, Chili und Kräuter dazu. Deckel drauf, bis die Blätter auf die Hälfte zusammengefallen sind.
+
+Turn the heat down and let them steam until tender.
+Zet het vuur laag en laat ze gaar stomen.
+Dreh die Hitze herunter und lass sie weich dämpfen.
+
+Potato cakes from leftover mash
+Aardappelkoekjes van overgebleven puree
+Kartoffelküchlein aus übrigem Püree
+
+Wheat. Mash from a packet can hold milk or sulphites.
+Tarwe. In puree uit een pakje kan melk of sulfiet zitten.
+Weizen. Püree aus der Packung kann Milch oder Sulfite enthalten.
+
+plain cold mashed potato
+koude aardappelpuree zonder iets erin
+kaltes Kartoffelpüree ohne Zusätze
+
+Chop the onion very small. Mix it with the mash and the flour.
+Hak de ui heel klein. Meng hem met de puree en de bloem.
+Hacke die Zwiebel sehr klein. Mische sie mit dem Püree und dem Mehl.
+
+Pat it out on a floured board, about 1 cm thick. Cut out rounds with a glass.
+Druk het plat op een plank met bloem, ongeveer 1 cm dik. Steek er rondjes uit met een glas.
+Drücke die Masse auf einem bemehlten Brett etwa 1 cm dick aus. Stich mit einem Glas Kreise aus.
+
+Fry them in the oil on medium heat until both sides are brown. Eat them hot.
+Bak ze in de olie op middelhoog vuur tot beide kanten bruin zijn. Eet ze heet.
+Brate sie im Öl bei mittlerer Hitze, bis beide Seiten braun sind. Iss sie heiß.
+
+Chickpeas with spinach and tomato
+Kikkererwten met spinazie en tomaat
+Kichererbsen mit Spinat und Tomate
+
+frozen spinach
+spinazie uit de vriezer
+Spinat aus dem Gefrierfach
+
+Chop the onion, garlic, celery and carrot. Fry them in the oil for about 15 minutes, until soft and lightly browned.
+Hak de ui, knoflook, selderij en wortel. Bak ze ongeveer 15 minuten in de olie, tot ze zacht en lichtbruin zijn.
+Hacke Zwiebel, Knoblauch, Sellerie und Karotte. Brate sie etwa 15 Minuten im Öl, bis sie weich und leicht gebräunt sind.
+
+Turn up the heat. Add the tomatoes, drained chickpeas and water, and cook for 5 minutes.
+Zet het vuur hoger. Doe de tomaten, uitgelekte kikkererwten en het water erbij en kook 5 minuten.
+Dreh die Hitze hoch. Gib Tomaten, abgetropfte Kichererbsen und Wasser dazu und koche alles 5 Minuten.
+
+Turn the heat down and lay the spinach on top. Lid on for 10 minutes, until it is thawed and hot.
+Zet het vuur laag en leg de spinazie erop. Deksel erop, 10 minuten, tot hij ontdooid en heet is.
+Dreh die Hitze herunter und leg den Spinat obendrauf. Deckel drauf, 10 Minuten, bis er aufgetaut und heiß ist.
+
+Stir in the lemon juice and chilli. Good with rice or quinoa.
+Roer het citroensap en de chili erdoor. Lekker met rijst of quinoa.
+Rühre Zitronensaft und Chili unter. Gut mit Reis oder Quinoa.
+
+Apple and cranberry salad with walnuts
+Salade met appel, cranberry’s en walnoten
+Salat mit Apfel, Cranberrys und Walnüssen
+
+Walnuts. A bought dressing can hold mustard, sulphites or honey.
+Walnoten. In een gekochte dressing kan mosterd, sulfiet of honing zitten.
+Walnüsse. Ein gekauftes Dressing kann Senf, Sulfite oder Honig enthalten.
+
+lettuce
+sla
+Blattsalat
+
+dried cranberries
+gedroogde cranberry’s
+getrocknete Cranberrys
+
+dressing of oil and vinegar
+dressing van olie en azijn
+Dressing aus Öl und Essig
+
+Tear the lettuce. Slice the apple and the spring onion, and chop the walnuts.
+Scheur de sla. Snijd de appel en het lente-uitje in plakjes en hak de walnoten.
+Zupfe den Salat. Schneide Apfel und Frühlingszwiebel in Scheiben und hacke die Walnüsse.
+
+Mix it all in a big bowl with the cranberries.
+Meng alles in een grote kom met de cranberry’s.
+Mische alles in einer großen Schüssel mit den Cranberrys.
+
+Toss with the dressing and eat right away.
+Schep de dressing erdoor en eet meteen.
+Mit dem Dressing mischen und sofort essen.
+
+Autumn succotash with corn and beans
+Herfstsuccotash met mais en bonen
+Herbst-Succotash mit Mais und Bohnen
+
+frozen lima beans, or large white beans from a tin
+limabonen uit de vriezer, of grote witte bonen uit blik
+Limabohnen aus dem Gefrierfach oder weiße Riesenbohnen aus der Dose
+
+dried sage
+gedroogde salie
+getrockneter Salbei
+
+Cut all the vegetables into small cubes.
+Snijd alle groenten in kleine blokjes.
+Schneide das ganze Gemüse in kleine Würfel.
+
+Fry the onion in the oil for 2 minutes, until glassy.
+Bak de ui 2 minuten in de olie, tot hij glazig is.
+Brate die Zwiebel 2 Minuten im Öl, bis sie glasig ist.
+
+Add the garlic, pepper, courgette, beans and corn. Cook for at least 10 minutes and stir often, until tender. Frozen beans need as long as their packet says.
+Doe de knoflook, paprika, courgette, bonen en mais erbij. Bak minstens 10 minuten en roer vaak, tot alles gaar is. Bonen uit de vriezer hebben zo lang nodig als op het pak staat.
+Gib Knoblauch, Paprika, Zucchini, Bohnen und Mais dazu. Gare alles mindestens 10 Minuten und rühre oft um, bis es weich ist. Gefrorene Bohnen brauchen so lange, wie auf der Packung steht.
+
+Stir in the sage, salt and pepper.
+Roer de salie, zout en peper erdoor.
+Rühre Salbei, Salz und Pfeffer unter.
+
+Side dishes
+Bijgerechten
+Beilagen
+
+{} out of 5, {} ratings
+{} van de 5, {} beoordelingen
+{} von 5, {} Bewertungen
+
+Loved by many
+Door velen geliefd
+Von vielen geliebt
+
+Loved by many cooks
+Geliefd bij veel koks
+Bei vielen Köchen beliebt
+
+Recipes with the best ratings we could find
+Recepten met de beste beoordelingen die we konden vinden
+Rezepte mit den besten Bewertungen, die wir finden konnten
+
+Recipes that people really made, and rated very highly.
+Recepten die mensen echt hebben gemaakt, en heel hoog hebben beoordeeld.
+Rezepte, die Menschen wirklich gekocht und sehr gut bewertet haben.
+
+More for dinner
+Meer voor het avondeten
+Mehr fürs Abendessen
+
+By <0>{}</0>
+Van <0>{}</0>
+Von <0>{}</0>
+
+In English
+In het Engels
+Auf Englisch
+
+In Spanish
+In het Spaans
+Auf Spanisch
+
+In German
+In het Duits
+Auf Deutsch
+
+Why do these open on another site?
+Waarom gaan deze open op een andere site?
+Warum öffnen sich diese auf einer anderen Seite?
+
+These recipes belong to the people who made them, so we don't copy them. On their sites you may see adverts and cookies.
+Deze recepten zijn van de mensen die ze hebben gemaakt, dus we nemen ze niet over. Op hun sites kun je reclame en cookies tegenkomen.
+Diese Rezepte gehören den Menschen, die sie gemacht haben, deshalb kopieren wir sie nicht. Auf ihren Seiten kann es Werbung und Cookies geben.
+
+Ratings read on 31 December 2026. They change, and people who like a recipe rate it more often. We have not cooked these ourselves. Check the ingredients for your allergies.
+Beoordelingen gelezen op 31 december 2026. Ze veranderen, en wie een recept lekker vindt, geeft vaker een cijfer. We hebben deze niet zelf gekookt. Kijk bij de ingrediënten of je ergens allergisch voor bent.
+Bewertungen gelesen am 31. Dezember 2026. Sie ändern sich, und wer ein Rezept mag, bewertet es öfter. Wir haben diese nicht selbst gekocht. Prüfe die Zutaten auf deine Allergien.
+
+Free to use, right here
+Vrij te gebruiken, gewoon hier
+Frei nutzbar, gleich hier
+
+Made by the American government and rated by visitors of their site. Their ratings are lower: 3.6 to 4.2 out of 5.
+Gemaakt door de Amerikaanse overheid en beoordeeld door bezoekers van hun site. De cijfers zijn lager: 3,6 tot 4,2 van de 5.
+Von der US-Regierung gemacht und von Besuchern ihrer Seite bewertet. Die Bewertungen sind niedriger: 3,6 bis 4,2 von 5.
+
+Rated by people first
+Eerst wat mensen beoordeelden
+Zuerst, was Menschen bewertet haben
+
+Made by <0>{}</0>, part of the American government. Its recipes are free for everyone.
+Gemaakt door <0>{}</0>, een deel van de Amerikaanse overheid. Die recepten zijn vrij voor iedereen.
+Gemacht von <0>{}</0>, einem Teil der US-Regierung. Diese Rezepte sind frei für alle.
+
+Visitors rated it on MyPlate Kitchen, the government's recipe site, until that closed in January 2026.
+Bezoekers beoordeelden het op MyPlate Kitchen, de receptensite van die overheid, tot die in januari 2026 dichtging.
+Besucher haben es auf MyPlate Kitchen bewertet, der Rezeptseite der Regierung, bis sie im Januar 2026 schloss.
+
+We changed cups to grams, made it for two and wrote the steps in our own words. We have not cooked it ourselves yet.
+We maakten van cups grammen, rekenden het om naar twee personen en schreven de stappen in onze eigen woorden. Zelf hebben we het nog niet gekookt.
+Wir haben Cups in Gramm umgerechnet, es für zwei angepasst und die Schritte in eigenen Worten geschrieben. Selbst gekocht haben wir es noch nicht.
+
+See the original on MyPlate.food
+Bekijk het origineel op MyPlate.food
+Das Original auf MyPlate.food ansehen
+
+Written by us, with AI help. Nobody has cooked or rated it yet, so taste as you go and tell us what to improve.
+Door ons geschreven, met hulp van AI. Niemand heeft het nog gekookt of beoordeeld, dus proef tussendoor en vertel ons wat beter kan.
+Von uns geschrieben, mit KI-Hilfe. Noch niemand hat es gekocht oder bewertet, also probiere zwischendurch und sag uns, was besser werden kann.
+
+Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Recepten zonder beoordeling, de gerechten uit de hele wereld en waar ze vandaan komen, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en niemand heeft ze nog allemaal gecontroleerd. Zie ze als een begin.
+Rezepte ohne Bewertung, die Gerichte aus aller Welt und ihre Herkunft, Zutaten, Kochzeiten, Saison, Lagern, Anbauen, Sätze und Übersetzungen. Sie stammen aus allgemeinem Wissen, nicht aus einer Quelle, die wir nennen können, und noch niemand hat alles geprüft. Nimm sie als Anfang.
+
+Recipes with a rating: made by the American government (USDA, NIH and CDC), public domain. Ratings from MyPlate Kitchen, read on MyPlate.food
+Recepten met een beoordeling: gemaakt door de Amerikaanse overheid (USDA, NIH en CDC), publiek domein. Beoordelingen van MyPlate Kitchen, gelezen op MyPlate.food
+Rezepte mit Bewertung: von der US-Regierung gemacht (USDA, NIH und CDC), gemeinfrei. Bewertungen von MyPlate Kitchen, gelesen auf MyPlate.food
+
+Recipes with a rating, free to use
+Recepten met een beoordeling, vrij te gebruiken
+Rezepte mit Bewertung, frei nutzbar
+
+Loved recipes on other sites, only linked
+Geliefde recepten op andere sites, alleen een link
+Beliebte Rezepte auf anderen Seiten, nur verlinkt
 `;

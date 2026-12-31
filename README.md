@@ -69,6 +69,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/wild.js`, `js/wild-data.js` | Wild food, and the page about allergies and safety |
 | `js/health.js` | Health and protein; the answers are in `js/guide.js` |
 | `js/sources.js` | Where everything comes from |
+| `js/loved.js`, `js/loved-data.js` | Recipes that people made and rated: free ones in full, others as a link |
 | `js/learned.js` | What we learned from other groups, and small jobs |
 | `js/who.js` | Who can see what, for every screen |
 | `js/text-es.js`, `js/text-fr.js` | The same lines in Spanish and French, loaded only when chosen |

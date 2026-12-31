@@ -45,3 +45,15 @@ test('we name who we learned from, and every link leads somewhere', async () => 
   const there = (to) => (to.startsWith('plan-') ? LIST.some((p) => p.id === to.slice(5)) : Object.hasOwn(SCREENS, to));
   for (const x of LEARNED) { assert.match(x.src, /^https:/); whole(x.does, x.who); whole(x.made, x.who); assert.ok(there(x.to), x.to); } for (const [, , min, to] of JOBS) { assert.ok(min > 0); assert.ok(there(to), to); } assert.ok(EVENTS.includes('left') && EVENTS.includes('animals'));
 });
+test('recipes with a rating name their maker, their licence holds and they come first', async () => {
+  const { RATED, LOVED, KINDS, ratedPage } = await import('../js/loved-data.js'), { RECIPES } = await import('../js/content.js'), { ALL_SOURCES } = await import('../js/sources.js'), { rank } = await import('../js/planner.js');
+  assert.deepEqual(RECIPES.slice(0, RATED.length), RATED); assert.equal(new Set(RECIPES.map((r) => r.id)).size, RECIPES.length);
+  for (const r of RATED) {
+    const [stars, votes, who, page] = r.rated; assert.ok(stars >= 3.5 && stars <= 5 && votes >= 40, r.id); assert.match(page, /^[a-z0-9-]+$/); assert.ok(ALL_SOURCES.has(ratedPage(r)));
+    assert.match(who, /^(USDA|National|Centers for Disease)/, `${r.id}: only works of the US government itself are free`);
+    if (r.items.some((i) => /^dried .*beans/.test(i[2]))) assert.match(r.steps.join(' '), /overnight.*Throw that water away.*boil hard for 30 minutes/, r.id);
+  }
+  for (const [name, by, stars, votes, url, lang, kind] of LOVED) { assert.ok(name && by && KINDS[kind] && ALL_SOURCES.has(url), name); assert.ok(stars >= 4.9 && stars <= 5 && votes >= (lang === 'en' ? 100 : 30), name); }
+  const [first] = rank({ wants: [], avoid: [], month: 11, region: 'other' }, () => 0); assert.ok(first.rated);
+  assert.ok(!rank({ wants: [], avoid: [], month: 5, region: 'nw' }).some((r) => r.tags.includes('side')));
+});
