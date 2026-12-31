@@ -1,6 +1,11 @@
 // The database: one SQLite file, built into Node. No packages needed.
 import { DatabaseSync } from 'node:sqlite';
 
+// sign: the key people sign posts with. aka and moved: where an account came from or went. fediok: the team said yes, fedi: the writer turned it on.
+const WORDS = "TEXT NOT NULL DEFAULT ''", COUNT = "INTEGER NOT NULL DEFAULT 0";
+const COLUMNS = [['users', 'sign', WORDS], ['users', 'aka', WORDS], ['users', 'moved', WORDS], ['users', 'fediok', COUNT], ['users', 'fedi', COUNT], ['users', 'fedireplies', WORDS],
+  ['posts', 'sig', WORDS], ['posts', 'signer', WORDS], ['posts', 'fedi', COUNT], ['posts', 'old', COUNT], ['photos', 'sum', WORDS]];
+
 export function openDb(file = ':memory:') {
   const db = new DatabaseSync(file);
   db.exec(`
@@ -33,6 +38,21 @@ export function openDb(file = ':memory:') {
     CREATE TABLE IF NOT EXISTS reports(user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, target TEXT NOT NULL, reason TEXT NOT NULL, created INTEGER NOT NULL, done INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user, target)) STRICT, WITHOUT ROWID;
     CREATE INDEX IF NOT EXISTS reports_target ON reports(target, done);
     CREATE TABLE IF NOT EXISTS ballots(post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, choice TEXT NOT NULL, PRIMARY KEY(post, user)) STRICT, WITHOUT ROWID;
+  `);
+  // Newer columns, also for a database that already exists.
+  const has = (t, c) => db.prepare(`SELECT 1 FROM pragma_table_info('${t}') WHERE name = ?`).get(c);
+  for (const [t, c, how] of COLUMNS) if (!has(t, c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} ${how}`);
+  db.exec(`
+    CREATE TABLE IF NOT EXISTS fkeys(user TEXT PRIMARY KEY, pub TEXT NOT NULL, priv TEXT NOT NULL, actor TEXT NOT NULL, created INTEGER NOT NULL) STRICT;
+    CREATE TABLE IF NOT EXISTS followers(user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, actor TEXT NOT NULL, inbox TEXT NOT NULL, shared TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(user, actor)) STRICT, WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS likes(post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, actor TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(post, actor)) STRICT, WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS away(id TEXT PRIMARY KEY, uri TEXT UNIQUE NOT NULL, post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, actor TEXT NOT NULL, name TEXT NOT NULL, address TEXT NOT NULL, url TEXT NOT NULL, body TEXT NOT NULL, created INTEGER NOT NULL, ok INTEGER NOT NULL DEFAULT 0, hidden TEXT NOT NULL DEFAULT '', checked INTEGER NOT NULL DEFAULT 0) STRICT;
+    CREATE INDEX IF NOT EXISTS away_post ON away(post, ok, created);
+    CREATE INDEX IF NOT EXISTS away_actor ON away(actor, created);
+    CREATE TABLE IF NOT EXISTS awaypeople(user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, actor TEXT NOT NULL, address TEXT NOT NULL, say TEXT NOT NULL, PRIMARY KEY(user, actor)) STRICT, WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS hosts(host TEXT PRIMARY KEY, why TEXT NOT NULL, created INTEGER NOT NULL) STRICT;
+    CREATE TABLE IF NOT EXISTS outq(id TEXT PRIMARY KEY, user TEXT NOT NULL, inbox TEXT NOT NULL, body TEXT NOT NULL, tries INTEGER NOT NULL, due INTEGER NOT NULL) STRICT;
+    CREATE INDEX IF NOT EXISTS outq_due ON outq(due);
   `);
   const known = new Map();
   const q = (sql) => { let s = known.get(sql); if (!s) known.set(sql, s = db.prepare(sql)); return s; };

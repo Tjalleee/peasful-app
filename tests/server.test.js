@@ -94,7 +94,7 @@ test('one vote per person, for posts and answers, and the writer gets one Ripe',
 test('a profile shows points and a badge people can hide, and nothing private', () => {
   const { db, ask, person } = setup(), u = person('Mira'), quiet = person();
   db.run('UPDATE users SET supporter = 1 WHERE id = ?', u.id); assert.equal(ask(null, 'GET', `/people/${u.id}`).supporter, true); ask(u, 'POST', '/account/badge', { on: false }); const p = ask(null, 'GET', `/people/${u.id}`); assert.equal(p.supporter, false);
-  assert.deepEqual(Object.keys(p).sort(), ['created', 'handle', 'id', 'name', 'points', 'posts', 'pub', 'show', 'supporter', 'team', 'words']); refuses(() => ask(null, 'GET', `/people/${quiet.id}`), 'not-found');
+  assert.deepEqual(Object.keys(p).sort(), ['address', 'created', 'handle', 'id', 'moved', 'name', 'points', 'posts', 'pub', 'show', 'sign', 'supporter', 'team', 'words']); refuses(() => ask(null, 'GET', `/people/${quiet.id}`), 'not-found');
 });
 
 test('a plain vote: one person, one vote, and no peeking', () => {

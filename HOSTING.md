@@ -11,8 +11,8 @@ bunny.net is a European company (Slovenia). We need its **Magic Containers**: th
 3. **One region, one copy per app.** Choose a single region in the EU, and set both the smallest and the largest number of copies to 1. This matters most: every extra copy gets its own empty database. For a second place, make a second app: see below.
 4. **Container:** registry GitHub, image `tjalleee/peasful-app`, the tag from step 1.
 5. **Volume:** 5 GB on `/data`. Without it, everything is gone after a restart.
-6. **Endpoint:** CDN, container port `8090`. Turn caching off for `/api/*`.
-7. **Settings:** `TRUST_PROXY=1`, plus the backup settings below.
+6. **Endpoint:** CDN, container port `8090`. Turn caching off for `/api/*`, `/u/*`, `/p/*`, `/actor`, `/nodeinfo/*` and `/.well-known/*`. The same address gives people a page and other servers data, so a cache would mix them up.
+7. **Settings:** `TRUST_PROXY=1`, `DOMAIN=peasful.org`, plus the backup settings below.
 8. **Check the visitors.** Open `/api/where` on your phone without wifi and on your computer. You must see two different addresses, your own ones. If not, set `IP_HEADER` to the header in which bunny.net sends the visitor's address. Otherwise one person can block everyone.
 9. Make an account in the app, copy the account number from My account, and put it in `TEAM`. Restart.
 

@@ -37,6 +37,8 @@ There is no email or phone number in an account. The account opens with a key of
 | `DATA` | The database file | `data/peasful.db` |
 | `PORT`, `HOST` | Where it listens | `8090`, `127.0.0.1` |
 | `TRUST_PROXY` | `1` if exactly one proxy, such as Caddy, sits in front. Otherwise all visitors look like one | off |
+| `DOMAIN` | The name behind every address, such as `peasful.org`. Choose it before the first account, because people can't change it later | none |
+| `FEDIVERSE` | `1` connects to Mastodon and other servers. Needs `DOMAIN`, and the server has to answer on `https://` at that name | off |
 | `ROLE`, `MIRROR_URL`, `MIRROR_KEY` | A second server in another place that follows the first: see [HOSTING.md](../HOSTING.md) | one server |
 | `SITE`, `LETTER_KEY`, `LETTER_SECRET`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USER`, `MAIL_PASSWORD`, `MAIL_FROM` | The newsletter. All of them, or it stays off | off |
 | `CONTACT` | A mail address for Apple, Google and Mozilla when phone messages go wrong | none |
@@ -53,6 +55,24 @@ node server/main.mjs team <account number>      # may look at reports, answer id
 node server/main.mjs not-team <account number>
 node server/main.mjs backup backup.db           # safe while it runs
 ```
+
+## The Fediverse
+
+Off until you set `FEDIVERSE=1`. Then three people have to say yes before anything leaves: the team for the writer (`node server/main.mjs fediverse <number>`, or the button on their profile), the writer, and the writer again for each post.
+
+- **What goes out:** public everyday posts, questions, recipes, challenges and events. A peaceful action is asked about once more.
+- **What comes in:** followers, likes, and public answers to those posts. An answer waits until the writer says yes. Private messages are thrown away unread. We never collect other people's posts.
+- **Deleting:** we ask other servers to delete too. We can't make them.
+- **Blocking:** the team can block a server on the Reports page. A writer can block a person.
+- **Safe requests:** the server only fetches `https` addresses outside its own network, follows no redirects, and stops after 256 KB.
+
+Tested with [Fedify](https://fedify.dev/), an independent library: it reads our profiles and posts and accepts our signatures, and we accept theirs. Not yet tested with a real Mastodon server. Outgoing and incoming messages use the older HTTP signatures (draft-cavage), which Mastodon still accepts. The newer RFC 9421 is on the list.
+
+## Moving, signatures and photos
+
+- A public post is signed on the phone. Every reader's phone checks it. The code is in `js/signed.js`.
+- **My account, Move** packs one file. On the new server, posts are only taken over if the same key signed them. They appear on the profile, not in the news.
+- Photos for friends are deleted after 30 days (`photoDays` in `server/api.mjs`). Phones of friends keep a locked copy.
 
 ## The newsletter
 

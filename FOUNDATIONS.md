@@ -40,7 +40,7 @@ What Peasful adds: the plant-based rule, the welcome for newcomers, swaps, seaso
 People should never have to choose a server or learn a new word. So:
 
 1. **One Peasful**, one address, one set of rules. That is all most people ever see.
-2. **Connected later, by choice.** Someone on Mastodon could follow a cook on Peasful. We decide which servers we connect with.
+2. **Connected, by choice.** Someone on Mastodon can follow a cook on Peasful, if that cook wants it. Built with ActivityPub, not online yet. The team can block a server.
 3. **Always free to leave.** You can take your recipes and followers list with you.
 
 This replaces the earlier idea of many small letterboxes as the starting point. That design stays on the shelf for private posts.

@@ -11,7 +11,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
 const OPEN = /^(index\.html|manifest\.webmanifest|sw\.js|(js|css|icons|fonts)\/[a-z0-9.-]+|site\/(index\.html|fonts\/[a-z0-9.-]+))$/;
 const SAFE = { 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'x-frame-options': 'DENY', 'permissions-policy': 'camera=(), microphone=(), geolocation=()', 'strict-transport-security': 'max-age=31536000' };
 
-export function createWeb(api, { origins = [], proxy = false, ipHeader = 'x-forwarded-for', perMinute = 300, accountsPerDay = 30, log = console.error, mirror = null, follower = null, letter = null } = {}) {
+export function createWeb(api, { origins = [], proxy = false, ipHeader = 'x-forwarded-for', perMinute = 300, accountsPerDay = 30, log = console.error, mirror = null, follower = null, letter = null, fedi = null } = {}) {
   // Addresses are only counted, as a fingerprint that changes every day. They are never written down.
   let salt = randomBytes(16), counts = new Map(), days = new Map(), tries = new Map();
   const minute = setInterval(() => { counts = new Map(); }, 60000), day = setInterval(() => { salt = randomBytes(16); days = new Map(); try { api.tidy(); } catch (e) { log(e); } }, 86400000);
@@ -42,6 +42,15 @@ export function createWeb(api, { origins = [], proxy = false, ipHeader = 'x-forw
     const json = (status, value) => { const text = JSON.stringify(value), zip = text.length > 1500 && /\bgzip\b/.test(req.headers['accept-encoding'] ?? ''); res.writeHead(status, { ...SAFE, ...cors, 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...(zip ? { 'content-encoding': 'gzip' } : {}) }).end(zip ? gzipSync(text) : text); };
     try {
       const url = new URL(req.url, 'http://x');
+      if (fedi) {
+        // Other servers come through this door. They can knock often, but not without end.
+        if (req.method === 'POST' && fedi.isInbox(url.pathname)) {
+          if (follower) { res.writeHead(503, { ...SAFE, 'retry-after': '600' }).end(); return; } // they try again later
+          const at = (proxy && String(req.headers[ipHeader] ?? '').split(',').at(-1).trim()) || req.socket.remoteAddress; if (add(counts, `f${createHash('sha256').update(salt).update(at).digest('base64').slice(0, 16)}`, 600)) throw new Refused(429, 'slow-down');
+          res.writeHead(await fedi.take({ method: 'POST', path: url.pathname + url.search, headers: req.headers, raw: await readRaw(req, 262144) }), SAFE).end(); return;
+        }
+        if (['GET', 'HEAD'].includes(req.method)) { const r = fedi.look(url.pathname, url.searchParams, req.headers.accept); if (r) { if (r.to) res.writeHead(r.status, { ...SAFE, location: r.to, vary: 'Accept' }).end(); else res.writeHead(r.status, { ...SAFE, 'content-type': r.type, vary: 'Accept', 'cache-control': 'max-age=180', 'access-control-allow-origin': '*' }).end(req.method === 'HEAD' ? undefined : JSON.stringify(r.value)); return; } }
+      }
       if (!url.pathname.startsWith('/api/')) {
         if (!['GET', 'HEAD'].includes(req.method)) { json(405, { error: 'not-allowed' }); return; }
         const path = url.pathname === '/' ? 'index.html' : url.pathname === '/site/' ? 'site/index.html' : url.pathname === '/letter' ? '' : normalize(decodeURIComponent(url.pathname)).split(sep).join('/').slice(1);

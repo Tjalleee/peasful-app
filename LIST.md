@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 30 December 2026: **147 done, 84 an AI tool can do, 48 that need a person.**
+What we want to do, in one list. Status on 30 December 2026: **155 done, 87 an AI tool can do, 51 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -335,3 +335,20 @@ The food guide, made to be corrected by everyone. It is written with AI help and
 - [ ] 276. **Person:** Cooks from each region check the dishes
 - [ ] 277. Events that repeat every week or month
 - [ ] 278. Ask people whether they want groups
+
+## Added in version 0.27.0
+
+- [x] 279. Everyday posts start with friends, helpful things start public
+- [x] 280. Full addresses, such as `@mira@peasful.org`
+- [x] 281. Signed public posts, checked on every phone
+- [x] 282. A moving box, to take your account to another Peasful server
+- [x] 283. Photos for friends leave the server after 30 days, and friends keep a copy
+- [x] 284. The Fediverse: followers, likes and answers from Mastodon and other servers
+- [x] 285. Answers from outside wait for the writer
+- [x] 286. Block a server
+- [ ] 287. Friends across Peasful servers
+- [ ] 288. Private messages with MLS, once that standard is finished
+- [ ] 289. The newer signatures for the Fediverse (RFC 9421)
+- [ ] 290. **Person:** Follow a Peasful account from a real Mastodon account, before opening it to writers
+- [ ] 291. **Person:** Point peasful.org at the server
+- [ ] 292. **Person:** Let an outside expert check the locks, signatures and the Fediverse door

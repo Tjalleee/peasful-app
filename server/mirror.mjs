@@ -4,7 +4,7 @@
 import { createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
 
-const TABLES = ['users', 'copies', 'rooms', 'posts', 'replies', 'votes', 'photos', 'seats', 'pushes', 'settings', 'friends', 'boxes', 'reports', 'ballots', 'letters'];
+const TABLES = ['users', 'copies', 'rooms', 'posts', 'replies', 'votes', 'photos', 'seats', 'pushes', 'settings', 'friends', 'boxes', 'reports', 'ballots', 'letters', 'fkeys', 'followers', 'likes', 'away', 'awaypeople', 'hosts', 'outq'];
 const pack = (v) => gzipSync(JSON.stringify(v, (_, x) => (x instanceof Uint8Array ? { $b: Buffer.from(x).toString('base64') } : x?.type === 'Buffer' ? { $b: Buffer.from(x.data).toString('base64') } : x)));
 const unpack = (b) => JSON.parse(gunzipSync(b, { maxOutputLength: 2 ** 30 }), (_, x) => (x && typeof x === 'object' && typeof x.$b === 'string' ? Buffer.from(x.$b, 'base64') : x));
 export const signed = (key, at, body) => createHmac('sha256', key).update(`${at}.`).update(body).digest('hex');

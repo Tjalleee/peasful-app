@@ -16,7 +16,7 @@ The seven core values in `GOVERNANCE.md` come before any feature. If a task clas
 
 ## Rules for the code
 
-- Add no dependencies, trackers, outside fonts or outside requests. The only requests are in `js/net.js`, to our own server and only when one is set, in `js/places.js`, after the person presses Search, and in `js/library.js`, when the person searches or opens a free recipe.
+- Add no dependencies, trackers, outside fonts or outside requests. The only requests are in `js/net.js`, to our own server and only when one is set, in `js/places.js`, after the person presses Search, and in `js/library.js`, when the person searches or opens a free recipe. On the server: phone messages, mail, the backup, the second server, and `server/fediverse.mjs`, only for posts whose writer turned it on.
 - Escape everything that goes into HTML with `h()`. Data from links, backups and maps is untrusted.
 - Everything saved passes through `clean()` in `js/store.js`. New fields need a safe default there, and old saved data must keep working.
 - If something new leaves the phone, update the privacy screen in `js/app.js` in the same change.

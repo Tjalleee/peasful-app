@@ -38,7 +38,9 @@ Read everything public, use the whole app, join a challenge from a link, send re
 | 3 | Friends posts, locked with keys that only friends have | Built. Needs an outside security check before it opens |
 | 4 | Your phone keeps a copy of the friends you follow, so it works offline | After step 3 |
 | 5 | Every post signed with your own key, so you can move to another server and still be you | Later |
-| 6 | Run your own small Peasful server, and still see each other | Later. Perhaps with an open standard such as ActivityPub or AT Protocol |
+| 6 | Move your account to another Peasful server, and full addresses such as `@mira@peasful.org` | Built, not online yet |
+| 7 | Followers from Mastodon and other servers, if you want them | Built, not online yet |
+| 8 | Be friends with someone on another Peasful server | Later |
 
 **Why not let every phone host itself?** A phone is often asleep or offline, so your friends would see an empty page. A server that only passes on locked boxes solves that, and still can't read them.
 

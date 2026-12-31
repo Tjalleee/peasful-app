@@ -24,7 +24,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -95,6 +95,8 @@ export function clean(raw) {
   const B64 = /^[A-Za-z0-9+/]+=*$/, keys = (v) => Object.fromEntries(Object.entries(plain(v)).filter(([k, x]) => isId(k) && typeof x === 'string' && x.length === 44 && B64.test(x)).slice(-200));
   const pair = plain(r.pair), circle = plain(r.circle);
   if (typeof pair.pub === 'string' && pair.pub.length === 88 && B64.test(pair.pub) && typeof pair.priv === 'string' && pair.priv.length < 400 && B64.test(pair.priv)) s.pair = { pub: pair.pub, priv: pair.priv };
+  const signer = plain(r.signer); if (typeof signer.pub === 'string' && signer.pub.length === 88 && B64.test(signer.pub) && typeof signer.priv === 'string' && signer.priv.length < 400 && B64.test(signer.priv)) s.signer = { pub: signer.pub, priv: signer.priv };
+  s.further = r.further === true;
   s.rings = keys(r.rings);
   if (isId(circle.kid) && s.rings[circle.kid]) s.circle = { kid: circle.kid };
   s.friends = (Array.isArray(r.friends) ? r.friends : []).map(plain).filter((f) => isId(f.id) && typeof f.pub === 'string' && f.pub.length === 88 && B64.test(f.pub)).slice(0, 1000).map((f) => ({ id: f.id, name: text(f.name, 24), pub: f.pub, keys: keys(f.keys), sure: f.sure === true }));

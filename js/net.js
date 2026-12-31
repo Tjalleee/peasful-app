@@ -2,6 +2,7 @@
 // From that key come two things: a token to sign in, and a lock for the data. The server never gets the key or the lock.
 import { SERVER } from './config.js';
 import { boxFor, newCircle, newPair, openBox } from './circle.js';
+import { newSigner, signPost } from './signed.js';
 import { mergeStates, same } from './merge.js';
 import { mergePods } from './pod.js';
 import { clean, cleanPod } from './store.js';
@@ -95,7 +96,9 @@ export function createNet({ storage, store, server = SERVER, fetcher = (...a) =>
   async function syncFriends() {
     if (!store.get().pair) { const pair = await newPair(); store.update((s) => { s.pair ??= pair; }, true); again = true; }
     if (!store.get().circle) { store.update(freshCircle, true); again = true; }
+    if (!store.get().signer) { const signer = await newSigner(); store.update((s) => { s.signer ??= signer; }, true); again = true; }
     me ??= await call('GET', '/account');
+    if (me.sign !== store.get().signer.pub) me = await call('POST', '/account/sign', { sign: store.get().signer.pub });
     const { pair } = store.get(); if (me.pub !== pair.pub) me = await call('POST', '/account/pub', { pub: pair.pub });
     const before = list; list = (await call('GET', '/friends')).friends;
     if (before.map((f) => f.id + f.state).join() !== list.map((f) => f.id + f.state).join()) setTimeout(changed); // someone asked, or said yes
@@ -141,6 +144,29 @@ export function createNet({ storage, store, server = SERVER, fetcher = (...a) =>
       const [t, l] = await Promise.all([tokenOf(secret), lockOf(secret)]);
       await call('POST', '/account/token', { token: t, v: far.v, data: await seal(l, next) });
       saved = { key, secret, base: structuredClone(next) }; token = t; lock = l; keep();
+    },
+    // Puts our own mark under a public post, so nobody can change it on the way. Without it the post still stands.
+    async sign(p) { try { if (!store.get().signer || me?.sign !== store.get().signer.pub) await this.sync(); const sig = await signPost(store.get().signer, p); await call('POST', `/sign/${p.id}`, { sig }); return { ...p, sig, signer: store.get().signer.pub }; } catch { return p; } },
+    // A moving box for another Peasful server: everything of yours, locked with your key and code, and your public posts with their signatures.
+    async pack() {
+      await this.sync(); if (state.error) throw new NetError(state.error);
+      const { posts } = await call('GET', '/move/posts'), out = []; let size = 0, left = 0;
+      for (const p of posts) {
+        let photo = '';
+        if (p.photo) { const r = await fetcher(`${server}/photos/${p.photo.id}`, { credentials: 'omit' }).catch(() => null); if (!r?.ok) { left++; continue; } photo = toB64(await r.arrayBuffer()); }
+        size += photo.length; if (size > 6e7) { left++; continue; } out.push({ post: p, photo });
+      }
+      return { box: { peasful: 1, from: me.address ?? '', name: me.name, sealed: await seal(lock, store.get()), posts: out }, left };
+    },
+    async unpack(box, typed, code, step = () => {}) {
+      const key = readKey(typed); if (!key) throw new NetError('bad-key'); if (box?.peasful !== 1 || typeof box.sealed !== 'string' || !Array.isArray(box.posts)) throw new NetError('bad-box');
+      let old; try { old = clean(await unseal(await lockOf(await secretOf(key, code)), box.sealed)); } catch { throw new NetError('unknown-key'); }
+      if (!old.signer) throw new NetError('bad-box');
+      // People have other numbers on this server, so friends and follows start again. The rest comes along.
+      store.update((s) => { const next = clean(mergeStates(null, s, { ...old, friends: [], follows: [], blocked: [], keeps: [], pair: null, circle: null })); Object.assign(s, next, { signer: old.signer, rings: { ...old.rings, ...s.rings }, pair: s.pair, circle: s.circle }); });
+      me = await call('POST', '/account/sign', { sign: old.signer.pub }); if (box.from) await call('POST', '/account/aka', { from: box.from }).catch(() => {});
+      let done = 0, missed = 0; for (const x of [...box.posts].reverse()) { try { await call('POST', '/move/post', x); done++; } catch (e) { if (['offline', 'slow-down'].includes(e.message)) throw e; missed++; } step(done + missed, box.posts.length); if ((done + missed) % 100 === 0) await new Promise((r) => setTimeout(r, 25000)); }
+      await this.sync(); return { done, missed, friends: old.friends.map((f) => f.name) };
     },
     friends: () => list,
     async befriend(id) { const f = list.find((x) => x.id === id), pub = f?.pub ?? (await call('GET', `/people/${id}`)).pub; if (!pub) throw new NetError('not-ready'); const s = store.get(), kid = s.circle.kid, r = await call('POST', `/friends/${id}`, { kid, box: await boxFor(s.pair, pub, { kid, key: s.rings[kid] }) }); await this.sync(); return r; },

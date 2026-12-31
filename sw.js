@@ -1,7 +1,7 @@
 // Keeps the app working offline. Change VERSION with every release.
-const VERSION = 'peasful-0.26.0';
+const VERSION = 'peasful-0.27.0';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  ...['app', 'store', 'pod', 'backup', 'places', 'letter', 'content', 'planner', 'cookbook', 'scale', 'config', 'season', 'table', 'support', 'challenge', 'library', 'learn', 'rewards', 'invite', 'guide', 'links', 'install', 'merge', 'net', 'community', 'words', 'languages', 'text-app', 'text-people', 'text-new', 'text-kitchen', 'ideas', 'food', 'food-data', 'gallery', 'picture', 'friends', 'fun', 'circle', 'goals'].map((f) => `js/${f}.js`),
+  ...['app', 'store', 'pod', 'backup', 'places', 'letter', 'content', 'planner', 'cookbook', 'scale', 'config', 'season', 'table', 'support', 'challenge', 'library', 'learn', 'rewards', 'invite', 'guide', 'links', 'install', 'merge', 'net', 'community', 'words', 'languages', 'text-app', 'text-people', 'text-new', 'text-kitchen', 'ideas', 'food', 'food-data', 'gallery', 'picture', 'friends', 'fun', 'circle', 'goals', 'signed', 'keep'].map((f) => `js/${f}.js`),
   ...['bricolage-grotesque-latin-600', 'bricolage-grotesque-latin-700', 'figtree-latin-400', 'figtree-latin-600'].map((f) => `fonts/${f}-normal.woff2`)];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('peasful-') && k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim())));

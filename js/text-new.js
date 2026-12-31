@@ -1279,4 +1279,348 @@ Event, {}
 Tags people use now
 Tags die mensen nu gebruiken
 Tags, die gerade benutzt werden
+
+Photos for friends leave our server after 30 days. Your friends' phones keep their own locked copy.
+Foto's voor vrienden verdwijnen na 30 dagen van onze server. De telefoons van je vrienden houden hun eigen kopie, op slot.
+Fotos für Freunde verschwinden nach 30 Tagen von unserem Server. Die Handys deiner Freunde behalten ihre eigene verschlossene Kopie.
+
+If you turn on the Fediverse, the public posts you choose go to other servers, with your name. We keep the address of who follows, likes or answers you there. Others may keep a copy, even if you remove the post.
+Zet je de Fediverse aan, dan gaan de openbare berichten die jij kiest naar andere servers, met je naam. We bewaren het adres van wie je daar volgt, leuk vindt of antwoordt. Anderen kunnen een kopie houden, ook als jij het bericht weghaalt.
+Wenn du das Fediverse einschaltest, gehen die öffentlichen Beiträge, die du auswählst, mit deinem Namen an andere Server. Wir speichern die Adresse von denen, die dir dort folgen, dich mögen oder antworten. Andere können eine Kopie behalten, auch wenn du den Beitrag entfernst.
+
+Public posts carry your signature: a mark that shows you wrote them.
+Openbare berichten dragen je handtekening: een teken dat jij ze schreef.
+Öffentliche Beiträge tragen deine Signatur: ein Zeichen, dass du sie geschrieben hast.
+
+Everyday
+Zomaar
+Alltag
+
+Everyone can read this, also without an account, because it helps others.
+Iedereen kan dit lezen, ook zonder account, omdat het anderen helpt.
+Alle können das lesen, auch ohne Konto, weil es anderen hilft.
+
+Locked on your phone. Only friends can open it, not even we can. Photos leave the server after 30 days, and your friends keep their own copy.
+Op slot op je telefoon. Alleen vrienden kunnen het openen, zelfs wij niet. Foto's verdwijnen na 30 dagen van de server, en je vrienden houden hun eigen kopie.
+Auf deinem Handy verschlossen. Nur Freunde können es öffnen, nicht einmal wir. Fotos verlassen den Server nach 30 Tagen, und deine Freunde behalten ihre eigene Kopie.
+
+You have no friends here yet, so nobody would see it. <0>Find a friend</0>
+Je hebt hier nog geen vrienden, dus niemand zou het zien. <0>Zoek een vriend</0>
+Du hast hier noch keine Freunde, also würde es niemand sehen. <0>Finde jemanden</0>
+
+Also share on the Fediverse
+Deel het ook op de Fediverse
+Auch im Fediverse teilen
+
+People on Mastodon and other servers can read it. Others may keep it, even if you remove it.
+Mensen op Mastodon en andere servers kunnen het lezen. Anderen kunnen het bewaren, ook als jij het weghaalt.
+Menschen auf Mastodon und anderen Servern können es lesen. Andere können es behalten, auch wenn du es entfernst.
+
+Yes, this action may be known to everyone, everywhere
+Ja, deze actie mag bij iedereen bekend zijn, overal
+Ja, diese Aktion darf überall allen bekannt sein
+
+This photo has left the server. Phones that opened it in the first 30 days still have it.
+Deze foto is van de server af. Telefoons die hem in de eerste 30 dagen openden, hebben hem nog.
+Dieses Foto hat den Server verlassen. Handys, die es in den ersten 30 Tagen geöffnet haben, haben es noch.
+
+Signed by the writer, and nobody changed it since.
+Ondertekend door de schrijver, en daarna door niemand veranderd.
+Von der Person signiert, die es schrieb, und seitdem von niemandem verändert.
+
+<0>The signature does not fit.</0> Someone may have changed this post.
+<0>De handtekening klopt niet.</0> Misschien heeft iemand dit bericht veranderd.
+<0>Die Signatur passt nicht.</0> Vielleicht hat jemand diesen Beitrag verändert.
+
+Also on the Fediverse
+Ook op de Fediverse
+Auch im Fediverse
+
+Also on the Fediverse, 1 like there
+Ook op de Fediverse, daar 1 keer leuk gevonden
+Auch im Fediverse, dort gefällt es 1 Person
+
+Also on the Fediverse, # likes there
+Ook op de Fediverse, daar # keer leuk gevonden
+Auch im Fediverse, dort gefällt es # Menschen
+
+From the Fediverse
+Van de Fediverse
+Aus dem Fediverse
+
+Never from this person
+Nooit van deze persoon
+Nie von dieser Person
+
+Replies from the Fediverse
+Antwoorden van de Fediverse
+Antworten aus dem Fediverse
+
+A reply from the Fediverse, {}
+Een antwoord van de Fediverse, {}
+Eine Antwort aus dem Fediverse, {}
+
+A reply is waiting for you, {}
+Er wacht een antwoord op je, {}
+Eine Antwort wartet auf dich, {}
+
+Your full address is <0>{}</0>
+Je volledige adres is <0>{}</0>
+Deine volle Adresse ist <0>{}</0>
+
+Moved to <0>{}</0>
+Verhuisd naar <0>{}</0>
+Umgezogen nach <0>{}</0>
+
+The Fediverse
+De Fediverse
+Das Fediverse
+
+Move to another Peasful server
+Verhuis naar een andere Peasful-server
+Auf einen anderen Peasful-Server umziehen
+
+Team: take the Fediverse away
+Team: Fediverse weer uitzetten
+Team: Fediverse wieder sperren
+
+Team: allow the Fediverse
+Team: Fediverse toestaan
+Team: Fediverse erlauben
+
+Blocked servers
+Geblokkeerde servers
+Blockierte Server
+
+Unblock
+Deblokkeren
+Freigeben
+
+None.
+Geen.
+Keine.
+
+Name of the server
+Naam van de server
+Name des Servers
+
+Why?
+Waarom?
+Warum?
+
+Block this server
+Blokkeer deze server
+Diesen Server blockieren
+
+Show them
+Laat ze zien
+Zeigen
+
+Many social networks that understand each other, such as Mastodon and Pixelfed. People there can follow you and answer, without an account here.
+Veel sociale netwerken die elkaar begrijpen, zoals Mastodon en Pixelfed. Mensen daar kunnen je volgen en antwoorden, zonder account hier.
+Viele soziale Netzwerke, die einander verstehen, wie Mastodon und Pixelfed. Menschen dort können dir folgen und antworten, ohne Konto hier.
+
+Waiting for you
+Wacht op jou
+Wartet auf dich
+
+Nobody else sees these until you say yes.
+Niemand anders ziet deze tot jij ja zegt.
+Niemand sonst sieht sie, bis du Ja sagst.
+
+Show it
+Laat zien
+Zeig es
+
+Throw it away
+Gooi weg
+Wegwerfen
+
+Always show this person
+Laat deze persoon altijd zien
+Diese Person immer zeigen
+
+People can follow you as <0>{}</0>
+Mensen kunnen je volgen als <0>{}</0>
+Man kann dir folgen als <0>{}</0>
+
+1 person follows you from there.
+1 persoon volgt je daarvandaan.
+1 Person folgt dir von dort.
+
+# people follow you from there.
+# mensen volgen je daarvandaan.
+# Menschen folgen dir von dort.
+
+People on other servers can follow me
+Mensen op andere servers kunnen mij volgen
+Menschen auf anderen Servern können mir folgen
+
+They can answer, and I look first
+Ze kunnen antwoorden, en ik kijk eerst
+Sie können antworten, und ich schaue zuerst
+
+I know that others may keep what I share there, even if I remove it
+Ik weet dat anderen kunnen bewaren wat ik daar deel, ook als ik het weghaal
+Ich weiß, dass andere behalten können, was ich dort teile, auch wenn ich es entferne
+
+We start with a small group of writers. Ask the team if you would like to try it.
+We beginnen met een kleine groep schrijvers. Vraag het team als je het wilt proberen.
+Wir beginnen mit einer kleinen Gruppe. Frag das Team, wenn du es ausprobieren möchtest.
+
+Nothing goes there by itself. You choose for every post.
+Niets gaat er vanzelf heen. Jij kiest per bericht.
+Nichts geht von allein dorthin. Du entscheidest bei jedem Beitrag.
+
+Posts for friends, notes, check-ins and challenges never go there.
+Berichten voor vrienden, notities, wat je invult en je eigen uitdaging gaan er nooit heen.
+Beiträge für Freunde, Notizen, deine Einträge und deine eigene Challenge gehen nie dorthin.
+
+If you remove a post, we ask the other servers to remove it too. We can't make them.
+Haal je een bericht weg, dan vragen we de andere servers dat ook te doen. Dwingen kunnen we ze niet.
+Entfernst du einen Beitrag, bitten wir die anderen Server, das auch zu tun. Zwingen können wir sie nicht.
+
+Your username can't change after you turn this on.
+Je gebruikersnaam kan niet meer veranderen als je dit aanzet.
+Dein Benutzername kann sich nicht mehr ändern, wenn du das einschaltest.
+
+People you decided about
+Mensen over wie je besliste
+Menschen, über die du entschieden hast
+
+<0>{}</0>, always shown
+<0>{}</0>, altijd te zien
+<0>{}</0>, immer sichtbar
+
+<0>{}</0>, never shown
+<0>{}</0>, nooit te zien
+<0>{}</0>, nie sichtbar
+
+Forget this
+Vergeet dit
+Vergessen
+
+Move
+Verhuizen
+Umziehen
+
+Your account is yours. You can take it with you.
+Je account is van jou. Je kunt het meenemen.
+Dein Konto gehört dir. Du kannst es mitnehmen.
+
+1. Pack here
+1. Pak hier in
+1. Hier packen
+
+You get one file with your locked data and your signed public posts. Your key and code are not in it.
+Je krijgt één bestand met je gegevens op slot en je ondertekende openbare berichten. Je sleutel en code zitten er niet in.
+Du bekommst eine Datei mit deinen verschlossenen Daten und deinen signierten öffentlichen Beiträgen. Schlüssel und Code sind nicht darin.
+
+Make my moving box
+Maak mijn verhuisdoos
+Meine Umzugskiste packen
+
+2. Unpack on the new server
+2. Pak uit op de nieuwe server
+2. Auf dem neuen Server auspacken
+
+Open Peasful there, make a new account, and come to this page.
+Open Peasful daar, maak een nieuw account en ga naar deze pagina.
+Öffne Peasful dort, leg ein neues Konto an und komm auf diese Seite.
+
+Your moving box
+Je verhuisdoos
+Deine Umzugskiste
+
+Your old key
+Je oude sleutel
+Dein alter Schlüssel
+
+Your old code
+Je oude code
+Dein alter Code
+
+Unpack
+Uitpakken
+Auspacken
+
+3. Say where you went
+3. Zeg waar je heen ging
+3. Sag, wohin du gegangen bist
+
+Your old profile then shows your new address.
+Op je oude profiel staat dan je nieuwe adres.
+Dein altes Profil zeigt dann deine neue Adresse.
+
+Your new full address
+Je nieuwe volledige adres
+Deine neue volle Adresse
+
+What comes along, and what not
+Wat meegaat, en wat niet
+Was mitkommt und was nicht
+
+Recipes, notes, plans, check-ins and signed public posts come along.
+Recepten, notities, plannen, wat je invulde en ondertekende openbare berichten gaan mee.
+Rezepte, Notizen, Pläne, deine Einträge und signierte öffentliche Beiträge kommen mit.
+
+Friends have to say yes again, because everyone has another number there. The new server shows you their names.
+Vrienden moeten opnieuw ja zeggen, omdat iedereen daar een ander nummer heeft. De nieuwe server laat je hun namen zien.
+Freunde müssen noch einmal Ja sagen, weil dort alle eine andere Nummer haben. Der neue Server zeigt dir ihre Namen.
+
+Votes, answers and Ripe from others stay behind.
+Stemmen, antwoorden en Ripe van anderen blijven achter.
+Stimmen, Antworten und Ripe von anderen bleiben zurück.
+
+Posts for friends stay behind too.
+Berichten voor vrienden blijven ook achter.
+Beiträge für Freunde bleiben auch zurück.
+
+Packing…
+Aan het inpakken…
+Wird gepackt…
+
+Your box is ready. Keep it until you have unpacked it.
+Je doos is klaar. Bewaar hem tot je hebt uitgepakt.
+Deine Kiste ist fertig. Heb sie auf, bis du ausgepackt hast.
+
+Your box is ready. Some posts with photos did not fit.
+Je doos is klaar. Sommige berichten met foto's pasten er niet in.
+Deine Kiste ist fertig. Manche Beiträge mit Fotos passten nicht hinein.
+
+Unpacked. Welcome to your new home.
+Uitgepakt. Welkom in je nieuwe huis.
+Ausgepackt. Willkommen in deinem neuen Zuhause.
+
+Other servers know you by this username, so it can't change any more.
+Andere servers kennen je onder deze gebruikersnaam, dus hij kan niet meer veranderen.
+Andere Server kennen dich unter diesem Namen, deshalb kann er sich nicht mehr ändern.
+
+That person is on another Peasful server. Becoming friends across servers comes later.
+Die persoon zit op een andere Peasful-server. Vrienden worden tussen servers komt later.
+Diese Person ist auf einem anderen Peasful-Server. Freundschaften zwischen Servern kommen später.
+
+That is not a full address. It looks like @mira@example.org.
+Dat is geen volledig adres. Het ziet eruit als @mira@example.org.
+Das ist keine volle Adresse. Sie sieht aus wie @mira@example.org.
+
+The signature does not fit, so this was not taken over.
+De handtekening klopt niet, dus dit is niet overgenomen.
+Die Signatur passt nicht, deshalb wurde das nicht übernommen.
+
+This is not a moving box from Peasful, or it is damaged.
+Dit is geen verhuisdoos van Peasful, of hij is beschadigd.
+Das ist keine Umzugskiste von Peasful, oder sie ist beschädigt.
+
+The Fediverse is not connected here yet.
+De Fediverse is hier nog niet aangesloten.
+Das Fediverse ist hier noch nicht verbunden.
+
+Please confirm that you know others may keep a copy.
+Bevestig dat je weet dat anderen een kopie kunnen houden.
+Bitte bestätige, dass du weißt, dass andere eine Kopie behalten können.
+
+This is an action, so we ask once more. Tick the box if it may go to the Fediverse too.
+Dit is een actie, dus we vragen het nog een keer. Vink het vakje aan als het ook naar de Fediverse mag.
+Das ist eine Aktion, deshalb fragen wir noch einmal. Setz das Häkchen, wenn es auch ins Fediverse darf.
 `;
