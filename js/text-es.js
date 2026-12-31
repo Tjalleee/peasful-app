@@ -11048,4 +11048,346 @@ Bolitas tiernas en caramelo de coco caliente.
 
 Green bananas in coconut cream.
 Plátanos verdes en crema de coco.
+
+A dish to discover
+Un plato por descubrir
+
+A home version, written for Peasful and not yet test-cooked. People who grew up with this dish know it better. Taste as you go, and tell us what to improve.
+Una versión casera, escrita para Peasful y aún no probada en cocina. Quien creció con este plato lo sabe mejor. Prueba sobre la marcha y dinos qué mejorar.
+
+A quiet meal
+Una comida tranquila
+
+A quiet minute
+Un minuto de calma
+
+A quiet minute before you eat
+Un minuto de calma antes de comer
+
+About # minutes
+Unos # minutos
+
+An allergy? Don't rely on this.
+¿Una alergia? No te fíes de esto.
+
+<0>{}</0> No native speaker has checked these words yet.
+<0>{}</0> Ningún hablante nativo ha revisado aún estas palabras.
+
+Another clue
+Otra pista
+
+Back one dish
+Volver un plato atrás
+
+Back to how it was
+Dejarlo como estaba
+
+Bread and pancakes
+Panes y tortitas
+
+Checklists
+Listas de control
+
+Choose together
+Elegir juntos
+
+Choose what you see here
+Elige lo que ves aquí
+
+Cook one of them
+Cocina uno
+
+Cook the world
+Cocina el mundo
+
+# dishes with amounts and steps, all without animals.
+# platos con cantidades y pasos, todos sin animales.
+
+# dishes from # countries, with amounts and steps
+# platos de # países, con cantidades y pasos
+
+Dish # of #
+Plato # de #
+
+Dishes
+Platos
+
+1 dish
+1 plato
+
+# dishes
+# platos
+
+All dishes
+Todos los platos
+
+For you
+Para ti
+
+Because you liked <0>{}</0>
+Porque te gustó <0>{}</0>
+
+Everyone says yes or no, and you see what you all want
+Cada persona dice sí o no, y veis lo que queréis todos
+
+Filter dishes
+Filtrar platos
+
+Forget this list
+Olvidar esta lista
+
+Go on with step #
+Seguir con el paso #
+
+Hear it
+Escúchalo
+
+How to make it at home
+Cómo hacerlo en casa
+
+I have almost everything
+Tengo casi todo
+
+I knew it
+Lo sabía
+
+Is it this?
+¿Es esto?
+
+It has # letters
+Tiene # letras
+
+It starts with: <0>{}</0>
+Empieza por: <0>{}</0>
+
+It tastes: <0>{}</0>
+Sabe: <0>{}</0>
+
+Its colour: <0>{}</0>
+Su color: <0>{}</0>
+
+In season in north-western Europe: <0>{}</0>
+De temporada en el noroeste de Europa: <0>{}</0>
+
+You find it in: <0>{}</0>
+Lo encuentras en: <0>{}</0>
+
+Not: <0>{}</0>
+No es: <0>{}</0>
+
+Keep this
+Guardar esto
+
+Keep what helps you. Hide the rest. You can always bring it back.
+Quédate con lo que te ayuda. Oculta lo demás. Siempre puedes recuperarlo.
+
+Kept. You find it under Cook.
+Guardado. Lo encuentras en Cocinar.
+
+Taken off.
+Quitado.
+
+Learn what your food is called somewhere else
+Aprende cómo se llama tu comida en otro lugar
+
+Learn what your food is called somewhere else. What you know comes back later, what you don't comes back soon.
+Aprende cómo se llama tu comida en otro lugar. Lo que sabes vuelve más tarde, lo que no, pronto.
+
+Let someone else guess
+Que adivine otra persona
+
+Looked at lately
+Visto hace poco
+
+Main dishes
+Platos principales
+
+My first screen
+Mi primera pantalla
+
+No, I'm done
+No, ya he terminado
+
+Not this one. Here is another clue.
+No es este. Aquí va otra pista.
+
+Nothing to achieve here. Stop whenever you like.
+Aquí no hay nada que lograr. Para cuando quieras.
+
+Now let someone else choose. Send the link, or pass your phone.
+Ahora que elija otra persona. Envía el enlace o pasa el móvil.
+
+One minute. We tell you when it is over.
+Un minuto. Te avisamos cuando termine.
+
+One person has chosen already. You see their answers after yours.
+Una persona ya ha elegido. Verás sus respuestas después de las tuyas.
+
+# people have chosen already. You see their answers after yours.
+# personas ya han elegido. Verás sus respuestas después de las tuyas.
+
+# people have chosen
+# personas han elegido
+
+Only on this phone, unless you sync.
+Solo en este teléfono, salvo que sincronices.
+
+Pass the phone to the next person
+Pasa el móvil a la siguiente persona
+
+Rice and grains
+Arroces y cereales
+
+See what you can do with it
+Mira qué puedes hacer con ello
+
+Send what we chose
+Enviar lo que elegimos
+
+Show the word
+Mostrar la palabra
+
+Sit down. Look at your plate. Let your shoulders drop. Breathe the way it feels easy. Someone grew this, someone carried it, and now it is here.
+Siéntate. Mira tu plato. Deja caer los hombros. Respira como te resulte fácil. Alguien cultivó esto, alguien lo llevó, y ahora está aquí.
+
+Small bites and wraps
+Bocados y wraps
+
+So you can stop trying to remember it all.
+Para que no tengas que recordarlo todo.
+
+Solved. See you tomorrow, or not.
+Resuelto. Hasta mañana, o no.
+
+Start choosing
+Empezar a elegir
+
+Start one minute
+Empezar un minuto
+
+Start this list again
+Empezar esta lista de nuevo
+
+Still cooking?
+¿Sigues cocinando?
+
+Tell me
+Dímelo
+
+Tell us first what you have at home. <0>Cook with what I have</0>
+Dinos primero qué tienes en casa. <0>Cocinar con lo que tengo</0>
+
+Ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
+Diez platos. Cada persona dice sí o no, y veis lo que queréis todos. Se acabó el eterno "me da igual".
+
+Ten new dishes
+Diez platos nuevos
+
+That is all for today.
+Eso es todo por hoy.
+
+<0>{}</0> Come back whenever you like.
+<0>{}</0> Vuelve cuando quieras.
+
+That was a minute. Enjoy your food.
+Ha pasado un minuto. Buen provecho.
+
+The riddle of the day
+El acertijo del día
+
+The same riddle for everyone today. Take all the time you like.
+Hoy el mismo acertijo para todo el mundo. Tómate tu tiempo.
+
+Tomorrow there is a new one. Missing a day costs nothing.
+Mañana hay otro. Saltarse un día no cuesta nada.
+
+Too few dishes fit what you leave out.
+Muy pocos platos encajan con lo que evitas.
+
+Twelve people is the most for one link.
+Doce personas es el máximo por enlace.
+
+Vegetables and dips
+Verduras y cremas
+
+What I kept
+Lo que guardé
+
+Nothing yet. Press "Keep this" under a dish, an ingredient or a sauce.
+Nada todavía. Pulsa "Guardar esto" bajo un plato, ingrediente o salsa.
+
+What shall we eat? Choose together
+¿Qué comemos? Elegid juntos
+
+What shall we eat? I chose from ten dishes. Your turn:
+¿Qué comemos? Yo elegí entre diez platos. Te toca:
+
+This is what we would like to eat:
+Esto es lo que nos gustaría comer:
+
+What you and the people at your table leave out is already gone from the list. Your answers travel in the link you send. Nothing goes through a server.
+Lo que evitáis tú y quienes comen contigo ya no está en la lista. Tus respuestas viajan en el enlace que envías. Nada pasa por un servidor.
+
+Nobody said yes to anything. Try ten new dishes.
+Nadie dijo que sí a nada. Probad diez platos nuevos.
+
+Closest to what everyone wants
+Lo más cercano a lo que quieren todos
+
+Which ingredient is this?
+¿Qué ingrediente es?
+
+Words for the market
+Palabras para el mercado
+
+# words seen, # of them you know well
+# palabras vistas, # las conoces bien
+
+Yes, please
+Sí, por favor
+
+You agree!
+¡Estáis de acuerdo!
+
+You have chosen
+Has elegido
+
+You needed # clues
+Necesitaste # pistas
+
+You needed one clue
+Necesitaste una pista
+
+I needed one clue.
+Necesité una pista.
+
+I needed # clues.
+Necesité # pistas.
+
+Guess the ingredient of the day with me on Peasful.
+Adivina conmigo el ingrediente del día en Peasful.
+
+We don't know that one. Try another word.
+No conocemos ese. Prueba otra palabra.
+
+Your guess
+Tu respuesta
+
+# of # done
+# de # hechos
+
+For dinner, and what to eat first
+La cena, y qué comer primero
+
+Your cooking plan
+Tu plan de cocina
+
+An idea for this week
+Una idea para esta semana
+
+Move up
+Subir
+
+This link is not complete. Ask for a new one.
+Este enlace no está completo. Pide otro.
 `;

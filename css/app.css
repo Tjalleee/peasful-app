@@ -108,3 +108,5 @@ body.key-only #view>*{display:none!important}body.key-only #view>.paper{display:
 .link-chip{display:inline-flex;align-items:center;text-decoration:none}
 .card .title a{display:inline-block;padding:4px 0}
 details>div{margin-top:14px}
+
+.breath{width:120px;height:120px;border-radius:50%;background:var(--pea);margin:12px auto;animation:breath 9s ease-in-out infinite}@keyframes breath{50%{transform:scale(1.25)}}@media(prefers-reduced-motion:reduce){.breath{animation:none}}

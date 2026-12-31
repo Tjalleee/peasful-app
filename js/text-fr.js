@@ -11048,4 +11048,346 @@ Boulettes tendres dans un caramel de coco chaud.
 
 Green bananas in coconut cream.
 Bananes vertes à la crème de coco.
+
+A dish to discover
+Un plat à découvrir
+
+A home version, written for Peasful and not yet test-cooked. People who grew up with this dish know it better. Taste as you go, and tell us what to improve.
+Une version maison, écrite pour Peasful et pas encore testée en cuisine. Ceux qui ont grandi avec ce plat le connaissent mieux. Goûte en chemin et dis-nous quoi améliorer.
+
+A quiet meal
+Un repas au calme
+
+A quiet minute
+Une minute de calme
+
+A quiet minute before you eat
+Une minute de calme avant de manger
+
+About # minutes
+Environ # minutes
+
+An allergy? Don't rely on this.
+Une allergie ? Ne t'y fie pas.
+
+<0>{}</0> No native speaker has checked these words yet.
+<0>{}</0> Aucun locuteur natif n'a encore vérifié ces mots.
+
+Another clue
+Un autre indice
+
+Back one dish
+Revenir d'un plat
+
+Back to how it was
+Remettre comme avant
+
+Bread and pancakes
+Pains et crêpes
+
+Checklists
+Listes à cocher
+
+Choose together
+Choisir ensemble
+
+Choose what you see here
+Choisis ce que tu vois ici
+
+Cook one of them
+Cuisines-en un
+
+Cook the world
+Cuisine le monde
+
+# dishes with amounts and steps, all without animals.
+# plats avec quantités et étapes, tous sans animaux.
+
+# dishes from # countries, with amounts and steps
+# plats de # pays, avec quantités et étapes
+
+Dish # of #
+Plat # sur #
+
+Dishes
+Plats
+
+1 dish
+1 plat
+
+# dishes
+# plats
+
+All dishes
+Tous les plats
+
+For you
+Pour toi
+
+Because you liked <0>{}</0>
+Parce que tu as aimé <0>{}</0>
+
+Everyone says yes or no, and you see what you all want
+Chacun dit oui ou non, et vous voyez ce que vous voulez tous
+
+Filter dishes
+Filtrer les plats
+
+Forget this list
+Oublier cette liste
+
+Go on with step #
+Reprendre à l'étape #
+
+Hear it
+Écouter
+
+How to make it at home
+Comment le faire chez toi
+
+I have almost everything
+J'ai presque tout
+
+I knew it
+Je le savais
+
+Is it this?
+C'est ça ?
+
+It has # letters
+Il a # lettres
+
+It starts with: <0>{}</0>
+Il commence par : <0>{}</0>
+
+It tastes: <0>{}</0>
+Son goût : <0>{}</0>
+
+Its colour: <0>{}</0>
+Sa couleur : <0>{}</0>
+
+In season in north-western Europe: <0>{}</0>
+De saison en Europe du Nord-Ouest : <0>{}</0>
+
+You find it in: <0>{}</0>
+Tu le trouves dans : <0>{}</0>
+
+Not: <0>{}</0>
+Pas : <0>{}</0>
+
+Keep this
+Garder ceci
+
+Keep what helps you. Hide the rest. You can always bring it back.
+Garde ce qui t'aide. Cache le reste. Tu peux toujours le faire revenir.
+
+Kept. You find it under Cook.
+Gardé. Tu le trouves dans Cuisiner.
+
+Taken off.
+Retiré.
+
+Learn what your food is called somewhere else
+Apprends comment ta nourriture s'appelle ailleurs
+
+Learn what your food is called somewhere else. What you know comes back later, what you don't comes back soon.
+Apprends comment ta nourriture s'appelle ailleurs. Ce que tu sais revient plus tard, le reste revient vite.
+
+Let someone else guess
+Fais deviner quelqu'un d'autre
+
+Looked at lately
+Vu récemment
+
+Main dishes
+Plats principaux
+
+My first screen
+Mon premier écran
+
+No, I'm done
+Non, j'ai fini
+
+Not this one. Here is another clue.
+Pas celui-ci. Voici un autre indice.
+
+Nothing to achieve here. Stop whenever you like.
+Rien à réussir ici. Arrête quand tu veux.
+
+Now let someone else choose. Send the link, or pass your phone.
+Maintenant, laisse quelqu'un d'autre choisir. Envoie le lien ou passe ton téléphone.
+
+One minute. We tell you when it is over.
+Une minute. On te dit quand c'est fini.
+
+One person has chosen already. You see their answers after yours.
+Une personne a déjà choisi. Tu vois ses réponses après les tiennes.
+
+# people have chosen already. You see their answers after yours.
+# personnes ont déjà choisi. Tu vois leurs réponses après les tiennes.
+
+# people have chosen
+# personnes ont choisi
+
+Only on this phone, unless you sync.
+Seulement sur ce téléphone, sauf si tu synchronises.
+
+Pass the phone to the next person
+Passe le téléphone à la personne suivante
+
+Rice and grains
+Riz et céréales
+
+See what you can do with it
+Vois ce que tu peux en faire
+
+Send what we chose
+Envoyer ce qu'on a choisi
+
+Show the word
+Montrer le mot
+
+Sit down. Look at your plate. Let your shoulders drop. Breathe the way it feels easy. Someone grew this, someone carried it, and now it is here.
+Assieds-toi. Regarde ton assiette. Laisse tomber tes épaules. Respire comme c'est facile. Quelqu'un a cultivé ceci, quelqu'un l'a porté, et maintenant c'est ici.
+
+Small bites and wraps
+Petites bouchées et wraps
+
+So you can stop trying to remember it all.
+Pour ne plus devoir tout retenir.
+
+Solved. See you tomorrow, or not.
+Résolu. À demain, ou pas.
+
+Start choosing
+Commencer à choisir
+
+Start one minute
+Lancer une minute
+
+Start this list again
+Recommencer cette liste
+
+Still cooking?
+Toujours en cuisine ?
+
+Tell me
+Dis-le-moi
+
+Tell us first what you have at home. <0>Cook with what I have</0>
+Dis-nous d'abord ce que tu as chez toi. <0>Cuisiner avec ce que j'ai</0>
+
+Ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
+Dix plats. Chacun dit oui ou non, et vous voyez ce que vous voulez tous. Fini les "ça m'est égal" sans fin.
+
+Ten new dishes
+Dix nouveaux plats
+
+That is all for today.
+C'est tout pour aujourd'hui.
+
+<0>{}</0> Come back whenever you like.
+<0>{}</0> Reviens quand tu veux.
+
+That was a minute. Enjoy your food.
+C'était une minute. Bon appétit.
+
+The riddle of the day
+La devinette du jour
+
+The same riddle for everyone today. Take all the time you like.
+La même devinette pour tout le monde aujourd'hui. Prends ton temps.
+
+Tomorrow there is a new one. Missing a day costs nothing.
+Demain, il y en a une nouvelle. Manquer un jour ne coûte rien.
+
+Too few dishes fit what you leave out.
+Trop peu de plats vont avec ce que tu évites.
+
+Twelve people is the most for one link.
+Douze personnes au maximum par lien.
+
+Vegetables and dips
+Légumes et tartinades
+
+What I kept
+Ce que j'ai gardé
+
+Nothing yet. Press "Keep this" under a dish, an ingredient or a sauce.
+Rien encore. Appuie sur "Garder ceci" sous un plat, un ingrédient ou une sauce.
+
+What shall we eat? Choose together
+On mange quoi ? Choisissez ensemble
+
+What shall we eat? I chose from ten dishes. Your turn:
+On mange quoi ? J'ai choisi parmi dix plats. À toi :
+
+This is what we would like to eat:
+Voici ce qu'on aimerait manger :
+
+What you and the people at your table leave out is already gone from the list. Your answers travel in the link you send. Nothing goes through a server.
+Ce que toi et les gens à ta table évitez est déjà hors de la liste. Tes réponses voyagent dans le lien que tu envoies. Rien ne passe par un serveur.
+
+Nobody said yes to anything. Try ten new dishes.
+Personne n'a dit oui. Essayez dix nouveaux plats.
+
+Closest to what everyone wants
+Le plus proche de ce que tout le monde veut
+
+Which ingredient is this?
+Quel est cet ingrédient ?
+
+Words for the market
+Des mots pour le marché
+
+# words seen, # of them you know well
+# mots vus, # que tu connais bien
+
+Yes, please
+Oui, volontiers
+
+You agree!
+Vous êtes d'accord !
+
+You have chosen
+Tu as choisi
+
+You needed # clues
+Il t'a fallu # indices
+
+You needed one clue
+Il t'a fallu un indice
+
+I needed one clue.
+Il m'a fallu un indice.
+
+I needed # clues.
+Il m'a fallu # indices.
+
+Guess the ingredient of the day with me on Peasful.
+Devine avec moi l'ingrédient du jour sur Peasful.
+
+We don't know that one. Try another word.
+On ne connaît pas celui-là. Essaie un autre mot.
+
+Your guess
+Ta réponse
+
+# of # done
+# sur # faits
+
+For dinner, and what to eat first
+Le dîner, et ce qu'il faut manger d'abord
+
+Your cooking plan
+Ton plan de cuisine
+
+An idea for this week
+Une idée pour cette semaine
+
+Move up
+Monter
+
+This link is not complete. Ask for a new one.
+Ce lien est incomplet. Demandes-en un nouveau.
 `;

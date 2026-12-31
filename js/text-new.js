@@ -3603,4 +3603,468 @@ Ein Rezept, ein Tipp
 Nothing fits what you leave out. Try another kind.
 Niets past bij wat je weglaat. Probeer iets anders.
 Nichts passt zu dem, was du weglässt. Versuch etwas anderes.
+
+A dish to discover
+Een gerecht om te ontdekken
+Ein Gericht zum Entdecken
+
+A home version, written for Peasful and not yet test-cooked. People who grew up with this dish know it better. Taste as you go, and tell us what to improve.
+Een thuisversie, geschreven voor Peasful en nog niet proefgekookt. Wie met dit gerecht opgroeide, weet het beter. Proef onderweg en vertel ons wat beter kan.
+Eine Version für zu Hause, für Peasful geschrieben und noch nicht probegekocht. Wer mit diesem Gericht aufgewachsen ist, weiß es besser. Probier unterwegs und sag uns, was besser geht.
+
+A quiet meal
+Een rustige maaltijd
+Eine ruhige Mahlzeit
+
+A quiet minute
+Een rustige minuut
+Eine ruhige Minute
+
+A quiet minute before you eat
+Een rustige minuut voor je eet
+Eine ruhige Minute vor dem Essen
+
+About # minutes
+Ongeveer # minuten
+Etwa # Minuten
+
+An allergy? Don't rely on this.
+Een allergie? Vertrouw hier niet op.
+Eine Allergie? Verlass dich nicht darauf.
+
+<0>{}</0> No native speaker has checked these words yet.
+<0>{}</0> Nog geen moedertaalspreker heeft deze woorden nagekeken.
+<0>{}</0> Noch niemand mit dieser Muttersprache hat diese Wörter geprüft.
+
+Another clue
+Nog een hint
+Noch ein Hinweis
+
+Back one dish
+Eén gerecht terug
+Ein Gericht zurück
+
+Back to how it was
+Terug naar hoe het was
+Zurück auf Anfang
+
+Bread and pancakes
+Brood en pannenkoeken
+Brot und Pfannkuchen
+
+Checklists
+Checklijstjes
+Checklisten
+
+Choose together
+Samen kiezen
+Gemeinsam wählen
+
+Choose what you see here
+Kies wat je hier ziet
+Wähle, was du hier siehst
+
+Cook one of them
+Kook er een
+Koch eins davon
+
+Cook the world
+Kook de wereld
+Koch die Welt
+
+# dishes with amounts and steps, all without animals.
+# gerechten met hoeveelheden en stappen, allemaal zonder dieren.
+# Gerichte mit Mengen und Schritten, alle ohne Tiere.
+
+# dishes from # countries, with amounts and steps
+# gerechten uit # landen, met hoeveelheden en stappen
+# Gerichte aus # Ländern, mit Mengen und Schritten
+
+Dish # of #
+Gerecht # van #
+Gericht # von #
+
+Dishes
+Gerechten
+Gerichte
+
+1 dish
+1 gerecht
+1 Gericht
+
+# dishes
+# gerechten
+# Gerichte
+
+All dishes
+Alle gerechten
+Alle Gerichte
+
+For you
+Voor jou
+Für dich
+
+Because you liked <0>{}</0>
+Omdat je <0>{}</0> lekker vond
+Weil dir <0>{}</0> geschmeckt hat
+
+Everyone says yes or no, and you see what you all want
+Iedereen zegt ja of nee, en je ziet wat jullie allemaal willen
+Alle sagen Ja oder Nein, und ihr seht, was alle wollen
+
+Filter dishes
+Gerechten filteren
+Gerichte filtern
+
+Forget this list
+Vergeet dit lijstje
+Diese Liste vergessen
+
+From the oven
+Uit de oven
+Aus dem Ofen
+
+Go on with step #
+Ga verder met stap #
+Weiter mit Schritt #
+
+Hear it
+Hoor het
+Anhören
+
+How to make it at home
+Zo maak je het thuis
+So machst du es zu Hause
+
+I have almost everything
+Ik heb bijna alles
+Ich habe fast alles
+
+I knew it
+Ik wist het
+Wusste ich
+
+Is it this?
+Is het dit?
+Ist es das?
+
+It has # letters
+Het heeft # letters
+Es hat # Buchstaben
+
+It starts with: <0>{}</0>
+Het begint met: <0>{}</0>
+Es beginnt mit: <0>{}</0>
+
+It tastes: <0>{}</0>
+Het smaakt: <0>{}</0>
+Es schmeckt: <0>{}</0>
+
+Its colour: <0>{}</0>
+De kleur: <0>{}</0>
+Die Farbe: <0>{}</0>
+
+In season in north-western Europe: <0>{}</0>
+In het seizoen in Noordwest-Europa: <0>{}</0>
+Saison in Nordwesteuropa: <0>{}</0>
+
+You find it in: <0>{}</0>
+Je vindt het in: <0>{}</0>
+Du findest es in: <0>{}</0>
+
+Not: <0>{}</0>
+Niet: <0>{}</0>
+Nicht: <0>{}</0>
+
+Keep this
+Bewaar dit
+Das behalten
+
+Keep what helps you. Hide the rest. You can always bring it back.
+Houd wat je helpt. Verberg de rest. Je kunt het altijd terughalen.
+Behalte, was dir hilft. Verbirg den Rest. Du kannst alles zurückholen.
+
+Kept. You find it under Cook.
+Bewaard. Je vindt het bij Koken.
+Behalten. Du findest es unter Kochen.
+
+Taken off.
+Eraf gehaald.
+Entfernt.
+
+Learn what your food is called somewhere else
+Leer hoe je eten ergens anders heet
+Lerne, wie dein Essen anderswo heißt
+
+Learn what your food is called somewhere else. What you know comes back later, what you don't comes back soon.
+Leer hoe je eten ergens anders heet. Wat je kent komt later terug, wat je niet kent snel.
+Lerne, wie dein Essen anderswo heißt. Was du kannst, kommt später wieder, was nicht, bald.
+
+Let someone else guess
+Laat iemand anders raden
+Lass jemand anderen raten
+
+Looked at lately
+Laatst bekeken
+Zuletzt angesehen
+
+Main dishes
+Hoofdgerechten
+Hauptgerichte
+
+My first screen
+Mijn eerste scherm
+Mein erster Bildschirm
+
+No, I'm done
+Nee, ik ben klaar
+Nein, ich bin fertig
+
+Not this one. Here is another clue.
+Deze niet. Hier is nog een hint.
+Das nicht. Hier ist noch ein Hinweis.
+
+Nothing to achieve here. Stop whenever you like.
+Hier valt niets te halen. Stop wanneer je wilt.
+Hier gibt es nichts zu erreichen. Hör auf, wann du magst.
+
+Now let someone else choose. Send the link, or pass your phone.
+Laat nu iemand anders kiezen. Stuur de link of geef je telefoon door.
+Lass jetzt jemand anderen wählen. Schick den Link oder gib dein Handy weiter.
+
+One minute. We tell you when it is over.
+Eén minuut. We zeggen het als die voorbij is.
+Eine Minute. Wir sagen dir, wann sie vorbei ist.
+
+One person has chosen already. You see their answers after yours.
+Eén persoon heeft al gekozen. Je ziet de antwoorden na die van jou.
+Eine Person hat schon gewählt. Du siehst die Antworten nach deinen.
+
+# people have chosen already. You see their answers after yours.
+# mensen hebben al gekozen. Je ziet hun antwoorden na die van jou.
+# Personen haben schon gewählt. Du siehst die Antworten nach deinen.
+
+# people have chosen
+# mensen hebben gekozen
+# Personen haben gewählt
+
+Only on this phone, unless you sync.
+Alleen op deze telefoon, tenzij je synchroniseert.
+Nur auf diesem Handy, außer du synchronisierst.
+
+Pass the phone to the next person
+Geef de telefoon aan de volgende
+Handy an die nächste Person weitergeben
+
+Rice and grains
+Rijst en granen
+Reis und Getreide
+
+Salads
+Salades
+Salate
+
+See what you can do with it
+Kijk wat je ermee kunt doen
+Schau, was du damit machen kannst
+
+Send what we chose
+Stuur wat we kozen
+Schicken, was wir gewählt haben
+
+Show the word
+Laat het woord zien
+Wort zeigen
+
+Sit down. Look at your plate. Let your shoulders drop. Breathe the way it feels easy. Someone grew this, someone carried it, and now it is here.
+Ga zitten. Kijk naar je bord. Laat je schouders zakken. Adem zoals het makkelijk voelt. Iemand kweekte dit, iemand droeg het, en nu is het hier.
+Setz dich. Schau auf deinen Teller. Lass die Schultern sinken. Atme so, wie es leicht ist. Jemand hat das angebaut, jemand hat es getragen, und jetzt ist es hier.
+
+Small bites and wraps
+Kleine hapjes en wraps
+Kleine Häppchen und Wraps
+
+So you can stop trying to remember it all.
+Dan hoef je niet alles te onthouden.
+Damit du dir nicht alles merken musst.
+
+Solved. See you tomorrow, or not.
+Opgelost. Tot morgen, of niet.
+Gelöst. Bis morgen, oder auch nicht.
+
+Start choosing
+Begin met kiezen
+Mit dem Wählen anfangen
+
+Start one minute
+Start één minuut
+Eine Minute starten
+
+Start this list again
+Begin dit lijstje opnieuw
+Diese Liste neu beginnen
+
+Still cooking?
+Nog aan het koken?
+Noch am Kochen?
+
+Tell me
+Zeg het maar
+Sag es mir
+
+Tell us first what you have at home. <0>Cook with what I have</0>
+Vertel eerst wat je in huis hebt. <0>Koken met wat ik heb</0>
+Sag uns zuerst, was du zu Hause hast. <0>Kochen mit dem, was da ist</0>
+
+Ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
+Tien gerechten. Iedereen zegt ja of nee, en je ziet wat jullie allemaal willen. Nooit meer eindeloos "maakt mij niet uit".
+Zehn Gerichte. Alle sagen Ja oder Nein, und ihr seht, was alle wollen. Nie wieder endlos "Mir egal".
+
+Ten new dishes
+Tien nieuwe gerechten
+Zehn neue Gerichte
+
+That is all for today.
+Dat was het voor vandaag.
+Das war alles für heute.
+
+<0>{}</0> Come back whenever you like.
+<0>{}</0> Kom terug wanneer je wilt.
+<0>{}</0> Komm wieder, wann du magst.
+
+That was a minute. Enjoy your food.
+Dat was een minuut. Eet smakelijk.
+Das war eine Minute. Guten Appetit.
+
+The riddle of the day
+Het raadsel van de dag
+Das Rätsel des Tages
+
+The same riddle for everyone today. Take all the time you like.
+Vandaag voor iedereen hetzelfde raadsel. Neem alle tijd.
+Heute für alle dasselbe Rätsel. Nimm dir alle Zeit.
+
+Tomorrow there is a new one. Missing a day costs nothing.
+Morgen is er een nieuw. Een dag missen kost niets.
+Morgen gibt es ein neues. Einen Tag auszulassen kostet nichts.
+
+Too few dishes fit what you leave out.
+Te weinig gerechten passen bij wat je weglaat.
+Zu wenige Gerichte passen zu dem, was du weglässt.
+
+Twelve people is the most for one link.
+Twaalf mensen is het maximum voor één link.
+Zwölf Personen sind das Maximum für einen Link.
+
+Vegetables and dips
+Groenten en dips
+Gemüse und Dips
+
+What I kept
+Wat ik bewaarde
+Was ich behalten habe
+
+Nothing yet. Press "Keep this" under a dish, an ingredient or a sauce.
+Nog niets. Druk op "Bewaar dit" onder een gerecht, ingrediënt of saus.
+Noch nichts. Drück auf "Das behalten" unter einem Gericht, einer Zutat oder einer Soße.
+
+What shall we eat? Choose together
+Wat zullen we eten? Kies samen
+Was essen wir? Wählt gemeinsam
+
+What shall we eat? I chose from ten dishes. Your turn:
+Wat zullen we eten? Ik koos uit tien gerechten. Jouw beurt:
+Was essen wir? Ich habe aus zehn Gerichten gewählt. Du bist dran:
+
+This is what we would like to eat:
+Dit willen we graag eten:
+Das würden wir gern essen:
+
+What you and the people at your table leave out is already gone from the list. Your answers travel in the link you send. Nothing goes through a server.
+Wat jij en de mensen aan je tafel weglaten, is al van de lijst. Je antwoorden reizen mee in de link die je stuurt. Niets gaat langs een server.
+Was du und die Menschen an deinem Tisch weglassen, ist schon von der Liste. Eure Antworten reisen im Link mit, den du schickst. Nichts läuft über einen Server.
+
+Nobody said yes to anything. Try ten new dishes.
+Niemand zei ergens ja op. Probeer tien nieuwe gerechten.
+Niemand hat zu etwas Ja gesagt. Versucht zehn neue Gerichte.
+
+Closest to what everyone wants
+Het dichtst bij wat iedereen wil
+Am nächsten an dem, was alle wollen
+
+Which ingredient is this?
+Welk ingrediënt is dit?
+Welche Zutat ist das?
+
+Words for the market
+Woorden voor de markt
+Wörter für den Markt
+
+# words seen, # of them you know well
+# woorden gezien, # daarvan ken je goed
+# Wörter gesehen, # davon kannst du gut
+
+Yes, please
+Ja, graag
+Ja, gern
+
+You agree!
+Jullie zijn het eens!
+Ihr seid euch einig!
+
+You have chosen
+Je hebt gekozen
+Du hast gewählt
+
+You needed # clues
+Je had # hints nodig
+Du hast # Hinweise gebraucht
+
+You needed one clue
+Je had één hint nodig
+Du hast einen Hinweis gebraucht
+
+I needed one clue.
+Ik had één hint nodig.
+Ich habe einen Hinweis gebraucht.
+
+I needed # clues.
+Ik had # hints nodig.
+Ich habe # Hinweise gebraucht.
+
+Guess the ingredient of the day with me on Peasful.
+Raad met mij het ingrediënt van de dag op Peasful.
+Rate mit mir die Zutat des Tages auf Peasful.
+
+We don't know that one. Try another word.
+Die kennen we niet. Probeer een ander woord.
+Das kennen wir nicht. Versuch ein anderes Wort.
+
+Your guess
+Jouw gok
+Dein Tipp
+
+# of # done
+# van # gedaan
+# von # erledigt
+
+For dinner, and what to eat first
+Avondeten, en wat eerst op moet
+Abendessen und was zuerst weg muss
+
+Your cooking plan
+Je kookplan
+Dein Kochplan
+
+An idea for this week
+Een idee voor deze week
+Eine Idee für diese Woche
+
+Move up
+Omhoog
+Nach oben
+
+This link is not complete. Ask for a new one.
+Deze link is niet compleet. Vraag om een nieuwe.
+Dieser Link ist nicht vollständig. Bitte um einen neuen.
 `;

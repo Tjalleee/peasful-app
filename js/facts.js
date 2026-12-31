@@ -14,7 +14,7 @@ export const LEAVE = [['nuts', 'No nuts'], ['soy', 'No soy'], ['gluten', 'No glu
 export const COOK_WELL = new Set(['kidney-beans', 'white-beans', 'black-beans', 'pinto-beans', 'butter-beans', 'green-beans', 'cassava', 'yam', 'elderberry']);
 export const SOAKED = new Set(['chickpeas', 'white-beans', 'black-beans', 'kidney-beans', 'pinto-beans', 'butter-beans', 'black-eyed-beans']);
 // Most kitchens have these, so they never count as missing.
-const BASIC = new Set(['olive-oil', 'sunflower-oil', 'black-pepper', 'vinegar', 'garlic', 'onion', 'flour', 'vegetable-stock', 'cumin', 'paprika', 'cinnamon', 'oregano', 'thyme', 'mustard', 'soy-sauce', 'turmeric']);
+export const BASIC = new Set(['olive-oil', 'sunflower-oil', 'black-pepper', 'vinegar', 'garlic', 'onion', 'flour', 'vegetable-stock', 'cumin', 'paprika', 'cinnamon', 'oregano', 'thyme', 'mustard', 'soy-sauce', 'turmeric']);
 const basic = (f) => BASIC.has(f.id);
 const safe = (list, avoid) => !blocked(list, avoid);
 

@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **191 done, 91 an AI tool can do, 61 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **203 done, 91 an AI tool can do, 62 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -426,3 +426,19 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [x] 341. Cook and Today start calmer, the rest is one tap away
 - [ ] 342. The lists of ideas, fun challenges, quick fixes and E number names in Spanish and French
 - [ ] 343. **Person:** Someone who grew up with Spanish, and someone who grew up with French, reads the app, warnings and allergens first
+
+## Added in version 0.33.0
+
+- [x] 344. A map of the building blocks of 500 successful apps, in MAP.md
+- [x] 345. 254 dishes from 108 countries with amounts, 2,376 steps and times, in five languages
+- [x] 346. Cook the world: search, filters, and what you can make with what you have
+- [x] 347. For you: dishes like the ones you made, with the reason
+- [x] 348. Choose together: everyone says yes or no, the link holds the answers
+- [x] 349. Go on where you stopped cooking
+- [x] 350. Keep any dish, ingredient or sauce, and see what you looked at lately
+- [x] 351. Your own first screen
+- [x] 352. The riddle of the day
+- [x] 353. Words for the market, with practice that comes back at the right moment
+- [x] 354. Twelve checklists
+- [x] 355. A quiet minute
+- [ ] 356. **Person:** Cooks from the countries themselves check the 254 dishes, and someone cooks them
