@@ -1,6 +1,7 @@
 // Everything the app remembers lives here, in this browser only.
 import { cleanDishes } from './cookbook.js';
 import { cleanChallenge, cleanDone } from './challenge.js';
+import { cleanKitchen } from './kitchen.js';
 import { cleanTables } from './table.js';
 
 const KEY = 'peasful.v1';
@@ -24,7 +25,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -68,7 +69,7 @@ export function clean(raw) {
   if (Array.isArray(r.saved)) s.saved = [...new Set(r.saved.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,40}$/.test(x)))];
   if (Array.isArray(r.places)) {
     s.places = r.places.slice(0, 200).map(plain)
-      .map((p) => ({ id: isId(p.id) ? p.id : newId(), name: text(p.name, 60), note: text(p.note, 160) }))
+      .map((p) => ({ id: isId(p.id) ? p.id : newId(), name: text(p.name, 60), note: text(p.note, 160), been: p.been === true }))
       .filter((p) => p.name);
   }
   s.pod = r.pod ? cleanPod(r.pod) : null;
@@ -76,7 +77,8 @@ export function clean(raw) {
   s.dishes = cleanDishes(r.dishes);
   s.tables = cleanTables(r.tables);
   s.tried = slugs(r.tried, 2000); s.have = slugs(r.have, 300); s.leave = slugs(r.leave, 20).filter((x) => ['nuts', 'soy', 'gluten', 'sesame', 'mustard', 'celery', 'lupin', 'sulphites'].includes(x));
-  s.basket = (Array.isArray(r.basket) ? r.basket : []).map(plain).filter((x, i, l) => typeof x.id === 'string' && /^[a-z0-9-]{1,60}$/.test(x.id) && l.findIndex((y) => y.id === x.id) === i).slice(0, 200).map((x) => ({ id: x.id, own: text(x.own, 60), n: whole(x.n, 0, 99999, 0), done: x.done === true })).filter((x) => x.own || !x.id.startsWith('own-'));
+  s.kitchen = cleanKitchen(r.kitchen);
+  s.basket = (Array.isArray(r.basket) ? r.basket : []).map(plain).filter((x, i, l) => typeof x.id === 'string' && /^[a-z0-9-]{1,60}$/.test(x.id) && l.findIndex((y) => y.id === x.id) === i).slice(0, 200).map((x) => ({ id: x.id, own: text(x.own, 60), n: whole(x.n, 0, 99999, 0), done: x.done === true, note: text(x.note, 60), price: whole(x.price, 0, 999999, 0), star: x.star === true, shop: text(x.shop, 24) })).filter((x) => x.own || !x.id.startsWith('own-'));
   // A date in the future would silence or repeat the question forever.
   if (typeof r.since === 'string' && DATE.test(r.since) && r.since <= s.since) s.since = r.since;
   if (typeof r.askedOn === 'string' && DATE.test(r.askedOn) && r.askedOn <= dayKey()) s.askedOn = r.askedOn;

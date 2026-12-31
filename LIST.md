@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **179 done, 89 an AI tool can do, 58 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **185 done, 90 an AI tool can do, 60 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -401,3 +401,17 @@ The food guide becomes an encyclopedia of ingredients, kitchen things and recipe
 - [ ] 324. **Person:** Someone who knows allergies checks what each ingredient may hold
 - [ ] 325. **Person:** Native speakers check the Swedish, Norwegian, Portuguese and Polish names
 - [ ] 326. Share a shopping list that two people can tick off
+
+## Added in versions 0.30.1 and 0.31.0
+
+Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
+
+- [x] 327. Own and shared recipes open again. In 0.30.0 a new screen had taken their name. A test now guards that
+- [x] 328. 60 functions that good food apps have and we didn't
+- [x] 329. A shopping list that remembers, adds up and can be sent
+- [x] 330. A week plan, and a kitchen cupboard with dates
+- [x] 331. A label reader for animal ingredients, in three languages
+- [x] 332. A vegetable garden with 44 plants
+- [ ] 333. The functions for later in FEATURES.md
+- [ ] 334. **Person:** Someone from the vegan movement checks the list of animal ingredients and E numbers
+- [ ] 335. **Person:** A grower checks the sowing months

@@ -1,6 +1,6 @@
 // Works out things with the food guide: what to cook with what you have, what a dish lacks, how much to buy, and how long it takes.
 // Everything happens on the phone. No screens in here, so it is easy to test.
-import { ALL, COMBOS, FACT, IDEAS, SAUCE_KINDS, TOOLS, WORLD, FIXES, food, holds, ripe, words } from './food.js';
+import { ALL, COMBOS, FACT, IDEAS, SAUCE_KINDS, TOOLS, WORLD, FIXES, blocked, food, ripe, words } from './food.js';
 import { RECIPES } from './content.js';
 import { GUIDE } from './guide.js';
 
@@ -15,7 +15,7 @@ export const SOAKED = new Set(['chickpeas', 'white-beans', 'black-beans', 'kidne
 // Most kitchens have these, so they never count as missing.
 const BASIC = new Set(['olive-oil', 'sunflower-oil', 'black-pepper', 'vinegar', 'garlic', 'onion', 'flour', 'vegetable-stock', 'cumin', 'paprika', 'cinnamon', 'oregano', 'thyme', 'mustard', 'soy-sauce', 'turmeric']);
 const basic = (f) => BASIC.has(f.id);
-const safe = (list, avoid) => !holds(list).some((x) => avoid.includes(x));
+const safe = (list, avoid) => !blocked(list, avoid);
 
 // An ingredient by any name we know: three languages, eight shop languages and everyday words.
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/ß/g, 'ss').trim();
@@ -69,14 +69,15 @@ export function toGrams(f, n, unit) {
 export const round = (g) => (g < 10 ? Math.round(g * 2) / 2 : g < 100 ? Math.round(g) : Math.round(g / 5) * 5);
 
 // The shopping list in the order of the shop.
-export function byShelf(basket) {
+export function byShelf(basket, order = []) {
+  const all = SHELVES_IN_SHOP.map(([k]) => k), rank = (k) => (order.includes(k) ? order.indexOf(k) : order.length + all.indexOf(k));
   const shelf = (x) => { const f = x.own ? findFood(x.own) : food(x.id); return f ? FACT.get(f.id).shelf : 'x'; };
-  return SHELVES_IN_SHOP.map(([k, title]) => ({ title, items: basket.filter((x) => shelf(x) === k) })).filter((g) => g.items.length);
+  return [...SHELVES_IN_SHOP].sort((a, b) => rank(a[0]) - rank(b[0])).map(([k, title]) => ({ k, title, items: basket.filter((x) => shelf(x) === k).sort((a, b) => (b.star ?? false) - (a.star ?? false)) })).filter((g) => g.items.length);
 }
 // Adding the same thing twice adds up. Something that was ticked off comes back.
 export function addTo(basket, items) {
   const out = basket.map((x) => ({ ...x }));
-  for (const i of items) { const old = out.find((x) => x.id === i.id); if (old) { old.n = Math.min(99999, (old.done ? 0 : old.n) + (i.n ?? 0)); old.done = false; } else if (out.length < 200) out.push({ id: i.id, own: i.own ?? '', n: Math.min(99999, Math.round(i.n ?? 0)), done: false }); }
+  for (const i of items) { const old = out.find((x) => x.id === i.id); if (old) { old.n = Math.min(99999, (old.done ? 0 : old.n) + (i.n ?? 0)); old.done = false; if (i.note && !old.note) old.note = i.note; } else if (out.length < 200) out.push({ id: i.id, own: i.own ?? '', n: Math.min(99999, Math.round(i.n ?? 0)), done: false, note: i.note ?? '', price: 0, star: false, shop: '' }); }
   return out;
 }
 export const forPeople = (f, people) => { const x = FACT.get(f.id); return x.num.s && 'bmvf'.includes(x.role) ? round(x.num.s * people) : 0; };

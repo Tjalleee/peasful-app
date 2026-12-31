@@ -26,3 +26,9 @@ export function calendarFile(t, now = new Date()) {
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Peasful//EN', 'BEGIN:VEVENT', `UID:${t.id}@peasful`, `DTSTAMP:${stamp(now)}`, `DTSTART:${stamp(new Date(Date.UTC(y, m - 1, d, hour, min))).slice(0, -1)}`, `DTEND:${stamp(end).slice(0, -1)}`,
     `SUMMARY:${safe(`${t.dish}, with ${t.by}`)}`, `LOCATION:${safe(t.area)}`, 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
 }
+
+// Several things in one calendar file: meals of a week, or something to eat or harvest. Without a time it takes the whole day.
+export function eventsFile(list, now = new Date()) {
+  const stamp = (x) => x.toISOString().replace(/[-:]|\.\d+/g, ''), one = ({ id, date, time, title }) => { const [y, m, d] = date.split('-').map(Number), [hour, min] = (time ?? '').split(':').map(Number), at = stamp(new Date(Date.UTC(y, m - 1, d, hour || 0, min || 0))).slice(0, -1); return ['BEGIN:VEVENT', `UID:${id}@peasful`, `DTSTAMP:${stamp(now)}`, ...(time ? [`DTSTART:${at}`, 'DURATION:PT1H'] : [`DTSTART;VALUE=DATE:${at.slice(0, 8)}`]), `SUMMARY:${safe(title)}`, 'END:VEVENT']; };
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Peasful//EN', ...list.flatMap(one), 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+}

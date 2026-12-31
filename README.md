@@ -12,6 +12,7 @@ Accounts, syncing between devices, a forum and votes are built as an optional se
 - **Do it with someone:** the heart of the app. Pick a goal and a few days, ask someone you know, and see each other's progress. Works by message, without an account
 - **Welcome:** start together or with the food. No questions about your diet
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
+- **The kitchen:** a week plan, food with dates, a label reader, a vegetable garden, small sums, notes, collections and a diary. The sums are in `js/kitchen.js`, the screens in `js/kitchen-view.js`, the facts in `js/kitchen-data.js`. What we learned from other apps is in [FEATURES.md](FEATURES.md)
 - **Help while you cook and shop:** a shopping list per shelf, meals from what you have, a meal builder, cooking times with a timer, cups to grams, and one search over everything. The sums are in `js/facts.js`, the screens in `js/helper.js`, the facts in `js/facts-data.js`, `js/links-data.js` and `js/meals-data.js`
 - **The food guide:** ingredients, things for the kitchen, combinations, meal ideas, dishes from around the world, sauces, seasons, storage, quick fixes, swaps and phrases for eating out, all in `js/food-data.js`, `js/more-data.js` and `js/shelf-data.js` as plain lines that are easy to correct. With the server on, everyone can add and correct lines in the app (`js/wiki.js`), and others say if they are right
 - **Cook:** 39 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people

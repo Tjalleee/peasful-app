@@ -102,6 +102,7 @@ dl dd{margin:0 0 10px}
 html.big-text{font-size:118.75%}
 html.airy #view{letter-spacing:.045em;word-spacing:.14em;line-height:1.75}html.airy #view p{margin-bottom:.4em}
 .paper{display:none}
+.shopping .check{font-size:1.25rem;min-height:56px}
 @media print{nav,.toast,button,.back,.chips,form,details,.door,.recipe{display:none!important}body,html,.card,.deep,.good{background:#fff!important;color:#000!important}#app{max-width:none;padding:0}.card{padding:0}.deep h1,.deep h2,.small{color:#000}
 body.key-only #view>*{display:none!important}body.key-only #view>.paper{display:block!important}}
 .link-chip{display:inline-flex;align-items:center;text-decoration:none}

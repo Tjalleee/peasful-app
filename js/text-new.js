@@ -2700,10 +2700,6 @@ The timer is running. Keep the app open.
 De wekker loopt. Houd de app open.
 Der Wecker läuft. Lass die App offen.
 
-Your shopping list, what you have at home and what you leave out stay on this phone. With an account they are also in your locked copy, which we can't read.
-Je boodschappenlijst, wat je in huis hebt en wat je weglaat blijven op deze telefoon. Met een account staan ze ook in je kopie op slot, die wij niet kunnen lezen.
-Deine Einkaufsliste, was du zu Hause hast und was du weglässt, bleiben auf diesem Handy. Mit einem Konto liegen sie auch in deiner gesperrten Kopie, die wir nicht lesen können.
-
 Tastes: <0>{}</0>
 Smaakt: <0>{}</0>
 Schmeckt: <0>{}</0>
@@ -2715,4 +2711,848 @@ Haal {} van de lijst
 Good with
 Lekker bij
 Gut zu
+
+"May contain" warns about traces from the factory. It says nothing about the recipe itself.
+"Kan bevatten" waarschuwt voor sporen uit de fabriek. Het zegt niets over het recept zelf.
+„Kann enthalten“ warnt vor Spuren aus der Fabrik. Über das Rezept selbst sagt es nichts.
+
+<0>{}</0> flour, <1>{}</1> water, <2>{}</2> salt, <3>{}</3> dry yeast.
+<0>{}</0> bloem, <1>{}</1> water, <2>{}</2> zout, <3>{}</3> droge gist.
+<0>{}</0> Mehl, <1>{}</1> Wasser, <2>{}</2> Salz, <3>{}</3> Trockenhefe.
+
+<0>We found nothing from animals.</0> Our word list can miss things.
+<0>We vonden niets van dieren.</0> Onze woordenlijst kan iets missen.
+<0>Wir haben nichts von Tieren gefunden.</0> Unsere Wortliste kann etwas übersehen.
+
+A different baking tin
+Een andere bakvorm
+Eine andere Backform
+
+A recipe from the list, or your own words, such as leftovers or eating out.
+Een recept uit de lijst, of je eigen woorden, zoals restjes of uit eten.
+Ein Rezept aus der Liste oder eigene Worte, wie Reste oder auswärts essen.
+
+A shopping list for you
+Een boodschappenlijst voor jou
+Eine Einkaufsliste für dich
+
+A to Z
+A tot Z
+A bis Z
+
+A use-by date is about safety: after it, don't eat it. After a best-before date, look, smell and taste first.
+Een "te gebruiken tot"-datum gaat over veiligheid: eet het daarna niet meer. Na een "ten minste houdbaar tot"-datum kijk, ruik en proef je eerst.
+Beim Verbrauchsdatum geht es um Sicherheit: danach nicht mehr essen. Nach dem Mindesthaltbarkeitsdatum erst schauen, riechen und probieren.
+
+A windowsill is enough to start. For north-west Europe, and a rough guide: look at the seed packet and at the weather.
+Een vensterbank is genoeg om te beginnen. Voor Noordwest-Europa, en een ruwe gids: kijk op het zaadzakje en naar het weer.
+Eine Fensterbank reicht zum Anfangen. Für Nordwesteuropa und nur grob: Schau auf die Samentüte und aufs Wetter.
+
+Add someone
+Voeg iemand toe
+Jemanden hinzufügen
+
+Add them all
+Voeg alles toe
+Alle hinzufügen
+
+After about # days
+Na ongeveer # dagen
+Nach etwa # Tagen
+
+All ready at the same time
+Alles tegelijk klaar
+Alles gleichzeitig fertig
+
+American measures
+Amerikaanse maten
+Amerikanische Maße
+
+And what they leave out
+En wat ze weglaten
+Und was sie weglassen
+
+As they come
+Zoals ze komen
+Wie sie kommen
+
+Balcony
+Balkon
+Balkon
+
+Been there
+Ben er geweest
+War schon da
+
+Bin
+Weggegooid
+Weggeworfen
+
+Bread dough
+Brooddeeg
+Brotteig
+
+Breakfast, choose something
+Ontbijt, kies iets
+Frühstück, etwas wählen
+
+Lunch, choose something
+Lunch, kies iets
+Mittagessen, etwas wählen
+
+Dinner, choose something
+Avondeten, kies iets
+Abendessen, etwas wählen
+
+Snack, choose something
+Tussendoor, kies iets
+Snack, etwas wählen
+
+Lunch
+Lunch
+Mittagessen
+
+Dinner
+Avondeten
+Abendessen
+
+Snack
+Tussendoor
+Snack
+
+Bring back what I took off
+Zet terug wat ik weghaalde
+Zurückholen, was ich entfernt habe
+
+Change {}
+Verander {}
+{} ändern
+
+Change the order of the shop
+Verander de volgorde van de winkel
+Reihenfolge des Ladens ändern
+
+Copy a recipe from a message, a note or a website, and paste it here. We sort it into ingredients and steps. You check it, and swap what isn't from plants.
+Kopieer een recept uit een bericht, notitie of website en plak het hier. Wij verdelen het in ingrediënten en stappen. Jij kijkt het na en vervangt wat niet van planten komt.
+Kopier ein Rezept aus einer Nachricht, Notiz oder Website und füg es hier ein. Wir sortieren es in Zutaten und Schritte. Du prüfst es und ersetzt, was nicht von Pflanzen kommt.
+
+Could be either
+Kan allebei
+Kann beides sein
+
+Cupboard
+Kast
+Schrank
+
+Date (optional)
+Datum (als je wilt)
+Datum (freiwillig)
+
+Eat only what you know for sure. Made with AI help, and not yet checked by a grower.
+Eet alleen wat je zeker kent. Gemaakt met hulp van AI, en nog niet nagekeken door een teler.
+Iss nur, was du sicher kennst. Mit KI-Hilfe gemacht und noch nicht von jemandem aus dem Gartenbau geprüft.
+
+Eat these first
+Eet dit eerst
+Das zuerst essen
+
+Eat this first
+Eet dit eerst
+Das zuerst essen
+
+Eaten
+Opgegeten
+Gegessen
+
+Eats along
+Eet mee
+Isst mit
+
+Empty this week
+Maak deze week leeg
+Diese Woche leeren
+
+Everyone at your table, and what they leave out. Meal ideas then fit all who are here today.
+Iedereen aan je tafel, en wat ze weglaten. Maaltijdideeën passen dan bij iedereen die er vandaag is.
+Alle an deinem Tisch und was sie weglassen. Essensideen passen dann für alle, die heute da sind.
+
+Everyone pays <0>#</0>. Together #.
+Ieder betaalt <0>#</0>. Samen #.
+Jede Person zahlt <0>#</0>. Zusammen #.
+
+Everywhere
+Overal
+Überall
+
+Nothing here.
+Hier staat niets.
+Hier ist nichts.
+
+Fill the empty dinners for me
+Vul de lege avonden voor mij
+Füll die leeren Abende für mich
+
+Every dinner has a plan already.
+Elke avond heeft al een plan.
+Jeder Abend ist schon geplant.
+
+First harvest
+Eerste oogst
+Erste Ernte
+
+For an allergy, always read the packet yourself. What you paste stays on this phone.
+Lees bij een allergie altijd zelf de verpakking. Wat je plakt blijft op deze telefoon.
+Lies bei einer Allergie die Packung immer selbst. Was du einfügst, bleibt auf diesem Handy.
+
+For dinner
+Vanavond eten we
+Heute Abend
+
+For me
+Voor mij
+Für mich
+
+For this step
+Voor deze stap
+Für diesen Schritt
+
+For your own kitchen this is fine. Only share recipes in your own words: the text and photos of others belong to them.
+Voor je eigen keuken is dit prima. Deel alleen recepten in je eigen woorden: tekst en foto's van anderen zijn van hen.
+Für deine eigene Küche ist das in Ordnung. Teile Rezepte nur in eigenen Worten: Texte und Fotos anderer gehören ihnen.
+
+Freezer
+Vriezer
+Gefrierfach
+
+Fridge
+Koelkast
+Kühlschrank
+
+From a message, a note or a website
+Uit een bericht, notitie of website
+Aus einer Nachricht, Notiz oder Website
+
+From animals
+Van dieren
+Von Tieren
+
+Garden
+Tuin
+Garten
+
+Grams
+Gram
+Gramm
+
+Grams each
+Gram per stuk
+Gramm pro Stück
+
+Grow your own
+Kweek het zelf
+Selbst anbauen
+
+Harvest
+Oogsten
+Ernten
+
+How many cups, dry?
+Hoeveel kopjes, droog?
+Wie viele Tassen, trocken?
+
+How many grams?
+Hoeveel gram?
+Wie viel Gramm?
+
+How much for a group?
+Hoeveel voor een groep?
+Wie viel für eine Gruppe?
+
+How much, or a note (optional)
+Hoeveel, of een notitie (als je wilt)
+Wie viel, oder eine Notiz (freiwillig)
+
+How to cook it
+Hoe je het klaarmaakt
+So kochst du es
+
+I am growing this
+Ik kweek dit
+Das baue ich an
+
+I am in the shop
+Ik ben in de winkel
+Ich bin im Laden
+
+I made this today
+Dit maakte ik vandaag
+Das habe ich heute gemacht
+
+In my kitchen
+In mijn keuken
+In meiner Küche
+
+In the recipe
+In het recept
+Im Rezept
+
+In which order?
+In welke volgorde?
+In welcher Reihenfolge?
+
+Ingredients on the packet
+Ingrediënten op de verpakking
+Zutaten auf der Packung
+
+Is this from plants?
+Komt dit van planten?
+Ist das von Pflanzen?
+
+It had to go in the bin
+Het moest weg
+Es musste weg
+
+It happens to everyone. Buy a little less of it, or freeze half.
+Het overkomt iedereen. Koop er iets minder van, of vries de helft in.
+Das passiert allen. Kauf etwas weniger davon oder frier die Hälfte ein.
+
+It happens. We remember it, so you can buy less next time.
+Dat gebeurt. We onthouden het, zodat je de volgende keer minder kunt kopen.
+Das kommt vor. Wir merken es uns, damit du nächstes Mal weniger kaufen kannst.
+
+Keep my note
+Bewaar mijn notitie
+Notiz behalten
+
+Keep this week to use again
+Bewaar deze week voor later
+Diese Woche für später behalten
+
+Kept.
+Bewaard.
+Behalten.
+
+Leave it out
+Laat het weg
+Weglassen
+
+Leaves out
+Laat weg
+Lässt weg
+
+Loaves
+Broden
+Brote
+
+Made once, <0>{}</0>
+Eén keer gemaakt, <0>{}</0>
+Einmal gemacht, <0>{}</0>
+
+Made # times, <0>{}</0>
+# keer gemaakt, <0>{}</0>
+#-mal gemacht, <0>{}</0>
+
+# times
+# keer
+#-mal
+
+Made most often
+Het vaakst gemaakt
+Am häufigsten gemacht
+
+Make it
+Maak hem
+Anlegen
+
+Meal ideas leave these out.
+Maaltijdideeën laten dit weg.
+Essensideen lassen das weg.
+
+Minutes (empty: as in the recipe)
+Minuten (leeg: zoals in het recept)
+Minuten (leer: wie im Rezept)
+
+More like this
+Meer zoals dit
+Mehr davon
+
+Move it one day later
+Een dag later zetten
+Einen Tag später legen
+
+Move this shelf up
+Zet dit schap hoger
+Dieses Regal nach oben
+
+My collections
+Mijn verzamelingen
+Meine Sammlungen
+
+My kitchen cupboard
+Mijn keukenkast
+Mein Küchenschrank
+
+My note
+Mijn notitie
+Meine Notiz
+
+My tin
+Mijn vorm
+Meine Form
+
+My week
+Mijn week
+Meine Woche
+
+Name of a new collection
+Naam van een nieuwe verzameling
+Name einer neuen Sammlung
+
+Not cooked for a long time
+Lang niet gemaakt
+Lange nicht gekocht
+
+Note, such as 2 packs or the blue one
+Notitie, zoals 2 pakken of de blauwe
+Notiz, wie 2 Packungen oder die blaue
+
+Nothing planned
+Nog niets gepland
+Noch nichts geplant
+
+Nothing to sow this month. A good moment to plan, or to rest.
+Deze maand valt er niets te zaaien. Een goed moment om te plannen, of te rusten.
+Diesen Monat gibt es nichts zu säen. Ein guter Moment zum Planen oder Ausruhen.
+
+One thing on each line
+Eén ding per regel
+Eine Sache pro Zeile
+
+Only the maker knows. A vegan label on the packet settles it.
+Alleen de maker weet het. Een vegan keurmerk op het pak geeft zekerheid.
+Das weiß nur der Hersteller. Ein Vegan-Siegel auf der Packung schafft Klarheit.
+
+Paste a recipe
+Plak een recept
+Ein Rezept einfügen
+
+Paste or type a whole list
+Plak of typ een hele lijst
+Ganze Liste einfügen oder tippen
+
+Paste the ingredients and see what comes from animals
+Plak de ingrediënten en zie wat van dieren komt
+Zutaten einfügen und sehen, was von Tieren kommt
+
+Perhaps ready in # days
+Misschien klaar over # dagen
+Vielleicht in # Tagen so weit
+
+Perhaps ready to pick
+Misschien klaar om te plukken
+Vielleicht reif zum Pflücken
+
+Have a look, it may be ready
+Ga eens kijken, misschien is het klaar
+Schau nach, vielleicht ist es so weit
+
+Picked
+Geplukt
+Geerntet
+
+Plan breakfast, lunch and snacks too
+Plan ook ontbijt, lunch en tussendoor
+Auch Frühstück, Mittag und Snacks planen
+
+Plan meals, and get the shopping list
+Plan maaltijden, en krijg de boodschappenlijst
+Mahlzeiten planen und Einkaufsliste bekommen
+
+Price
+Prijs
+Preis
+
+Put it in my week
+Zet het in mijn week
+In meine Woche
+
+Put the dates in my calendar
+Zet de datums in mijn agenda
+Die Daten in meinen Kalender
+
+Put the harvest days in my calendar
+Zet de oogstdagen in mijn agenda
+Die Erntetage in meinen Kalender
+
+Put the shopping on my list
+Zet de boodschappen op mijn lijst
+Einkäufe auf meine Liste
+
+Quickest first
+Snelste eerst
+Schnellste zuerst
+
+Read a label
+Lees een etiket
+Ein Etikett lesen
+
+Recipes that belong together
+Recepten die bij elkaar horen
+Rezepte, die zusammengehören
+
+Recipes that belong together, such as weekdays, birthday or for grandma.
+Recepten die bij elkaar horen, zoals doordeweeks, verjaardag of voor oma.
+Rezepte, die zusammengehören, wie Alltag, Geburtstag oder für Oma.
+
+Room
+Ruimte
+Platz
+
+# cm apart, # cm deep
+# cm uit elkaar, # cm diep
+# cm Abstand, # cm tief
+
+Round: only the width. Square or long: both sides, in cm.
+Rond: alleen de breedte. Vierkant of lang: beide kanten, in cm.
+Rund: nur die Breite. Eckig: beide Seiten, in cm.
+
+Same again next week
+Volgende week weer
+Nächste Woche nochmal
+
+Second side
+Tweede kant
+Zweite Seite
+
+Send as a list to open
+Stuur als lijst om te openen
+Als Liste zum Öffnen schicken
+
+Send as text
+Stuur als tekst
+Als Text schicken
+
+Share the bill
+Deel de rekening
+Rechnung teilen
+
+Small sums
+Kleine sommen
+Kleine Rechnungen
+
+Small sums for the kitchen
+Kleine sommen voor de keuken
+Kleine Rechnungen für die Küche
+
+Sort it for me
+Zet het op orde
+Für mich sortieren
+
+Sorted. Check it, and change what you like.
+Gesorteerd. Kijk het na en verander wat je wilt.
+Sortiert. Prüf es und ändere, was du magst.
+
+Sow inside
+Binnen zaaien
+Drinnen säen
+
+Sow or plant outside
+Buiten zaaien of planten
+Draußen säen oder pflanzen
+
+Sown or planted on
+Gezaaid of geplant op
+Gesät oder gepflanzt am
+
+Inside or outside
+Binnen of buiten
+Drinnen oder draußen
+
+Inside
+Binnen
+Drinnen
+
+Outside
+Buiten
+Draußen
+
+Start like this
+Begin zo
+So fängst du an
+
+Surprise me with a recipe
+Verras me met een recept
+Überrasch mich mit einem Rezept
+
+Take <0># cups</0> of water. It gets about # times heavier.
+Neem <0># kopjes</0> water. Het wordt ongeveer # keer zo zwaar.
+Nimm <0># Tassen</0> Wasser. Es wird etwa #-mal so schwer.
+
+Take everything <0># times</0>. A thicker cake needs longer, a thinner one shorter.
+Neem alles <0># keer</0>. Een dikkere cake heeft langer nodig, een dunnere korter.
+Nimm alles <0>#-mal</0>. Ein dickerer Kuchen braucht länger, ein dünnerer kürzer.
+
+About <0>{}</0>, as one part of the meal. With many dishes on the table, half is enough.
+Ongeveer <0>{}</0>, als één deel van de maaltijd. Met veel gerechten op tafel is de helft genoeg.
+Etwa <0>{}</0>, als ein Teil der Mahlzeit. Bei vielen Gerichten auf dem Tisch reicht die Hälfte.
+
+Take it off the plan
+Haal het van het plan
+Vom Plan nehmen
+
+Take it off the list
+Haal het van de lijst
+Von der Liste nehmen
+
+Take it out of this collection
+Haal het uit deze verzameling
+Aus dieser Sammlung nehmen
+
+Remove this collection
+Verwijder deze verzameling
+Diese Sammlung entfernen
+
+Remove this week
+Verwijder deze week
+Diese Woche entfernen
+
+Remove this person
+Verwijder deze persoon
+Diese Person entfernen
+
+Still empty. Open a recipe and put it in here.
+Nog leeg. Open een recept en zet het erin.
+Noch leer. Öffne ein Rezept und leg es hier ab.
+
+The week after
+De week erna
+Die Woche danach
+
+The week before
+De week ervoor
+Die Woche davor
+
+The whole text
+De hele tekst
+Der ganze Text
+
+This one is finished
+Deze is klaar
+Das ist fertig
+
+Tip, in percent
+Fooi, in procent
+Trinkgeld, in Prozent
+
+To sow this month
+Deze maand zaaien
+Diesen Monat säen
+
+Together about <0>{}</0>
+Samen ongeveer <0>{}</0>
+Zusammen etwa <0>{}</0>
+
+Type or paste the ingredients of a packet. Many phones can copy text straight from the camera.
+Typ of plak de ingrediënten van een pak. Veel telefoons kunnen tekst zo van de camera kopiëren.
+Tipp oder füg die Zutaten einer Packung ein. Viele Handys können Text direkt aus der Kamera kopieren.
+
+Use it
+Gebruik
+Verwenden
+
+Water for rice, a group, a cake tin, bread and the bill
+Water voor rijst, een groep, een bakvorm, brood en de rekening
+Wasser für Reis, eine Gruppe, eine Backform, Brot und die Rechnung
+
+Water for rice, grains and beans
+Water voor rijst, granen en bonen
+Wasser für Reis, Getreide und Bohnen
+
+Water, in percent of the flour
+Water, in procent van de bloem
+Wasser, in Prozent vom Mehl
+
+Weeks I kept
+Weken die ik bewaarde
+Wochen, die ich behalten habe
+
+Well grown. It is in your kitchen now.
+Goed gekweekt. Het ligt nu in je keuken.
+Gut gewachsen. Es ist jetzt in deiner Küche.
+
+What I am growing
+Wat ik kweek
+Was ich anbaue
+
+What I cooked
+Wat ik kookte
+Was ich gekocht habe
+
+What can I make with them?
+Wat kan ik ermee maken?
+Was kann ich damit machen?
+
+What do you buy each week?
+Wat koop je elke week?
+Was kaufst du jede Woche?
+
+What is in my kitchen
+Wat er in mijn keuken ligt
+Was in meiner Küche ist
+
+What often ends in the bin
+Wat vaak in de prullenbak komt
+Was oft im Müll landet
+
+What to sow now, from windowsill to garden
+Wat je nu zaait, van vensterbank tot tuin
+Was du jetzt säst, von Fensterbank bis Garten
+
+What we don't like
+Wat we niet lekker vinden
+Was wir nicht mögen
+
+What will it be?
+Wat wordt het?
+Was wird es?
+
+When do you want to eat?
+Wanneer wil je eten?
+Wann möchtest du essen?
+
+When to start each dish
+Wanneer je met elk gerecht begint
+Wann du mit jedem Gericht anfängst
+
+Where, or a note (optional)
+Waar, of een notitie (als je wilt)
+Wo, oder eine Notiz (freiwillig)
+
+Which shop?
+Welke winkel?
+Welcher Laden?
+
+Who eats with me
+Wie eet er mee
+Wer isst mit
+
+Windowsill
+Vensterbank
+Fensterbank
+
+With a date, you see in time what wants to be eaten. It stays on your phone.
+Met een datum zie je op tijd wat op moet. Het blijft op je telefoon.
+Mit Datum siehst du rechtzeitig, was wegmuss. Es bleibt auf deinem Handy.
+
+With dates, so you see what to eat first
+Met datums, zodat je ziet wat eerst op moet
+Mit Daten, damit du siehst, was zuerst wegmuss
+
+Without a blender
+Zonder blender
+Ohne Mixer
+
+Without an oven
+Zonder oven
+Ohne Ofen
+
+You grew <0>{}</0> of your own food.
+Je kweekte <0>{}</0> van je eigen eten.
+Du hast <0>{}</0> selbst angebaut.
+
+You often buy
+Dit koop je vaak
+Das kaufst du oft
+
+Your own diary of dishes
+Je eigen dagboek van gerechten
+Dein eigenes Tagebuch der Gerichte
+
+Tap "I made this today" on a recipe, and it appears here. Only for you.
+Tik op "Dit maakte ik vandaag" bij een recept, en het staat hier. Alleen voor jou.
+Tipp bei einem Rezept auf „Das habe ich heute gemacht“, dann steht es hier. Nur für dich.
+
+You leave this out
+Dit laat je weg
+Das lässt du weg
+
+Perhaps traces of what you leave out
+Misschien sporen van wat je weglaat
+Vielleicht Spuren von dem, was du weglässt
+
+<0>The date has passed</0>
+<0>De datum is voorbij</0>
+<0>Das Datum ist vorbei</0>
+
+The date has passed
+De datum is voorbij
+Das Datum ist vorbei
+
+Tomorrow
+Morgen
+Morgen
+
+In # days
+Over # dagen
+In # Tagen
+
+You have all of that at home.
+Dat heb je allemaal al in huis.
+Das hast du alles zu Hause.
+
+Your own words have no ingredients. Add those yourself.
+Je eigen woorden hebben geen ingrediënten. Voeg die zelf toe.
+Deine eigenen Worte haben keine Zutaten. Füg sie selbst hinzu.
+
+Enjoyed. Nothing wasted.
+Lekker. Niets verspild.
+Gut gegessen. Nichts verschwendet.
+
+It is in your week, on the first free evening.
+Het staat in je week, op de eerste vrije avond.
+Es steht in deiner Woche, am ersten freien Abend.
+
+Can you get this from the shop?
+Kun jij dit uit de winkel meenemen?
+Kannst du das aus dem Laden mitbringen?
+
+We couldn't find a recipe in that text.
+We vonden geen recept in die tekst.
+Wir haben in diesem Text kein Rezept gefunden.
+
+We couldn't read this list. Ask for it again.
+We konden deze lijst niet lezen. Vraag er nog eens om.
+Wir konnten diese Liste nicht lesen. Bitte noch einmal schicken lassen.
+
+<0>You have everything.</0>
+<0>Je hebt alles.</0>
+<0>Du hast alles.</0>
+
+You have everything.
+Je hebt alles.
+Du hast alles.
+
+Add everything I buy each week
+Voeg alles toe wat ik elke week koop
+Alles hinzufügen, was ich jede Woche kaufe
+
+Don't forget this one
+Deze niet vergeten
+Das nicht vergessen
+
+perhaps at home
+misschien in huis
+vielleicht zu Hause
+
+1 recipe
+1 recept
+1 Rezept
+
+Your shopping list, your week, your kitchen, your garden, your notes and what everyone at your table leaves out stay on this phone. With an account they are also in your locked copy, which we can't read.
+Je boodschappenlijst, je week, je keuken, je tuin, je notities en wat iedereen aan je tafel weglaat blijven op deze telefoon. Met een account staan ze ook in je kopie op slot, die wij niet kunnen lezen.
+Deine Einkaufsliste, deine Woche, deine Küche, dein Garten, deine Notizen und was alle an deinem Tisch weglassen, bleiben auf diesem Handy. Mit einem Konto liegen sie auch in deiner gesperrten Kopie, die wir nicht lesen können.
+
+This stays on your phone. With an account it is also in your locked copy, which we can't read.
+Dit blijft op je telefoon. Met een account staat het ook in je kopie op slot, die wij niet kunnen lezen.
+Das bleibt auf deinem Handy. Mit einem Konto liegt es auch in deiner gesperrten Kopie, die wir nicht lesen können.
 `;
