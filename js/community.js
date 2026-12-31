@@ -12,7 +12,7 @@ import { plateArt } from './gallery.js';
 import { muted } from './social.js';
 
 export const TABS = { '': 'Everything', '~': 'My friends', '-': 'Only me', question: 'Questions', recipe: 'Recipes', challenge: 'Challenges', event: 'Events', share: 'Give and ask', idea: 'Ideas', vote: 'Votes', poll: 'Polls', talk: 'Table talk', '*': 'Following' };
-const WHAT = { eat: 'Eating together', cook: 'Cooking together', garden: 'Garden or harvest', walk: 'A walk', market: 'Market or swap', film: 'Film or talk', help: 'Helping out', action: 'Peaceful action' };
+const WHAT = { eat: 'Eating together', cook: 'Cooking together', garden: 'Garden or harvest', walk: 'A walk', market: 'Market or swap', film: 'Film or talk', help: 'Helping out', action: 'Peaceful action', left: 'Cooking what is left', animals: 'Visiting animals' };
 export const ACCESS = { level: 'No steps, or a ramp or lift', toilet: 'A toilet for wheelchairs', seat: 'Enough places to sit', quiet: 'A quiet place to rest', sign: 'Sign language', caption: 'Captions or a text to read along', loop: 'A hearing loop', dog: 'Assistance dogs are welcome' };
 const ONE = { question: 'Question', recipe: 'Recipe', challenge: 'Challenge', idea: 'Idea', event: 'Event', share: 'Give and ask', vote: 'Vote', poll: 'Poll', talk: 'Table talk' };
 // What can go to other servers, if the writer wants that.

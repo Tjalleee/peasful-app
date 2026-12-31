@@ -40,3 +40,8 @@ test('every link in the app is a named source, or a place to go', () => {
 test('fresh green beans always cook for ten minutes or more', () => {
   for (const c of [...COOKED.values(), ...WILD.values()]) for (const f of c.foods.filter((x) => x.id === 'green-beans' && BEANS.has(x.id))) { let min = 0, inPan = false; for (const s of c.steps) { if (s.who.includes(f) && 'BSfbodPO'.includes(s.k)) min += s.n; else if (s.who.includes(f) && s.k === 'a') inPan = true; else if (inPan && 'mlB'.includes(s.k)) min += s.n; } assert.ok(min >= 10, `${c.id}: ${min} minutes`); }
 });
+test('we name who we learned from, and every link leads somewhere', async () => {
+  const { LEARNED, JOBS } = await import('../js/learned.js'), { LIST } = await import('../js/plans.js'), { SCREENS } = await import('../js/who.js'), { EVENTS } = await import('../server/api.mjs');
+  const there = (to) => (to.startsWith('plan-') ? LIST.some((p) => p.id === to.slice(5)) : Object.hasOwn(SCREENS, to));
+  for (const x of LEARNED) { assert.match(x.src, /^https:/); whole(x.does, x.who); whole(x.made, x.who); assert.ok(there(x.to), x.to); } for (const [, , min, to] of JOBS) { assert.ok(min > 0); assert.ok(there(to), to); } assert.ok(EVENTS.includes('left') && EVENTS.includes('animals'));
+});

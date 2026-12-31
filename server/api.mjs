@@ -17,7 +17,7 @@ export const LIMITS = { copy: 1500000, room: 60000, posts: 5, firstDayPosts: 2, 
 // Words that ask for an extra pair of eyes, in five languages. Too many hits is fine, a miss is not.
 const CAREFUL = /alerg|celía|cœliaque|coeliaque|veneno|tóxic|toxique|\bcrud[oa]|\bcrue?s?\b|beb[eé]|niñ[oa]|enfant|embaraz|enceinte|lactan|allait|medicamento|médicament|salud|santé|\bcura|guéri|enferm|malad|segur|sécurité|danger|conserv|cáncer|sangre|\bsang\b|corazón|cœur|hierro|\bfer\b|proteín|protéin|calcio|yodo|\biode|silvestre|sauvage|moho|moisi|fuego|\bfeu\b|nuez|nueces|noix|cacahu|allerg|intoler|gluten|coeliac|celia|zöliak|poison|toxic|giftig|vergift|\braw\b|rauw|\broh|baby|child|\bkind(er|ern|eren|je|jes)\b|\b(je|jouw|een|het|ein|dein|das|dem) kind\b|pregnan|zwanger|schwanger|breastfe|borstvoed|stillen|medicin|medicijn|medikament|health|gezond|gesund|\bcure|genees|heil|vitamin|disease|illness|ziek|krank|\bsafe|unsafe|veilig|sicher|botul|preserv|\bcann|inmaak|einmach|wecken|ferment|diabet|suikerziek|cancer|kanker|krebs|blood|bloed|\bblut|heart|\bhart|herz|\biron|ijzer|eisen|protein|eiwit|eiweiß|calci|iod|jood|\bjod|wild|forag|pluk|sammel|mould|mold|schimmel|fire|brand|\bnuts?\b|noten|nüsse|soja|\bsoy/i;
 // What people can organise. Food is in it for the first two only.
-export const EVENTS = ['eat', 'cook', 'garden', 'walk', 'market', 'film', 'help', 'action'];
+export const EVENTS = ['eat', 'cook', 'garden', 'walk', 'market', 'film', 'help', 'action', 'left', 'animals'];
 // What a host can say about getting in and joining in.
 export const ACCESS = ['level', 'toilet', 'seat', 'quiet', 'sign', 'caption', 'loop', 'dog'];
 export const KINDS = ['talk', 'question', 'idea', 'recipe', 'challenge', 'vote', 'event', 'share', 'poll'];
@@ -366,7 +366,7 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
       if (table === 'replies') { if (!text) no(400, 'empty'); noSpam(user, text); db.run('UPDATE replies SET body = ? WHERE id = ?', text, id); return { ok: true }; }
       if (['vote', 'poll'].includes(row.kind) && db.get('SELECT 1 FROM ballots WHERE post = ?', id)) no(422, 'votes-cast');
       const title = row.kind === 'recipe' ? row.title : line(body.title, 100); if (!title || (!text && !row.data)) no(400, 'empty');
-      if (row.kind === 'event' && ['eat', 'cook'].includes(JSON.parse(row.data).what ?? 'eat') && animalWords([title]).length) no(422, 'animals');
+      if (row.kind === 'event' && ['eat', 'cook', 'left'].includes(JSON.parse(row.data).what ?? 'eat') && animalWords([title]).length) no(422, 'animals');
       noSpam(user, `${title} ${text}`); db.run("UPDATE posts SET title = ?, body = ?, edited = 1, sig = '', signer = '' WHERE id = ?", title, text, id); if (row.fedi) fedi?.update(id); return showPost(findPost(id, user), user, true); },
     'POST /best/:id': ({ user, id }) => { member(user); const { table, row } = target(id, user), p = table === 'replies' && db.get('SELECT * FROM posts WHERE id = ?', row.post);
       if (!p || p.kind !== 'question') no(400, 'bad-kind'); if (p.author !== user.id) no(403, 'not-yours');

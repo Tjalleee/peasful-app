@@ -12707,4 +12707,94 @@ Où manger : © <0>contributeurs d'OpenStreetMap</0>, ODbL
 
 The letters: Bricolage Grotesque and Figtree, SIL Open Font License 1.1
 Les caractères : Bricolage Grotesque et Figtree, SIL Open Font License 1.1
+
+Cooking what is left
+Cuisiner ce qui reste
+
+Visiting animals
+Visite aux animaux
+
+What we learned from others
+Ce que nous avons appris des autres
+
+Small jobs you can do for Peasful
+De petites tâches à faire pour Peasful
+
+Many people already work on the same hope. We looked at what they do well, and made something of it in our own way. They don't belong to us, and we don't speak for them.
+Beaucoup travaillent déjà au même espoir. Nous avons regardé ce qu'ils font bien, et en avons fait quelque chose à notre manière. Ils ne font pas partie de nous, et nous ne parlons pas en leur nom.
+
+In Peasful:
+Dans Peasful :
+
+<0>In Peasful:</0> <1>{}</1>
+<0>Dans Peasful :</0> <1>{}</1>
+
+Do you know a group we should learn from?
+Tu connais un groupe dont nous devrions apprendre ?
+
+Small jobs
+Petites tâches
+
+Small jobs for Peasful
+Petites tâches pour Peasful
+
+A computer helped to write this app, and it makes mistakes. You see things that it doesn't. Pick one job. One is enough.
+Un ordinateur a aidé à écrire cette app, et il se trompe. Tu vois des choses qu'il ne voit pas. Choisis une tâche. Une suffit.
+
+Tell us what you found
+Dis-nous ce que tu as trouvé
+
+We thank you by name if you like. For work that takes days we want to pay people, as soon as there is money.
+Nous te remercions par ton nom si tu veux. Pour un travail de plusieurs jours, nous voulons payer, dès qu'il y aura de l'argent.
+
+Ideas we learned from
+Les idées qui nous ont appris
+
+Read one screen in your own language
+Lis un écran dans ta langue
+
+Anyone who grew up with it
+Toute personne qui a grandi avec
+
+Cook one dish and say what went wrong
+Cuisine un plat et dis ce qui a raté
+
+Anyone with a kitchen
+Toute personne avec une cuisine
+
+Check one wild plant
+Vérifie une plante sauvage
+
+Someone who knows plants well
+Quelqu'un qui connaît bien les plantes
+
+Read one health answer and its source
+Lis une réponse sur la santé et sa source
+
+A dietitian, doctor or nurse
+Un diététicien, médecin ou infirmier
+
+Check what one ingredient may hold
+Vérifie ce qu'un ingrédient peut contenir
+
+Someone who knows allergies
+Quelqu'un qui connaît les allergies
+
+Use the app with a screen reader for a while
+Utilise l'app un moment avec un lecteur d'écran
+
+Someone who uses one every day
+Quelqu'un qui en utilise un chaque jour
+
+Say where a dish really comes from
+Dis d'où vient vraiment un plat
+
+Someone who grew up with it
+Quelqu'un qui a grandi avec
+
+Add a missing place to eat to OpenStreetMap
+Ajoute à OpenStreetMap un endroit où manger qui manque
+
+Anyone who likes to walk
+Toute personne qui aime marcher
 `;

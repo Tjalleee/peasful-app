@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **245 done, 101 an AI tool can do, 74 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **250 done, 104 an AI tool can do, 75 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -515,4 +515,16 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [x] 415. Health answers corrected: soy when pregnant, seaweed, and people over 65
 - [ ] 416. Find sources for seasons, storing and cooking times, one shelf at a time
 - [ ] 417. Name where each world dish comes from, checked by someone who grew up with it
+
+## Added in version 0.38.0
+
+- [x] 418. We looked at 239 groups with the same goals. The list and who to talk to first is the founder's
+- [x] 419. Seven new plans, with what research says: one fixed day, a mentor, dinner from what is left, a long table for the street, your school, meet the animals, a dish from home
+- [x] 420. What we learned from others: ten groups by name, and what we made of it
+- [x] 421. Small jobs for Peasful, so people can check what a computer wrote
+- [x] 422. Two new kinds of events: cooking what is left, and visiting animals
+- [ ] 423. Events that also show in Mobilizon
+- [ ] 424. Translations on Weblate, so native speakers can check them easily
+- [ ] 425. Export a recipe for Mealie, Tandoor and Cooklang
+- [ ] 426. **Person:** Talk with the first partners
 

@@ -8,7 +8,7 @@ const SKIP = ['nominatim.openstreetmap.org', 'overpass-api.de', 'en.wikibooks.or
 const site = (u) => new URL(u).hostname.replace(/^www\./, '');
 
 export function linksIn(source) {
-  return [...new Set(source.match(/https?:\/\/[^\s'"`<>)]+/g) ?? [])].filter((u) => !u.includes('${') && !SKIP.includes(new URL(u).hostname));
+  return [...new Set(source.match(/https?:\/\/[^\s'"`<>)|]+/g) ?? [])].filter((u) => !u.includes('${') && !SKIP.includes(new URL(u).hostname));
 }
 // ok, unsure (the site refuses robots, a person should look) or broken.
 export function judge(url, status, finalUrl) {

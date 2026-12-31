@@ -12707,4 +12707,94 @@ Sitios para comer: © <0>colaboradores de OpenStreetMap</0>, ODbL
 
 The letters: Bricolage Grotesque and Figtree, SIL Open Font License 1.1
 Las letras: Bricolage Grotesque y Figtree, SIL Open Font License 1.1
+
+Cooking what is left
+Cocinar lo que sobra
+
+Visiting animals
+Visitar animales
+
+What we learned from others
+Lo que aprendimos de otros
+
+Small jobs you can do for Peasful
+Pequeñas tareas que puedes hacer por Peasful
+
+Many people already work on the same hope. We looked at what they do well, and made something of it in our own way. They don't belong to us, and we don't speak for them.
+Mucha gente ya trabaja por la misma esperanza. Miramos qué hacen bien, e hicimos algo con ello a nuestra manera. No forman parte de nosotros, y no hablamos en su nombre.
+
+In Peasful:
+En Peasful:
+
+<0>In Peasful:</0> <1>{}</1>
+<0>En Peasful:</0> <1>{}</1>
+
+Do you know a group we should learn from?
+¿Conoces un grupo del que deberíamos aprender?
+
+Small jobs
+Pequeñas tareas
+
+Small jobs for Peasful
+Pequeñas tareas para Peasful
+
+A computer helped to write this app, and it makes mistakes. You see things that it doesn't. Pick one job. One is enough.
+Un ordenador ayudó a escribir esta app, y se equivoca. Tú ves cosas que él no ve. Elige una tarea. Con una basta.
+
+Tell us what you found
+Cuéntanos qué has encontrado
+
+We thank you by name if you like. For work that takes days we want to pay people, as soon as there is money.
+Te damos las gracias con tu nombre si quieres. Por trabajo de varios días queremos pagar, en cuanto haya dinero.
+
+Ideas we learned from
+Ideas de las que aprendimos
+
+Read one screen in your own language
+Lee una pantalla en tu idioma
+
+Anyone who grew up with it
+Cualquiera que creció con él
+
+Cook one dish and say what went wrong
+Cocina un plato y di qué salió mal
+
+Anyone with a kitchen
+Cualquiera con una cocina
+
+Check one wild plant
+Revisa una planta silvestre
+
+Someone who knows plants well
+Alguien que conoce bien las plantas
+
+Read one health answer and its source
+Lee una respuesta sobre salud y su fuente
+
+A dietitian, doctor or nurse
+Un dietista, médico o enfermero
+
+Check what one ingredient may hold
+Revisa qué puede contener un ingrediente
+
+Someone who knows allergies
+Alguien que sabe de alergias
+
+Use the app with a screen reader for a while
+Usa la app un rato con un lector de pantalla
+
+Someone who uses one every day
+Alguien que usa uno a diario
+
+Say where a dish really comes from
+Di de dónde viene de verdad un plato
+
+Someone who grew up with it
+Alguien que creció con él
+
+Add a missing place to eat to OpenStreetMap
+Añade a OpenStreetMap un sitio para comer que falte
+
+Anyone who likes to walk
+Cualquiera a quien le guste pasear
 `;

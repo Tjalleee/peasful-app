@@ -5827,4 +5827,124 @@ Orte zum Essen: © <0>OpenStreetMap-Mitwirkende</0>, ODbL
 The letters: Bricolage Grotesque and Figtree, SIL Open Font License 1.1
 De letters: Bricolage Grotesque en Figtree, SIL Open Font License 1.1
 Die Schriften: Bricolage Grotesque und Figtree, SIL Open Font License 1.1
+
+Cooking what is left
+Koken wat over is
+Kochen, was übrig ist
+
+Visiting animals
+Op bezoek bij dieren
+Besuch bei Tieren
+
+What we learned from others
+Wat we van anderen leerden
+Was wir von anderen gelernt haben
+
+Small jobs you can do for Peasful
+Kleine klussen die je voor Peasful kunt doen
+Kleine Aufgaben, die du für Peasful tun kannst
+
+Many people already work on the same hope. We looked at what they do well, and made something of it in our own way. They don't belong to us, and we don't speak for them.
+Veel mensen werken al aan dezelfde hoop. We keken wat zij goed doen, en maakten er op onze eigen manier iets van. Ze horen niet bij ons, en we spreken niet namens hen.
+Viele Menschen arbeiten schon an derselben Hoffnung. Wir haben geschaut, was sie gut machen, und auf unsere Art etwas daraus gemacht. Sie gehören nicht zu uns, und wir sprechen nicht für sie.
+
+In Peasful:
+In Peasful:
+In Peasful:
+
+<0>In Peasful:</0> <1>{}</1>
+<0>In Peasful:</0> <1>{}</1>
+<0>In Peasful:</0> <1>{}</1>
+
+Do you know a group we should learn from?
+Ken je een groep van wie we kunnen leren?
+Kennst du eine Gruppe, von der wir lernen sollten?
+
+Small jobs
+Kleine klussen
+Kleine Aufgaben
+
+Small jobs for Peasful
+Kleine klussen voor Peasful
+Kleine Aufgaben für Peasful
+
+A computer helped to write this app, and it makes mistakes. You see things that it doesn't. Pick one job. One is enough.
+Een computer hielp deze app te schrijven, en die maakt fouten. Jij ziet dingen die hij niet ziet. Kies één klus. Eén is genoeg.
+Ein Computer hat geholfen, diese App zu schreiben, und er macht Fehler. Du siehst Dinge, die er nicht sieht. Such dir eine Aufgabe aus. Eine reicht.
+
+Tell us what you found
+Vertel ons wat je vond
+Sag uns, was du gefunden hast
+
+We thank you by name if you like. For work that takes days we want to pay people, as soon as there is money.
+We bedanken je met naam als je dat wilt. Voor werk dat dagen kost willen we mensen betalen, zodra er geld is.
+Wir danken dir mit Namen, wenn du magst. Für Arbeit, die Tage dauert, wollen wir Menschen bezahlen, sobald Geld da ist.
+
+Ideas we learned from
+Ideeën waar we van leerden
+Ideen, von denen wir gelernt haben
+
+Read one screen in your own language
+Lees één scherm in je eigen taal
+Lies einen Bildschirm in deiner Sprache
+
+Anyone who grew up with it
+Iedereen die ermee opgroeide
+Alle, die damit aufgewachsen sind
+
+Cook one dish and say what went wrong
+Kook één gerecht en zeg wat er misging
+Koch ein Gericht und sag, was schiefging
+
+Anyone with a kitchen
+Iedereen met een keuken
+Alle mit einer Küche
+
+Check one wild plant
+Kijk één wilde plant na
+Prüf eine Wildpflanze
+
+Someone who knows plants well
+Iemand die planten goed kent
+Jemand, der Pflanzen gut kennt
+
+Read one health answer and its source
+Lees één antwoord over gezondheid en de bron
+Lies eine Antwort zur Gesundheit und die Quelle
+
+A dietitian, doctor or nurse
+Een diëtist, arts of verpleegkundige
+Jemand aus Ernährungsberatung, Medizin oder Pflege
+
+Check what one ingredient may hold
+Kijk na wat er in één ingrediënt kan zitten
+Prüf, was eine Zutat enthalten kann
+
+Someone who knows allergies
+Iemand die allergieën kent
+Jemand, der sich mit Allergien auskennt
+
+Use the app with a screen reader for a while
+Gebruik de app een tijdje met een schermlezer
+Nutz die App eine Weile mit einem Screenreader
+
+Someone who uses one every day
+Iemand die er elke dag een gebruikt
+Jemand, der täglich einen nutzt
+
+Say where a dish really comes from
+Zeg waar een gerecht echt vandaan komt
+Sag, woher ein Gericht wirklich kommt
+
+Someone who grew up with it
+Iemand die ermee opgroeide
+Jemand, der damit aufgewachsen ist
+
+Add a missing place to eat to OpenStreetMap
+Zet een ontbrekende eetplek op OpenStreetMap
+Trag einen fehlenden Ort zum Essen bei OpenStreetMap ein
+
+Anyone who likes to walk
+Iedereen die graag wandelt
+Alle, die gern spazieren gehen
 `;
