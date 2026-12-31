@@ -17,6 +17,7 @@ export function judge(url, status, finalUrl) {
   if (status > 200 && status < 300) return ['unsure', `answered ${status}`];
   if (status !== 200) return ['broken', status ? `answered ${status}` : 'no answer'];
   if (!finalUrl.startsWith('https://')) return ['broken', 'ends on a page that is not secure'];
+  if (site(url) === 'doi.org') return ['ok', '']; // made to send you on to the publisher
   if (site(finalUrl) !== site(url)) return ['broken', `now goes to another site: ${site(finalUrl)}`];
   if (new URL(url).pathname.length > 1 && new URL(finalUrl).pathname === '/') return ['broken', 'the page is gone, it goes to the front page'];
   return ['ok', ''];

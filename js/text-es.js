@@ -12623,4 +12623,7 @@ Los músculos. En un estudio neerlandés, personas de más de 65 años que se hi
 
 This one deserves attention. In a large British study vegans broke bones more often: about 20 more in every 1000 people over ten years. With more calcium, more protein and a weight that wasn't too low, the difference was smaller.
 Esto merece atención. En un gran estudio británico, las personas veganas se rompieron más huesos: unas 20 más por cada 1000 en diez años. Con más calcio, más proteína y un peso no demasiado bajo, la diferencia era menor.
+
+A large American cancer institute says that soy foods are safe, also after breast cancer.
+Un gran instituto estadounidense contra el cáncer dice que la soja es segura, también después de un cáncer de mama.
 `;

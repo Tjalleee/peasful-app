@@ -62,6 +62,7 @@ test('first dishes are plant-based, and kitchen words are explained', () => {
 });
 test('broken and hijacked links are caught', () => {
   assert.equal(judge('https://a.org/x', 200, 'https://www.a.org/x')[0], 'ok');
+  assert.equal(judge('https://doi.org/10.1/x', 200, 'https://publisher.example/x')[0], 'ok');
   assert.equal(judge('https://a.org/x', 404, 'https://a.org/x')[0], 'broken');
   assert.equal(judge('https://a.org/x', 200, 'https://casino.example/')[0], 'broken');
   assert.equal(judge('https://a.org/x', 200, 'https://a.org/')[0], 'broken');

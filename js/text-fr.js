@@ -12623,4 +12623,7 @@ Your muscles. In a Dutch study, people over 65 who put together their own vegan 
 
 This one deserves attention. In a large British study vegans broke bones more often: about 20 more in every 1000 people over ten years. With more calcium, more protein and a weight that wasn't too low, the difference was smaller.
 Cela mérite l'attention. Dans une grande étude britannique, les véganes se cassaient plus souvent des os : environ 20 de plus pour 1000 personnes en dix ans. Avec plus de calcium, plus de protéines et un poids pas trop bas, l'écart était plus petit.
+
+A large American cancer institute says that soy foods are safe, also after breast cancer.
+Un grand institut américain contre le cancer dit que le soja est sans danger, même après un cancer du sein.
 `;

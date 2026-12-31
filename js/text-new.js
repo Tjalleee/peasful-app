@@ -5715,4 +5715,8 @@ Auf deine Muskeln. In einer niederländischen Studie aßen Menschen über 65, di
 This one deserves attention. In a large British study vegans broke bones more often: about 20 more in every 1000 people over ten years. With more calcium, more protein and a weight that wasn't too low, the difference was smaller.
 Dit verdient aandacht. In een groot Brits onderzoek braken veganisten vaker een bot: zo'n 20 meer op elke 1000 mensen in tien jaar. Met meer calcium, meer eiwit en een gewicht dat niet te laag was, werd het verschil kleiner.
 Das verdient Aufmerksamkeit. In einer großen britischen Studie brachen sich Menschen, die vegan essen, öfter Knochen: etwa 20 mehr je 1000 in zehn Jahren. Mit mehr Kalzium, mehr Eiweiß und einem nicht zu niedrigen Gewicht war der Unterschied kleiner.
+
+A large American cancer institute says that soy foods are safe, also after breast cancer.
+Een groot Amerikaans kankerinstituut zegt dat soja veilig is, ook na borstkanker.
+Ein großes amerikanisches Krebsinstitut sagt, dass Sojaprodukte sicher sind, auch nach Brustkrebs.
 `;
