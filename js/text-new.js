@@ -3555,4 +3555,52 @@ Deine Einkaufsliste, deine Woche, deine Küche, dein Garten, deine Notizen und w
 This stays on your phone. With an account it is also in your locked copy, which we can't read.
 Dit blijft op je telefoon. Met een account staat het ook in je kopie op slot, die wij niet kunnen lezen.
 Das bleibt auf deinem Handy. Mit einem Konto liegt es auch in deiner gesperrten Kopie, die wir nicht lesen können.
+
+Something good for tonight
+Iets lekkers voor vanavond
+Etwas Gutes für heute Abend
+
+Tap what you feel like. You get one recipe.
+Tik aan waar je zin in hebt. Je krijgt één recept.
+Tipp an, worauf du Lust hast. Du bekommst ein Rezept.
+
+A warm soup
+Een warme soep
+Eine warme Suppe
+
+Pasta or noodles
+Pasta of noedels
+Pasta oder Nudeln
+
+A curry
+Een curry
+Ein Curry
+
+Ready fast
+Snel klaar
+Schnell fertig
+
+Something from the oven
+Iets uit de oven
+Etwas aus dem Ofen
+
+See the whole recipe
+Bekijk het hele recept
+Das ganze Rezept ansehen
+
+More in the kitchen
+Meer in de keuken
+Mehr in der Küche
+
+More to do here
+Meer te doen
+Mehr zu entdecken
+
+One recipe, one tap
+Eén recept, één tik
+Ein Rezept, ein Tipp
+
+Nothing fits what you leave out. Try another kind.
+Niets past bij wat je weglaat. Probeer iets anders.
+Nichts passt zu dem, was du weglässt. Versuch etwas anderes.
 `;

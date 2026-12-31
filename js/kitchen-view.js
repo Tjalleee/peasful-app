@@ -6,9 +6,9 @@ import { RECIPES } from './content.js';
 import { eventsFile } from './invite.js';
 import { dayKey, newId } from './store.js';
 
-const at = { en: 0, nl: 1, de: 2 };
+import { inLang } from './words.js';
 export function createKitchen({ h, press, ui, lang, locale, tr, store, send, toast, go, download, page, month, amount, plan }) {
-  const say = (row) => row[at[lang()] ?? 0], cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), K = () => store.get().kitchen, set = (fn) => store.update((s) => { fn(s.kitchen, s); }), t = (x) => h(tr(x, false)), own = (s) => `<span translate="no">${h(s)}</span>`;
+  const say = (row) => inLang(row, lang()), cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), K = () => store.get().kitchen, set = (fn) => store.update((s) => { fn(s.kitchen, s); }), t = (x) => h(tr(x, false)), own = (s) => `<span translate="no">${h(s)}</span>`;
   const back = '<a class="back" href="#food-guide">The food guide</a>', date = (d, o = { weekday: 'long', day: 'numeric', month: 'short' }) => cap(new Intl.DateTimeFormat(locale(), { ...o, timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`)));
   const names = () => [...RECIPES.map((r) => ({ ref: `recipe:${r.id}`, name: tr(r.name, false), min: r.min })), ...store.get().dishes.map((d) => ({ ref: `my:${d.id}`, name: d.name, min: d.min || 30 }))], list = () => `<datalist id="mydishes" translate="no">${names().map((x) => `<option value="${h(x.name)}"></option>`).join('')}</datalist>`, foods = () => `<datalist id="allfoods2" translate="no">${ALL.map((f) => `<option value="${h(cap(say(f.name)))}"></option>`).join('')}</datalist>`;
   const link = (x) => { const [k, id] = (x.ref || ':').split(':'), to = { recipe: `recipe-${id}`, my: `my-${id}`, sauce: `sauce-${id}`, world: `world-${id}` }[k]; return to ? `<a href="#${to}" translate="no">${h(x.name)}</a>` : own(x.name); };

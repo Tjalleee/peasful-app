@@ -90,7 +90,7 @@ export function clean(raw) {
   // People who used the app before the welcome screen existed don't need it.
   const used = Object.keys(s.checkins).length || s.saved.length || s.dishes.length || s.pod || s.plan || s.tables.length || s.me.name;
   s.start = ['recipes', 'try', 'people', 'learn'].includes(r.start) ? r.start : used ? 'try' : '';
-  if (['en', 'nl', 'de'].includes(r.lang)) s.lang = r.lang;
+  if (['en', 'nl', 'de', 'es', 'fr'].includes(r.lang)) s.lang = r.lang;
   s.blocked = [...new Set((Array.isArray(r.blocked) ? r.blocked : []).filter(isId))].slice(0, 500);
   // Earlier versions kept points per idea, or three picks. Each of those is now simply one vote.
   const refs = (v) => { const seen = new Set(); return (Array.isArray(v) ? v : []).map((x) => ({ id: plain(x).id, name: text(plain(x).name, 100) })).filter((x) => isId(x.id) && x.name && !seen.has(x.id) && seen.add(x.id)).slice(0, 200); };

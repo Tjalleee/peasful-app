@@ -2,13 +2,20 @@
 // Keys are the English words. "#" stands for a number, "{}" for anything else, and <0>…</0> for a link or bold part inside a sentence.
 import { nl, de } from './languages.js';
 
-export const NAMES = { en: 'English', nl: 'Nederlands', de: 'Deutsch' };
+export const NAMES = { en: 'English', nl: 'Nederlands', de: 'Deutsch', es: 'Español', fr: 'Français' };
+// Spanish and French load only when someone wants them, so the app stays small for everyone else.
+const LATER = { es: () => import('./text-es.js'), fr: () => import('./text-fr.js') };
+export const readBook = (s) => Object.fromEntries(s.trim().split(/\n\n+/).map((b) => b.split('\n')));
+export async function loadLanguage(code) { if (!LATER[code] || BOOKS[code]) return false; BOOKS[code] = readBook((await LATER[code]()).default); return true; }
+// The first time, the app speaks the language of the phone, if it can.
+export const guessLanguage = (list = []) => list.map((x) => String(x).slice(0, 2).toLowerCase()).find((x) => Object.hasOwn(NAMES, x)) ?? 'en';
 const BOOKS = { nl, de }, INLINE = new Set(['B', 'A', 'BR', 'SPAN', 'BUTTON']);
 let lang = 'en', exact = new Map(), loose = [];
-export const locale = () => ({ en: 'en-GB', nl: 'nl-NL', de: 'de-DE' })[lang];
+export const locale = () => ({ en: 'en-GB', nl: 'nl-NL', de: 'de-DE', es: 'es-ES', fr: 'fr-FR' })[lang];
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 export function setLanguage(next) {
+  if (LATER[next] && !BOOKS[next]) next = 'en'; // still on its way
   if (next === lang) return;
   lang = Object.hasOwn(NAMES, next) ? next : 'en'; exact = new Map(); loose = [];
   for (const [k, v] of Object.entries(BOOKS[lang] ?? {})) {
@@ -24,6 +31,9 @@ export function find(key) {
   for (const [re, v] of loose) { const m = re.exec(key); if (m) { let i = 1; return v.replace(/\{(\d?)\}|#(\d?)/g, (_, a, b) => { const at = Number(a || b) || i++, x = m[at] ?? ''; return (x.length < key.length && find(x)) || x; }); } }
   return null;
 }
+// A row with its own languages: English, Dutch, German, and sometimes more by name. What is missing is looked up, or stays English.
+const AT = { en: 0, nl: 1, de: 2 };
+export const inLang = (row, code) => row[code] ?? (Object.hasOwn(AT, code) ? row[AT[code]] : (code === lang ? find(row[0]) ?? (/^[a-z]/.test(row[0]) ? null : find(row[0][0].toLowerCase() + row[0].slice(1))) : null) ?? row[0]);
 export const missing = new Set();
 export function tr(text, note = true) {
   if (lang === 'en') return text;

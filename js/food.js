@@ -5,6 +5,7 @@ import { MADE_OF, NAMES2, PAIRS3, SOUTH, WITH, WORDS } from './links-data.js';
 import { MEALS3 } from './meals-data.js';
 import { DISHES2, MEALS2, PAIRS2, RESCUE, SAUCES } from './more-data.js';
 import { KEEP, SHELF } from './shelf-data.js';
+import { inLang } from './words.js';
 import { RECIPES } from './content.js';
 
 const at = { en: 0, nl: 1, de: 2 }, lines = (s) => s.trim().split('\n');
@@ -35,6 +36,7 @@ export const ALL_SHOP = ['fr', 'es', 'da', 'it', 'sv', 'nb', 'pt', 'pl'];
 const NORTH = new Map(lines(NAMES2).map((l) => { const [id, sv, nb, pt, pl] = l.split('|'); return [id, { sv, nb, pt, pl }]; }));
 const span = (m) => { const [from, to] = (m ?? '').split('-').map(Number); return from ? { from, to } : null; }, WARM = new Map(lines(SOUTH).map((l) => { const [id, m] = l.split('|'); return [id, span(m)]; }));
 export const SHELVES = new Map(lines(SHELF).map((l) => { const [id, place, fr, es, da, it, m] = l.split('|'); PLACES.find((p) => p.id === place)?.list.push(byId.get(id)); return [id, { place, shop: { fr, es, da, it, ...NORTH.get(id) }, nw: span(m), south: WARM.get(id) ?? null }]; }));
+for (const f of ALL) { const s = SHELVES.get(f.id).shop; f.name.es = s.es; f.name.fr = s.fr; }
 // South of the equator the north-west European months shift by half a year. Elsewhere we don't know.
 const HALF = (m) => ((m + 5) % 12) + 1;
 export const season = (f, region) => { const s = SHELVES.get(f.id); if (!s) return null; if (region === 'south') return s.south; if (region === 'sh') return s.nw && (s.nw.from === 1 && s.nw.to === 12 ? s.nw : { from: HALF(s.nw.from), to: HALF(s.nw.to) }); return region === 'other' ? null : s.nw; };
@@ -66,7 +68,7 @@ export function mealsFor({ words = '', kind = '', avoid = [], with: need = '' })
 const recipesWith = (f) => { const re = new RegExp(`\\b${f.name[0].toLowerCase().replace(/[^a-z ]/g, '.')}(e?s)?\\b`); return RECIPES.filter((r) => r.items.some((i) => re.test(i[2].toLowerCase()))); };
 
 export function createFood({ h, press, ui, lang, locale, tr, recipeCard, send, toast, wiki, helper, leave, region }) {
-  const say = (row) => row[at[lang()] ?? 0], cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const say = (row) => inLang(row, lang()), cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const own = (s) => `<span translate="no">${h(s)}</span>`, link = (f) => `<a href="#food-${f.id}" translate="no">${h(say(f.name))}</a>`;
   const named = (type, code) => { try { return cap(new Intl.DisplayNames([locale()], { type }).of(code)); } catch { return code; } };
   const has = (q, ...texts) => !q || texts.flat().some((x) => x.toLowerCase().includes(q)), typed = (k) => (ui[k] ?? '').trim().toLowerCase();
@@ -92,7 +94,7 @@ export function createFood({ h, press, ui, lang, locale, tr, recipeCard, send, t
 
   const shelf = (groups, kind, q) => groups.map((g) => ({ ...g, list: [...g.list, ...wiki.items(kind).filter((x) => x.group === g.id)].filter((f) => has(q, namesOf(f))).sort((a, b) => say(a.name).localeCompare(say(b.name), lang())) })).filter((g) => g.list.length).map((g) => `<details class="card" ${q ? 'open' : ''}><summary><span translate="no">${h(say(g.name))}</span></summary><div class="words">${g.list.map((f) => `<a class="back" href="#${kind}-${f.id}" translate="no">${h(cap(say(f.name)))}</a>`).join('')}</div></details>`).join('') || `<p>We don't have that one yet.</p><button class="plain" data-act="line-new" data-v="new|${kind}:new">Add it</button>`;
   // One page for an ingredient or a kitchen thing: names, the text, what goes with it, and what everyone adds.
-  const page = (f, kind, up, label, middle) => { const others = Object.keys(at).filter((l) => l !== lang() && !f.line); return [cap(say(f.name)), `<a class="back" href="#${up}">${label}</a><h1 tabindex="-1" translate="no">${h(cap(say(f.name)))}</h1>${others.length ? `<p class="small" translate="no">${others.map((l) => h(f.name[at[l]])).join(', ')}</p>` : ''}<section class="good"><p translate="no" ${f.line ? `lang="${f.line.lang}"` : ''}>${h(wiki.tip(`${kind}:${f.id}`, say(f.tip)))}</p></section>${middle}${wiki.extra(`${kind}:${f.id}`)}${NOTE}`, 'cook']; };
+  const page = (f, kind, up, label, middle) => { const others = Object.keys(at).filter((l) => l !== lang() && !f.line && f.name[at[l]] !== say(f.name)); return [cap(say(f.name)), `<a class="back" href="#${up}">${label}</a><h1 tabindex="-1" translate="no">${h(cap(say(f.name)))}</h1>${others.length ? `<p class="small" translate="no">${others.map((l) => h(f.name[at[l]])).join(', ')}</p>` : ''}<section class="good"><p translate="no" ${f.line ? `lang="${f.line.lang}"` : ''}>${h(wiki.tip(`${kind}:${f.id}`, say(f.tip)))}</p></section>${middle}${wiki.extra(`${kind}:${f.id}`)}${NOTE}`, 'cook']; };
   const views = {
     'food-guide'() { return ['The food guide', `<a class="back" href="#cook">Cook</a><h1 tabindex="-1">The food guide</h1><p>Made to be corrected by everyone. Works offline.</p><a class="main" href="#find">Search everything</a>${SECTIONS.map(([title, list]) => `<h2>${title}</h2><div class="list">${list.map(([to, a, b]) => `<a class="door" href="#${to}"><b>${a}</b><span>${b}</span></a>`).join('')}</div>`).join('')}<a class="back" href="#lines">Check what others wrote</a>${NOTE}`, 'cook']; },
     tools() { const q = typed('toolText'); return ['Things for the kitchen', `<a class="back" href="#food-guide">The food guide</a><h1 tabindex="-1">Things for the kitchen</h1><p>You need less than you think: a knife, a board, a pan and a pot.</p>${find('tooltext', 'toolText', 'Search')}${shelf(TOOL_GROUPS, 'tool', q)}${NOTE}`, 'cook']; },

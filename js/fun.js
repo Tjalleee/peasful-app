@@ -1,4 +1,5 @@
 // Fun challenges to do with someone. Each one: [days, goal in English, Dutch, German]. A goal is at most 60 characters, because it travels in the invitation.
+import { inLang } from './words.js';
 // Rules: no fasting, no counting, nothing that costs a lot, and always possible to skip a day.
 export const FUN = [
   { id: 'play', name: ['Play with colour and taste', 'Spelen met kleur en smaak', 'Spiel mit Farbe und Geschmack'], list: [
@@ -188,4 +189,4 @@ export const FUN = [
     [3, 'Roast chestnuts together', 'Samen kastanjes poffen', 'Zusammen Kastanien rösten']] },
 ];
 export const goalOf = (item, lang) => item[{ en: 1, nl: 2, de: 3 }[lang] ?? 1];
-export const nameOf = (group, lang) => group.name[{ en: 0, nl: 1, de: 2 }[lang] ?? 0];
+export const nameOf = (group, lang) => inLang(group.name, lang);

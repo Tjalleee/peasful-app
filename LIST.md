@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **185 done, 90 an AI tool can do, 60 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **191 done, 91 an AI tool can do, 61 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -415,3 +415,14 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 333. The functions for later in FEATURES.md
 - [ ] 334. **Person:** Someone from the vegan movement checks the list of animal ingredients and E numbers
 - [ ] 335. **Person:** A grower checks the sowing months
+
+## Added in version 0.32.0
+
+- [x] 336. The whole app in Spanish and French, 3,683 lines each
+- [x] 337. The app starts in the language of the phone
+- [x] 338. Spanish and French load only when someone uses them
+- [x] 339. Animal ingredients, allergens, pasted recipes and careful words in Spanish and French
+- [x] 340. Something good for tonight: one question, one recipe
+- [x] 341. Cook and Today start calmer, the rest is one tap away
+- [ ] 342. The lists of ideas, fun challenges, quick fixes and E number names in Spanish and French
+- [ ] 343. **Person:** Someone who grew up with Spanish, and someone who grew up with French, reads the app, warnings and allergens first

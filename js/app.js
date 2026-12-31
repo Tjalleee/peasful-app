@@ -34,7 +34,7 @@ import { findFood } from './facts.js';
 import { createHelper } from './helper.js';
 import { createWiki } from './wiki.js';
 import { createCommunity, say as trouble } from './community.js';
-import { locale, setLanguage, translate, tr, NAMES } from './words.js';
+import { locale, setLanguage, translate, tr, NAMES, loadLanguage, guessLanguage } from './words.js';
 import { PANTRY, cookWith, WANTS, AVOID, byId, rank, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
 
 let storage;
@@ -97,9 +97,17 @@ const views = {
     return ['Welcome', `<section class="deep">${podPicture(null, '')}<h1 tabindex="-1">Eat more plants. Together.</h1><p><b>Two peas, one pod. Easy peasy.</b></p><p>Pick someone you like, pick a few days, and do it side by side. You don't have to be vegan, and you don't need an account.</p></section>
       <button class="main" data-act="start" data-v="people">Do it with someone</button>
       <h2>Or start with the food</h2><div class="list">
+      <button class="door" data-act="start-tonight"><b>Something good for tonight</b><span>One recipe, one tap</span></button>
       <button class="door" data-act="start" data-v="recipes"><b>Just great recipes</b><span>Cook, plan and shop. Nothing else needed.</span></button>
       <button class="door" data-act="start" data-v="learn"><b>I never really cook</b><span>Start from scratch. Every step explained.</span></button></div>
       <p class="small">You can do all of it later too. Everything stays on this phone. We hope for a world where nobody uses animals for food, and you're welcome here whatever you eat.</p>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}${languageForm()}`, 'today'];
+  },
+  // One question, one recipe. For people who just want to eat.
+  tonight() {
+    const kind = TONIGHT.find(([k]) => k === ui.tonight), l = tonight(), r = l[(ui.tonightAt ?? 0) % (l.length || 1)];
+    return ['Something good for tonight', `<a class="back" href="#cook">Cook</a><h1 tabindex="-1">Something good for tonight</h1><p>Tap what you feel like. You get one recipe.</p><div class="chips" role="group" aria-label="What do you feel like?">${TONIGHT.map(([k, t]) => press('tonight', k, t, kind?.[0] === k)).join('')}</div>
+      <div aria-live="polite">${r ? recipeCard(r) : '<p>Nothing fits what you leave out. Try another kind.</p>'}</div>
+      ${r ? `<button class="main" data-act="cook-along" data-v="recipe:${r.id}">Cook it step by step</button>${l.length > 1 ? '<button class="dark" data-act="tonight-next">Something else</button>' : ''}<button class="plain" data-act="recipe-list" data-v="recipe:${r.id}">Put the shopping on my list</button><a class="back" href="#recipe-${r.id}">See the whole recipe</a><ul class="items">${r.items.map(([n, u, name]) => `<li><b>${h(amount((n * ui.people) / 2, u))}</b> ${h(name)}</li>`).join('')}</ul>` : ''}`, 'cook'];
   },
   challenges() {
     const tried = store.get().tried;
@@ -121,7 +129,7 @@ const views = {
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. <span>${h(f.k)}</span>.</p><button class="link" data-act="fact">Another one</button></section>
       ${now().region === 'sh' ? '' : `<section class="card"><h2>This week</h2><p translate="no">${h(pick(LISTS.find((x) => x.id === 'week').list[weekOf(dayKey())], s.lang || 'en'))}</p><button class="plain" data-act="send-idea" data-v="week:${weekOf(dayKey())}">Do it with someone</button><a class="back" href="#lists-week">The whole year</a></section>`}
       <section class="card"><h2>Question of the day</h2><p translate="no">${h(pick(questionOf(dayKey()), s.lang || 'en'))}</p><button class="plain" data-act="send-question">Send it to someone</button><a class="back" href="#lists-table">More questions</a></section>
-      <a class="door" href="#lists"><b>Ideas for every day</b><span>Questions for the table, leftovers, themes for a dinner, and small things that help</span></a><a class="dark" href="#guide">Ask anything: the help guide</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}
+      <a class="door" href="#lists"><b>Ideas for every day</b><span>Questions for the table, leftovers, themes for a dinner, and small things that help</span></a><a class="dark" href="#guide">Ask anything: the help guide</a><details><summary>More to do here</summary><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}</details>
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
@@ -132,7 +140,7 @@ const views = {
     const list = RECIPES.filter((r) => hit(r) && (!ui.dishKind || r.tags.includes(ui.dishKind)) && on.every((k) => tests[k](r))).sort(({ quick: (a, b) => a.min - b.min, name: (a, b) => tr(a.name, false).localeCompare(tr(b.name, false)), old: (a, b) => lastMade(a).localeCompare(lastMade(b)) })[ui.cookSort] ?? (() => 0));
     const names = [['cheap', 'Low cost'], ['season', 'In season'], ['quick', 'Under 30 min'], ['pot', 'One pot'], ['saved', 'Saved'], ['again', 'Cook again'], ['cold', 'Without an oven'], ['plain', 'Without a blender']];
     return ['Cook', `<h1 tabindex="-1">What's growing now</h1><p>${fresh ? `${MONTHS[month - 1]}: ${fresh.join(', ')}.` : "We don't know yet what grows where you live. Your local market does."}</p><details><summary>${h(REGIONS[region].name)}. Change this</summary><div class="field"><label for="region">Where do you live?</label><select id="region" data-in="region">${Object.entries(REGIONS).map(([k, r]) => `<option value="${k}" ${k === region ? 'selected' : ''}>${h(r.name)}</option>`).join('')}</select></div><p class="small">${s.region ? '' : "We guessed this from your phone's clock. "}A rough guide. It stays on this phone.</p></details>
-      <a class="main" href="#plan">Plan my cooking and shopping</a><div class="two"><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#home">Cook with what I have</a><a class="dark" href="#basket">My shopping list</a><a class="dark" href="#week">My week</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#new-dish">Share my recipe</a></div><a class="dark" href="#eat-out">Eat out for less</a><a class="door" href="#food-guide"><b>The food guide</b><span>Ingredients, meal ideas, dishes from around the world and phrases for eating out</span></a><a class="door" href="#learn"><b>New to cooking? Start here</b><span>Five first dishes, from toast to curry. Every step explained.</span></a><a class="door" href="#free"><b>The free recipe library</b><span>Hundreds of vegan recipes from all over the world, opened right here.</span></a>
+      <a class="main" href="#tonight">Something good for tonight</a><div class="two"><a class="dark" href="#home">Cook with what I have</a><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#basket">My shopping list</a><a class="dark" href="#week">My week</a></div><a class="door" href="#food-guide"><b>The food guide</b><span>Ingredients, meal ideas, dishes from around the world and phrases for eating out</span></a><details><summary>More in the kitchen</summary><div class="two"><a class="dark" href="#plan">Plan my cooking and shopping</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#new-dish">Share my recipe</a><a class="dark" href="#eat-out">Eat out for less</a></div><a class="door" href="#learn"><b>New to cooking? Start here</b><span>Five first dishes, from toast to curry. Every step explained.</span></a><a class="door" href="#free"><b>The free recipe library</b><span>Hundreds of vegan recipes from all over the world, opened right here.</span></a></details>
       ${tips.length ? `<h2>Tips for you</h2><div class="list">${tips.map((t) => recipeCard(t.r, t.why)).join('')}</div><p class="small">Worked out on this phone, from what you saved and would cook again.</p><h2>All recipes</h2>` : ''}
       <div class="field" role="search"><label for="cooktext">Search recipes</label><input id="cooktext" data-in="cookText" value="${h(ui.cookText)}" maxlength="60" autocomplete="off" placeholder="A dish or an ingredient"></div><div class="chips" role="group" aria-label="Kind of dish">${DISHES.map(([k, l]) => press('dish-kind', k, l, ui.dishKind === k)).join('')}</div>
       <div class="chips" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
@@ -547,6 +555,7 @@ function render(moved = false) {
   for (const a of document.querySelectorAll('nav a')) if (a.hash === `#${tab}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   if (fresh) { scrollTo(0, 0); if (!first) $('h1')?.focus({ preventScroll: true }); } else if (back) $(`#view ${back}`)?.focus({ preventScroll: true });
 }
+const speak = () => loadLanguage(store.get().lang || 'en').then((x) => { if (x) render(); }).catch(() => {}); // without a connection it stays English
 let timer;
 function toast(msg) { const t = $('#toast'); t.textContent = tr(msg); t.hidden = false; clearTimeout(timer); timer = setTimeout(() => { t.hidden = true; }, 4000); }
 function tick() {
@@ -607,6 +616,7 @@ const addMeals = (n) => store.update((s) => { const m = s.pod.members[s.me.id]; 
 const step = (obj, key, by, max) => { obj[key] = Math.min(max, Math.max(1, obj[key] + Number(by))); };
 
 const acts = {
+  tonight: (v) => { ui.tonight = ui.tonight === v ? '' : v; ui.tonightAt = 0; }, 'tonight-next': () => { ui.tonightAt = (ui.tonightAt ?? 0) + 1; }, 'start-tonight': () => { store.update((s) => { s.start = 'recipes'; }); go('tonight'); },
   start: (v) => { store.update((s) => { s.start = v; }); go({ recipes: 'cook', try: 'challenges', people: 'buddy', learn: 'learn' }[v]); },
   tried: (v) => store.update((s) => { s.tried = flip(s.tried, v); }),
   'say-plant': () => {
@@ -826,6 +836,8 @@ const clock = (inside = false) => { const l = (ui.timers ?? []).map((t, i) => `<
 const HEATS = { oven: /\boven\b|\broast\b|\bbake\b/i, blend: /blend|purée|puree|food processor/i }, lastMade = (r) => store.get().kitchen.log.filter((x) => x.ref === `recipe:${r.id}`).map((x) => x.on).sort().at(-1) ?? '';
 // A recipe fits when none of its ingredients is, or often holds, something to leave out. Names we don't know are read as words.
 const fits = (r, avoid) => !r.has.some((x) => avoid.includes(x)) && r.items.every(([, , name]) => { const f = findFood(name); return !(f && blocked([f], avoid)) && !avoid.some((x) => LABEL_WORDS[x] && new RegExp(`(?<!\\p{L})(?:${LABEL_WORDS[x]})`, 'iu').test(name)); });
+const TONIGHT = [['soup', 'A warm soup'], ['pasta', 'Pasta or noodles'], ['curry', 'A curry'], ['fast', 'Ready fast'], ['oven', 'Something from the oven'], ['sweet', 'Something sweet']];
+const tonight = () => { const a = [...kitchen.avoid(), ...kitchen.nope()], k = ui.tonight; const all = [...rank({ wants: ['season'], avoid: a, ...now() }, () => 0), ...RECIPES.filter((r) => r.tags.includes('sweet'))].filter((r, i, l) => l.indexOf(r) === i); /* the same order all day, so the recipe doesn't change under your thumb */ const l = all.filter((r) => fits(r, a) && (k === 'fast' ? r.min <= 25 : k === 'oven' ? HEATS.oven.test(r.steps.join(' ')) : k ? r.tags.includes(k) : !r.tags.some((t) => ['breakfast', 'sweet', 'snack'].includes(t)))), by = l.length ? Number(dayKey().slice(8)) % Math.min(3, l.length) : 0; return [...l.slice(by), ...l.slice(0, by)]; };
 const near = (r) => { const ids = (x) => new Set(x.items.map((i) => findFood(i[2])?.id).filter(Boolean)), a = ids(r), l = RECIPES.filter((x) => x !== r).map((x) => ({ x, n: [...ids(x)].filter((i) => a.has(i)).length + x.tags.filter((t) => r.tags.includes(t)).length * 2 })).sort((p, q) => q.n - p.n).slice(0, 3); return `<h2>More like this</h2><div class="list">${l.map(({ x }) => recipeCard(x)).join('')}</div>`; };
 const kitchen = createKitchen({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, toast, go, download, page, month: () => now().month, amount, plan: () => { const a = [...kitchen.avoid(), ...kitchen.nope()]; return rank({ wants: [], avoid: a, ...now() }).filter((r) => fits(r, a)); } });
 const helper = createHelper({ avoid: () => [...kitchen.avoid(), ...kitchen.nope()], order: () => store.get().kitchen.order, h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, copy, toast, go, startTimer, clock, month: () => now().month, region: () => now().region, planItems: () => (store.get().plan ? shoppingList(store.get().plan).flatMap((g) => g.items).filter((i) => !store.get().plan.ticked.includes(i.key)) : []) });
@@ -853,7 +865,7 @@ document.addEventListener('input', (e) => {
   if (k === 'buddyOwn') { ui.buddy.own = e.target.value; return; }
   if (k === 'buddyStart') { ui.buddy.start = e.target.value; return; }
   if (k === 'clubReply') { ui.club.draft.reply = e.target.value; return; }
-  if (k === 'ulang') { store.update((s) => { s.lang = e.target.value; }); ui.lang = e.target.value; render(); return; }
+  if (k === 'ulang') { store.update((s) => { s.lang = e.target.value; }); ui.lang = e.target.value; render(); speak(); return; }
   if (k === 'region') { store.update((s) => { s.region = e.target.value; }); render(); return; }
   if (k.startsWith('sum:')) { ui.sums = { ...ui.sums, [k.slice(4)]: e.target.value }; const id = e.target.id, at = e.target.selectionStart; render(); const el = $(`#${id}`); if (el?.tagName === 'INPUT') el.setSelectionRange(at, at); return; }
   if (k === 'body') ui.letter.body = e.target.value; else ui[k] = e.target.value;
@@ -869,5 +881,7 @@ addEventListener('online', () => syncSoon(500));
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { syncSoon(200); stayAwake(here.startsWith('steps/')); } });
 setInterval(() => { if (!document.hidden) syncSoon(0); }, 120000);
 if (net.on()) { syncSoon(0); net.load().then(() => render()).catch(() => {}); }
+if (!store.get().start && !store.get().lang) store.update((s) => { s.lang = guessLanguage(navigator.languages); });
+await loadLanguage(store.get().lang || 'en').catch(() => {});
 render();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -1,4 +1,5 @@
-// Short lists to browse, tick off and send: questions, leftovers, themes and small actions. Each line: English, Dutch, German.
+// Short lists to browse, tick off and send: questions, leftovers, themes and small actions. Each line: English, Dutch, German. Spanish and French look up the English line in their own file.
+import { inLang } from './words.js';
 // Add new lines at the end of a list, because people's ticks remember the place in the list.
 import { ASK, DUO, LEFT, PAINT, SKILLS, TALK, WEEKS } from './ideas-more.js';
 const rows = (s) => s.trim().split('\n').map((l) => l.split('|'));
@@ -187,7 +188,6 @@ LISTS.push({ id: 'duo', name: ["Do it together", "Doe het samen", "Macht es zusa
 LISTS.push({ id: 'skill', name: ["Tricks from the kitchen", "Trucs uit de keuken", "Tricks aus der Küche"], what: ["One at a time. Tick what your hands know by now.", "Eén tegelijk. Vink aan wat je handen al kunnen.", "Eins nach dem anderen. Hak ab, was deine Hände schon können."], list: rows(SKILLS) });
 // Which of the 52 weeks it is. Week 1 starts on 1 January, and the last day or two belong to week 52.
 export const weekOf = (day) => Math.min(51, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${day.slice(0, 4)}-01-01T00:00:00Z`)) / 604800000));
-const at = { en: 0, nl: 1, de: 2 };
-export const say = (row, lang) => row[at[lang] ?? 0];
+export const say = inLang;
 // One question a day, the same for everyone who opens the app that day.
 export const questionOf = (day) => { const list = LISTS[0].list, n = Math.floor(Date.parse(`${day}T00:00:00Z`) / 86400000); return list[((n % list.length) + list.length) % list.length]; };

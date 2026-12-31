@@ -3,14 +3,14 @@ import { ALL, COLOURS, COOK_WELL, FACT, LEAVE, SOAKED, TASTES, WAYS, addTo, bala
 import { ALL_SHOP, IDEAS, MEAL_KINDS, SAUCE_KINDS, SHELVES, blocked, food, holds, slug } from './food.js';
 import { listAsText } from './planner.js';
 
-const at = { en: 0, nl: 1, de: 2 };
+import { inLang } from './words.js';
 const FREEZER = { y: 'Freezes well.', b: 'Boil it briefly before you freeze it.', c: 'Freeze it once it is cooked.', n: 'Better not in the freezer.' };
 const PICK = { a: 'Firm and smooth, without soft spots.', b: 'Heavy for its size.', c: 'Fresh leaves that stand up, not limp or yellow.', d: 'It gives a little when you press it softly.', e: 'It smells good at the stem.', f: 'Dry and hard, without sprouts.', g: 'The stems snap when you bend them.', h: 'Tight and closed.', i: 'A deep, even colour.', j: 'Small ones are the most tender.', k: 'Look under the box too, for mould or wet spots.' };
 const HOLD = { nuts: 'nuts or peanuts', soy: 'soy', gluten: 'gluten', sesame: 'sesame', mustard: 'mustard', celery: 'celery', lupin: 'lupin', sulphites: 'sulphites' };
 export const UNITS = [['piece', 'pieces'], ['cup', 'cups'], ['half', 'half cups'], ['quarter', 'quarter cups'], ['tbsp', 'tablespoons'], ['tsp', 'teaspoons'], ['oz', 'ounces'], ['lb', 'pounds'], ['person', 'people'], ['g', 'grams']];
 
 export function createHelper({ h, press, ui, lang, locale, tr, store, send, copy, toast, go, startTimer, clock, month, region, planItems, avoid, order }) {
-  const say = (row) => row[at[lang()] ?? 0], cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), name = (f) => cap(say(f.name));
+  const say = (row) => inLang(row, lang()), cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), name = (f) => cap(say(f.name));
   const link = (f) => `<a href="#food-${f.id}" translate="no">${h(say(f.name))}</a>`, links = (l) => l.map(link).join(', '), NAMES = () => `<datalist id="allfoods" translate="no">${ALL.map((f) => `<option value="${h(name(f))}"></option>`).join('')}</datalist>`;
   const leave = () => avoid(), mine = () => store.get().leave, people = () => ui.people ?? 2, back = '<a class="back" href="#food-guide">The food guide</a>', basket = () => store.get().basket, inList = (id) => basket().some((x) => x.id === id && !x.done);
   const leaveChips = () => `<details ${mine().length ? 'open' : ''}><summary>Leave out</summary><div class="chips" role="group" aria-label="Leave out">${LEAVE.map(([k, l]) => press('leave-out', k, l, mine().includes(k))).join('')}</div><p class="small">Remembered for the whole food guide. Always check the packets: we can miss things.</p></details>`;

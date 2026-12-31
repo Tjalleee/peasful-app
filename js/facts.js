@@ -1,6 +1,7 @@
 // Works out things with the food guide: what to cook with what you have, what a dish lacks, how much to buy, and how long it takes.
 // Everything happens on the phone. No screens in here, so it is easy to test.
 import { ALL, COMBOS, FACT, IDEAS, SAUCE_KINDS, TOOLS, WORLD, FIXES, blocked, food, ripe, words } from './food.js';
+import { inLang } from './words.js';
 import { RECIPES } from './content.js';
 import { GUIDE } from './guide.js';
 
@@ -85,11 +86,11 @@ export const forPeople = (f, people) => { const x = FACT.get(f.id); return x.num
 // One search over everything. The best match first: the start of a name, then anywhere in it, then the text.
 export function searchAll(q, lang, tr = (x) => x) {
   const n = norm(q); if (n.length < 2) return [];
-  const at = { en: 0, nl: 1, de: 2 }[lang] ?? 0, out = [], add = (kind, to, name, names, more = '') => { const l = names.map(norm), p = l.some((x) => x === n) ? 4 : l.some((x) => x.startsWith(n)) ? 3 : l.some((x) => x.includes(n)) ? 2 : more && norm(more).includes(n) ? 1 : 0; if (p) out.push({ kind, to, name, p }); };
-  for (const f of ALL) add('Ingredient', `food-${f.id}`, f.name[at], words(f)); for (const t of TOOLS) add('Kitchen thing', `tool-${t.id}`, t.name[at], t.name);
+  const at = (row) => inLang(row, lang), out = [], add = (kind, to, name, names, more = '') => { const l = names.map(norm), p = l.some((x) => x === n) ? 4 : l.some((x) => x.startsWith(n)) ? 3 : l.some((x) => x.includes(n)) ? 2 : more && norm(more).includes(n) ? 1 : 0; if (p) out.push({ kind, to, name, p }); };
+  for (const f of ALL) add('Ingredient', `food-${f.id}`, at(f.name), words(f)); for (const t of TOOLS) add('Kitchen thing', `tool-${t.id}`, at(t.name), t.name);
   for (const r of RECIPES) add('Recipe', `recipe-${r.id}`, tr(r.name), [r.name, tr(r.name)], r.items.map((i) => `${i[2]} ${tr(i[2])}`).join(' '));
-  for (const s of SAUCE_KINDS.flatMap((k) => k.list)) add('Sauce or mix', `sauce-${s.id}`, s.name[at], s.name); for (const d of WORLD.flatMap((g) => g.list)) add('Dish', `world-${d.id}`, d.name, [d.name], d.what[at]);
-  for (const g of FIXES) for (const x of g.list) add('Quick fix', 'rescue', x.from[at], x.from, x.to[at]); for (const g of GUIDE) add('Answer', `guide-${g.id}`, tr(g.q), [g.q, tr(g.q)]);
+  for (const s of SAUCE_KINDS.flatMap((k) => k.list)) add('Sauce or mix', `sauce-${s.id}`, at(s.name), s.name); for (const d of WORLD.flatMap((g) => g.list)) add('Dish', `world-${d.id}`, d.name, [d.name], at(d.what));
+  for (const g of FIXES) for (const x of g.list) add('Quick fix', 'rescue', at(x.from), x.from, at(x.to)); for (const g of GUIDE) add('Answer', `guide-${g.id}`, tr(g.q), [g.q, tr(g.q)]);
   return out.sort((a, b) => b.p - a.p || a.name.length - b.name.length).slice(0, 40);
 }
 export { ALL, FACT };

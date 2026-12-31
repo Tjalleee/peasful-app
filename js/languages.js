@@ -1,4 +1,4 @@
-// Puts the three languages together. The words themselves are in the text-*.js files.
+// Puts English, Dutch and German together. Spanish and French load on their own, see words.js. The words themselves are in the text-*.js files.
 import app from './text-app.js';
 import people from './text-people.js';
 import fresh from './text-new.js';

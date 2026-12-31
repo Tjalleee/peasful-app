@@ -53,11 +53,15 @@ export function decodeDish(input) {
 // It is a word list, so it misses things. Reports by people come on top later.
 const ANIMAL = `meat steak veal oyster oysters anchovy sardine sardines prawn shrimps clams squid buttermilk milk butter cheese cream yoghurt yogurt egg eggs honey ghee whey lard chicken turkey duck beef pork bacon ham lamb mince sausage sausages fish tuna salmon anchovies prawns shrimp crab lobster mussels gelatine gelatin parmesan feta mozzarella
   milch vollmilch käse sahne schlagsahne joghurt quark schmand ei eier honig hähnchen hähnchenbrust huhn pute ente rindfleisch hackfleisch rinderhack schwein schweinefleisch speck schinken wurst lammfleisch fisch thunfisch lachs garnelen gelatine
-  melk boter roomboter kaas room slagroom kwark eieren honing kip kipfilet kalkoen eend rundvlees varkensvlees lamsvlees spek gehakt rundergehakt worst vis tonijn zalm garnalen ansjovis mosselen`.split(/\s+/);
+  melk boter roomboter kaas room slagroom kwark eieren honing kip kipfilet kalkoen eend rundvlees varkensvlees lamsvlees spek gehakt rundergehakt worst vis tonijn zalm garnalen ansjovis mosselen
+  carne ternera cerdo pollo pavo pato jamón tocino beicon chorizo salchicha salchichas pescado atún salmón gambas camarones mejillones pulpo calamar calamares anchoa anchoas leche mantequilla queso nata yogur huevo huevos miel gelatina manteca
+  viande bœuf boeuf porc poulet dinde canard agneau jambon lardons saucisse saucisses poisson thon saumon crevettes anchois lait beurre fromage crème yaourt œuf œufs oeuf oeufs gélatine`.split(/\s+/);
 const ANY = [...new Set(ANIMAL)].sort((a, b) => b.length - a.length).join('|');
 const FROM = 'soy|soya|soja|oat|hafer|haver|almond|mandel|amandel|coconut|kokos|rice|reis|rijst|cashew|peanut|erdnuss|pinda|cocoa|kakao|cacao|shea|nut|pea|erbsen|erwten|veggie|nondairy|non-dairy|dairy-free|seitan|tofu|vegan|vegane[rsnm]?|veganistische?|plant|plant-based|plantaardige?|pflanzliche[rsnm]?';
 // "oat milk", "havermelk", "vegan smoked bacon", "egg-free", "without egg", and food that only sounds animal.
-const FINE = new RegExp(`(?<!\\p{L})(?:(?:${FROM})[\\s-]?(?:\\p{L}+ )?(?:${ANY})|(?:without|no|ohne|zonder|geen|kein|keine) (?:${ANY})|(?:${ANY})[\\s-](?:free|frei|vrij|vrije|substitutes?|replacers?|alternatives?)|oyster mushrooms?|(?:pumpkin|squash|coconut) meat|butter ?beans?|butter lettuce|cream of tartar|room temperature)(?!\\p{L})`, 'giu');
+// The same in Spanish and French, where the plant comes after: "leche de coco", "beurre de cacahuète", "yaourt au soja".
+const AFTER = 'soja|coco|avena|almendras?|arroz|anacardos?|cacahuetes?|cacao|avellanas?|karité|frutos secos|tofu|seitán|avoine|amandes?|riz|cajou|noix(?: de (?:coco|cajou))?|cacahu[eè]tes?|noisettes?|marrons?|cacao|pois|coco|soja|tofu|seitan|membrillo|calabaza';
+const FINE = new RegExp(`(?<!\\p{L})(?:(?:${ANY})\\s(?:(?:de(?: la| l['’])?|d['’]|au|aux|à l['’]|à la|a la)\\s?(?:${AFTER})|vegan[oa]s?|végane?s?|vegetal(?:es)?|végétale?s?|végétaux)|(?:sin|sans) (?:${ANY})|(?:${FROM})[\\s-]?(?:\\p{L}+ )?(?:${ANY})|(?:without|no|ohne|zonder|geen|kein|keine) (?:${ANY})|(?:${ANY})[\\s-](?:free|frei|vrij|vrije|substitutes?|replacers?|alternatives?)|oyster mushrooms?|(?:pumpkin|squash|coconut) meat|butter ?beans?|butter lettuce|cream of tartar|room temperature)(?!\\p{L})`, 'giu');
 
 export function animalWords(items) {
   const words = items.join('\n').toLowerCase().replace(FINE, ' ').match(/\p{L}+/gu) ?? [];

@@ -1,9 +1,10 @@
 // The food guide belongs to everyone. People add a tip, a better text, a combination or something new, and others say if it is right.
 // What was taken in is kept on the phone, so the guide also works offline.
 import { ALL, COMBOS, GROUPS, TOOLS, TOOL_GROUPS } from './food.js';
+import { inLang } from './words.js';
 import { RECIPES } from './content.js';
 
-const SAVED = 'peasful.guide.v1', LANGS = ['en', 'nl', 'de'], at = { en: 0, nl: 1, de: 2 };
+const SAVED = 'peasful.guide.v1', LANGS = ['en', 'nl', 'de', 'es', 'fr'];
 const words = (v, max) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, max) : ''), isId = (v) => typeof v === 'string' && /^[a-f0-9]{16}$/.test(v);
 export const KINDS = { tip: 'A tip', fix: 'A better text', pair: 'Tastes good together', new: 'Something new' };
 export function cleanLine(r) {
@@ -14,7 +15,7 @@ export function cleanLine(r) {
 export function createWiki({ net, storage, h, press, ui, render, toast, go, lang, locale, date, say, speak }) {
   let book = { at: 0, lines: {} }, asked = 0, open = null, wrong = '', busy = false;
   try { const b = JSON.parse(storage.getItem(SAVED)); if (b && Number.isInteger(b.at)) { book.at = b.at; for (const l of Object.values(b.lines ?? {})) { const c = cleanLine(l); if (c) book.lines[c.id] = c; } } } catch { /* start with an empty book */ }
-  const all = () => Object.values(book.lines), pick = (row) => row[at[lang()] ?? 0], cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), tongue = (code) => { try { return cap(new Intl.DisplayNames([locale()], { type: 'language' }).of(code)); } catch { return code; } };
+  const all = () => Object.values(book.lines), pick = (row) => inLang(row, lang()), cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), tongue = (code) => { try { return cap(new Intl.DisplayNames([locale()], { type: 'language' }).of(code)); } catch { return code; } };
   // Something new gets its own page. In every language it has the name its maker gave it, until someone translates it.
   const items = (kind) => all().filter((l) => l.kind === 'new' && l.about === `${kind}:new`).map((l) => ({ id: `x-${l.id}`, group: l.more[0], name: [l.name, l.name, l.name], tip: [l.body, l.body, l.body], line: l }));
   const find = (about) => { const [kind, id] = about.split(':'); return kind === 'recipe' ? RECIPES.find((r) => r.id === id) : (kind === 'food' ? ALL : TOOLS).find((x) => x.id === id) ?? items(kind).find((x) => x.id === id); };
