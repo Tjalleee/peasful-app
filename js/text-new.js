@@ -3608,10 +3608,6 @@ A dish to discover
 Een gerecht om te ontdekken
 Ein Gericht zum Entdecken
 
-A home version, written for Peasful and not yet test-cooked. People who grew up with this dish know it better. Taste as you go, and tell us what to improve.
-Een thuisversie, geschreven voor Peasful en nog niet proefgekookt. Wie met dit gerecht opgroeide, weet het beter. Proef onderweg en vertel ons wat beter kan.
-Eine Version für zu Hause, für Peasful geschrieben und noch nicht probegekocht. Wer mit diesem Gericht aufgewachsen ist, weiß es besser. Probier unterwegs und sag uns, was besser geht.
-
 A quiet meal
 Een rustige maaltijd
 Eine ruhige Mahlzeit
@@ -3663,10 +3659,6 @@ Gemeinsam wählen
 Choose what you see here
 Kies wat je hier ziet
 Wähle, was du hier siehst
-
-Cook one of them
-Kook er een
-Koch eins davon
 
 Cook the world
 Kook de wereld
@@ -3731,10 +3723,6 @@ Weiter mit Schritt #
 Hear it
 Hoor het
 Anhören
-
-How to make it at home
-Zo maak je het thuis
-So machst du es zu Hause
 
 I have almost everything
 Ik heb bijna alles
@@ -6456,10 +6444,6 @@ See the original on MyPlate.food
 Bekijk het origineel op MyPlate.food
 Das Original auf MyPlate.food ansehen
 
-Written by us, with AI help. Nobody has cooked or rated it yet, so taste as you go and tell us what to improve.
-Door ons geschreven, met hulp van AI. Niemand heeft het nog gekookt of beoordeeld, dus proef tussendoor en vertel ons wat beter kan.
-Von uns geschrieben, mit KI-Hilfe. Noch niemand hat es gekocht oder bewertet, also probiere zwischendurch und sag uns, was besser werden kann.
-
 Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
 Recepten zonder beoordeling, de gerechten uit de hele wereld en waar ze vandaan komen, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en niemand heeft ze nog allemaal gecontroleerd. Zie ze als een begin.
 Rezepte ohne Bewertung, die Gerichte aus aller Welt und ihre Herkunft, Zutaten, Kochzeiten, Saison, Lagern, Anbauen, Sätze und Übersetzungen. Sie stammen aus allgemeinem Wissen, nicht aus einer Quelle, die wir nennen können, und noch niemand hat alles geprüft. Nimm sie als Anfang.
@@ -6495,10 +6479,6 @@ Von Menschen bewertet
 Rated highest, on other sites
 Het hoogst beoordeeld, op andere sites
 Am besten bewertet, auf anderen Seiten
-
-Written with AI help, not rated yet
-Geschreven met hulp van AI, nog niet beoordeeld
-Mit KI-Hilfe geschrieben, noch nicht bewertet
 
 There are more dishes. Add a word to find yours.
 Er zijn meer gerechten. Voeg een woord toe om dat van jou te vinden.
@@ -6623,4 +6603,80 @@ Bananenbrot
 We can't filter other sites. Check there for your allergies.
 Andere sites kunnen we niet filteren. Kijk daar zelf of je ergens allergisch voor bent.
 Andere Seiten können wir nicht filtern. Prüfe dort selbst auf deine Allergien.
+
+How do you make it?
+Hoe maak je het?
+Wie macht man das?
+
+We don't have a recipe for this that people made and liked.
+We hebben hiervoor nog geen recept dat mensen hebben gemaakt en lekker vonden.
+Wir haben dafür noch kein Rezept, das Menschen gekocht und gemocht haben.
+
+Look for a recipe in the free library
+Zoek een recept in de vrije bibliotheek
+Ein Rezept in der freien Bibliothek suchen
+
+Its name then goes to Wikibooks.
+De naam gaat dan naar Wikibooks.
+Der Name geht dann an Wikibooks.
+
+Do you make this at home? Share your recipe
+Maak jij dit thuis? Deel je recept
+Kochst du das zu Hause? Teile dein Rezept
+
+Recipes that people made and rated. Easiest first.
+Recepten die mensen hebben gemaakt en beoordeeld. De makkelijkste eerst.
+Rezepte, die Menschen gekocht und bewertet haben. Das leichteste zuerst.
+
+No stove. You learn to cut and to mix.
+Zonder fornuis. Je leert snijden en mengen.
+Ohne Herd. Du lernst schneiden und mischen.
+
+One pan. You learn to fry gently.
+Eén pan. Je leert rustig bakken.
+Eine Pfanne. Du lernst sanft zu braten.
+
+You learn to shape and to turn.
+Je leert vormen en omkeren.
+Du lernst formen und wenden.
+
+One dish. You learn to use the oven.
+Eén schaal. Je leert de oven gebruiken.
+Eine Form. Du lernst den Ofen zu benutzen.
+
+One pot. You learn to build up flavour.
+Eén pan. Je leert smaak opbouwen.
+Ein Topf. Du lernst, Geschmack aufzubauen.
+
+Dishes with beans or tofu
+Gerechten met bonen of tofu
+Gerichte mit Bohnen oder Tofu
+
+Up to ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
+Hooguit tien gerechten. Iedereen zegt ja of nee, en je ziet wat jullie allemaal willen. Nooit meer eindeloos "maakt mij niet uit".
+Bis zu zehn Gerichte. Alle sagen ja oder nein, und ihr seht, was ihr alle wollt. Nie wieder endloses „Mir egal“.
+
+Nobody said yes to anything. Try other dishes.
+Niemand zei ja. Probeer andere gerechten.
+Niemand hat ja gesagt. Versucht andere Gerichte.
+
+Other dishes
+Andere gerechten
+Andere Gerichte
+
+Rated highest first
+Hoogste cijfer eerst
+Beste Bewertung zuerst
+
+Contains {}. Ideas, not recipes. Written with AI help and not yet tried by a cook.
+Bevat {}. Ideeën, geen recepten. Geschreven met hulp van AI en nog niet geprobeerd door een kok.
+Enthält {}. Ideen, keine Rezepte. Mit KI-Hilfe geschrieben und noch von niemandem ausprobiert.
+
+What dishes from around the world are and where they come from, sauces and meal ideas, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Wat gerechten uit de hele wereld zijn en waar ze vandaan komen, sauzen en ideeën voor maaltijden, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en niemand heeft ze nog allemaal gecontroleerd. Zie ze als een begin.
+Was Gerichte aus aller Welt sind und woher sie kommen, Soßen und Ideen für Mahlzeiten, Zutaten, Kochzeiten, Saison, Lagern, Anbauen, Sätze und Übersetzungen. Sie stammen aus allgemeinem Wissen, nicht aus einer Quelle, die wir nennen können, und noch niemand hat alles geprüft. Nimm sie als Anfang.
+
+Eight plants that are hard to mistake
+Acht planten waarbij je je moeilijk vergist
+Acht Pflanzen, die schwer zu verwechseln sind
 `;

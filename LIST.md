@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **252 done, 104 an AI tool can do, 77 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **249 done, 103 an AI tool can do, 76 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -430,8 +430,8 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 ## Added in version 0.33.0
 
 - [x] 344. A map of the building blocks of 500 successful apps, in MAP.md
-- [x] 345. 254 dishes from 108 countries with amounts, 2,376 steps and times, in five languages
-- [x] 346. Cook the world: search, filters, and what you can make with what you have
+- 345. Taken out in 0.41.0, because AI wrote it: 254 dishes from 108 countries with amounts, 2,376 steps and times, in five languages
+- 346. Taken out in 0.41.0, because AI wrote it: Cook the world: search, filters, and what you can make with what you have
 - [x] 347. For you: dishes like the ones you made, with the reason
 - [x] 348. Choose together: everyone says yes or no, the link holds the answers
 - [x] 349. Go on where you stopped cooking
@@ -441,7 +441,7 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [x] 353. Words for the market, with practice that comes back at the right moment
 - [x] 354. Twelve checklists
 - [x] 355. A quiet minute
-- [ ] 356. **Person:** Cooks from the countries themselves check the 254 dishes, and someone cooks them
+- [ ] 356. **Person:** Cooks from the countries themselves check what we say about their dishes, and bring their recipe
 
 ## Added in version 0.34.0
 
@@ -496,7 +496,7 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 
 - [x] 400. Wild food: eight plants that are hard to mistake, with what looks like them, when, how to pick and what to watch
 - [x] 401. Eight rules before you pick, and what we leave out on purpose: all mushrooms, wild garlic, the carrot family, elder, loose berries
-- [x] 402. Ten dishes with wild plants, in five languages, never suggested unasked
+- 402. Taken out in 0.41.0, because AI wrote it: Ten dishes with wild plants, in five languages, never suggested unasked
 - [x] 403. Allergies and safety: what we do, what we can't do, who is responsible, linked from every dish, table and community post
 - [x] 404. Health and protein: the short answer, protein in everyday portions, dishes with plenty of it, what people ask most
 - [x] 405. Seven new answers, on health, strength training, people over 65, soy, meat substitutes, protein and worried family, with sources and with what is against us
@@ -528,6 +528,7 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 425. Export a recipe for Mealie, Tandoor and Cooklang
 - [ ] 426. **Person:** Talk with the first partners
 - [x] 427. Recipes that people made and rated: 13 free ones in the app, 25 loved ones as a link
-- [ ] 428. **Person:** Bring and test-cook new recipes, so the ones written with AI help can go
+- [ ] 428. **Person:** Bring and test-cook new recipes
 - [x] 429. One search for every recipe, in your own language, on the phone
 - [ ] 430. **Person:** Ask makers of top-rated recipes if their recipes may be in the app in full
+- [x] 431. No recipes written by AI: 39 of our own, 254 from around the world, 10 wild ones and 5 first dishes are out

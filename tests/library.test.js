@@ -7,6 +7,7 @@ import { findRecipes, openRecipe, plainText, readRecipe } from '../js/library.js
 import { animalWords, cleanDish, cleanTags, cleanWiki } from '../js/cookbook.js';
 import { clean } from '../js/store.js';
 import { FIRST, wordsIn } from '../js/learn.js';
+import { byId } from '../js/planner.js';
 import { REWARDS, isOpen, justOpened, nextReward } from '../js/rewards.js';
 import { writeLetter } from '../js/letter.js';
 import { calendarFile, decodeIdea, encodeIdea } from '../js/invite.js';
@@ -57,7 +58,7 @@ test('animal ingredients in the free library are noticed', () => {
   assert.equal(cleanWiki('Rice an\' Peas'), 'Rice an\' Peas'); assert.equal(cleanWiki('a/b'), ''); assert.equal(cleanDish({ name: 'x', items: ['a'], steps: ['b'] }).wiki, undefined);
 });
 test('first dishes are plant-based, and kitchen words are explained', () => {
-  for (const d of FIRST) { assert.deepEqual(animalWords(d.items.filter((x) => !/without egg/.test(x))), [], d.id); assert.ok(d.steps.length > 5); }
+  for (const [id, learn] of FIRST) assert.ok(byId(id)?.rated && learn, id);
   assert.deepEqual(wordsIn(['Dice the onion and simmer.']).map(([w]) => w), ['Simmer', 'Dice']);
 });
 test('broken and hijacked links are caught', () => {
@@ -116,7 +117,7 @@ test('sentences with names and numbers are translated too', () => {
 });
 test('every recipe, fact and answer can be read in Dutch and German', async () => {
   const c = await import('../js/content.js'), l = await import('../js/learn.js'), { GUIDE, findAnswers } = await import('../js/guide.js');
-  const all = [c.RECIPES.flatMap((r) => [r.name, r.allergens, ...r.steps, ...r.items.map((i) => i[2])]), c.SWAPS.flatMap((s) => [s.name, s.title, s.allergens, ...s.s.flat()]), c.FACTS.flatMap((f) => [f.t, f.k]), l.FIRST.flatMap((f) => [f.name, f.info, f.learn, ...f.items, ...f.steps]), l.WORDS.flatMap((w) => [w[1], w[2]]), l.HELP.flatMap((x) => [x[0], x[1]]), l.ART, GUIDE.flatMap((g) => [g.q, ...g.a])].flat().filter(Boolean);
+  const all = [c.RECIPES.flatMap((r) => [r.name, r.allergens, ...r.steps, ...r.items.map((i) => i[2])]), c.SWAPS.flatMap((s) => [s.name, s.title, s.allergens, ...s.s.flat()]), c.FACTS.flatMap((f) => [f.t, f.k]), l.FIRST.map((f) => f[1]), l.WORDS.flatMap((w) => [w[1], w[2]]), l.HELP.flatMap((x) => [x[0], x[1]]), l.ART, GUIDE.flatMap((g) => [g.q, ...g.a])].flat().filter(Boolean);
   const digits = (s) => (s.match(/\d+/g) ?? []).sort().join(' ');
   for (const lang of ['nl', 'de']) { setLanguage(lang); for (const x of all) { const said = tr(x, false); assert.ok(BLOCKS.some((b) => b[0] === x), `not translated: ${x}`); assert.equal(digits(said), digits(x), `other numbers: ${said}`); } }
   setLanguage('nl'); assert.equal(findAnswers('hoe krijg ik genoeg ijzer')[0].id, GUIDE.find((g) => /iron/.test(g.q)).id); assert.equal(tr('1 tin chickpeas'), '1 blik kikkererwten'); setLanguage('en');

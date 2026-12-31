@@ -1,7 +1,5 @@
-// Wild food: a few plants that are hard to mistake, how to be sure, and what to cook with them. And the page about allergies and safety.
+// Wild food: a few plants that are hard to mistake, and how to be sure. And the page about allergies and safety.
 import { NOT_HERE, PLANTS as TEXT, RULES } from './wild-data.js';
-import { WILD, howMuch, recipeOf } from './world-cook.js';
-import { blocked, holds } from './food.js';
 import { inLang } from './words.js';
 
 const five = (l) => { const [en, nl, de, es, fr] = l.split('|'), row = [en, nl, de]; row.es = es; row.fr = fr; return row; };
@@ -19,36 +17,26 @@ export const PLANT_SOURCES = {
   chestnut: [['Woodland Trust, conkers', 'https://woodlandtrust.org.uk/blog/2019/09/can-you-eat-conkers/'], ['ANSES', 'https://www.anses.fr/en/node/146370']],
 };
 export const LEFT_SOURCES = [[['BfR', 'https://www.bfr.bund.de/en/press-release/pilze-verwechslungen-koennen-toedlich-enden-2026/'], ['Tox Info Suisse', 'https://www.toxinfo.ch/toxic_tales_mushroom']], [SOURCES[1]], [SOURCES[0]], [SOURCES[2], ['Botanische Tuinen Utrecht', 'https://botanischetuinen.nl/en/plant_en/1226/dwarf-elder']], [['Southgate, 2000', 'https://pubmed.ncbi.nlm.nih.gov/10944889/']]];
-export const plantsIn = (c) => PLANTS.filter((p) => c.foods.some((f) => f.id === p.food));
 export const links = (l) => l.map(([n, u]) => `<a href="${u}" target="_blank" rel="noreferrer" translate="no">${n}</a>`).join(', ');
 
-export function createWild({ h, ui, lang, locale, leave, month, tr }) {
-  const say = (row) => inLang(row, lang()), own = (row) => `<span translate="no">${h(say(row))}</span>`, people = () => ui.people ?? 2;
+export function createWild({ h, lang, locale, month }) {
+  const say = (row) => inLang(row, lang()), own = (row) => `<span translate="no">${h(say(row))}</span>`;
   const name = (m) => new Intl.DateTimeFormat(locale(), { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2026, m - 1, 1)), when = (p) => `<span translate="no">${h(name(p.from))} – ${h(name(p.to))}</span>`;
   const now = (p) => month() >= p.from && month() <= p.to, door = (p) => `<a class="door" href="#wild-${p.id}"><b translate="no">${h(say(p.name))}</b><span>${when(p)}</span></a>`;
-  const dish = (c) => `<a class="door" href="#wilddish-${c.id}"><b translate="no">${h(say(c.names))}</b><span>About ${c.min} minutes</span></a>`;
   const rules = (open) => `<details class="card" ${open ? 'open' : ''}><summary>Eight rules before you pick</summary><ol class="steps" translate="no">${SAFE.map((x) => `<li>${h(say(x))}</li>`).join('')}</ol></details>`;
   const NOTE = `<p class="small">Written with AI help and official advice. No botanist has checked it yet. Good for north-western Europe; elsewhere other plants grow, with other doubles.</p><p class="small">Based on: ${links(SOURCES)}.</p>`;
   const views = {
     wild() {
-      const fits = [...WILD.values()].filter((c) => !blocked(c.foods, leave())), here = PLANTS.filter(now), later = PLANTS.filter((p) => !now(p));
+      const here = PLANTS.filter(now), later = PLANTS.filter((p) => !now(p));
       return ['Wild food', `<a class="back" href="#food-guide">The food guide</a><h1 tabindex="-1">Wild food</h1><p>Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.</p>
         <section class="good"><h2>Not sure? Then don't eat it.</h2><p>Peasful can't tell you which plant is in front of you. Only you, a good book and someone who knows can.</p></section>${rules(true)}
         ${here.length ? `<h2>You may find this now</h2><div class="list">${here.map(door).join('')}</div>` : '<p>Little to pick this month. A good time to learn how to know them.</p>'}<h2>${here.length ? 'Later in the year' : 'Through the year'}</h2><div class="list">${later.map(door).join('')}</div>
-        <h2>What to cook with it</h2><p class="small">You can also buy most of these, and then you don't have to be sure of anything.</p><div class="list">${fits.map(dish).join('')}</div>${fits.length < WILD.size ? '<p class="small">We left out dishes with something you don\'t eat.</p>' : ''}
+        <p>You can also buy most of these, and then you don't have to be sure of anything.</p><a class="plain" href="#free">Look for a recipe in the free library</a>
         <h2>What we leave out on purpose</h2>${LEFT_OUT.map((x, i) => `<section class="card"><h3 translate="no">${h(say(x.name))}</h3><p translate="no">${h(say(x.why))}</p><p class="small">Based on: ${links(LEFT_SOURCES[i])}.</p></section>`).join('')}<a class="back" href="#safety">Allergies and safety</a>${NOTE}`, 'cook'];
     },
     'wild-plant'(id) {
-      const p = PLANTS.find((x) => x.id === id); if (!p) return views.wild(); const l = [...WILD.values()].filter((c) => c.foods.some((f) => f.id === p.food) && !blocked(c.foods, leave()));
-      return [say(p.name), `<a class="back" href="#wild">Wild food</a><h1 tabindex="-1" translate="no">${h(say(p.name))}</h1><p>When: ${when(p)}</p><section class="card"><h2>How you know it</h2><p>${own(p.know)}</p></section><section class="good"><h2>What looks like it</h2><p>${own(p.double)}</p></section><section class="card"><h2>How to pick it</h2><p>${own(p.pick)}</p><h2>Watch out</h2><p>${own(p.watch)}</p><p class="small">Based on: ${links(PLANT_SOURCES[p.id])}.</p></section>${rules(false)}${l.length ? `<h2>What to cook with it</h2><div class="list">${l.map(dish).join('')}</div>` : ''}${NOTE}`, 'cook'];
-    },
-    'wild-dish'(id) {
-      const c = WILD.get(id); if (!c) return views.wild(); const r = recipeOf(id, people(), lang()), has = holds(c.foods), n = people();
-      return [r.name, `<a class="back" href="#wild">Wild food</a><h1 tabindex="-1" translate="no">${h(r.name)}</h1><p>About ${c.min} minutes</p>
-        <section class="good"><h2>Before you cook</h2>${plantsIn(c).map((p) => `<p><a href="#wild-${p.id}" translate="no">${h(say(p.name))}</a>: ${own(p.watch)}</p>`).join('')}<p>Did you pick it yourself? Then only use what you are completely sure of. If not, buy it.</p></section>
-        <section class="card"><div class="person"><h2>For ${n} ${n === 1 ? 'person' : 'people'}</h2><div class="chips"><button class="chip" data-act="fewer" aria-label="Fewer people">−</button><button class="chip" data-act="more" aria-label="More people">+</button></div></div><ul class="items" translate="no">${c.list.map((x) => `<li><b>${h(howMuch(x, n, lang()))}</b> ${h(say(x.f.name))}</li>`).join('')}</ul></section>
-        <button class="main" data-act="cook-along" data-v="world:${id}">Cook it step by step</button><section class="card"><h2>How to make it</h2><ol class="steps" translate="no">${r.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>
-        ${has.length ? `<p><b>Often holds:</b> <span translate="no">${h(has.map((k) => tr({ nuts: 'nuts or peanuts' }[k] ?? k, false)).join(', '))}</span>. Always check the packets.</p>` : ''}<p class="small">Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.</p>`, 'cook'];
+      const p = PLANTS.find((x) => x.id === id); if (!p) return views.wild();
+      return [say(p.name), `<a class="back" href="#wild">Wild food</a><h1 tabindex="-1" translate="no">${h(say(p.name))}</h1><p>When: ${when(p)}</p><section class="card"><h2>How you know it</h2><p>${own(p.know)}</p></section><section class="good"><h2>What looks like it</h2><p>${own(p.double)}</p></section><section class="card"><h2>How to pick it</h2><p>${own(p.pick)}</p><h2>Watch out</h2><p>${own(p.watch)}</p><p class="small">Based on: ${links(PLANT_SOURCES[p.id])}.</p></section>${rules(false)}${NOTE}`, 'cook'];
     },
     safety() {
       return ['Allergies and safety', `<a class="back" href="#food-guide">The food guide</a><h1 tabindex="-1">Allergies and safety</h1><p>We want everyone to eat well here, also if some food can make you ill. So this is what we do, and what we can't do.</p>

@@ -563,10 +563,6 @@ Make my own version
 Maak mijn eigen versie
 Eigene Version machen
 
-Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.
-Geschreven voor Peasful. Nog niet proefgekookt, dus proef tussendoor en vertel ons wat beter kan.
-Für Peasful geschrieben. Noch nicht probegekocht, also schmeck zwischendurch ab und sag uns, was besser geht.
-
 Your own recipes, and the ones friends sent you.
 Je eigen recepten, en die van vrienden.
 Deine eigenen Rezepte und die von Freunden.
@@ -1219,10 +1215,6 @@ Start cooking
 Begin met koken
 Anfangen zu kochen
 
-One step at a time. Written for Peasful and not yet test-cooked, so tell us what was unclear. Always check packets for allergens.
-Stap voor stap. Geschreven voor Peasful en nog niet proefgekookt, dus vertel ons wat onduidelijk was. Kijk altijd op de verpakking voor allergenen.
-Ein Schritt nach dem anderen. Für Peasful geschrieben und noch nicht probegekocht, also sag uns, was unklar war. Achte auf der Packung immer auf Allergene.
-
 Stop cooking
 Stop met koken
 Kochen beenden
@@ -1678,10 +1670,6 @@ Das haben wir noch nicht. Überleg, was du daran magst: cremig, rauchig oder knu
 Contains {}. These ideas still need test-cooking.
 Bevat {}. Deze ideeën moeten nog proefgekookt worden.
 Enthält {}. Diese Ideen müssen noch probegekocht werden.
-
-See a full recipe to start from
-Bekijk een volledig recept om mee te beginnen
-Ein ganzes Rezept als Ausgangspunkt
 
 Eat out
 Uit eten

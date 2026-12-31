@@ -58,9 +58,9 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 
 | Task | Who | Status |
 | --- | --- | --- |
-| Test-cook the 39 recipes | Founder, Others | Next |
-| Grow to 50 recipes, with dishes that were always vegan | AI drafts, Others cooks | To do |
-| Full recipes for every dish swap | AI drafts, Others cooks | To do |
+| Test-cook the 13 rated recipes | Founder, Others | Next |
+| Grow to 50 loved recipes, written by people or free to reuse | Founder, Others | Next |
+| Full recipes for every dish swap | Others | To do |
 | What is in season by region, and tips based on what you like | AI | Done |
 | Check the season guide with growers, and add more regions | Others | To do |
 | Suggestions from your own and friends' recipes too | AI | To do |
@@ -96,7 +96,7 @@ The path we follow: what do I want, what do I cook, how do I do it, how do I fee
 | A dietitian checks every health answer | Others | Before 1.0 |
 | "Did this help?", kept on the phone and shared by choice | AI | Done |
 | Grow to 100 answers, from questions testers really ask | AI drafts, Others checks | Next |
-| Full recipes for the grill, for baking and for every swap | AI drafts, Others cooks | Next |
+| Full recipes for the grill and for baking | Others | Next |
 | Products in shops: scan or search, with data from Open Food Facts | AI | After a test of the data per country |
 | Questions and answers between users, with similar questions shown first | AI, needs a server and moderators | After 1.0 |
 | Statistics from feedback: only when someone says yes, only totals, public for all | AI, needs a server | After 1.0 |

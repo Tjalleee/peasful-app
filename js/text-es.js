@@ -420,9 +420,6 @@ De momento solo se guarda en este teléfono.
 Make my own version
 Hacer mi propia versión
 
-Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.
-Escrita para Peasful. Aún no se ha probado en una cocina, así que prueba sobre la marcha y dinos qué mejorar.
-
 Your own recipes, and the ones friends sent you.
 Tus propias recetas y las que te han enviado.
 
@@ -912,9 +909,6 @@ Un plato es un lienzo que se come. No hay manera incorrecta.
 Start cooking
 Empezar a cocinar
 
-One step at a time. Written for Peasful and not yet test-cooked, so tell us what was unclear. Always check packets for allergens.
-Un paso cada vez. Escrito para Peasful y aún sin probar, así que dinos qué no quedó claro. Mira siempre los envases por los alérgenos.
-
 Stop cooking
 Dejar de cocinar
 
@@ -1256,9 +1250,6 @@ Ese aún no lo tenemos. Piensa en qué te gusta de él: ¿cremoso, ahumado o cru
 
 Contains {}. These ideas still need test-cooking.
 Contiene {}. Estas ideas aún hay que probarlas.
-
-See a full recipe to start from
-Ver una receta completa para empezar
 
 Eat out
 Comer fuera
@@ -5646,9 +5637,6 @@ Tu lista de la compra, tu semana, tu cocina, tu huerto, tus notas y lo que evita
 This stays on your phone. With an account it is also in your locked copy, which we can't read.
 Esto se queda en tu teléfono. Con una cuenta también está en tu copia cerrada, que no podemos leer.
 
-Red lentil and carrot soup
-Sopa de lentejas rojas y zanahoria
-
 red lentils
 lentejas rojas
 
@@ -5667,27 +5655,6 @@ aceite
 lemon juice and salt
 zumo de limón y sal
 
-Chop the onion, garlic and carrots. Fry gently in the oil for 5 minutes.
-Pica la cebolla, el ajo y las zanahorias. Sofríe a fuego suave en el aceite 5 minutos.
-
-Stir in the cumin for half a minute, until it smells warm.
-Añade el comino y remueve medio minuto, hasta que huela bien.
-
-Rinse the lentils and add them with the stock. Simmer for 15 to 20 minutes, until everything is soft.
-Enjuaga las lentejas y añádelas con el caldo. Cuece a fuego lento de 15 a 20 minutos, hasta que todo esté blando.
-
-Blend, or leave it chunky. Finish with lemon juice and salt.
-Tritura o deja trozos. Termina con zumo de limón y sal.
-
-None in the basic recipe. Check your stock cube for celery.
-Ninguno en la receta básica. Mira si tu pastilla de caldo lleva apio.
-
-Garlicky kale and white bean stew
-Guiso de kale y alubias blancas con ajo
-
-kale, thick stems removed
-kale, sin los tallos gruesos
-
 white beans
 alubias blancas
 
@@ -5696,21 +5663,6 @@ pimentón ahumado
 
 olive oil
 aceite de oliva
-
-Slice the onion and garlic. Fry in the oil until golden.
-Corta la cebolla y el ajo en láminas. Fríe en el aceite hasta que se doren.
-
-Add the paprika, then the potatoes in small cubes and the stock. Simmer for 15 minutes.
-Añade el pimentón, luego las patatas en dados pequeños y el caldo. Cuece a fuego lento 15 minutos.
-
-Add the chopped kale and drained beans. Cook for 10 minutes more.
-Añade el kale picado y las alubias escurridas. Cocina 10 minutos más.
-
-Crush a few beans and potatoes against the pan to thicken it.
-Aplasta unas alubias y patatas contra la olla para espesar.
-
-Creamy chickpea curry
-Curry cremoso de garbanzos
 
 chopped tomatoes
 tomate troceado
@@ -5721,74 +5673,17 @@ curry en polvo
 Cook the rice as the packet says.
 Cuece el arroz según el paquete.
 
-Fry the chopped onion in the oil for 8 minutes. Add the garlic and curry powder for 1 minute.
-Fríe la cebolla picada en el aceite 8 minutos. Añade el ajo y el curry 1 minuto.
-
-Add the tomatoes, coconut milk and drained chickpeas. Simmer for 15 minutes.
-Añade el tomate, la leche de coco y los garbanzos escurridos. Cuece a fuego lento 15 minutos.
-
-Season with salt, and a pinch of sugar if the tomatoes are sharp.
-Sazona con sal, y una pizca de azúcar si el tomate está ácido.
-
 None in the basic recipe.
 Ninguno en la receta básica.
 
-Bright pink beetroot pasta
-Pasta rosa intenso de remolacha
-
-dried pasta without egg
-pasta seca sin huevo
-
-cooked beetroot
-remolacha cocida
-
 lemon juice
 zumo de limón
-
-Boil the pasta in salted water. Save a cup of the water.
-Cuece la pasta en agua con sal. Guarda una taza del agua.
-
-Toast the walnuts in a dry pan until they smell nutty.
-Tuesta las nueces en una sartén seca hasta que huelan.
-
-Blend the beetroot, garlic, oil, lemon and half the walnuts with a splash of pasta water.
-Tritura la remolacha, el ajo, el aceite, el limón y la mitad de las nueces con un chorrito del agua de la pasta.
-
-Toss with the pasta and top with the other walnuts.
-Mezcla con la pasta y pon por encima el resto de las nueces.
-
-Wheat, walnuts.
-Trigo, nueces.
-
-Deep, dark lentil bolognese
-Boloñesa oscura e intensa de lentejas
 
 brown lentils
 lentejas pardinas
 
 soy sauce
 salsa de soja
-
-Chop the onion, carrot and celery very small. Fry in the oil for 10 minutes.
-Pica muy fino la cebolla, la zanahoria y el apio. Fríe en el aceite 10 minutos.
-
-Add the drained lentils and fry until they start to brown.
-Añade las lentejas escurridas y fríe hasta que empiecen a dorarse.
-
-Stir in the tomato paste for 2 minutes. Let it darken.
-Añade el concentrado de tomate y remueve 2 minutos. Deja que oscurezca.
-
-Add the tomatoes and soy sauce. Simmer for 20 minutes while the pasta cooks.
-Añade el tomate y la salsa de soja. Cuece a fuego lento 20 minutos mientras se hace la pasta.
-
-Wheat, soy, celery.
-Trigo, soja, apio.
-
-Sticky peanut noodles
-Fideos melosos con cacahuete
-
-wheat noodles without egg
-fideos de trigo sin huevo
 
 firm tofu
 tofu firme
@@ -5799,27 +5694,6 @@ zumo de lima
 sugar
 azúcar
 
-any quick vegetables, sliced
-cualquier verdura rápida, en láminas
-
-Cook the noodles. Save half a cup of the water.
-Cuece los fideos. Guarda media taza del agua.
-
-Tear the tofu into bites and fry in the oil until crisp. Add the vegetables for 3 minutes.
-Rompe el tofu en bocados y fríe en el aceite hasta que cruja. Añade las verduras 3 minutos.
-
-Whisk the peanut butter, soy sauce, lime and sugar with hot noodle water until smooth.
-Bate la crema de cacahuete, la salsa de soja, la lima y el azúcar con agua caliente de los fideos hasta que quede fino.
-
-Toss everything together while hot.
-Mézclalo todo en caliente.
-
-Peanuts, soy, wheat.
-Cacahuetes, soja, trigo.
-
-Roast summer vegetables with beans
-Verduras de verano asadas con alubias
-
 red pepper
 pimiento rojo
 
@@ -5829,50 +5703,11 @@ cebolla morada
 dried oregano
 orégano seco
 
-Heat the oven to 200 °C.
-Calienta el horno a 200 °C.
-
-Cut the vegetables into chunks. Toss with the oil, oregano and salt on a tray.
-Corta las verduras en trozos. Mézclalas con el aceite, el orégano y sal en una bandeja.
-
-Roast for 25 minutes.
-Asa 25 minutos.
-
-Stir in the drained beans and roast for 10 minutes more. Eat with bread, rice or potatoes.
-Añade las alubias escurridas y asa 10 minutos más. Come con pan, arroz o patatas.
-
-Crispy potatoes with smoky tofu
-Patatas crujientes con tofu ahumado
-
 smoked tofu
 tofu ahumado
 
-chives or parsley
-cebollino o perejil
-
-Slice the potatoes thinly and pat them dry.
-Corta las patatas en láminas finas y sécalas.
-
-Fry in the oil on medium heat for 20 minutes. Turn them only now and then.
-Fríe en el aceite a fuego medio 20 minutos. Dales la vuelta solo de vez en cuando.
-
-Add the sliced onion and tofu cubes. Fry for 10 minutes, until crisp.
-Añade la cebolla en láminas y los dados de tofu. Fríe 10 minutos, hasta que cruja.
-
-Finish with salt, pepper and herbs.
-Termina con sal, pimienta y hierbas.
-
 Soy.
 Soja.
-
-Pumpkin dal
-Dal de calabaza
-
-pumpkin or squash
-calabaza
-
-fresh ginger
-jengibre fresco
 
 turmeric
 cúrcuma
@@ -5883,47 +5718,8 @@ semillas de comino
 water
 agua
 
-Rinse the lentils. Simmer with the cubed pumpkin, turmeric and water for 20 minutes.
-Enjuaga las lentejas. Cuécelas a fuego lento con la calabaza en dados, la cúrcuma y el agua 20 minutos.
-
-Fry the sliced onion in the oil until brown at the edges.
-Fríe la cebolla en láminas en el aceite hasta que se doren los bordes.
-
-Add the ginger and cumin seeds for 1 minute, until they sizzle.
-Añade el jengibre y las semillas de comino 1 minuto, hasta que chisporroteen.
-
-Pour the hot onions over the dal and add salt.
-Vierte la cebolla caliente sobre el dal y añade sal.
-
-Mustard, if you use the seeds.
-Mostaza, si usas las semillas.
-
-Lemony pea and barley pot
-Olla de cebada y guisantes al limón
-
 pearl barley
 cebada perlada
-
-peas, fresh or frozen
-guisantes, frescos o congelados
-
-Fry the chopped onion in the oil for 5 minutes. Stir in the barley.
-Fríe la cebolla picada en el aceite 5 minutos. Añade la cebada y remueve.
-
-Add the stock and simmer for 30 minutes, stirring now and then.
-Añade el caldo y cuece a fuego lento 30 minutos, removiendo de vez en cuando.
-
-Add the peas for the last 4 minutes.
-Añade los guisantes los últimos 4 minutos.
-
-Stir in lemon zest, a squeeze of juice and plenty of pepper.
-Añade ralladura de limón, un chorrito de zumo y bastante pimienta.
-
-Barley (gluten). Check your stock cube for celery.
-Cebada (gluten). Mira si tu pastilla de caldo lleva apio.
-
-Asparagus pasta with crunchy crumbs
-Pasta con espárragos y migas crujientes
 
 green asparagus
 espárragos verdes
@@ -5931,65 +5727,14 @@ espárragos verdes
 old bread
 pan duro
 
-Crumble the bread and fry in a third of the oil until golden. Set aside.
-Desmiga el pan y fríelo en un tercio del aceite hasta que se dore. Resérvalo.
-
-Boil the pasta. Add the sliced asparagus for the last 3 minutes. Save a cup of the water.
-Cuece la pasta. Añade los espárragos en rodajas los últimos 3 minutos. Guarda una taza del agua.
-
-Warm the garlic in the rest of the oil.
-Calienta el ajo en el resto del aceite.
-
-Toss it all with lemon and a splash of pasta water. Top with the crumbs.
-Mézclalo todo con limón y un chorrito del agua de la pasta. Pon las migas por encima.
-
 Wheat.
 Trigo.
-
-Golden potatoes with spinach
-Patatas doradas con espinacas
-
-Cut the potatoes into small cubes. Fry in the oil with a lid on for 12 minutes, stirring now and then.
-Corta las patatas en dados pequeños. Fríelas en el aceite con tapa 12 minutos, removiendo de vez en cuando.
-
-Add the sliced onion and cumin seeds. Fry without the lid until golden.
-Añade la cebolla en láminas y las semillas de comino. Fríe sin tapa hasta que se dore.
-
-Stir in the garlic and turmeric for 1 minute.
-Añade el ajo y la cúrcuma y remueve 1 minuto.
-
-Fold in the spinach until it wilts. Finish with lemon juice and salt.
-Incorpora las espinacas hasta que se ablanden. Termina con zumo de limón y sal.
-
-Apple and cinnamon oats
-Avena con manzana y canela
-
-rolled oats
-copos de avena
-
-soy milk with added calcium and B12
-bebida de soja con calcio y B12 añadidos
 
 cinnamon
 canela
 
 ground linseed
 linaza molida
-
-Grate the apple.
-Ralla la manzana.
-
-Mix everything in a jar.
-Mézclalo todo en un tarro.
-
-Leave in the fridge overnight, or for at least 2 hours.
-Déjalo en la nevera toda la noche, o al menos 2 horas.
-
-Eat cold, or warm it with a splash of milk.
-Come frío, o caliéntalo con un chorrito de bebida vegetal.
-
-Oats (may contain gluten), soy.
-Avena (puede contener gluten), soja.
 
 Lasagne
 Lasaña
@@ -6432,281 +6177,11 @@ Al menos 1.300 millones de personas viven de los animales de granja. Un cambio j
 UN estimate
 Estimación de la ONU
 
-Loaded hummus toast
-Tostada cargada de hummus
-
-For 1. About 10 minutes
-Para 1. Unos 10 minutos
-
-No stove. You learn to cut and to taste.
-Sin fogones. Aprendes a cortar y a probar.
-
-2 slices of bread
-2 rebanadas de pan
-
-4 spoons of hummus, from a tub
-4 cucharadas de hummus, de tarrina
-
-A piece of cucumber
-Un trozo de pepino
-
-1 tomato
-1 tomate
-
-Half a lemon
-Medio limón
-
-Salt and pepper
-Sal y pimienta
-
-Optional: chilli flakes, seeds or fresh herbs
-Opcional: copos de chile, semillas o hierbas frescas
-
-Get everything out and put it in front of you. That is half the work.
-Saca todo y ponlo delante de ti. Eso es la mitad del trabajo.
-
-Wash the cucumber and the tomato under cold water.
-Lava el pepino y el tomate con agua fría.
-
-Put a cutting board on a damp cloth, so it stays still. Cut the tomato and cucumber in thin slices. Curl the fingers that hold the food, so the tips point away from the knife. Slow is good.
-Pon la tabla sobre un paño húmedo para que no se mueva. Corta el tomate y el pepino en rodajas finas. Dobla los dedos que sujetan la comida, con las puntas lejos del cuchillo. Despacio está bien.
-
-Toast the bread until it is golden. No toaster? Bread is fine as it is.
-Tuesta el pan hasta que se dore. ¿Sin tostadora? El pan está bien tal cual.
-
-Spread the hummus thickly. Make waves with the back of the spoon, they catch the lemon juice.
-Unta una capa gruesa de hummus. Haz olas con el dorso de la cuchara: recogen el zumo de limón.
-
-Lay the vegetables on top any way you like. Squeeze a little lemon over it. Add a pinch of salt: as much as you can hold between two fingers.
-Pon las verduras encima como quieras. Exprime un poco de limón. Añade una pizca de sal: lo que cabe entre dos dedos.
-
-Taste. A bit flat? More lemon or salt. That is what cooking is: tasting and adjusting. You just did it.
-Prueba. ¿Algo soso? Más limón o sal. Cocinar es eso: probar y ajustar. Acabas de hacerlo.
-
-Creamy peanut noodles
-Fideos cremosos con cacahuete
-
-For 1. About 15 minutes
-Para 1. Unos 15 minutos
-
-Boiling water, one bowl. You learn to make a sauce.
-Agua hirviendo, un bol. Aprendes a hacer una salsa.
-
-1 portion of dried noodles without egg, 80 to 100 g
-1 ración de fideos secos sin huevo, de 80 a 100 g
-
-2 tablespoons of peanut butter
-2 cucharadas de crema de cacahuete
-
-1 tablespoon of soy sauce
-1 cucharada de salsa de soja
-
-1 teaspoon of sugar or syrup
-1 cucharadita de azúcar o sirope
-
-Juice of half a lime or lemon
-Zumo de media lima o limón
-
-1 carrot
-1 zanahoria
-
-Optional: chilli sauce, peanuts
-Opcional: salsa picante, cacahuetes
-
-Fill a pot halfway with water and put it on high heat. Put a lid on, it is faster.
-Llena una olla de agua hasta la mitad y ponla a fuego fuerte. Con tapa va más rápido.
-
-Meanwhile, wash the carrot. Grate it, or make ribbons with a vegetable peeler.
-Mientras, lava la zanahoria. Rállala o haz tiras con un pelador.
-
-Put the peanut butter, soy sauce, sugar and lime juice in the bowl you will eat from.
-Pon la crema de cacahuete, la salsa de soja, el azúcar y el zumo de lima en el bol en el que vas a comer.
-
-When big bubbles keep coming up, the water boils. Add the noodles and turn the heat to medium. The packet says how many minutes.
-Cuando suben burbujas grandes sin parar, el agua hierve. Añade los fideos y baja a fuego medio. El paquete dice cuántos minutos.
-
-Before you drain: carefully scoop out half a mug of the hot water. You need it for the sauce.
-Antes de escurrir: saca con cuidado media taza del agua caliente. La necesitas para la salsa.
-
-Taste one noodle. Soft with a little bite? Done. Put a sieve in the sink and pour slowly, away from you. The steam is hot. Turn off the stove.
-Prueba un fideo. ¿Blando pero con algo de firmeza? Listo. Pon un colador en el fregadero y vierte despacio, lejos de ti. El vapor quema. Apaga el fuego.
-
-Stir 3 spoons of the hot water into the peanut butter. It looks wrong at first. Keep stirring, and it turns smooth. Too thick? One more spoon.
-Mezcla 3 cucharadas del agua caliente con la crema de cacahuete. Al principio parece que va mal. Sigue removiendo y quedará fina. ¿Muy espesa? Una cucharada más.
-
-Add the noodles and carrot, and turn everything until it shines. Taste. More lime makes it fresher, more soy sauce makes it saltier.
-Añade los fideos y la zanahoria y mezcla hasta que todo brille. Prueba. Más lima lo hace más fresco, más salsa de soja, más salado.
-
-Tomato pasta with garlic
-Pasta con tomate y ajo
-
-For 2. About 25 minutes
-Para 2. Unos 25 minutos
-
-Two pots. You learn to fry gently.
-Dos ollas. Aprendes a sofreír.
-
-200 g dried pasta without egg
-200 g de pasta seca sin huevo
-
-1 onion
-1 cebolla
-
-2 cloves of garlic
-2 dientes de ajo
-
-2 tablespoons of oil
-2 cucharadas de aceite
-
-1 can of chopped tomatoes, 400 g
-1 lata de tomate troceado, 400 g
-
-1 teaspoon of dried oregano or basil
-1 cucharadita de orégano o albahaca secos
-
 A pinch of sugar
 Una pizca de azúcar
 
-Peel the onion: cut off the top, cut it in half from top to root, and pull off the dry skin. Lay the halves flat and cut them in small pieces. They can be uneven.
-Pela la cebolla: corta la punta, pártela por la mitad de arriba a la raíz y quita la piel seca. Apoya las mitades por el lado plano y córtalas en trozos pequeños. Pueden ser desiguales.
-
-Press the garlic with the flat side of the knife until it cracks. The skin comes off easily. Cut it small.
-Aplasta el ajo con el lado plano del cuchillo hasta que cruja. La piel sale fácil. Córtalo pequeño.
-
-Put a pan on medium heat, that is the middle of the dial. Add the oil and wait one minute. Add a piece of onion: if it sizzles softly, it is ready.
-Pon una sartén a fuego medio, la mitad del mando. Echa el aceite y espera un minuto. Echa un trozo de cebolla: si chisporrotea suave, está lista.
-
-Add all the onion and a pinch of salt. Stir now and then for 5 minutes, until it looks glassy and smells sweet. Going brown fast? Turn the heat down.
-Echa toda la cebolla y una pizca de sal. Remueve de vez en cuando 5 minutos, hasta que se vea transparente y huela dulce. ¿Se dora deprisa? Baja el fuego.
-
-Add the garlic and stir for half a minute, until you smell it. Garlic burns quickly, so go straight on.
-Añade el ajo y remueve medio minuto, hasta que lo huelas. El ajo se quema rápido, así que sigue enseguida.
-
-Pour in the tomatoes. Add the herbs, sugar and some pepper. Let it bubble gently for 15 minutes. Stir now and then.
-Vierte el tomate. Añade las hierbas, el azúcar y algo de pimienta. Deja que burbujee suave 15 minutos. Remueve de vez en cuando.
-
-Meanwhile, boil a big pot of water with a tablespoon of salt. Cook the pasta as long as the packet says.
-Mientras, hierve una olla grande de agua con una cucharada de sal. Cuece la pasta lo que diga el paquete.
-
-Taste a piece of pasta, then drain it in a sieve in the sink. Pour slowly, away from you. Turn off both stoves.
-Prueba un trozo de pasta y escúrrela en un colador en el fregadero. Vierte despacio, lejos de ti. Apaga los dos fuegos.
-
-Mix the pasta into the sauce. Taste, and add salt if it needs it. Put it in the middle of the table and share.
-Mezcla la pasta con la salsa. Prueba y añade sal si hace falta. Ponla en el centro de la mesa y compártela.
-
-Crispy potatoes and chickpeas from the oven
-Patatas y garbanzos crujientes al horno
-
-For 2. About 50 minutes, mostly waiting
-Para 2. Unos 50 minutos, casi todo de espera
-
-One tray. You learn to use the oven.
-Una bandeja. Aprendes a usar el horno.
-
-500 g potatoes
-500 g de patatas
-
-1 can of chickpeas, 400 g
-1 bote de garbanzos, 400 g
-
-1 red pepper
-1 pimiento rojo
-
-3 tablespoons of oil
-3 cucharadas de aceite
-
-1 teaspoon of paprika powder
-1 cucharadita de pimentón
-
-1 teaspoon of salt
-1 cucharadita de sal
-
-Something to dip in: hummus, salsa or plant yoghurt without sugar
-Algo para mojar: hummus, salsa o yogur vegetal sin azúcar
-
-Turn the oven on: 200 degrees with the fan, or 220 without. It needs about 10 minutes to get hot.
-Enciende el horno: 200 grados con ventilador o 220 sin él. Tarda unos 10 minutos en calentarse.
-
-Wash the potatoes. The skin can stay on. Cut them in pieces as big as a walnut. The same size means they are done at the same time.
-Lava las patatas. Puedes dejar la piel. Córtalas en trozos del tamaño de una nuez. Si son iguales, se hacen a la vez.
-
-Open the chickpeas, rinse them in a sieve, and dry them with a clean cloth. Dry means crispy.
-Abre los garbanzos, enjuágalos en un colador y sécalos con un paño limpio. Seco significa crujiente.
-
-Cut the pepper in half, pull out the seeds, and cut it in strips.
-Corta el pimiento por la mitad, quita las semillas y córtalo en tiras.
-
-Put everything on a baking tray. Add the oil, paprika and salt. Mix with your hands until it all shines, then wash your hands.
-Ponlo todo en una bandeja de horno. Añade el aceite, el pimentón y la sal. Mezcla con las manos hasta que brille y luego lávate las manos.
-
-Spread it out. If it lies on top of each other, it steams and stays soft.
-Extiéndelo. Si queda amontonado, se cuece al vapor y se queda blando.
-
-Put the tray in the middle of the oven for 20 minutes. Use a dry cloth or oven gloves: a wet cloth lets the heat through.
-Pon la bandeja en el centro del horno 20 minutos. Usa un paño seco o manoplas: un paño mojado deja pasar el calor.
-
-Take the tray out, turn everything over, and give it 15 to 20 minutes more. It is done when a fork slides into the potato and the edges are brown.
-Saca la bandeja, dale la vuelta a todo y dale de 15 a 20 minutos más. Está listo cuando el tenedor entra en la patata y los bordes están dorados.
-
-Turn off the oven. Taste one, carefully, it is hot. More salt? Serve it with the dip.
-Apaga el horno. Prueba una, con cuidado, quema. ¿Más sal? Sírvelo con la salsa.
-
-Soft lentil and coconut curry
-Curry suave de lentejas y coco
-
-For 3. About 35 minutes
-Para 3. Unos 35 minutos
-
-One pot. You learn to cook with spices.
-Una olla. Aprendes a cocinar con especias.
-
 200 g red lentils
 200 g de lentejas rojas
-
-A piece of ginger as big as your thumb
-Un trozo de jengibre del tamaño de tu pulgar
-
-1 tablespoon of curry powder
-1 cucharada de curry en polvo
-
-1 can of coconut milk, 400 ml
-1 lata de leche de coco, 400 ml
-
-400 ml water
-400 ml de agua
-
-2 handfuls of spinach
-2 puñados de espinacas
-
-Bread or rice to go with it
-Pan o arroz para acompañar
-
-Rinse the lentils in a sieve under cold water until the water is no longer cloudy.
-Enjuaga las lentejas en un colador con agua fría hasta que el agua deje de salir turbia.
-
-Peel and cut the onion, garlic and ginger in small pieces. You can scrape the skin off the ginger with a spoon.
-Pela y corta la cebolla, el ajo y el jengibre en trozos pequeños. La piel del jengibre se raspa con una cuchara.
-
-Heat the oil in a pot on medium heat. Fry the onion for 5 minutes until it looks glassy.
-Calienta el aceite en una olla a fuego medio. Sofríe la cebolla 5 minutos hasta que se vea transparente.
-
-Add the garlic, ginger and curry powder. Stir for one minute. The smell gets much stronger: heat wakes the spices up.
-Añade el ajo, el jengibre y el curry. Remueve un minuto. El olor se vuelve mucho más fuerte: el calor despierta las especias.
-
-Add the lentils, coconut milk, water and salt. Stir well, also along the bottom.
-Añade las lentejas, la leche de coco, el agua y la sal. Remueve bien, también por el fondo.
-
-Let it come to a boil, then turn the heat low. Small bubbles are enough. Cook for 15 to 20 minutes and stir now and then, because lentils like to stick.
-Deja que hierva y baja el fuego. Con burbujas pequeñas basta. Cuece de 15 a 20 minutos y remueve de vez en cuando, porque a las lentejas les gusta pegarse.
-
-The lentils should fall apart when you press them. Too thick? Add some water. Too thin? Give it a few more minutes.
-Las lentejas deben deshacerse al apretarlas. ¿Muy espeso? Añade agua. ¿Muy líquido? Dale unos minutos más.
-
-Stir in the spinach. It shrinks to almost nothing in a minute. Squeeze in the lemon and taste.
-Añade las espinacas. En un minuto se quedan en casi nada. Exprime el limón y prueba.
-
-Give someone else a taste first. Watch their face.
-Deja que otra persona lo pruebe primero. Mírale la cara.
 
 Simmer
 A fuego lento
@@ -7254,347 +6729,14 @@ Los sustitutos de carne y queso suelen ser lo caro. Úsalos por gusto, no a diar
 Cook double and freeze half.
 Cocina el doble y congela la mitad.
 
-Golden tofu scramble
-Revuelto dorado de tofu
-
-Fry the chopped onion in the oil for 5 minutes.
-Fríe la cebolla picada en el aceite 5 minutos.
-
-Crumble in the tofu. Add the turmeric and fry for 5 minutes, until the edges turn golden.
-Desmiga el tofu encima. Añade la cúrcuma y fríe 5 minutos, hasta que se doren los bordes.
-
-Stir in the soy sauce. Finish with herbs and pepper.
-Añade la salsa de soja. Termina con hierbas y pimienta.
-
-Soft banana pancakes
-Tortitas suaves de plátano
-
-Mash the banana. Stir in the soy milk, flour, baking powder and cinnamon until just mixed.
-Aplasta el plátano. Mezcla la bebida de soja, la harina, la levadura química y la canela, lo justo.
-
-Heat a little oil in a pan on medium heat. Drop in small spoonfuls.
-Calienta un poco de aceite en una sartén a fuego medio. Echa cucharadas pequeñas.
-
-Turn them when bubbles appear on top. Fry the other side for 1 minute.
-Dales la vuelta cuando salgan burbujas. Fríe el otro lado 1 minuto.
-
-Peanut butter porridge with banana
-Gachas de avena con cacahuete y plátano
-
-Put the oats and soy milk in a pan. Simmer for 5 minutes and stir often.
-Pon la avena y la bebida de soja en un cazo. Cuece a fuego lento 5 minutos, removiendo a menudo.
-
-Stir in the peanut butter and a pinch of salt.
-Añade la crema de cacahuete y una pizca de sal.
-
-Top with sliced banana and cinnamon.
-Pon por encima plátano en rodajas y canela.
-
-Pink berry breakfast bowl
-Bol rosa de frutos rojos para desayunar
-
-Blend the berries, banana and soy milk until thick and smooth.
-Tritura los frutos rojos, el plátano y la bebida de soja hasta que quede espeso y fino.
-
-Pour into two bowls and sprinkle the linseed on top.
-Reparte en dos boles y espolvorea la linaza.
-
-Smoky beans on toast
-Alubias ahumadas en tostada
-
-Fry the sliced garlic in the oil for 1 minute. Add the paprika.
-Fríe el ajo en láminas en el aceite 1 minuto. Añade el pimentón.
-
-Add the tomatoes and drained beans. Simmer for 10 minutes, until thick.
-Añade el tomate y las alubias escurridas. Cuece a fuego lento 10 minutos, hasta que espese.
-
-Taste for salt and spoon it over the toast.
-Prueba de sal y ponlo sobre la tostada.
-
-Creamy tomato soup without cream
-Sopa cremosa de tomate sin nata
-
-Fry the chopped onion and garlic in the oil for 6 minutes.
-Fríe la cebolla y el ajo picados en el aceite 6 minutos.
-
-Add the tomatoes, stock, sugar and drained beans. Simmer for 15 minutes.
-Añade el tomate, el caldo, el azúcar y las alubias escurridas. Cuece a fuego lento 15 minutos.
-
-Blend until silky. The beans make it creamy.
-Tritura hasta que quede sedosa. Las alubias la hacen cremosa.
-
-Leek and potato soup
-Sopa de puerro y patata
-
-Wash the leeks well, also between the layers, and slice them.
-Lava bien los puerros, también entre las capas, y córtalos en rodajas.
-
-Cook the leeks gently in the oil for 8 minutes, without browning.
-Sofríe los puerros a fuego suave en el aceite 8 minutos, sin que se doren.
-
-Add the cubed potatoes and stock. Simmer for 15 minutes, until soft.
-Añade las patatas en dados y el caldo. Cuece a fuego lento 15 minutos, hasta que estén blandas.
-
-Blend half of it for a thick soup with bites. Top with herbs.
-Tritura la mitad para una sopa espesa con tropezones. Pon hierbas por encima.
-
-Sweet potato and peanut stew
-Guiso de boniato y cacahuete
-
-Fry the chopped onion and ginger in the oil for 6 minutes.
-Fríe la cebolla y el jengibre picados en el aceite 6 minutos.
-
-Add the cubed sweet potatoes, tomatoes, drained chickpeas and stock. Simmer for 20 minutes.
-Añade el boniato en dados, el tomate, los garbanzos escurridos y el caldo. Cuece a fuego lento 20 minutos.
-
-Stir in the peanut butter until it melts into the sauce.
-Añade la crema de cacahuete y remueve hasta que se funda en la salsa.
-
-Fold in the spinach and serve when it wilts.
-Incorpora las espinacas y sirve cuando se ablanden.
-
-Ginger noodle soup with tofu
-Sopa de fideos con jengibre y tofu
-
-Simmer the stock with sliced ginger and garlic for 10 minutes.
-Cuece el caldo a fuego lento con jengibre y ajo en láminas 10 minutos.
-
-Add the noodles and cubed tofu. Cook as long as the noodle packet says.
-Añade los fideos y el tofu en dados. Cuece lo que diga el paquete.
-
-Stir in the soy sauce, spinach and lime juice. Serve at once.
-Añade la salsa de soja, las espinacas y el zumo de lima. Sirve enseguida.
-
-Black bean tacos with quick pickled onion
-Tacos de alubias negras con cebolla encurtida rápida
-
-Slice half the onion very thin. Mix it with the lime juice and a pinch of salt and sugar.
-Corta media cebolla muy fina. Mézclala con el zumo de lima y una pizca de sal y azúcar.
-
-Chop the rest and fry it in the oil for 5 minutes. Add the spices, drained beans and a splash of water.
-Pica el resto y fríelo en el aceite 5 minutos. Añade las especias, las alubias escurridas y un chorrito de agua.
-
-Mash the beans a little and cook for 5 minutes, until thick.
-Aplasta un poco las alubias y cocina 5 minutos, hasta que espese.
-
-Warm the tortillas in a dry pan. Fill them with beans, avocado and onion.
-Calienta las tortillas en una sartén seca. Rellénalas con alubias, aguacate y cebolla.
-
-One-pot smoky rice and beans
-Arroz ahumado con alubias en una olla
-
-Fry the chopped onion and pepper in the oil for 8 minutes.
-Fríe la cebolla y el pimiento picados en el aceite 8 minutos.
-
-Stir in the smoked paprika and rice. Add the tomatoes, stock and drained beans.
-Añade el pimentón ahumado y el arroz. Echa el tomate, el caldo y las alubias escurridas.
-
-Put the lid on and cook on low heat for 18 minutes. Don't stir.
-Pon la tapa y cocina a fuego bajo 18 minutos. No remuevas.
-
-Turn off the heat and wait 5 minutes before you lift the lid.
-Apaga el fuego y espera 5 minutos antes de levantar la tapa.
-
-Roast cauliflower with chickpeas and tahini
-Coliflor asada con garbanzos y tahini
-
-Heat the oven to 220 °C. Cut the cauliflower into florets and slice the stem.
-Calienta el horno a 220 °C. Corta la coliflor en ramilletes y el tallo en rodajas.
-
-Toss with the drained chickpeas, oil, cumin and salt on a tray. Roast for 25 minutes.
-Mezcla con los garbanzos escurridos, el aceite, el comino y sal en una bandeja. Asa 25 minutos.
-
-Stir the tahini and lemon with a few spoons of water until smooth.
-Mezcla el tahini y el limón con unas cucharadas de agua hasta que quede fino.
-
-Pour the sauce over and add herbs.
-Vierte la salsa por encima y añade hierbas.
-
-Melting aubergine in tomato and spices
-Berenjena fundente con tomate y especias
-
-Cut the aubergines into cubes. Fry them in most of the oil for 12 minutes, until soft and brown.
-Corta las berenjenas en dados. Fríelas en casi todo el aceite 12 minutos, hasta que estén blandas y doradas.
-
-Fry the onion and garlic in the rest of the oil for 6 minutes. Add the curry powder for 1 minute.
-Fríe la cebolla y el ajo en el resto del aceite 6 minutos. Añade el curry 1 minuto.
-
-Add the tomatoes and aubergine. Simmer for 15 minutes and season with salt.
-Añade el tomate y la berenjena. Cuece a fuego lento 15 minutos y sazona con sal.
-
-Sweet roast carrots on couscous
-Zanahorias asadas dulces sobre cuscús
-
-Cut the carrots into sticks. Toss with half the oil, the cumin and salt. Roast for 25 minutes.
-Corta las zanahorias en bastones. Mézclalas con la mitad del aceite, el comino y sal. Asa 25 minutos.
-
-Prepare the couscous as the packet says. Fluff it with a fork.
-Prepara el cuscús según el paquete. Suéltalo con un tenedor.
-
-Mix in the drained chickpeas, lemon and the rest of the oil. Top with carrots and walnuts.
-Mezcla los garbanzos escurridos, el limón y el resto del aceite. Pon encima las zanahorias y las nueces.
-
-Warm potato salad with peas and mustard
-Ensalada tibia de patata con guisantes y mostaza
-
-Boil the potatoes in salted water for 15 to 20 minutes, until a fork slides in. Add the peas for the last 3 minutes.
-Hierve las patatas en agua con sal de 15 a 20 minutos, hasta que entre un tenedor. Añade los guisantes los últimos 3 minutos.
-
-Whisk the mustard, vinegar and oil with a pinch of salt.
-Bate la mostaza, el vinagre y el aceite con una pizca de sal.
-
-Slice the potatoes while warm. Fold in the peas, thin onion, dressing and herbs.
-Corta las patatas aún calientes. Incorpora los guisantes, la cebolla fina, el aliño y las hierbas.
-
-Green pasta with peas and lemon
-Pasta verde con guisantes y limón
-
-Cook the peas for 3 minutes. Blend two thirds with the garlic, oil, lemon and a splash of pasta water.
-Cuece los guisantes 3 minutos. Tritura dos tercios con el ajo, el aceite, el limón y un chorrito del agua de la pasta.
-
-Toss the pasta with the sauce and the whole peas. Finish with pepper and herbs.
-Mezcla la pasta con la salsa y los guisantes enteros. Termina con pimienta y hierbas.
-
-Fried rice with tofu and vegetables
-Arroz frito con tofu y verduras
-
-Cook the rice as the packet says and spread it on a plate to steam dry.
-Cuece el arroz según el paquete y extiéndelo en un plato para que se seque.
-
-Crumble the tofu and fry it in half the oil until golden. Take it out.
-Desmenuza el tofu y fríelo en la mitad del aceite hasta que se dore. Sácalo.
-
-Fry the finely cut carrots, peas and garlic in the rest of the oil for 4 minutes on high heat.
-Fríe las zanahorias en trocitos, los guisantes y el ajo en el resto del aceite 4 minutos a fuego fuerte.
-
-Add the rice, tofu and soy sauce. Fry until some of the rice is crisp. Finish with lime.
-Añade el arroz, el tofu y la salsa de soja. Fríe hasta que parte del arroz cruja. Termina con lima.
-
-Creamy mushrooms with pasta
-Champiñones cremosos con pasta
-
-Fry the sliced mushrooms in the oil on high heat until brown. Don't stir too much.
-Fríe los champiñones en láminas en el aceite a fuego fuerte hasta que se doren. No remuevas demasiado.
-
-Add the chopped onion and fry for 5 minutes on medium heat. Meanwhile, boil the pasta.
-Añade la cebolla picada y fríe 5 minutos a fuego medio. Mientras, cuece la pasta.
-
-Stir in the soy cream, mustard and soy sauce. Warm it gently and toss with the pasta.
-Añade la nata de soja, la mostaza y la salsa de soja. Calienta suave y mezcla con la pasta.
-
-Smoky tofu skewers
-Brochetas de tofu ahumado
-
-Soak wooden skewers in water for 20 minutes, so they don't burn.
-Remoja los pinchos de madera en agua 20 minutos, para que no se quemen.
-
-Mix the soy sauce, oil, lime and paprika. Cut the tofu, pepper and onion into chunks and coat them.
-Mezcla la salsa de soja, el aceite, la lima y el pimentón. Corta el tofu, el pimiento y la cebolla en trozos y báñalos.
-
-Thread them on the skewers. Grill for 10 minutes and turn them now and then.
-Ensártalos en los pinchos. Asa 10 minutos, dándoles la vuelta de vez en cuando.
-
-Grilled corn with lime and paprika
-Mazorcas a la parrilla con lima y pimentón
-
-Brush the corn with oil. Grill or roast it for 12 to 15 minutes and turn it often.
-Pinta las mazorcas con aceite. Ásalas a la parrilla o al horno de 12 a 15 minutos, dándoles la vuelta a menudo.
-
-Sprinkle with paprika and salt, and squeeze the lime over it.
-Espolvorea pimentón y sal, y exprime la lima por encima.
-
-Crunchy oven chickpeas
-Garbanzos crujientes al horno
-
-Drain the chickpeas and rub them dry in a clean cloth. The drier, the crunchier.
-Escurre los garbanzos y sécalos frotando con un paño limpio. Cuanto más secos, más crujientes.
-
-Toss with the oil, spices and salt. Roast for 25 minutes and shake the tray halfway.
-Mezcla con el aceite, las especias y sal. Asa 25 minutos y agita la bandeja a mitad de tiempo.
-
-Let them cool a little. They get crisper.
-Deja que se enfríen un poco. Quedan más crujientes.
-
-White bean dip with lemon
-Crema de alubias blancas con limón
-
-Drain the beans. Blend them with the oil, lemon, garlic and a pinch of salt.
-Escurre las alubias. Tritúralas con el aceite, el limón, el ajo y una pizca de sal.
-
-Too thick? Add a spoon of water. Top with herbs and a little more oil.
-¿Muy espesa? Añade una cucharada de agua. Pon por encima hierbas y un poco más de aceite.
-
-Flatbread from the pan
-Pan plano a la sartén
-
-Mix the flour, baking powder and a pinch of salt. Add the water and oil and knead for 3 minutes.
-Mezcla la harina, la levadura química y una pizca de sal. Añade el agua y el aceite y amasa 3 minutos.
-
-Let the dough rest under a cloth for 10 minutes.
-Deja reposar la masa bajo un paño 10 minutos.
-
-Divide it into 4 balls and roll them out thin with a little flour.
-Divídela en 4 bolas y estíralas finas con un poco de harina.
-
-Bake each one in a hot, dry pan for 2 minutes per side, until it has brown spots.
-Haz cada una en una sartén seca y caliente 2 minutos por lado, hasta que tenga manchas doradas.
-
-Three-ingredient oat cookies
-Galletas de avena con tres ingredientes
-
-Heat the oven to 180 °C. Mash the bananas and mix in the oats and chopped chocolate.
-Calienta el horno a 180 °C. Aplasta los plátanos y mezcla la avena y el chocolate troceado.
-
-Shape small, flat cookies on baking paper. They keep the shape you give them.
-Haz galletas pequeñas y planas sobre papel de horno. Conservan la forma que les des.
-
-Bake for 15 minutes, until the edges are golden.
-Hornea 15 minutos, hasta que los bordes se doren.
-
-Chocolate mug cake
-Bizcocho de chocolate en taza
-
-Mix the dry things. Stir in the soy milk and oil until smooth, and divide over two big mugs, half full at most.
-Mezcla lo seco. Añade la bebida de soja y el aceite hasta que quede fino y reparte en dos tazas grandes, llenas hasta la mitad como mucho.
-
-Microwave one mug at a time for 1 minute. Then add 15 seconds at a time, until the middle is just set.
-Pon una taza cada vez en el microondas 1 minuto. Luego añade 15 segundos cada vez, hasta que el centro apenas cuaje.
-
-Wait 2 minutes. The mug and the middle are very hot.
-Espera 2 minutos. La taza y el centro queman mucho.
-
-Baked apples with walnuts
-Manzanas asadas con nueces
-
-Take out the cores. Chop the walnuts and mix them with the cinnamon, sugar and oil.
-Quita los corazones. Pica las nueces y mézclalas con la canela, el azúcar y el aceite.
-
-Fill the apples and put them in a dish with a splash of water. Bake for 30 minutes, until soft.
-Rellena las manzanas y ponlas en una fuente con un chorrito de agua. Hornea 30 minutos, hasta que estén blandas.
-
-ripe banana
-plátano maduro
-
 flour
 harina
 
 baking powder
 levadura química
 
-frozen berries
-frutos rojos congelados
-
-toasted sandwich bread
-pan de molde tostado
-
-sweet potatoes
-boniatos
-
 black beans
 alubias negras
-
-pure corn tortillas
-tortillas de maíz puro
 
 avocado
 aguacate
@@ -7617,41 +6759,11 @@ champiñones
 soy cream
 nata de soja
 
-corn on the cob
-mazorcas de maíz
-
 dark chocolate without milk
 chocolate negro sin leche
 
 cocoa powder
 cacao en polvo
-
-Wheat, soy.
-Trigo, soja.
-
-Oats (may contain gluten), soy, peanuts.
-Avena (puede contener gluten), soja, cacahuetes.
-
-Peanuts. Check your stock cube for celery.
-Cacahuetes. Mira si tu pastilla de caldo lleva apio.
-
-Wheat, soy. Check your stock cube for celery.
-Trigo, soja. Mira si tu pastilla de caldo lleva apio.
-
-None if the tortillas are pure corn. Some also hold wheat.
-Ninguno si las tortillas son de maíz puro. Algunas llevan también trigo.
-
-Sesame.
-Sésamo.
-
-Mustard.
-Mostaza.
-
-Wheat, soy, mustard.
-Trigo, soja, mostaza.
-
-Oats (may contain gluten). Check the chocolate for milk and soy.
-Avena (puede contener gluten). Mira si el chocolate lleva leche o soja.
 
 Walnuts.
 Nueces.
@@ -7814,9 +6926,6 @@ Abierta hasta {}. Ves el resultado después de elegir.
 
 # people joined in.
 # personas han participado.
-
-Heat the oven to 180 °C.
-Calienta el horno a 180 °C.
 
 aubergine
 berenjena
@@ -11052,9 +10161,6 @@ Plátanos verdes en crema de coco.
 A dish to discover
 Un plato por descubrir
 
-A home version, written for Peasful and not yet test-cooked. People who grew up with this dish know it better. Taste as you go, and tell us what to improve.
-Una versión casera, escrita para Peasful y aún no probada en cocina. Quien creció con este plato lo sabe mejor. Prueba sobre la marcha y dinos qué mejorar.
-
 A quiet meal
 Una comida tranquila
 
@@ -11093,9 +10199,6 @@ Elegir juntos
 
 Choose what you see here
 Elige lo que ves aquí
-
-Cook one of them
-Cocina uno
 
 Cook the world
 Cocina el mundo
@@ -11141,9 +10244,6 @@ Seguir con el paso #
 
 Hear it
 Escúchalo
-
-How to make it at home
-Cómo hacerlo en casa
 
 I have almost everything
 Tengo casi todo
@@ -13179,9 +12279,6 @@ Hemos pasado las tazas a gramos, la hemos ajustado para dos y hemos escrito los 
 See the original on MyPlate.food
 Ver el original en MyPlate.food
 
-Written by us, with AI help. Nobody has cooked or rated it yet, so taste as you go and tell us what to improve.
-Escrita por nosotros, con ayuda de IA. Nadie la ha cocinado ni valorado todavía, así que ve probando y cuéntanos qué mejorar.
-
 Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
 Las recetas sin valoración, los platos del mundo y su origen, ingredientes, tiempos de cocción, temporadas, conservación, cultivo, frases y traducciones. Vienen del saber general, no de una fuente que podamos nombrar, y nadie los ha revisado todos todavía. Tómalos como un comienzo.
 
@@ -13208,9 +12305,6 @@ Valoradas por la gente
 
 Rated highest, on other sites
 Las mejor valoradas, en otras páginas
-
-Written with AI help, not rated yet
-Escritas con ayuda de IA, aún sin valorar
 
 There are more dishes. Add a word to find yours.
 Hay más platos. Añade una palabra para encontrar el tuyo.
@@ -13304,4 +12398,61 @@ Pan de plátano
 
 We can't filter other sites. Check there for your allergies.
 No podemos filtrar otras páginas. Revisa allí tus alergias.
+
+How do you make it?
+¿Cómo se hace?
+
+We don't have a recipe for this that people made and liked.
+Aún no tenemos una receta de esto que la gente haya hecho y le haya gustado.
+
+Look for a recipe in the free library
+Busca una receta en la biblioteca libre
+
+Its name then goes to Wikibooks.
+Su nombre va entonces a Wikibooks.
+
+Do you make this at home? Share your recipe
+¿Lo haces en casa? Comparte tu receta
+
+Recipes that people made and rated. Easiest first.
+Recetas que la gente ha hecho y valorado. La más fácil primero.
+
+No stove. You learn to cut and to mix.
+Sin fogones. Aprendes a cortar y mezclar.
+
+One pan. You learn to fry gently.
+Una sartén. Aprendes a sofreír despacio.
+
+You learn to shape and to turn.
+Aprendes a dar forma y a dar la vuelta.
+
+One dish. You learn to use the oven.
+Una fuente. Aprendes a usar el horno.
+
+One pot. You learn to build up flavour.
+Una olla. Aprendes a construir el sabor.
+
+Dishes with beans or tofu
+Platos con legumbres o tofu
+
+Up to ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
+Hasta diez platos. Todos dicen sí o no, y veis lo que queréis todos. Se acabó el eterno «me da igual».
+
+Nobody said yes to anything. Try other dishes.
+Nadie dijo que sí a nada. Probad otros platos.
+
+Other dishes
+Otros platos
+
+Rated highest first
+Mejor valoradas primero
+
+Contains {}. Ideas, not recipes. Written with AI help and not yet tried by a cook.
+Contiene {}. Ideas, no recetas. Escritas con ayuda de IA y aún sin probar por nadie que cocine.
+
+What dishes from around the world are and where they come from, sauces and meal ideas, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Qué son los platos del mundo y de dónde vienen, salsas e ideas de comidas, ingredientes, tiempos de cocción, temporadas, conservación, cultivo, frases y traducciones. Vienen del saber general, no de una fuente que podamos nombrar, y nadie los ha revisado todos todavía. Tómalos como un comienzo.
+
+Eight plants that are hard to mistake
+Ocho plantas difíciles de confundir
 `;

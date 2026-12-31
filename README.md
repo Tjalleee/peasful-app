@@ -15,7 +15,7 @@ Accounts, syncing between devices, a forum and votes are built as an optional se
 - **The kitchen:** a week plan, food with dates, a label reader, a vegetable garden, small sums, notes, collections and a diary. The sums are in `js/kitchen.js`, the screens in `js/kitchen-view.js`, the facts in `js/kitchen-data.js`. What we learned from other apps is in [FEATURES.md](FEATURES.md)
 - **Help while you cook and shop:** a shopping list per shelf, meals from what you have, a meal builder, cooking times with a timer, cups to grams, and one search over everything. The sums are in `js/facts.js`, the screens in `js/helper.js`, the facts in `js/facts-data.js`, `js/links-data.js` and `js/meals-data.js`
 - **The food guide:** ingredients, things for the kitchen, combinations, meal ideas, dishes from around the world, sauces, seasons, storage, quick fixes, swaps and phrases for eating out, all in `js/food-data.js`, `js/more-data.js` and `js/shelf-data.js` as plain lines that are easy to correct. With the server on, everyone can add and correct lines in the app (`js/wiki.js`), and others say if they are right
-- **Cook:** 39 recipes with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
+- **Cook:** 13 recipes that people made and rated, 25 more as a link, with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
 - **Start from scratch:** five first dishes for people who never cooked, one step at a time, with kitchen words explained and a way to ask someone
 - **The free recipe library:** opens more than 200 vegan recipes from the Wikibooks Cookbook inside the app, and leaves out the ones that mention animal ingredients
 - **On every device:** Android, iPhone, iPad, Mac, Windows and Linux, see [PLATFORMS.md](PLATFORMS.md)
@@ -61,7 +61,6 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/community.js` | Account, forum, votes and Ripe screens |
 | `js/words.js`, `js/languages.js` | Turns the screen into Dutch or German |
 | `js/text-app.js`, `js/text-people.js` | All lines in English, Dutch and German |
-| `js/cook-data.js`, `js/world-cook.js` | How to cook the dishes from around the world |
 | `js/plus.js`, `js/plus-data.js`, `js/checks-data.js` | Choosing together, what you kept, your first screen, riddle, practice, checklists |
 | `js/social.js`, `js/social-data.js` | Private messages, help, privacy statement, the open book |
 | `js/fit.js` | Accessibility settings, reading aloud, what a screen reader hears |
@@ -113,6 +112,6 @@ The code is open source under the AGPL 3.0 or later. Recipes and texts are under
 
 ## Good to know
 
-- The recipes and swaps have not been test-cooked yet, and no dietitian has reviewed the health texts.
+- We have not cooked the recipes ourselves yet, the ideas for swaps come from an AI tool, and no dietitian has reviewed the health texts.
 - The free recipes are written by volunteers and not checked by us. The filter for animal ingredients is a word list, so it can miss something.
 - The Eat out search has only been tested with sample data, not the live map service.

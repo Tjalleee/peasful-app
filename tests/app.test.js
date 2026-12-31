@@ -61,7 +61,7 @@ test('earlier choices become plain votes', () => {
   assert.deepEqual(clean({ strategy: { photos: 8, sync: 1, '<b>': 1 } }).picks, ['photos', 'sync']); assert.deepEqual(clean({ votes: ['photos'] }).picks, ['photos']); assert.deepEqual(clean({ picks: ['a', 'a', 3] }).picks, ['a']);
 });
 test('seasons follow the place', () => {
-  const pumpkin = RECIPES.find((r) => r.id === 'pumpkin-dal');
+  const pumpkin = { needs: ['pumpkin'] };
   assert.deepEqual(['nw', 'sh', 'other'].map((region) => inSeason(pumpkin, { month: 10, region })), [true, false, null]);
   assert.deepEqual(['Europe/Copenhagen', 'Europe/Rome', 'Pacific/Auckland', 'America/New_York', ''].map(guessRegion), ['nw', 'south', 'sh', 'other', 'other']);
   assert.equal(clean({ region: '<b>' }).region, '');
@@ -69,10 +69,10 @@ test('seasons follow the place', () => {
 test('suggestions fit the person', () => {
   const when = { month: 1, region: 'nw' }, ask = (x) => suggest({ made: {}, saved: [], ...when, ...x });
   assert.equal(ask({}).length, 3);
-  const [first] = ask({ made: { 'pumpkin-dal': 'yes' } });
-  assert.match(first.why, /Because you like Pumpkin dal/);
-  for (const avoid of [['soy'], ['gluten'], ['nuts']]) for (const t of ask({ avoid, made: { 'lentil-bolognese': 'yes', 'tofu-noodles': 'no' } })) {
-    assert.ok(!t.r.has.includes(avoid[0])); assert.ok(!['lentil-bolognese', 'tofu-noodles'].includes(t.r.id)); assert.notEqual(inSeason(t.r, when), false);
+  const [first] = ask({ made: { 'new-orleans-beans': 'yes' } });
+  assert.match(first.why, /Because you like New Orleans red beans/);
+  for (const avoid of [['soy'], ['gluten'], ['nuts']]) for (const t of ask({ avoid, made: { 'red-beans-rice': 'yes', 'crusty-rice': 'no' } })) {
+    assert.ok(!t.r.has.includes(avoid[0])); assert.ok(!['red-beans-rice', 'crusty-rice'].includes(t.r.id)); assert.notEqual(inSeason(t.r, when), false);
   }
   assert.deepEqual(ask({ made: Object.fromEntries(RECIPES.map((r) => [r.id, 'yes'])) }), []);
 });
@@ -171,9 +171,9 @@ test('plans keep allergies out, for every choice', () => {
   }
 });
 test('shopping list adds up the same thing once', () => {
-  const list = shoppingList({ people: 4, meals: [{ id: 'lentil-soup', days: 1 }, { id: 'pumpkin-dal', days: 2 }] }).flatMap((g) => g.items);
-  assert.ok(list.some((i) => i.label === '900 g red lentils'), JSON.stringify(list)); // 300 + 600
-  assert.ok(list.some((i) => i.label === '6 onions'));
+  const list = shoppingList({ people: 4, meals: [{ id: 'crusty-rice', days: 1 }, { id: 'red-beans-rice', days: 2 }] }).flatMap((g) => g.items);
+  assert.ok(list.some((i) => i.label === '570 g brown rice'), JSON.stringify(list)); // 190 + 380
+  assert.ok(list.some((i) => i.label === '2 onions'));
   assert.equal(new Set(list.map((i) => i.key)).size, list.length);
   assert.equal(amount(1, 'tin'), '1 tin'); assert.equal(amount(0, ''), '');
 });
@@ -207,7 +207,7 @@ test('every app file is available offline', () => {
 });
 
 test('cooking with what you have: complete matches come first, allergies stay out', () => {
-  const [best] = cookWith(['lentil', 'carrot', 'onion']); assert.equal(best.r.id, 'lentil-soup'); assert.deepEqual(best.missing, []);
+  const [best] = cookWith(['cabbage', 'onion']); assert.equal(best.r.id, 'caraway-cabbage'); assert.deepEqual(best.missing, []);
   assert.deepEqual(cookWith([]), []); assert.ok(cookWith(['tofu'], ['soy']).every((x) => !x.r.has.includes('soy')));
   assert.equal(new Set(PANTRY).size, PANTRY.length); for (const x of PANTRY) assert.ok(cookWith([x]).length, x);
 });

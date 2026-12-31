@@ -1,10 +1,6 @@
 // Recipes, swaps, facts, first dishes, kitchen words and guide answers. Three lines each: English, Dutch, German.
 // Machine-made translation. A native speaker should read it, and a dietitian the health answers.
 export default `
-Red lentil and carrot soup
-Rodelinzensoep met wortel
-Rote-Linsen-Suppe mit Möhren
-
 red lentils
 rode linzen
 rote Linsen
@@ -29,34 +25,6 @@ lemon juice and salt
 citroensap en zout
 Zitronensaft und Salz
 
-Chop the onion, garlic and carrots. Fry gently in the oil for 5 minutes.
-Snijd de ui, knoflook en wortels klein. Bak ze 5 minuten zachtjes in de olie.
-Zwiebel, Knoblauch und Möhren klein schneiden. 5 Minuten sanft im Öl anbraten.
-
-Stir in the cumin for half a minute, until it smells warm.
-Roer de komijn er een halve minuut door, tot het warm ruikt.
-Den Kreuzkümmel eine halbe Minute mitrühren, bis es warm duftet.
-
-Rinse the lentils and add them with the stock. Simmer for 15 to 20 minutes, until everything is soft.
-Spoel de linzen af en doe ze er met de bouillon bij. Laat 15 tot 20 minuten zachtjes koken, tot alles zacht is.
-Die Linsen abspülen und mit der Brühe dazugeben. 15 bis 20 Minuten köcheln lassen, bis alles weich ist.
-
-Blend, or leave it chunky. Finish with lemon juice and salt.
-Pureer de soep, of laat er stukjes in. Maak af met citroensap en zout.
-Pürieren oder stückig lassen. Mit Zitronensaft und Salz abschmecken.
-
-None in the basic recipe. Check your stock cube for celery.
-Geen in het basisrecept. Kijk op je bouillonblokje of er selderij in zit.
-Keine im Grundrezept. Schau auf deinem Brühwürfel nach Sellerie.
-
-Garlicky kale and white bean stew
-Boerenkoolstoof met witte bonen en knoflook
-Grünkohleintopf mit weißen Bohnen und Knoblauch
-
-kale, thick stems removed
-boerenkool, zonder de dikke nerven
-Grünkohl, ohne die dicken Stiele
-
 white beans
 witte bonen
 weiße Bohnen
@@ -68,26 +36,6 @@ geräuchertes Paprikapulver
 olive oil
 olijfolie
 Olivenöl
-
-Slice the onion and garlic. Fry in the oil until golden.
-Snijd de ui en knoflook in plakjes. Bak ze goudbruin in de olie.
-Zwiebel und Knoblauch in Scheiben schneiden. Im Öl goldbraun braten.
-
-Add the paprika, then the potatoes in small cubes and the stock. Simmer for 15 minutes.
-Doe het paprikapoeder erbij, dan de aardappels in kleine blokjes en de bouillon. Laat 15 minuten zachtjes koken.
-Das Paprikapulver dazugeben, dann die Kartoffeln in kleinen Würfeln und die Brühe. 15 Minuten köcheln lassen.
-
-Add the chopped kale and drained beans. Cook for 10 minutes more.
-Doe de gesneden boerenkool en uitgelekte bonen erbij. Kook nog 10 minuten.
-Den gehackten Grünkohl und die abgetropften Bohnen dazugeben. Weitere 10 Minuten kochen.
-
-Crush a few beans and potatoes against the pan to thicken it.
-Druk een paar bonen en stukjes aardappel plat tegen de pan. Zo wordt het dikker.
-Ein paar Bohnen und Kartoffelstücke am Topfrand zerdrücken, das macht es sämiger.
-
-Creamy chickpea curry
-Romige kikkererwtencurry
-Cremiges Kichererbsen-Curry
 
 chopped tomatoes
 tomatenblokjes
@@ -101,61 +49,13 @@ Cook the rice as the packet says.
 Kook de rijst zoals op het pak staat.
 Den Reis nach Packungsangabe kochen.
 
-Fry the chopped onion in the oil for 8 minutes. Add the garlic and curry powder for 1 minute.
-Bak de gesneden ui 8 minuten in de olie. Bak de knoflook en het kerriepoeder 1 minuut mee.
-Die gehackte Zwiebel 8 Minuten im Öl braten. Knoblauch und Currypulver 1 Minute mitbraten.
-
-Add the tomatoes, coconut milk and drained chickpeas. Simmer for 15 minutes.
-Doe de tomaten, kokosmelk en uitgelekte kikkererwten erbij. Laat 15 minuten zachtjes koken.
-Tomaten, Kokosmilch und abgetropfte Kichererbsen dazugeben. 15 Minuten köcheln lassen.
-
-Season with salt, and a pinch of sugar if the tomatoes are sharp.
-Breng op smaak met zout, en een snufje suiker als de tomaten zuur zijn.
-Mit Salz abschmecken, und mit einer Prise Zucker, wenn die Tomaten sauer sind.
-
 None in the basic recipe.
 Geen in het basisrecept.
 Keine im Grundrezept.
 
-Bright pink beetroot pasta
-Knalroze bietenpasta
-Knallpinke Rote-Bete-Pasta
-
-dried pasta without egg
-gedroogde pasta zonder ei
-getrocknete Pasta ohne Ei
-
-cooked beetroot
-gekookte biet
-gekochte Rote Bete
-
 lemon juice
 citroensap
 Zitronensaft
-
-Boil the pasta in salted water. Save a cup of the water.
-Kook de pasta in water met zout. Bewaar een kop van het water.
-Die Pasta in Salzwasser kochen. Eine Tasse vom Wasser aufheben.
-
-Toast the walnuts in a dry pan until they smell nutty.
-Rooster de walnoten in een droge pan tot ze nootachtig ruiken.
-Die Walnüsse in einer trockenen Pfanne rösten, bis sie nussig duften.
-
-Blend the beetroot, garlic, oil, lemon and half the walnuts with a splash of pasta water.
-Pureer de biet, knoflook, olie, citroen en de helft van de walnoten met een scheutje pastawater.
-Rote Bete, Knoblauch, Öl, Zitrone und die Hälfte der Walnüsse mit einem Schuss Nudelwasser pürieren.
-
-Toss with the pasta and top with the other walnuts.
-Schep het door de pasta en strooi de andere walnoten erover.
-Mit der Pasta mischen und die restlichen Walnüsse darüberstreuen.
-
-Wheat, walnuts.
-Tarwe, walnoten.
-Weizen, Walnüsse.
-
-Deep, dark lentil bolognese
-Diepe, donkere linzenbolognese
-Tiefdunkle Linsen-Bolognese
 
 brown lentils
 bruine linzen
@@ -164,34 +64,6 @@ braune Linsen
 soy sauce
 sojasaus
 Sojasauce
-
-Chop the onion, carrot and celery very small. Fry in the oil for 10 minutes.
-Snijd de ui, wortel en selderij heel klein. Bak ze 10 minuten in de olie.
-Zwiebel, Möhre und Sellerie sehr klein schneiden. 10 Minuten im Öl braten.
-
-Add the drained lentils and fry until they start to brown.
-Doe de uitgelekte linzen erbij en bak ze tot ze bruin beginnen te worden.
-Die abgetropften Linsen dazugeben und braten, bis sie braun werden.
-
-Stir in the tomato paste for 2 minutes. Let it darken.
-Roer de tomatenpuree er 2 minuten door. Laat hem donker worden.
-Das Tomatenmark 2 Minuten einrühren. Dunkel werden lassen.
-
-Add the tomatoes and soy sauce. Simmer for 20 minutes while the pasta cooks.
-Doe de tomaten en sojasaus erbij. Laat 20 minuten zachtjes koken terwijl de pasta kookt.
-Tomaten und Sojasauce dazugeben. 20 Minuten köcheln lassen, während die Pasta kocht.
-
-Wheat, soy, celery.
-Tarwe, soja, selderij.
-Weizen, Soja, Sellerie.
-
-Sticky peanut noodles
-Plakkerige pindanoedels
-Klebrige Erdnussnudeln
-
-wheat noodles without egg
-tarwenoedels zonder ei
-Weizennudeln ohne Ei
 
 firm tofu
 stevige tofu
@@ -205,34 +77,6 @@ sugar
 suiker
 Zucker
 
-any quick vegetables, sliced
-groenten die snel gaar zijn, in reepjes
-schnell garendes Gemüse, in Streifen
-
-Cook the noodles. Save half a cup of the water.
-Kook de noedels. Bewaar een halve kop van het water.
-Die Nudeln kochen. Eine halbe Tasse vom Wasser aufheben.
-
-Tear the tofu into bites and fry in the oil until crisp. Add the vegetables for 3 minutes.
-Scheur de tofu in hapjes en bak ze krokant in de olie. Bak de groenten 3 minuten mee.
-Den Tofu in Stücke reißen und im Öl knusprig braten. Das Gemüse 3 Minuten mitbraten.
-
-Whisk the peanut butter, soy sauce, lime and sugar with hot noodle water until smooth.
-Klop de pindakaas, sojasaus, limoen en suiker glad met heet noedelwater.
-Erdnussmus, Sojasauce, Limette und Zucker mit heißem Nudelwasser glatt rühren.
-
-Toss everything together while hot.
-Meng alles terwijl het heet is.
-Alles heiß vermischen.
-
-Peanuts, soy, wheat.
-Pinda's, soja, tarwe.
-Erdnüsse, Soja, Weizen.
-
-Roast summer vegetables with beans
-Geroosterde zomergroenten met bonen
-Geröstetes Sommergemüse mit Bohnen
-
 red pepper
 rode paprika
 rote Paprika
@@ -245,65 +89,13 @@ dried oregano
 gedroogde oregano
 getrockneter Oregano
 
-Heat the oven to 200 °C.
-Verwarm de oven op 200 °C.
-Den Ofen auf 200 °C vorheizen.
-
-Cut the vegetables into chunks. Toss with the oil, oregano and salt on a tray.
-Snijd de groenten in grove stukken. Meng ze op een bakplaat met de olie, oregano en zout.
-Das Gemüse in grobe Stücke schneiden. Auf einem Blech mit Öl, Oregano und Salz mischen.
-
-Roast for 25 minutes.
-Rooster 25 minuten.
-25 Minuten rösten.
-
-Stir in the drained beans and roast for 10 minutes more. Eat with bread, rice or potatoes.
-Schep de uitgelekte bonen erdoor en rooster nog 10 minuten. Lekker met brood, rijst of aardappels.
-Die abgetropften Bohnen untermischen und weitere 10 Minuten rösten. Dazu passen Brot, Reis oder Kartoffeln.
-
-Crispy potatoes with smoky tofu
-Krokante aardappels met gerookte tofu
-Knusprige Kartoffeln mit Räuchertofu
-
 smoked tofu
 gerookte tofu
 Räuchertofu
 
-chives or parsley
-bieslook of peterselie
-Schnittlauch oder Petersilie
-
-Slice the potatoes thinly and pat them dry.
-Snijd de aardappels in dunne plakjes en dep ze droog.
-Die Kartoffeln in dünne Scheiben schneiden und trocken tupfen.
-
-Fry in the oil on medium heat for 20 minutes. Turn them only now and then.
-Bak ze 20 minuten in de olie op middelhoog vuur. Keer ze maar af en toe.
-20 Minuten bei mittlerer Hitze im Öl braten. Nur ab und zu wenden.
-
-Add the sliced onion and tofu cubes. Fry for 10 minutes, until crisp.
-Doe de gesneden ui en tofublokjes erbij. Bak 10 minuten, tot alles krokant is.
-Die Zwiebelscheiben und Tofuwürfel dazugeben. 10 Minuten knusprig braten.
-
-Finish with salt, pepper and herbs.
-Maak af met zout, peper en kruiden.
-Mit Salz, Pfeffer und Kräutern abschmecken.
-
 Soy.
 Soja.
 Soja.
-
-Pumpkin dal
-Pompoendal
-Kürbis-Dal
-
-pumpkin or squash
-pompoen
-Kürbis
-
-fresh ginger
-verse gember
-frischer Ingwer
 
 turmeric
 kurkuma
@@ -317,61 +109,9 @@ water
 water
 Wasser
 
-Rinse the lentils. Simmer with the cubed pumpkin, turmeric and water for 20 minutes.
-Spoel de linzen af. Kook ze 20 minuten zachtjes met de blokjes pompoen, kurkuma en water.
-Die Linsen abspülen. Mit den Kürbiswürfeln, Kurkuma und Wasser 20 Minuten köcheln lassen.
-
-Fry the sliced onion in the oil until brown at the edges.
-Bak de gesneden ui in de olie tot de randjes bruin zijn.
-Die Zwiebelscheiben im Öl braten, bis die Ränder braun sind.
-
-Add the ginger and cumin seeds for 1 minute, until they sizzle.
-Bak de gember en het komijnzaad 1 minuut mee, tot ze sissen.
-Ingwer und Kreuzkümmelsamen 1 Minute mitbraten, bis sie zischen.
-
-Pour the hot onions over the dal and add salt.
-Giet de hete uien over de dal en doe er zout bij.
-Die heißen Zwiebeln über das Dal geben und salzen.
-
-Mustard, if you use the seeds.
-Mosterd, als je de zaadjes gebruikt.
-Senf, wenn du die Samen verwendest.
-
-Lemony pea and barley pot
-Frisse parelgort met erwten en citroen
-Zitronige Graupen mit Erbsen
-
 pearl barley
 parelgort
 Perlgraupen
-
-peas, fresh or frozen
-erwten, vers of uit de vriezer
-Erbsen, frisch oder tiefgekühlt
-
-Fry the chopped onion in the oil for 5 minutes. Stir in the barley.
-Bak de gesneden ui 5 minuten in de olie. Roer de parelgort erdoor.
-Die gehackte Zwiebel 5 Minuten im Öl braten. Die Graupen einrühren.
-
-Add the stock and simmer for 30 minutes, stirring now and then.
-Doe de bouillon erbij en laat 30 minuten zachtjes koken. Roer af en toe.
-Die Brühe dazugeben und 30 Minuten köcheln lassen. Ab und zu umrühren.
-
-Add the peas for the last 4 minutes.
-Kook de erwten de laatste 4 minuten mee.
-Die Erbsen die letzten 4 Minuten mitkochen.
-
-Stir in lemon zest, a squeeze of juice and plenty of pepper.
-Roer er citroenrasp, een beetje sap en flink wat peper door.
-Zitronenabrieb, einen Spritzer Saft und reichlich Pfeffer einrühren.
-
-Barley (gluten). Check your stock cube for celery.
-Gerst (gluten). Kijk op je bouillonblokje of er selderij in zit.
-Gerste (Gluten). Schau auf deinem Brühwürfel nach Sellerie.
-
-Asparagus pasta with crunchy crumbs
-Aspergepasta met krokante broodkruimels
-Spargelpasta mit knusprigen Bröseln
 
 green asparagus
 groene asperges
@@ -381,57 +121,9 @@ old bread
 oud brood
 altes Brot
 
-Crumble the bread and fry in a third of the oil until golden. Set aside.
-Verkruimel het brood en bak het goudbruin in een derde van de olie. Zet het apart.
-Das Brot zerbröseln und in einem Drittel des Öls goldbraun braten. Beiseitestellen.
-
-Boil the pasta. Add the sliced asparagus for the last 3 minutes. Save a cup of the water.
-Kook de pasta. Kook de gesneden asperges de laatste 3 minuten mee. Bewaar een kop van het water.
-Die Pasta kochen. Den geschnittenen Spargel die letzten 3 Minuten mitkochen. Eine Tasse vom Wasser aufheben.
-
-Warm the garlic in the rest of the oil.
-Verwarm de knoflook in de rest van de olie.
-Den Knoblauch im restlichen Öl erwärmen.
-
-Toss it all with lemon and a splash of pasta water. Top with the crumbs.
-Meng alles met citroen en een scheutje pastawater. Strooi de kruimels erover.
-Alles mit Zitrone und einem Schuss Nudelwasser mischen. Die Brösel darüberstreuen.
-
 Wheat.
 Tarwe.
 Weizen.
-
-Golden potatoes with spinach
-Goudbruine aardappels met spinazie
-Goldene Kartoffeln mit Spinat
-
-Cut the potatoes into small cubes. Fry in the oil with a lid on for 12 minutes, stirring now and then.
-Snijd de aardappels in kleine blokjes. Bak ze 12 minuten in de olie met het deksel op de pan. Roer af en toe.
-Die Kartoffeln in kleine Würfel schneiden. 12 Minuten zugedeckt im Öl braten, ab und zu umrühren.
-
-Add the sliced onion and cumin seeds. Fry without the lid until golden.
-Doe de gesneden ui en het komijnzaad erbij. Bak zonder deksel goudbruin.
-Zwiebelscheiben und Kreuzkümmelsamen dazugeben. Ohne Deckel goldbraun braten.
-
-Stir in the garlic and turmeric for 1 minute.
-Bak de knoflook en kurkuma 1 minuut mee.
-Knoblauch und Kurkuma 1 Minute mitbraten.
-
-Fold in the spinach until it wilts. Finish with lemon juice and salt.
-Schep de spinazie erdoor tot hij slinkt. Maak af met citroensap en zout.
-Den Spinat unterheben, bis er zusammenfällt. Mit Zitronensaft und Salz abschmecken.
-
-Apple and cinnamon oats
-Haver met appel en kaneel
-Apfel-Zimt-Haferflocken
-
-rolled oats
-havervlokken
-Haferflocken
-
-soy milk with added calcium and B12
-sojadrink met extra calcium en B12
-Sojadrink mit Calcium und B12
 
 cinnamon
 kaneel
@@ -440,26 +132,6 @@ Zimt
 ground linseed
 gemalen lijnzaad
 gemahlene Leinsamen
-
-Grate the apple.
-Rasp de appel.
-Den Apfel reiben.
-
-Mix everything in a jar.
-Meng alles in een pot.
-Alles in einem Glas mischen.
-
-Leave in the fridge overnight, or for at least 2 hours.
-Zet het een nacht in de koelkast, of minstens 2 uur.
-Über Nacht in den Kühlschrank stellen, mindestens aber 2 Stunden.
-
-Eat cold, or warm it with a splash of milk.
-Eet het koud, of warm het op met een scheutje sojadrink.
-Kalt essen oder mit einem Schuss Sojadrink erwärmen.
-
-Oats (may contain gluten), soy.
-Haver (kan gluten bevatten), soja.
-Hafer (kann Gluten enthalten), Soja.
 
 Lasagne
 Lasagne
@@ -1049,373 +721,13 @@ UN estimate
 Schatting van de VN
 UN-Schätzung
 
-Loaded hummus toast
-Rijk belegde hummustoast
-Reich belegter Hummus-Toast
-
-For 1. About 10 minutes
-Voor 1. Ongeveer 10 minuten
-Für 1. Etwa 10 Minuten
-
-No stove. You learn to cut and to taste.
-Geen fornuis. Je leert snijden en proeven.
-Kein Herd. Du lernst schneiden und abschmecken.
-
-2 slices of bread
-2 sneetjes brood
-2 Scheiben Brot
-
-4 spoons of hummus, from a tub
-4 lepels hummus, uit een bakje
-4 Löffel Hummus, aus der Packung
-
-A piece of cucumber
-Een stuk komkommer
-Ein Stück Gurke
-
-1 tomato
-1 tomaat
-1 Tomate
-
-Half a lemon
-Een halve citroen
-Eine halbe Zitrone
-
-Salt and pepper
-Zout en peper
-Salz und Pfeffer
-
-Optional: chilli flakes, seeds or fresh herbs
-Als je wilt: chilivlokken, zaadjes of verse kruiden
-Wenn du magst: Chiliflocken, Samen oder frische Kräuter
-
-Get everything out and put it in front of you. That is half the work.
-Pak alles en zet het voor je neer. Dat is het halve werk.
-Hol alles heraus und stell es vor dich hin. Das ist die halbe Arbeit.
-
-Wash the cucumber and the tomato under cold water.
-Was de komkommer en tomaat onder koud water.
-Wasch die Gurke und die Tomate unter kaltem Wasser.
-
-Put a cutting board on a damp cloth, so it stays still. Cut the tomato and cucumber in thin slices. Curl the fingers that hold the food, so the tips point away from the knife. Slow is good.
-Leg een snijplank op een vochtige doek, dan blijft hij stil liggen. Snijd de tomaat en komkommer in dunne plakjes. Krul de vingers waarmee je het eten vasthoudt, zodat de toppen van het mes af wijzen. Langzaam is prima.
-Leg ein Schneidebrett auf ein feuchtes Tuch, dann rutscht es nicht. Schneide Tomate und Gurke in dünne Scheiben. Krümm die Finger, die das Essen halten, damit die Spitzen vom Messer weg zeigen. Langsam ist gut.
-
-Toast the bread until it is golden. No toaster? Bread is fine as it is.
-Rooster het brood goudbruin. Geen broodrooster? Gewoon brood is ook lekker.
-Toaste das Brot goldbraun. Kein Toaster? Brot schmeckt auch so.
-
-Spread the hummus thickly. Make waves with the back of the spoon, they catch the lemon juice.
-Smeer de hummus er dik op. Maak golfjes met de bolle kant van de lepel, daar blijft het citroensap in liggen.
-Streich den Hummus dick auf. Zieh mit der Löffelrückseite Wellen, darin sammelt sich der Zitronensaft.
-
-Lay the vegetables on top any way you like. Squeeze a little lemon over it. Add a pinch of salt: as much as you can hold between two fingers.
-Leg de groenten erop zoals jij wilt. Knijp er wat citroen over. Doe er een snufje zout bij: zo veel als tussen twee vingers past.
-Leg das Gemüse darauf, wie du magst. Drück etwas Zitrone darüber. Gib eine Prise Salz dazu: so viel, wie zwischen zwei Finger passt.
-
-Taste. A bit flat? More lemon or salt. That is what cooking is: tasting and adjusting. You just did it.
-Proef. Een beetje vlak? Meer citroen of zout. Dat is koken: proeven en bijstellen. Je hebt het net gedaan.
-Probier. Etwas fad? Mehr Zitrone oder Salz. Genau das ist Kochen: probieren und anpassen. Du hast es gerade getan.
-
-Creamy peanut noodles
-Romige pindanoedels
-Cremige Erdnussnudeln
-
-For 1. About 15 minutes
-Voor 1. Ongeveer 15 minuten
-Für 1. Etwa 15 Minuten
-
-Boiling water, one bowl. You learn to make a sauce.
-Kokend water, één kom. Je leert een saus maken.
-Kochendes Wasser, eine Schüssel. Du lernst eine Sauce zu machen.
-
-1 portion of dried noodles without egg, 80 to 100 g
-1 portie gedroogde noedels zonder ei, 80 tot 100 g
-1 Portion getrocknete Nudeln ohne Ei, 80 bis 100 g
-
-2 tablespoons of peanut butter
-2 eetlepels pindakaas
-2 Esslöffel Erdnussmus
-
-1 tablespoon of soy sauce
-1 eetlepel sojasaus
-1 Esslöffel Sojasauce
-
-1 teaspoon of sugar or syrup
-1 theelepel suiker of siroop
-1 Teelöffel Zucker oder Sirup
-
-Juice of half a lime or lemon
-Sap van een halve limoen of citroen
-Saft einer halben Limette oder Zitrone
-
-1 carrot
-1 wortel
-1 Möhre
-
-Optional: chilli sauce, peanuts
-Als je wilt: chilisaus, pinda's
-Wenn du magst: Chilisauce, Erdnüsse
-
-Fill a pot halfway with water and put it on high heat. Put a lid on, it is faster.
-Vul een pan half met water en zet hem op hoog vuur. Doe er een deksel op, dat gaat sneller.
-Füll einen Topf halb mit Wasser und stell ihn auf hohe Hitze. Mit Deckel geht es schneller.
-
-Meanwhile, wash the carrot. Grate it, or make ribbons with a vegetable peeler.
-Was intussen de wortel. Rasp hem, of maak linten met een dunschiller.
-Wasch inzwischen die Möhre. Reib sie oder zieh mit dem Sparschäler Streifen ab.
-
-Put the peanut butter, soy sauce, sugar and lime juice in the bowl you will eat from.
-Doe de pindakaas, sojasaus, suiker en het limoensap in de kom waaruit je gaat eten.
-Gib Erdnussmus, Sojasauce, Zucker und Limettensaft in die Schüssel, aus der du essen wirst.
-
-When big bubbles keep coming up, the water boils. Add the noodles and turn the heat to medium. The packet says how many minutes.
-Als er steeds grote bellen omhoog komen, kookt het water. Doe de noedels erin en zet het vuur middelhoog. Op het pak staat hoeveel minuten.
-Wenn ständig große Blasen aufsteigen, kocht das Wasser. Gib die Nudeln hinein und stell auf mittlere Hitze. Auf der Packung steht, wie viele Minuten.
-
-Before you drain: carefully scoop out half a mug of the hot water. You need it for the sauce.
-Schep voor het afgieten voorzichtig een halve mok van het hete water uit de pan. Dat heb je nodig voor de saus.
-Vor dem Abgießen: Schöpf vorsichtig eine halbe Tasse heißes Wasser ab. Du brauchst es für die Sauce.
-
-Taste one noodle. Soft with a little bite? Done. Put a sieve in the sink and pour slowly, away from you. The steam is hot. Turn off the stove.
-Proef één noedel. Zacht met een beetje bite? Klaar. Zet een vergiet in de gootsteen en giet langzaam af, van je af. De stoom is heet. Zet het fornuis uit.
-Probier eine Nudel. Weich mit etwas Biss? Fertig. Stell ein Sieb in die Spüle und gieß langsam ab, von dir weg. Der Dampf ist heiß. Schalte den Herd aus.
-
-Stir 3 spoons of the hot water into the peanut butter. It looks wrong at first. Keep stirring, and it turns smooth. Too thick? One more spoon.
-Roer 3 lepels van het hete water door de pindakaas. Eerst lijkt het mis te gaan. Blijf roeren, dan wordt het glad. Te dik? Nog een lepel.
-Rühr 3 Löffel vom heißen Wasser ins Erdnussmus. Erst sieht es falsch aus. Rühr weiter, dann wird es glatt. Zu dick? Noch ein Löffel.
-
-Add the noodles and carrot, and turn everything until it shines. Taste. More lime makes it fresher, more soy sauce makes it saltier.
-Doe de noedels en wortel erbij en schep alles om tot het glanst. Proef. Meer limoen maakt het frisser, meer sojasaus zouter.
-Gib Nudeln und Möhre dazu und misch alles, bis es glänzt. Probier. Mehr Limette macht es frischer, mehr Sojasauce salziger.
-
-Tomato pasta with garlic
-Tomatenpasta met knoflook
-Tomatenpasta mit Knoblauch
-
-For 2. About 25 minutes
-Voor 2. Ongeveer 25 minuten
-Für 2. Etwa 25 Minuten
-
-Two pots. You learn to fry gently.
-Twee pannen. Je leert zachtjes bakken.
-Zwei Töpfe. Du lernst sanft zu braten.
-
-200 g dried pasta without egg
-200 g gedroogde pasta zonder ei
-200 g getrocknete Pasta ohne Ei
-
-1 onion
-1 ui
-1 Zwiebel
-
-2 cloves of garlic
-2 tenen knoflook
-2 Zehen Knoblauch
-
-2 tablespoons of oil
-2 eetlepels olie
-2 Esslöffel Öl
-
-1 can of chopped tomatoes, 400 g
-1 blik tomatenblokjes, 400 g
-1 Dose gehackte Tomaten, 400 g
-
-1 teaspoon of dried oregano or basil
-1 theelepel gedroogde oregano of basilicum
-1 Teelöffel getrockneter Oregano oder Basilikum
-
 A pinch of sugar
 Een snufje suiker
 Eine Prise Zucker
 
-Peel the onion: cut off the top, cut it in half from top to root, and pull off the dry skin. Lay the halves flat and cut them in small pieces. They can be uneven.
-Pel de ui: snijd de bovenkant eraf, snijd hem van boven naar de wortel doormidden en trek de droge schil eraf. Leg de helften plat en snijd ze in kleine stukjes. Ze hoeven niet gelijk te zijn.
-Schäl die Zwiebel: oben abschneiden, von oben zur Wurzel halbieren und die trockene Schale abziehen. Leg die Hälften flach hin und schneide sie klein. Die Stücke dürfen ungleich sein.
-
-Press the garlic with the flat side of the knife until it cracks. The skin comes off easily. Cut it small.
-Druk met de platte kant van het mes op de knoflook tot hij kraakt. Dan laat het velletje makkelijk los. Snijd hem klein.
-Drück mit der flachen Messerseite auf den Knoblauch, bis er knackt. Dann löst sich die Schale leicht. Schneide ihn klein.
-
-Put a pan on medium heat, that is the middle of the dial. Add the oil and wait one minute. Add a piece of onion: if it sizzles softly, it is ready.
-Zet een pan op middelhoog vuur, dat is het midden van de knop. Doe de olie erin en wacht een minuut. Doe er een stukje ui bij: sist het zachtjes, dan is de pan klaar.
-Stell eine Pfanne auf mittlere Hitze, also die Mitte des Reglers. Gib das Öl hinein und warte eine Minute. Gib ein Stück Zwiebel dazu: Wenn es leise zischt, ist sie bereit.
-
-Add all the onion and a pinch of salt. Stir now and then for 5 minutes, until it looks glassy and smells sweet. Going brown fast? Turn the heat down.
-Doe alle ui en een snufje zout erin. Roer af en toe, 5 minuten lang, tot de ui glazig is en zoet ruikt. Wordt hij snel bruin? Zet het vuur lager.
-Gib die ganze Zwiebel und eine Prise Salz hinein. Rühr 5 Minuten lang ab und zu, bis sie glasig ist und süß duftet. Wird sie schnell braun? Dreh die Hitze herunter.
-
-Add the garlic and stir for half a minute, until you smell it. Garlic burns quickly, so go straight on.
-Doe de knoflook erbij en roer een halve minuut, tot je hem ruikt. Knoflook brandt snel aan, dus ga meteen door.
-Gib den Knoblauch dazu und rühr eine halbe Minute, bis du ihn riechst. Knoblauch verbrennt schnell, also mach gleich weiter.
-
-Pour in the tomatoes. Add the herbs, sugar and some pepper. Let it bubble gently for 15 minutes. Stir now and then.
-Giet de tomaten erbij. Doe de kruiden, suiker en wat peper erin. Laat 15 minuten zachtjes pruttelen. Roer af en toe.
-Gieß die Tomaten dazu. Gib Kräuter, Zucker und etwas Pfeffer hinein. Lass es 15 Minuten sanft blubbern. Rühr ab und zu um.
-
-Meanwhile, boil a big pot of water with a tablespoon of salt. Cook the pasta as long as the packet says.
-Kook intussen een grote pan water met een eetlepel zout. Kook de pasta zo lang als op het pak staat.
-Koch inzwischen einen großen Topf Wasser mit einem Esslöffel Salz. Koch die Pasta so lange, wie es auf der Packung steht.
-
-Taste a piece of pasta, then drain it in a sieve in the sink. Pour slowly, away from you. Turn off both stoves.
-Proef een stukje pasta en giet het dan af in een vergiet in de gootsteen. Giet langzaam, van je af. Zet beide pitten uit.
-Probier ein Stück Pasta, dann gieß sie in ein Sieb in der Spüle ab. Gieß langsam, von dir weg. Schalte beide Platten aus.
-
-Mix the pasta into the sauce. Taste, and add salt if it needs it. Put it in the middle of the table and share.
-Schep de pasta door de saus. Proef, en doe er zout bij als dat nodig is. Zet de pan midden op tafel en deel.
-Misch die Pasta unter die Sauce. Probier und gib Salz dazu, wenn es fehlt. Stell alles mitten auf den Tisch und teil es.
-
-Crispy potatoes and chickpeas from the oven
-Krokante aardappels en kikkererwten uit de oven
-Knusprige Kartoffeln und Kichererbsen aus dem Ofen
-
-For 2. About 50 minutes, mostly waiting
-Voor 2. Ongeveer 50 minuten, vooral wachten
-Für 2. Etwa 50 Minuten, meist Warten
-
-One tray. You learn to use the oven.
-Eén bakplaat. Je leert de oven gebruiken.
-Ein Blech. Du lernst den Ofen zu benutzen.
-
-500 g potatoes
-500 g aardappels
-500 g Kartoffeln
-
-1 can of chickpeas, 400 g
-1 blik kikkererwten, 400 g
-1 Dose Kichererbsen, 400 g
-
-1 red pepper
-1 rode paprika
-1 rote Paprika
-
-3 tablespoons of oil
-3 eetlepels olie
-3 Esslöffel Öl
-
-1 teaspoon of paprika powder
-1 theelepel paprikapoeder
-1 Teelöffel Paprikapulver
-
-1 teaspoon of salt
-1 theelepel zout
-1 Teelöffel Salz
-
-Something to dip in: hummus, salsa or plant yoghurt without sugar
-Iets om in te dippen: hummus, salsa of plantaardige yoghurt zonder suiker
-Etwas zum Dippen: Hummus, Salsa oder Pflanzenjoghurt ohne Zucker
-
-Turn the oven on: 200 degrees with the fan, or 220 without. It needs about 10 minutes to get hot.
-Zet de oven aan: 200 graden met de ventilator, of 220 zonder. Hij heeft ongeveer 10 minuten nodig om heet te worden.
-Schalte den Ofen ein: 200 Grad Umluft oder 220 Grad Ober- und Unterhitze. Er braucht etwa 10 Minuten, bis er heiß ist.
-
-Wash the potatoes. The skin can stay on. Cut them in pieces as big as a walnut. The same size means they are done at the same time.
-Was de aardappels. De schil mag blijven zitten. Snijd ze in stukken zo groot als een walnoot. Even groot betekent tegelijk gaar.
-Wasch die Kartoffeln. Die Schale darf dranbleiben. Schneide sie in walnussgroße Stücke. Gleich groß heißt gleichzeitig gar.
-
-Open the chickpeas, rinse them in a sieve, and dry them with a clean cloth. Dry means crispy.
-Maak de kikkererwten open, spoel ze af in een vergiet en droog ze met een schone doek. Droog wordt krokant.
-Öffne die Kichererbsen, spül sie in einem Sieb ab und trockne sie mit einem sauberen Tuch. Trocken wird knusprig.
-
-Cut the pepper in half, pull out the seeds, and cut it in strips.
-Snijd de paprika doormidden, haal de zaadjes eruit en snijd hem in reepjes.
-Halbier die Paprika, nimm die Kerne heraus und schneide sie in Streifen.
-
-Put everything on a baking tray. Add the oil, paprika and salt. Mix with your hands until it all shines, then wash your hands.
-Leg alles op een bakplaat. Doe de olie, paprika en het zout erbij. Meng met je handen tot alles glanst en was daarna je handen.
-Gib alles auf ein Backblech. Öl, Paprikapulver und Salz dazu. Misch mit den Händen, bis alles glänzt, dann wasch dir die Hände.
-
-Spread it out. If it lies on top of each other, it steams and stays soft.
-Spreid het uit. Ligt het op elkaar, dan stoomt het en blijft het zacht.
-Verteil es. Liegt es übereinander, dampft es und bleibt weich.
-
-Put the tray in the middle of the oven for 20 minutes. Use a dry cloth or oven gloves: a wet cloth lets the heat through.
-Zet de plaat 20 minuten midden in de oven. Gebruik een droge doek of ovenwanten: een natte doek laat de hitte door.
-Schieb das Blech für 20 Minuten in die Mitte des Ofens. Nimm ein trockenes Tuch oder Ofenhandschuhe: Ein nasses Tuch lässt die Hitze durch.
-
-Take the tray out, turn everything over, and give it 15 to 20 minutes more. It is done when a fork slides into the potato and the edges are brown.
-Haal de plaat eruit, keer alles om en geef het nog 15 tot 20 minuten. Het is klaar als een vork zo in de aardappel glijdt en de randjes bruin zijn.
-Nimm das Blech heraus, wende alles und gib ihm noch 15 bis 20 Minuten. Es ist fertig, wenn eine Gabel leicht in die Kartoffel gleitet und die Ränder braun sind.
-
-Turn off the oven. Taste one, carefully, it is hot. More salt? Serve it with the dip.
-Zet de oven uit. Proef er één, voorzichtig, het is heet. Meer zout? Serveer met de dip.
-Schalte den Ofen aus. Probier ein Stück, vorsichtig, es ist heiß. Mehr Salz? Servier es mit dem Dip.
-
-Soft lentil and coconut curry
-Zachte curry met linzen en kokos
-Sanftes Linsen-Kokos-Curry
-
-For 3. About 35 minutes
-Voor 3. Ongeveer 35 minuten
-Für 3. Etwa 35 Minuten
-
-One pot. You learn to cook with spices.
-Eén pan. Je leert koken met specerijen.
-Ein Topf. Du lernst mit Gewürzen zu kochen.
-
 200 g red lentils
 200 g rode linzen
 200 g rote Linsen
-
-A piece of ginger as big as your thumb
-Een stuk gember zo groot als je duim
-Ein daumengroßes Stück Ingwer
-
-1 tablespoon of curry powder
-1 eetlepel kerriepoeder
-1 Esslöffel Currypulver
-
-1 can of coconut milk, 400 ml
-1 blik kokosmelk, 400 ml
-1 Dose Kokosmilch, 400 ml
-
-400 ml water
-400 ml water
-400 ml Wasser
-
-2 handfuls of spinach
-2 handen spinazie
-2 Handvoll Spinat
-
-Bread or rice to go with it
-Brood of rijst voor erbij
-Brot oder Reis dazu
-
-Rinse the lentils in a sieve under cold water until the water is no longer cloudy.
-Spoel de linzen in een zeef af onder koud water tot het water niet meer troebel is.
-Spül die Linsen in einem Sieb unter kaltem Wasser, bis das Wasser nicht mehr trüb ist.
-
-Peel and cut the onion, garlic and ginger in small pieces. You can scrape the skin off the ginger with a spoon.
-Pel en snijd de ui, knoflook en gember in kleine stukjes. De schil van gember kun je er met een lepel af schrapen.
-Schäl Zwiebel, Knoblauch und Ingwer und schneide alles klein. Die Ingwerschale lässt sich mit einem Löffel abschaben.
-
-Heat the oil in a pot on medium heat. Fry the onion for 5 minutes until it looks glassy.
-Verhit de olie in een pan op middelhoog vuur. Bak de ui 5 minuten tot hij glazig is.
-Erhitz das Öl in einem Topf bei mittlerer Hitze. Brat die Zwiebel 5 Minuten, bis sie glasig ist.
-
-Add the garlic, ginger and curry powder. Stir for one minute. The smell gets much stronger: heat wakes the spices up.
-Doe de knoflook, gember en het kerriepoeder erbij. Roer een minuut. De geur wordt veel sterker: warmte maakt de specerijen wakker.
-Gib Knoblauch, Ingwer und Currypulver dazu. Rühr eine Minute. Der Duft wird viel stärker: Hitze weckt die Gewürze auf.
-
-Add the lentils, coconut milk, water and salt. Stir well, also along the bottom.
-Doe de linzen, kokosmelk, het water en zout erbij. Roer goed, ook over de bodem.
-Gib Linsen, Kokosmilch, Wasser und Salz dazu. Rühr gut um, auch am Boden.
-
-Let it come to a boil, then turn the heat low. Small bubbles are enough. Cook for 15 to 20 minutes and stir now and then, because lentils like to stick.
-Breng het aan de kook en zet het vuur dan laag. Kleine belletjes zijn genoeg. Kook 15 tot 20 minuten en roer af en toe, want linzen plakken graag aan.
-Lass es aufkochen, dann dreh die Hitze herunter. Kleine Bläschen reichen. Koch es 15 bis 20 Minuten und rühr ab und zu um, denn Linsen setzen gern an.
-
-The lentils should fall apart when you press them. Too thick? Add some water. Too thin? Give it a few more minutes.
-De linzen moeten uit elkaar vallen als je erop drukt. Te dik? Doe er wat water bij. Te dun? Geef het nog een paar minuten.
-Die Linsen sollen zerfallen, wenn du sie drückst. Zu dick? Gib etwas Wasser dazu. Zu dünn? Gib ihm noch ein paar Minuten.
-
-Stir in the spinach. It shrinks to almost nothing in a minute. Squeeze in the lemon and taste.
-Roer de spinazie erdoor. Die slinkt in een minuut tot bijna niets. Knijp de citroen erboven uit en proef.
-Rühr den Spinat ein. Er fällt in einer Minute fast ganz zusammen. Drück die Zitrone darüber aus und probier.
-
-Give someone else a taste first. Watch their face.
-Laat iemand anders eerst proeven. Kijk naar het gezicht.
-Lass zuerst jemand anderen probieren. Schau aufs Gesicht.
 
 Simmer
 Laten sudderen
@@ -2145,434 +1457,6 @@ Cook double and freeze half.
 Kook dubbel en vries de helft in.
 Koch doppelt und frier die Hälfte ein.
 
-Golden tofu scramble
-Goudgele roertofu
-Goldener Rührtofu
-
-Fry the chopped onion in the oil for 5 minutes.
-Bak de gesneden ui 5 minuten in de olie.
-Die gehackte Zwiebel 5 Minuten im Öl braten.
-
-Crumble in the tofu. Add the turmeric and fry for 5 minutes, until the edges turn golden.
-Verkruimel de tofu erboven. Doe de kurkuma erbij en bak 5 minuten, tot de randjes goudbruin zijn.
-Den Tofu hineinbröseln. Kurkuma dazugeben und 5 Minuten braten, bis die Ränder goldbraun sind.
-
-Stir in the soy sauce. Finish with herbs and pepper.
-Roer de sojasaus erdoor. Maak af met kruiden en peper.
-Die Sojasauce einrühren. Mit Kräutern und Pfeffer abschließen.
-
-Soft banana pancakes
-Zachte bananenpannenkoekjes
-Weiche Bananenpfannkuchen
-
-Mash the banana. Stir in the soy milk, flour, baking powder and cinnamon until just mixed.
-Prak de banaan. Roer de sojadrink, bloem, bakpoeder en kaneel erdoor tot het net gemengd is.
-Die Banane zerdrücken. Sojadrink, Mehl, Backpulver und Zimt kurz unterrühren.
-
-Heat a little oil in a pan on medium heat. Drop in small spoonfuls.
-Verhit een beetje olie in een pan op middelhoog vuur. Schep er kleine hoopjes in.
-Etwas Öl in einer Pfanne bei mittlerer Hitze erhitzen. Kleine Kleckse hineingeben.
-
-Turn them when bubbles appear on top. Fry the other side for 1 minute.
-Keer ze om als er belletjes op komen. Bak de andere kant 1 minuut.
-Wenden, wenn oben Bläschen erscheinen. Die andere Seite 1 Minute braten.
-
-Peanut butter porridge with banana
-Havermout met pindakaas en banaan
-Porridge mit Erdnussmus und Banane
-
-Put the oats and soy milk in a pan. Simmer for 5 minutes and stir often.
-Doe de haver en sojadrink in een pan. Laat 5 minuten zachtjes koken en roer vaak.
-Haferflocken und Sojadrink in einen Topf geben. 5 Minuten köcheln lassen und oft umrühren.
-
-Stir in the peanut butter and a pinch of salt.
-Roer de pindakaas en een snufje zout erdoor.
-Erdnussmus und eine Prise Salz einrühren.
-
-Top with sliced banana and cinnamon.
-Leg er plakjes banaan en kaneel op.
-Mit Bananenscheiben und Zimt belegen.
-
-Pink berry breakfast bowl
-Roze ontbijtkom met bessen
-Rosa Beerenschale zum Frühstück
-
-Blend the berries, banana and soy milk until thick and smooth.
-Mix de bessen, banaan en sojadrink dik en glad.
-Beeren, Banane und Sojadrink dick und glatt mixen.
-
-Pour into two bowls and sprinkle the linseed on top.
-Schenk het in twee kommen en strooi het lijnzaad erover.
-In zwei Schalen gießen und die Leinsamen darüberstreuen.
-
-Smoky beans on toast
-Rokerige bonen op toast
-Rauchige Bohnen auf Toast
-
-Fry the sliced garlic in the oil for 1 minute. Add the paprika.
-Bak de plakjes knoflook 1 minuut in de olie. Doe het paprikapoeder erbij.
-Den Knoblauch in Scheiben 1 Minute im Öl braten. Das Paprikapulver dazugeben.
-
-Add the tomatoes and drained beans. Simmer for 10 minutes, until thick.
-Doe de tomaten en uitgelekte bonen erbij. Laat 10 minuten zachtjes koken, tot het dik is.
-Tomaten und abgetropfte Bohnen dazugeben. 10 Minuten köcheln lassen, bis es dick ist.
-
-Taste for salt and spoon it over the toast.
-Proef of er zout bij moet en schep het over de toast.
-Mit Salz abschmecken und über den Toast geben.
-
-Creamy tomato soup without cream
-Romige tomatensoep zonder room
-Cremige Tomatensuppe ohne Sahne
-
-Fry the chopped onion and garlic in the oil for 6 minutes.
-Bak de gesneden ui en knoflook 6 minuten in de olie.
-Gehackte Zwiebel und Knoblauch 6 Minuten im Öl braten.
-
-Add the tomatoes, stock, sugar and drained beans. Simmer for 15 minutes.
-Doe de tomaten, bouillon, suiker en uitgelekte bonen erbij. Laat 15 minuten zachtjes koken.
-Tomaten, Brühe, Zucker und abgetropfte Bohnen dazugeben. 15 Minuten köcheln lassen.
-
-Blend until silky. The beans make it creamy.
-Pureer tot het zijdezacht is. De bonen maken het romig.
-Seidig pürieren. Die Bohnen machen sie cremig.
-
-Leek and potato soup
-Prei-aardappelsoep
-Lauch-Kartoffel-Suppe
-
-Wash the leeks well, also between the layers, and slice them.
-Was de prei goed, ook tussen de lagen, en snijd hem in ringen.
-Den Lauch gut waschen, auch zwischen den Schichten, und in Ringe schneiden.
-
-Cook the leeks gently in the oil for 8 minutes, without browning.
-Bak de prei 8 minuten zachtjes in de olie, zonder dat hij bruin wordt.
-Den Lauch 8 Minuten sanft im Öl garen, ohne dass er bräunt.
-
-Add the cubed potatoes and stock. Simmer for 15 minutes, until soft.
-Doe de blokjes aardappel en bouillon erbij. Laat 15 minuten zachtjes koken, tot alles zacht is.
-Kartoffelwürfel und Brühe dazugeben. 15 Minuten köcheln lassen, bis alles weich ist.
-
-Blend half of it for a thick soup with bites. Top with herbs.
-Pureer de helft voor een dikke soep met stukjes. Strooi er kruiden over.
-Die Hälfte pürieren, für eine sämige Suppe mit Stücken. Mit Kräutern bestreuen.
-
-Sweet potato and peanut stew
-Stoofpot met zoete aardappel en pinda
-Süßkartoffel-Erdnuss-Eintopf
-
-Fry the chopped onion and ginger in the oil for 6 minutes.
-Bak de gesneden ui en gember 6 minuten in de olie.
-Gehackte Zwiebel und Ingwer 6 Minuten im Öl braten.
-
-Add the cubed sweet potatoes, tomatoes, drained chickpeas and stock. Simmer for 20 minutes.
-Doe de blokjes zoete aardappel, tomaten, uitgelekte kikkererwten en bouillon erbij. Laat 20 minuten zachtjes koken.
-Süßkartoffelwürfel, Tomaten, abgetropfte Kichererbsen und Brühe dazugeben. 20 Minuten köcheln lassen.
-
-Stir in the peanut butter until it melts into the sauce.
-Roer de pindakaas erdoor tot hij in de saus smelt.
-Das Erdnussmus einrühren, bis es in der Sauce schmilzt.
-
-Fold in the spinach and serve when it wilts.
-Schep de spinazie erdoor en serveer als hij is geslonken.
-Den Spinat unterheben und servieren, sobald er zusammenfällt.
-
-Ginger noodle soup with tofu
-Noedelsoep met gember en tofu
-Ingwer-Nudelsuppe mit Tofu
-
-Simmer the stock with sliced ginger and garlic for 10 minutes.
-Laat de bouillon 10 minuten zachtjes koken met plakjes gember en knoflook.
-Die Brühe mit Ingwer- und Knoblauchscheiben 10 Minuten köcheln lassen.
-
-Add the noodles and cubed tofu. Cook as long as the noodle packet says.
-Doe de noedels en blokjes tofu erbij. Kook zo lang als op het pak noedels staat.
-Nudeln und Tofuwürfel dazugeben. So lange kochen, wie es auf der Nudelpackung steht.
-
-Stir in the soy sauce, spinach and lime juice. Serve at once.
-Roer de sojasaus, spinazie en het limoensap erdoor. Serveer meteen.
-Sojasauce, Spinat und Limettensaft einrühren. Sofort servieren.
-
-Black bean tacos with quick pickled onion
-Taco's met zwarte bonen en snelle zure ui
-Tacos mit schwarzen Bohnen und schnell eingelegter Zwiebel
-
-Slice half the onion very thin. Mix it with the lime juice and a pinch of salt and sugar.
-Snijd de helft van de ui heel dun. Meng met het limoensap en een snufje zout en suiker.
-Die halbe Zwiebel sehr dünn schneiden. Mit Limettensaft und je einer Prise Salz und Zucker mischen.
-
-Chop the rest and fry it in the oil for 5 minutes. Add the spices, drained beans and a splash of water.
-Snijd de rest en bak die 5 minuten in de olie. Doe de specerijen, uitgelekte bonen en een scheutje water erbij.
-Den Rest hacken und 5 Minuten im Öl braten. Gewürze, abgetropfte Bohnen und einen Schuss Wasser dazugeben.
-
-Mash the beans a little and cook for 5 minutes, until thick.
-Prak de bonen een beetje en laat 5 minuten bakken, tot het dik is.
-Die Bohnen leicht zerdrücken und 5 Minuten garen, bis es dick ist.
-
-Warm the tortillas in a dry pan. Fill them with beans, avocado and onion.
-Verwarm de tortilla's in een droge pan. Vul ze met bonen, avocado en ui.
-Die Tortillas in einer trockenen Pfanne wärmen. Mit Bohnen, Avocado und Zwiebel füllen.
-
-One-pot smoky rice and beans
-Rokerige rijst met bonen uit één pan
-Rauchiger Reis mit Bohnen aus einem Topf
-
-Fry the chopped onion and pepper in the oil for 8 minutes.
-Bak de gesneden ui en paprika 8 minuten in de olie.
-Gehackte Zwiebel und Paprika 8 Minuten im Öl braten.
-
-Stir in the smoked paprika and rice. Add the tomatoes, stock and drained beans.
-Roer het paprikapoeder en de rijst erdoor. Doe de tomaten, bouillon en uitgelekte bonen erbij.
-Paprikapulver und Reis einrühren. Tomaten, Brühe und abgetropfte Bohnen dazugeben.
-
-Put the lid on and cook on low heat for 18 minutes. Don't stir.
-Doe het deksel erop en kook 18 minuten op laag vuur. Niet roeren.
-Deckel auflegen und 18 Minuten bei niedriger Hitze garen. Nicht umrühren.
-
-Turn off the heat and wait 5 minutes before you lift the lid.
-Zet het vuur uit en wacht 5 minuten voor je het deksel optilt.
-Den Herd ausschalten und 5 Minuten warten, bevor du den Deckel hebst.
-
-Roast cauliflower with chickpeas and tahini
-Geroosterde bloemkool met kikkererwten en tahin
-Gerösteter Blumenkohl mit Kichererbsen und Tahin
-
-Heat the oven to 220 °C. Cut the cauliflower into florets and slice the stem.
-Verwarm de oven op 220 °C. Verdeel de bloemkool in roosjes en snijd de stronk in plakjes.
-Den Ofen auf 220 °C vorheizen. Den Blumenkohl in Röschen teilen und den Strunk in Scheiben schneiden.
-
-Toss with the drained chickpeas, oil, cumin and salt on a tray. Roast for 25 minutes.
-Meng op een bakplaat met de uitgelekte kikkererwten, olie, komijn en zout. Rooster 25 minuten.
-Auf einem Blech mit abgetropften Kichererbsen, Öl, Kreuzkümmel und Salz mischen. 25 Minuten rösten.
-
-Stir the tahini and lemon with a few spoons of water until smooth.
-Roer de tahin en citroen glad met een paar lepels water.
-Tahin und Zitrone mit ein paar Löffeln Wasser glatt rühren.
-
-Pour the sauce over and add herbs.
-Schenk de saus erover en strooi er kruiden op.
-Die Sauce darübergießen und Kräuter daraufgeben.
-
-Melting aubergine in tomato and spices
-Zachte aubergine in tomaat met specerijen
-Zarte Aubergine in Tomate und Gewürzen
-
-Cut the aubergines into cubes. Fry them in most of the oil for 12 minutes, until soft and brown.
-Snijd de aubergines in blokjes. Bak ze 12 minuten in het grootste deel van de olie, tot ze zacht en bruin zijn.
-Die Auberginen würfeln. 12 Minuten in dem meisten Öl braten, bis sie weich und braun sind.
-
-Fry the onion and garlic in the rest of the oil for 6 minutes. Add the curry powder for 1 minute.
-Bak de ui en knoflook 6 minuten in de rest van de olie. Bak het kerriepoeder 1 minuut mee.
-Zwiebel und Knoblauch 6 Minuten im restlichen Öl braten. Das Currypulver 1 Minute mitbraten.
-
-Add the tomatoes and aubergine. Simmer for 15 minutes and season with salt.
-Doe de tomaten en aubergine erbij. Laat 15 minuten zachtjes koken en breng op smaak met zout.
-Tomaten und Aubergine dazugeben. 15 Minuten köcheln lassen und salzen.
-
-Sweet roast carrots on couscous
-Zoete geroosterde wortels op couscous
-Süße Ofenmöhren auf Couscous
-
-Cut the carrots into sticks. Toss with half the oil, the cumin and salt. Roast for 25 minutes.
-Snijd de wortels in repen. Meng met de helft van de olie, de komijn en zout. Rooster 25 minuten.
-Die Möhren in Stifte schneiden. Mit der Hälfte des Öls, Kreuzkümmel und Salz mischen. 25 Minuten rösten.
-
-Prepare the couscous as the packet says. Fluff it with a fork.
-Maak de couscous zoals op het pak staat. Maak hem los met een vork.
-Den Couscous nach Packungsangabe zubereiten. Mit einer Gabel auflockern.
-
-Mix in the drained chickpeas, lemon and the rest of the oil. Top with carrots and walnuts.
-Meng de uitgelekte kikkererwten, citroen en de rest van de olie erdoor. Leg de wortels en walnoten erop.
-Abgetropfte Kichererbsen, Zitrone und restliches Öl untermischen. Möhren und Walnüsse darauflegen.
-
-Warm potato salad with peas and mustard
-Warme aardappelsalade met erwten en mosterd
-Warmer Kartoffelsalat mit Erbsen und Senf
-
-Boil the potatoes in salted water for 15 to 20 minutes, until a fork slides in. Add the peas for the last 3 minutes.
-Kook de aardappels 15 tot 20 minuten in water met zout, tot een vork er zo in glijdt. Kook de erwten de laatste 3 minuten mee.
-Die Kartoffeln 15 bis 20 Minuten in Salzwasser kochen, bis eine Gabel hineingleitet. Die Erbsen die letzten 3 Minuten mitkochen.
-
-Whisk the mustard, vinegar and oil with a pinch of salt.
-Klop de mosterd, azijn en olie met een snufje zout.
-Senf, Essig und Öl mit einer Prise Salz verquirlen.
-
-Slice the potatoes while warm. Fold in the peas, thin onion, dressing and herbs.
-Snijd de aardappels terwijl ze warm zijn. Schep de erwten, dunne ui, dressing en kruiden erdoor.
-Die Kartoffeln warm in Scheiben schneiden. Erbsen, dünne Zwiebel, Dressing und Kräuter unterheben.
-
-Green pasta with peas and lemon
-Groene pasta met erwten en citroen
-Grüne Pasta mit Erbsen und Zitrone
-
-Cook the peas for 3 minutes. Blend two thirds with the garlic, oil, lemon and a splash of pasta water.
-Kook de erwten 3 minuten. Pureer twee derde met de knoflook, olie, citroen en een scheutje pastawater.
-Die Erbsen 3 Minuten kochen. Zwei Drittel mit Knoblauch, Öl, Zitrone und einem Schuss Nudelwasser pürieren.
-
-Toss the pasta with the sauce and the whole peas. Finish with pepper and herbs.
-Schep de pasta om met de saus en de hele erwten. Maak af met peper en kruiden.
-Die Pasta mit der Sauce und den ganzen Erbsen mischen. Mit Pfeffer und Kräutern abschließen.
-
-Fried rice with tofu and vegetables
-Gebakken rijst met tofu en groente
-Gebratener Reis mit Tofu und Gemüse
-
-Cook the rice as the packet says and spread it on a plate to steam dry.
-Kook de rijst zoals op het pak staat en spreid hem uit op een bord, zodat hij droog stoomt.
-Den Reis nach Packungsangabe kochen und zum Ausdampfen auf einem Teller verteilen.
-
-Crumble the tofu and fry it in half the oil until golden. Take it out.
-Verkruimel de tofu en bak hem goudbruin in de helft van de olie. Haal hem uit de pan.
-Den Tofu zerbröseln und in der Hälfte des Öls goldbraun braten. Herausnehmen.
-
-Fry the finely cut carrots, peas and garlic in the rest of the oil for 4 minutes on high heat.
-Bak de fijngesneden wortels, erwten en knoflook 4 minuten in de rest van de olie op hoog vuur.
-Fein geschnittene Möhren, Erbsen und Knoblauch 4 Minuten bei hoher Hitze im restlichen Öl braten.
-
-Add the rice, tofu and soy sauce. Fry until some of the rice is crisp. Finish with lime.
-Doe de rijst, tofu en sojasaus erbij. Bak tot een deel van de rijst krokant is. Maak af met limoen.
-Reis, Tofu und Sojasauce dazugeben. Braten, bis ein Teil des Reises knusprig ist. Mit Limette abschließen.
-
-Creamy mushrooms with pasta
-Romige paddenstoelen met pasta
-Cremige Pilze mit Pasta
-
-Fry the sliced mushrooms in the oil on high heat until brown. Don't stir too much.
-Bak de gesneden paddenstoelen bruin in de olie op hoog vuur. Roer niet te veel.
-Die Pilze in Scheiben bei hoher Hitze im Öl braun braten. Nicht zu viel rühren.
-
-Add the chopped onion and fry for 5 minutes on medium heat. Meanwhile, boil the pasta.
-Doe de gesneden ui erbij en bak 5 minuten op middelhoog vuur. Kook intussen de pasta.
-Die gehackte Zwiebel dazugeben und 5 Minuten bei mittlerer Hitze braten. Inzwischen die Pasta kochen.
-
-Stir in the soy cream, mustard and soy sauce. Warm it gently and toss with the pasta.
-Roer de sojaroom, mosterd en sojasaus erdoor. Verwarm het zachtjes en schep het door de pasta.
-Sojasahne, Senf und Sojasauce einrühren. Sanft erwärmen und mit der Pasta mischen.
-
-Smoky tofu skewers
-Rokerige tofuspiesjes
-Rauchige Tofuspieße
-
-Soak wooden skewers in water for 20 minutes, so they don't burn.
-Week houten spiesjes 20 minuten in water, dan verbranden ze niet.
-Holzspieße 20 Minuten in Wasser einweichen, damit sie nicht verbrennen.
-
-Mix the soy sauce, oil, lime and paprika. Cut the tofu, pepper and onion into chunks and coat them.
-Meng de sojasaus, olie, limoen en paprika. Snijd de tofu, paprika en ui in stukken en schep ze erdoor.
-Sojasauce, Öl, Limette und Paprikapulver mischen. Tofu, Paprika und Zwiebel in Stücke schneiden und darin wenden.
-
-Thread them on the skewers. Grill for 10 minutes and turn them now and then.
-Rijg alles aan de spiesjes. Gril 10 minuten en keer af en toe.
-Alles auf die Spieße stecken. 10 Minuten grillen und ab und zu wenden.
-
-Grilled corn with lime and paprika
-Gegrilde mais met limoen en paprika
-Gegrillter Mais mit Limette und Paprika
-
-Brush the corn with oil. Grill or roast it for 12 to 15 minutes and turn it often.
-Smeer de mais in met olie. Gril of rooster 12 tot 15 minuten en keer vaak.
-Den Mais mit Öl bestreichen. 12 bis 15 Minuten grillen oder rösten und oft wenden.
-
-Sprinkle with paprika and salt, and squeeze the lime over it.
-Strooi er paprika en zout over en knijp er limoen over uit.
-Mit Paprikapulver und Salz bestreuen und mit Limettensaft beträufeln.
-
-Crunchy oven chickpeas
-Knapperige kikkererwten uit de oven
-Knusprige Ofen-Kichererbsen
-
-Drain the chickpeas and rub them dry in a clean cloth. The drier, the crunchier.
-Laat de kikkererwten uitlekken en wrijf ze droog in een schone doek. Hoe droger, hoe knapperiger.
-Die Kichererbsen abtropfen lassen und in einem sauberen Tuch trocken reiben. Je trockener, desto knuspriger.
-
-Toss with the oil, spices and salt. Roast for 25 minutes and shake the tray halfway.
-Meng met de olie, specerijen en zout. Rooster 25 minuten en schud de bakplaat halverwege.
-Mit Öl, Gewürzen und Salz mischen. 25 Minuten rösten und das Blech nach der Hälfte schütteln.
-
-Let them cool a little. They get crisper.
-Laat ze even afkoelen. Dan worden ze nog knapperiger.
-Kurz abkühlen lassen. Dann werden sie noch knuspriger.
-
-White bean dip with lemon
-Dip van witte bonen met citroen
-Weiße-Bohnen-Dip mit Zitrone
-
-Drain the beans. Blend them with the oil, lemon, garlic and a pinch of salt.
-Laat de bonen uitlekken. Pureer ze met de olie, citroen, knoflook en een snufje zout.
-Die Bohnen abtropfen lassen. Mit Öl, Zitrone, Knoblauch und einer Prise Salz pürieren.
-
-Too thick? Add a spoon of water. Top with herbs and a little more oil.
-Te dik? Doe er een lepel water bij. Strooi er kruiden over en nog wat olie.
-Zu dick? Einen Löffel Wasser dazugeben. Mit Kräutern und etwas Öl abschließen.
-
-Flatbread from the pan
-Platbrood uit de pan
-Fladenbrot aus der Pfanne
-
-Mix the flour, baking powder and a pinch of salt. Add the water and oil and knead for 3 minutes.
-Meng de bloem, het bakpoeder en een snufje zout. Doe het water en de olie erbij en kneed 3 minuten.
-Mehl, Backpulver und eine Prise Salz mischen. Wasser und Öl dazugeben und 3 Minuten kneten.
-
-Let the dough rest under a cloth for 10 minutes.
-Laat het deeg 10 minuten rusten onder een doek.
-Den Teig 10 Minuten unter einem Tuch ruhen lassen.
-
-Divide it into 4 balls and roll them out thin with a little flour.
-Verdeel het in 4 bolletjes en rol ze dun uit met een beetje bloem.
-In 4 Kugeln teilen und mit etwas Mehl dünn ausrollen.
-
-Bake each one in a hot, dry pan for 2 minutes per side, until it has brown spots.
-Bak ze een voor een in een hete, droge pan, 2 minuten per kant, tot er bruine vlekken op komen.
-Einzeln in einer heißen, trockenen Pfanne 2 Minuten pro Seite backen, bis sie braune Flecken haben.
-
-Three-ingredient oat cookies
-Haverkoekjes van drie ingrediënten
-Haferkekse aus drei Zutaten
-
-Heat the oven to 180 °C. Mash the bananas and mix in the oats and chopped chocolate.
-Verwarm de oven op 180 °C. Prak de bananen en meng de haver en gehakte chocolade erdoor.
-Den Ofen auf 180 °C vorheizen. Die Bananen zerdrücken und Haferflocken und gehackte Schokolade untermischen.
-
-Shape small, flat cookies on baking paper. They keep the shape you give them.
-Vorm kleine, platte koekjes op bakpapier. Ze houden de vorm die jij ze geeft.
-Kleine, flache Kekse auf Backpapier formen. Sie behalten ihre Form.
-
-Bake for 15 minutes, until the edges are golden.
-Bak 15 minuten, tot de randjes goudbruin zijn.
-15 Minuten backen, bis die Ränder goldbraun sind.
-
-Chocolate mug cake
-Chocoladecake uit een mok
-Schoko-Tassenkuchen
-
-Mix the dry things. Stir in the soy milk and oil until smooth, and divide over two big mugs, half full at most.
-Meng de droge dingen. Roer de sojadrink en olie erdoor tot het glad is en verdeel over twee grote mokken, hoogstens half vol.
-Die trockenen Zutaten mischen. Sojadrink und Öl glatt einrühren und auf zwei große Tassen verteilen, höchstens halb voll.
-
-Microwave one mug at a time for 1 minute. Then add 15 seconds at a time, until the middle is just set.
-Zet de mokken een voor een 1 minuut in de magnetron. Doe er dan steeds 15 seconden bij, tot het midden net gaar is.
-Die Tassen einzeln 1 Minute in die Mikrowelle stellen. Dann jeweils 15 Sekunden mehr, bis die Mitte gerade fest ist.
-
-Wait 2 minutes. The mug and the middle are very hot.
-Wacht 2 minuten. De mok en het midden zijn heel heet.
-2 Minuten warten. Tasse und Mitte sind sehr heiß.
-
-Baked apples with walnuts
-Gebakken appels met walnoten
-Bratäpfel mit Walnüssen
-
-Take out the cores. Chop the walnuts and mix them with the cinnamon, sugar and oil.
-Haal de klokhuizen eruit. Hak de walnoten en meng ze met de kaneel, suiker en olie.
-Die Kerngehäuse entfernen. Die Walnüsse hacken und mit Zimt, Zucker und Öl mischen.
-
-Fill the apples and put them in a dish with a splash of water. Bake for 30 minutes, until soft.
-Vul de appels en zet ze in een schaal met een scheutje water. Bak 30 minuten, tot ze zacht zijn.
-Die Äpfel füllen und mit einem Schuss Wasser in eine Form setzen. 30 Minuten backen, bis sie weich sind.
-
-ripe banana
-rijpe banaan
-reife Banane
-
 flour
 bloem
 Mehl
@@ -2581,25 +1465,9 @@ baking powder
 bakpoeder
 Backpulver
 
-frozen berries
-bessen uit de vriezer
-gefrorene Beeren
-
-toasted sandwich bread
-geroosterd brood
-getoastetes Brot
-
-sweet potatoes
-zoete aardappels
-Süßkartoffeln
-
 black beans
 zwarte bonen
 schwarze Bohnen
-
-pure corn tortillas
-tortilla's van pure mais
-Tortillas aus reinem Mais
 
 avocado
 avocado
@@ -2629,10 +1497,6 @@ soy cream
 sojaroom
 Sojasahne
 
-corn on the cob
-maiskolven
-Maiskolben
-
 dark chocolate without milk
 pure chocolade zonder melk
 dunkle Schokolade ohne Milch
@@ -2640,42 +1504,6 @@ dunkle Schokolade ohne Milch
 cocoa powder
 cacaopoeder
 Kakaopulver
-
-Wheat, soy.
-Tarwe, soja.
-Weizen, Soja.
-
-Oats (may contain gluten), soy, peanuts.
-Haver (kan gluten bevatten), soja, pinda's.
-Hafer (kann Gluten enthalten), Soja, Erdnüsse.
-
-Peanuts. Check your stock cube for celery.
-Pinda's. Kijk op je bouillonblokje of er selderij in zit.
-Erdnüsse. Schau auf deinem Brühwürfel nach Sellerie.
-
-Wheat, soy. Check your stock cube for celery.
-Tarwe, soja. Kijk op je bouillonblokje of er selderij in zit.
-Weizen, Soja. Schau auf deinem Brühwürfel nach Sellerie.
-
-None if the tortillas are pure corn. Some also hold wheat.
-Geen, als de tortilla's van pure mais zijn. In sommige zit ook tarwe.
-Keine, wenn die Tortillas aus reinem Mais sind. Manche enthalten auch Weizen.
-
-Sesame.
-Sesam.
-Sesam.
-
-Mustard.
-Mosterd.
-Senf.
-
-Wheat, soy, mustard.
-Tarwe, soja, mosterd.
-Weizen, Soja, Senf.
-
-Oats (may contain gluten). Check the chocolate for milk and soy.
-Haver (kan gluten bevatten). Kijk op de chocolade of er melk en soja in zitten.
-Hafer (kann Gluten enthalten). Schau auf der Schokolade nach Milch und Soja.
 
 Walnuts.
 Walnoten.
@@ -2892,10 +1720,6 @@ Offen bis {}. Du siehst das Ergebnis, nachdem du gewählt hast.
 # people joined in.
 # mensen deden mee.
 # Menschen haben mitgemacht.
-
-Heat the oven to 180 °C.
-Verwarm de oven op 180 °C.
-Den Ofen auf 180 °C vorheizen.
 
 aubergine
 aubergine

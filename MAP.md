@@ -34,7 +34,7 @@ Read this with care. A description is what a maker says about their own app. A w
 | Reminders and alerts | 126 | Lifestyle 17, Productivity 16, Finance 16 | Yes, in your own calendar |
 | Edit and make | 118 | Photo & Video 22, Productivity 17, Books 13 | Yes |
 | Notes and journal | 80 | Health & Fitness 9, Productivity 9, Books 8 | Yes |
-| Step by step guidance | 47 | Education 9, Health & Fitness 7, Music 7 | Yes, and now for 254 more dishes |
+| Step by step guidance | 47 | Education 9, Health & Fitness 7, Music 7 | Yes |
 | Calculate and convert | 35 | Productivity 6, Travel 5, Food & Drink 4 | Yes |
 | Checklists and tasks | 30 | Productivity 14, Lifestyle 5, Utilities 3 | New in 0.33 |
 | Templates and ready-made starts | 28 | Photo & Video 14, Music 5, Productivity 4 | Yes, for challenges, and checklists in 0.33 |
@@ -113,7 +113,7 @@ Read this with care. A description is what a maker says about their own app. A w
 
 ## What the map showed was missing
 
-Peasful had stories about 260 dishes from around the world, and only 39 recipes that you could cook. For an app about food that was the biggest gap. Version 0.33.0 therefore adds amounts, steps, times and a shopping list to 254 of those dishes.
+(Taken out again in 0.41.0: AI wrote those recipes, and we only want recipes that people made.) Peasful had stories about 260 dishes from around the world, and only 39 recipes that you could cook. For an app about food that was the biggest gap. Version 0.33.0 therefore adds amounts, steps, times and a shopping list to 254 of those dishes.
 
 ## Social apps, chat apps and good causes
 

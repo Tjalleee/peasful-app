@@ -2,7 +2,9 @@
 import { RECIPES } from './content.js';
 import { inSeason } from './season.js';
 
-export const WANTS = [['quick', 'Under 30 min'], ['season', 'In season'], ['pulses', 'Beans and lentils'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['soup', 'Soup and stew'], ['tofu', 'Tofu']];
+const ALL_WANTS = [['quick', 'Under 30 min'], ['season', 'In season'], ['pulses', 'Beans and lentils'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['soup', 'Soup and stew'], ['tofu', 'Tofu']];
+// Only what we have recipes for.
+export const WANTS = ALL_WANTS.filter(([k]) => ['quick', 'season'].includes(k) || RECIPES.some((r) => r.tags.includes(k)));
 export const AVOID = [['nuts', 'Nuts and peanuts'], ['soy', 'Soy'], ['gluten', 'Gluten']];
 
 const NOT_DINNER = ['breakfast', 'sweet', 'snack', 'bake', 'side'];
@@ -10,11 +12,11 @@ export const byId = (id) => RECIPES.find((r) => r.id === id);
 
 const fits = (r, want, when) => (want === 'quick' ? r.min <= 30 : want === 'season' ? inSeason(r, when) === true : r.tags.includes(want));
 
-// Best matches first, and what people rated before what we wrote. Allergies are strict, wishes are not. Off-season dishes go last.
+// Best matches first. Allergies are strict, wishes are not. Off-season dishes go last.
 export function rank({ wants, avoid, month, region }, random = Math.random) {
   const when = { month, region };
   return RECIPES.filter((r) => !r.tags.some((t) => NOT_DINNER.includes(t)) && !r.has.some((h) => avoid.includes(h)))
-    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, when)).length + (inSeason(r, when) === false ? -2 : 0.5) + (r.rated ? 0.5 : 0) + random() * 0.4 }))
+    .map((r) => ({ r, score: wants.filter((w) => fits(r, w, when)).length + (inSeason(r, when) === false ? -2 : 0.5) + random() * 0.4 }))
     .sort((a, b) => b.score - a.score).map((x) => x.r);
 }
 
