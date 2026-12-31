@@ -93,7 +93,7 @@ export function createSocial({ net, store, h, press, tr, ui, render, toast, go, 
         <section class="card"><h2>Keeping it kind</h2>${o ? `<dl><dt>People with an account</dt><dd><b>${o.people}</b></dd><dt>People in the team</dt><dd><b>${o.team}</b></dd><dt>Public posts</dt><dd><b>${o.posts}</b></dd><dt>Reports in the last 30 days</dt><dd><b>${o.reports}</b></dd><dt>Hidden by the team</dt><dd><b>${o.hiddenByTeam}</b></dd><dt>People who can't write any more</dt><dd><b>${o.stopped}</b></dd><dt>Appeals in the last 30 days</dt><dd><b>${o.appeals}</b></dd><dt>Questions waiting for an answer</dt><dd><b>${o.open}</b></dd></dl><p class="small">Totals only. Never who.</p>` : net.open() ? (S.error ? problem('help-again') : wait) : '<p>The community isn\'t open yet, so there is nothing to count.</p>'}</section>
         <section class="card"><h2>When a government asks for data</h2><p><b>0 requests so far.</b> We give nothing unless the law forces us, we tell the person if we may, and we count it here. Of locked things we can only give the lock, not what is inside.</p></section>
         <section class="card"><h2>What is not finished</h2><ul class="steps">${NOT_YET.map((x) => `<li translate="no">${h(say(x))}</li>`).join('')}</ul></section>
-        <a class="back" href="#friends">Who stands behind us</a><a class="back" href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a>`, 'today'];
+        <a class="back" href="#sources">Where this comes from</a><a class="back" href="#friends">Who stands behind us</a><a class="back" href="${h(SOURCE_URL)}" target="_blank" rel="noreferrer">See the code and the plans</a>`, 'today'];
     },
     mute() {
       const words = store.get().mute;

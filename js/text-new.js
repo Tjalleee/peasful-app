@@ -5719,4 +5719,112 @@ Das verdient Aufmerksamkeit. In einer großen britischen Studie brachen sich Men
 A large American cancer institute says that soy foods are safe, also after breast cancer.
 Een groot Amerikaans kankerinstituut zegt dat soja veilig is, ook na borstkanker.
 Ein großes amerikanisches Krebsinstitut sagt, dass Sojaprodukte sicher sind, auch nach Brustkrebs.
+
+The time is for dried beans that soaked overnight. Throw that water away. Boil them in fresh water for at least 30 minutes, also when they are soft sooner. From a tin they are ready to eat.
+De tijd geldt voor gedroogde bonen die een nacht geweekt hebben. Gooi dat water weg. Kook ze in vers water minstens 30 minuten, ook als ze eerder zacht zijn. Uit blik kun je ze zo eten.
+Die Zeit gilt für getrocknete Bohnen, die über Nacht eingeweicht wurden. Gieß das Wasser weg. Koch sie in frischem Wasser mindestens 30 Minuten, auch wenn sie früher weich sind. Aus der Dose sind sie essfertig.
+
+Based on: <0>{}</0>, <1>{}</1>.
+Gebaseerd op: <0>{}</0>, <1>{}</1>.
+Beruht auf: <0>{}</0>, <1>{}</1>.
+
+Based on: <0>{}</0>, <1>{}</1>, <2>{}</2>.
+Gebaseerd op: <0>{}</0>, <1>{}</1>, <2>{}</2>.
+Beruht auf: <0>{}</0>, <1>{}</1>, <2>{}</2>.
+
+Based on: <0>{}</0>.
+Gebaseerd op: <0>{}</0>.
+Beruht auf: <0>{}</0>.
+
+Iodine is easy to miss. Look for salt or plant drinks with added iodine, or ask a pharmacist about a supplement. Go easy on seaweed: kelp and other brown kinds at most once a week, because they hold far too much.
+Jodium mis je makkelijk. Zoek zout of plantaardige drinks met toegevoegd jodium, of vraag een apotheker naar een supplement. Wees zuinig met zeewier: kelp en andere bruine soorten hooguit één keer per week, want daar zit veel te veel in.
+Jod fehlt leicht. Achte auf Salz oder Pflanzendrinks mit Jodzusatz, oder frag in der Apotheke nach einem Präparat. Vorsicht mit Algen: Kelp und andere braune Sorten höchstens einmal pro Woche, weil sie viel zu viel enthalten.
+
+Your muscles. In a Dutch study, people over 65 who put together their own vegan menu for twelve weeks ate much less protein, and lost muscle. Those who also did strength training lost less, but still some.
+Op je spieren. In een Nederlands onderzoek aten 65-plussers die twaalf weken zelf hun veganistische menu samenstelden veel minder eiwit, en ze verloren spier. Wie ook krachttraining deed, verloor minder, maar nog steeds wat.
+Auf deine Muskeln. In einer niederländischen Studie aßen Menschen über 65, die zwölf Wochen lang selbst vegan planten, viel weniger Eiweiß und verloren Muskeln. Wer auch Krafttraining machte, verlor weniger, aber immer noch etwas.
+
+Pregnant? Then the Dutch nutrition centre says: at most three small glasses of soy drink a day, and tofu, tempeh or soybeans at most twice a week.
+Zwanger? Dan zegt het Voedingscentrum: hooguit drie kleine glazen sojadrink per dag, en tofu, tempé of sojabonen hooguit twee keer per week.
+Schwanger? Dann rät das niederländische Ernährungszentrum: höchstens drei kleine Gläser Sojadrink am Tag, und Tofu, Tempeh oder Sojabohnen höchstens zweimal pro Woche.
+
+Where this comes from
+Waar dit vandaan komt
+Woher das kommt
+
+Every source, and what we wrote ourselves
+Elke bron, en wat we zelf schreven
+Jede Quelle, und was wir selbst geschrieben haben
+
+What we take from others gets their name. What has no name next to it, we wrote ourselves.
+Bij wat we van anderen halen, staat hun naam. Staat er geen naam bij, dan schreven we het zelf.
+Bei allem, was wir von anderen nehmen, steht ihr Name. Steht kein Name dabei, haben wir es selbst geschrieben.
+
+Written by us, with AI help
+Door ons geschreven, met hulp van AI
+Von uns geschrieben, mit KI-Hilfe
+
+Recipes, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Recepten, de gerechten van over de hele wereld en waar ze vandaan komen, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en nog niemand heeft alles nagekeken. Zie ze als een begin.
+Rezepte, die Gerichte aus aller Welt und ihre Herkunft, Zutaten, Kochzeiten, Saisons, Aufbewahren, Anbauen, Sätze und Übersetzungen. Sie stammen aus Allgemeinwissen, nicht aus einer Quelle, die wir nennen können, und noch hat niemand alles geprüft. Nimm sie als Anfang.
+
+From others, free to share
+Van anderen, vrij te delen
+Von anderen, frei zu teilen
+
+What we looked up
+Wat we opzochten
+Was wir nachgeschlagen haben
+
+Facts about food, animals and the earth
+Feiten over eten, dieren en de aarde
+Fakten über Essen, Tiere und die Erde
+
+Safe in the kitchen, and on the label
+Veilig in de keuken, en op het etiket
+Sicher in der Küche und auf dem Etikett
+
+Plans for change
+Plannen voor verandering
+Pläne für Veränderung
+
+Rules and laws
+Regels en wetten
+Regeln und Gesetze
+
+We read the source before we use it, and say it in our own words.
+We lezen de bron voor we hem gebruiken, en zeggen het in eigen woorden.
+Wir lesen die Quelle, bevor wir sie nutzen, und sagen es in eigenen Worten.
+
+We also show what doesn't suit us.
+We laten ook zien wat ons niet uitkomt.
+Wir zeigen auch, was uns nicht passt.
+
+We copy no recipes, texts or photos that aren't free to share.
+We nemen geen recepten, teksten of foto's over die niet vrij te delen zijn.
+Wir übernehmen keine Rezepte, Texte oder Fotos, die nicht frei geteilt werden dürfen.
+
+A computer checks every week if the links still work.
+Een computer kijkt elke week of de links nog werken.
+Ein Computer prüft jede Woche, ob die Links noch gehen.
+
+Is something wrong, or is a name missing?
+Klopt er iets niet, of ontbreekt er een naam?
+Stimmt etwas nicht, oder fehlt ein Name?
+
+Tell us. We put it right, and we thank you by name if you like.
+Vertel het ons. We zetten het recht, en bedanken je met naam als je dat wilt.
+Sag es uns. Wir stellen es richtig und danken dir mit Namen, wenn du magst.
+
+The free recipe library: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
+De vrije receptenbibliotheek: <0>Wikibooks Cookbook</0>, door de vrijwilligers, <1>CC BY-SA 4.0</1>
+Die freie Rezeptsammlung: <0>Wikibooks Cookbook</0>, von den Freiwilligen dort, <1>CC BY-SA 4.0</1>
+
+Places to eat: © <0>OpenStreetMap contributors</0>, ODbL
+Plekken om te eten: © <0>OpenStreetMap-bijdragers</0>, ODbL
+Orte zum Essen: © <0>OpenStreetMap-Mitwirkende</0>, ODbL
+
+The letters: Bricolage Grotesque and Figtree, SIL Open Font License 1.1
+De letters: Bricolage Grotesque en Figtree, SIL Open Font License 1.1
+Die Schriften: Bricolage Grotesque und Figtree, SIL Open Font License 1.1
 `;

@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **238 done, 99 an AI tool can do, 74 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **245 done, 101 an AI tool can do, 74 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -503,4 +503,16 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 406. **Person:** A botanist or experienced forager checks the wild plants, before release
 - [ ] 407. **Person:** A lawyer reads the page on allergies and safety
 - [ ] 408. Wild plants for other parts of the world, each with someone who lives there
+
+## Added in version 0.37.0
+
+- [x] 409. Where this comes from: every source on one page, and what we wrote ourselves with AI help
+- [x] 410. A test that fails when a link is used as a source without being on that page
+- [x] 411. Each wild plant has its own sources
+- [x] 412. Fresh green beans always cook for ten minutes or more, after the advice of European food safety authorities. Seven times were too short
+- [x] 413. Dried beans: throw the soaking water away and boil for 30 minutes
+- [x] 414. Five additives that can come from animals were missing on the label reader
+- [x] 415. Health answers corrected: soy when pregnant, seaweed, and people over 65
+- [ ] 416. Find sources for seasons, storing and cooking times, one shelf at a time
+- [ ] 417. Name where each world dish comes from, checked by someone who grew up with it
 

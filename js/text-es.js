@@ -12626,4 +12626,85 @@ Esto merece atención. En un gran estudio británico, las personas veganas se ro
 
 A large American cancer institute says that soy foods are safe, also after breast cancer.
 Un gran instituto estadounidense contra el cáncer dice que la soja es segura, también después de un cáncer de mama.
+
+The time is for dried beans that soaked overnight. Throw that water away. Boil them in fresh water for at least 30 minutes, also when they are soft sooner. From a tin they are ready to eat.
+El tiempo es para alubias secas remojadas toda la noche. Tira esa agua. Hiérvelas en agua limpia al menos 30 minutos, aunque estén blandas antes. Las de lata están listas para comer.
+
+Based on: <0>{}</0>, <1>{}</1>.
+Basado en: <0>{}</0>, <1>{}</1>.
+
+Based on: <0>{}</0>, <1>{}</1>, <2>{}</2>.
+Basado en: <0>{}</0>, <1>{}</1>, <2>{}</2>.
+
+Based on: <0>{}</0>.
+Basado en: <0>{}</0>.
+
+Iodine is easy to miss. Look for salt or plant drinks with added iodine, or ask a pharmacist about a supplement. Go easy on seaweed: kelp and other brown kinds at most once a week, because they hold far too much.
+Es fácil quedarse corto de yodo. Busca sal o bebidas vegetales con yodo añadido, o pregunta en la farmacia por un suplemento. Ojo con las algas: kelp y otras algas pardas, como mucho una vez por semana, porque tienen demasiado.
+
+Your muscles. In a Dutch study, people over 65 who put together their own vegan menu for twelve weeks ate much less protein, and lost muscle. Those who also did strength training lost less, but still some.
+Los músculos. En un estudio neerlandés, personas de más de 65 años que se hicieron su propio menú vegano durante doce semanas comieron mucha menos proteína y perdieron músculo. Quienes además entrenaron fuerza perdieron menos, pero algo perdieron.
+
+Pregnant? Then the Dutch nutrition centre says: at most three small glasses of soy drink a day, and tofu, tempeh or soybeans at most twice a week.
+¿Embarazo? El centro de nutrición neerlandés dice: como mucho tres vasos pequeños de bebida de soja al día, y tofu, tempeh o soja en grano dos veces por semana como máximo.
+
+Where this comes from
+De dónde sale esto
+
+Every source, and what we wrote ourselves
+Cada fuente, y lo que escribimos nosotros
+
+What we take from others gets their name. What has no name next to it, we wrote ourselves.
+Lo que tomamos de otros lleva su nombre. Lo que no lleva nombre lo escribimos nosotros.
+
+Written by us, with AI help
+Escrito por nosotros, con ayuda de IA
+
+Recipes, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Recetas, los platos del mundo y su origen, ingredientes, tiempos de cocción, temporadas, conservación, cultivo, frases y traducciones. Salen del conocimiento general, no de una fuente que podamos nombrar, y nadie lo ha revisado todo aún. Tómalos como un comienzo.
+
+From others, free to share
+De otros, libre para compartir
+
+What we looked up
+Lo que buscamos
+
+Facts about food, animals and the earth
+Datos sobre comida, animales y la tierra
+
+Safe in the kitchen, and on the label
+Seguridad en la cocina y en la etiqueta
+
+Plans for change
+Planes para el cambio
+
+Rules and laws
+Normas y leyes
+
+We read the source before we use it, and say it in our own words.
+Leemos la fuente antes de usarla, y lo decimos con nuestras palabras.
+
+We also show what doesn't suit us.
+También mostramos lo que no nos conviene.
+
+We copy no recipes, texts or photos that aren't free to share.
+No copiamos recetas, textos ni fotos que no se puedan compartir libremente.
+
+A computer checks every week if the links still work.
+Un ordenador comprueba cada semana si los enlaces funcionan.
+
+Is something wrong, or is a name missing?
+¿Hay algo mal, o falta un nombre?
+
+Tell us. We put it right, and we thank you by name if you like.
+Dínoslo. Lo corregimos, y te damos las gracias con tu nombre si quieres.
+
+The free recipe library: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
+La biblioteca libre de recetas: <0>Wikibooks Cookbook</0>, de sus voluntarios, <1>CC BY-SA 4.0</1>
+
+Places to eat: © <0>OpenStreetMap contributors</0>, ODbL
+Sitios para comer: © <0>colaboradores de OpenStreetMap</0>, ODbL
+
+The letters: Bricolage Grotesque and Figtree, SIL Open Font License 1.1
+Las letras: Bricolage Grotesque y Figtree, SIL Open Font License 1.1
 `;

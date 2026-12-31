@@ -5,6 +5,11 @@ import { COOKED, WILD, recipeOf } from '../js/world-cook.js';
 import { PORTIONS, PROTEIN, filling } from '../js/health.js';
 import { GUIDE, findAnswers } from '../js/guide.js';
 import { food } from '../js/food.js';
+import { readFileSync, readdirSync } from 'node:fs';
+import { ALL_SOURCES } from '../js/sources.js';
+import { BEANS } from '../js/facts.js';
+import { linksIn } from '../tools/check-links.mjs';
+import { PLANT_SOURCES } from '../js/wild.js';
 
 const whole = (r, id) => assert.ok(r.length === 3 && r.every((x) => x.trim()) && r.es.trim() && r.fr.trim(), id);
 test('every wild plant says how to know it and what looks like it, in every language', () => {
@@ -26,4 +31,12 @@ test('health answers have a source and say what is against us too', () => {
   const top = (q) => findAnswers(q)[0]?.id; for (const [q, id] of [['is vegan food healthy', 'healthy'], ['build muscle', 'sport'], ['soy hormones', 'soy'], ['my grandmother is old', 'older'], ['are fake meat burgers ok', 'substitutes'], ['my mother is worried', 'worried']]) assert.equal(top(q), id, q);
   const say = (id) => GUIDE.find((g) => g.id === id).a.join(' '); assert.match(say('healthy'), /stroke/); assert.match(say('older'), /lost muscle/); assert.match(say('calcium'), /broke bones more often/); assert.match(say('healthy'), /B12/);
   for (const [id, g, n] of PORTIONS) { assert.ok(food(id), id); assert.ok(n > 0 && n < g / 3); } for (const id of PROTEIN) assert.ok(food(id), id); assert.ok([...COOKED.values()].filter(filling).length > 60);
+});
+test('every link in the app is a named source, or a place to go', () => {
+  const goes = /^https:\/\/(github\.com|creativecommons\.org|www\.openstreetmap\.org|www\.happycow\.net|world\.openfoodfacts\.org|veganuary\.com|www\.vegansociety\.com|www\.tweedekamer\.nl|www\.bundestag\.de|www\.europarl\.europa\.eu)\//;
+  const dir = new URL('../js/', import.meta.url), used = readdirSync(dir).filter((f) => f.endsWith('.js')).flatMap((f) => linksIn(readFileSync(new URL(f, dir), 'utf8')));
+  assert.deepEqual([...new Set(used)].filter((u) => !goes.test(u) && !ALL_SOURCES.has(u)), []); for (const p of PLANTS) assert.ok(PLANT_SOURCES[p.id]?.length, p.id);
+});
+test('fresh green beans always cook for ten minutes or more', () => {
+  for (const c of [...COOKED.values(), ...WILD.values()]) for (const f of c.foods.filter((x) => x.id === 'green-beans' && BEANS.has(x.id))) { let min = 0, inPan = false; for (const s of c.steps) { if (s.who.includes(f) && 'BSfbodPO'.includes(s.k)) min += s.n; else if (s.who.includes(f) && s.k === 'a') inPan = true; else if (inPan && 'mlB'.includes(s.k)) min += s.n; } assert.ok(min >= 10, `${c.id}: ${min} minutes`); }
 });

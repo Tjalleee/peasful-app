@@ -2,14 +2,18 @@
 // E numbers: number|name in English|Dutch|German|a: from animals, m: can be from animals or plants.
 export const ENUMBERS = `
 120|cochineal, carmine|cochenille, karmijn|Cochenille, Karmin|a
+304|ascorbyl palmitate|ascorbylpalmitaat|Ascorbylpalmitat|m
 322|lecithin, sometimes from egg|lecithine, soms uit ei|Lecithin, manchmal aus Ei|m
 422|glycerol|glycerol|Glycerin|m
+431|polyoxyethylene stearate|polyoxyethyleenstearaat|Polyoxyethylenstearat|m
 432|polysorbate 20|polysorbaat 20|Polysorbat 20|m
 433|polysorbate 80|polysorbaat 80|Polysorbat 80|m
 434|polysorbate 40|polysorbaat 40|Polysorbat 40|m
 435|polysorbate 60|polysorbaat 60|Polysorbat 60|m
 436|polysorbate 65|polysorbaat 65|Polysorbat 65|m
 441|gelatine|gelatine|Gelatine|a
+442|ammonium phosphatides|ammoniumfosfatiden|Ammoniumphosphatide|m
+445|glycerol esters of wood rosin|glycerolesters van houthars|Glycerinester aus Wurzelharz|m
 470|salts of fatty acids|zouten van vetzuren|Salze von Speisefettsäuren|m
 471|mono- and diglycerides|mono- en diglyceriden|Mono- und Diglyceride|m
 472|esters of mono- and diglycerides|esters van mono- en diglyceriden|Ester von Mono- und Diglyceriden|m
@@ -42,6 +46,7 @@ export const ENUMBERS = `
 921|cystine, sometimes from feathers|cystine, soms uit veren|Cystin, manchmal aus Federn|m
 966|lactitol, from milk sugar|lactitol, uit melksuiker|Lactit, aus Milchzucker|a
 1105|lysozyme, from egg|lysozym, uit ei|Lysozym, aus Ei|a
+1518|glyceryl triacetate|glyceryltriacetaat|Glycerintriacetat|m
 `;
 // Words on packets that hide something animal: words as they are printed|what it is in English|Dutch|German|a or m
 export const HIDDEN = `

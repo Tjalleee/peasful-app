@@ -76,7 +76,7 @@ nl-bruine-bonen-met-appel|25|m|pinto-beans 1tin,apple 1,onion 2,maple-syrup 1T,m
 no-lefse|50|b|potato 400g,flour 120g,sunflower-oil 1T,brown-sugar 1T,cinnamon 1t|B1:20 q1 C:20 k123:3 R Q:2 z45
 pl-pierogi-z-kapusta-i-grzybami|90|m|flour 250g,sauerkraut 250g,mushroom 200g,onion 1,sunflower-oil 2T,black-pepper 1t|k1:8 r:20 h234 f4:8 b3:8 a26 m:5 R F2 B:4 T
 pl-barszcz|60|s|beetroot 4,carrot 1,garlic 2,marjoram 1T,bay-leaf 1,vinegar 1T,vegetable-stock 1000ml|g12 a12357 m:35 a46 T
-pt-peixinhos-da-horta|25|k|green-beans 250g,flour 120g,baking-powder 1t,sunflower-oil 200ml,lemon 1|B1:4 x23 w:180 N y12 d1:4 v5
+pt-peixinhos-da-horta|25|k|green-beans 250g,flour 120g,baking-powder 1t,sunflower-oil 200ml,lemon 1|B1:10 x23 w:180 N y12 d1:4 v5
 pt-caldo-verde|40|s|potato 500g,onion 1,garlic 2,kale 200g,olive-oil 3T,smoked-paprika 1t|c1 h23 s4 f23:6 a1 w:900 m:20 u1 a46 m:6 J5 T
 pt-arroz-de-tomate|35|r|rice 150g,tomato 4,onion 1,garlic 2,olive-oil 3T,bay-leaf 1|c2 h34 f34:6 a26 m:8 a1 w:450 l1:16 J5 T
 pt-migas|25|m|bread 250g,garlic 3,kale 200g,black-eyed-beans 1tin,olive-oil 4T,smoked-paprika 1t|c1 s23 D4 f2:1 a3 f3:5 a14 w:100 i6 J5 T
@@ -190,12 +190,12 @@ cn-congee|50|s|rice 100g,ginger 1T,spring-onion 3,peanut 1h,soy-sauce 1T,sesame-
 cn-cong-you-bing|50|b|flour 220g,spring-onion 5,sesame-oil 1T,sunflower-oil 3T,soy-sauce 1T|k1:8 r:25 h2 R z23 W1 R b:6 v5
 cn-hong-shao-qie-zi|35|m|aubergine 2,garlic 4,ginger 1T,soy-sauce 2T,brown-sugar 1t,rice-vinegar 1T,spring-onion 2,sunflower-oil 5T,rice 150g|L9:16 c1 h237 b1:12 f23:1 a456 w:100 m:8 z7 T v9
 cn-suan-la-tu-dou-si|20|d|potato 400g,rice-vinegar 2T,chilli 1,garlic 2,soy-sauce 1T,spring-onion 1,sunflower-oil 3T|g1 A1 h346 f34:1 b1:5 a25 z6 T
-id-gado-gado|40|l|firm-tofu 200g,potato 300g,green-beans 150g,bean-sprouts 100g,cucumber 0.5,peanut-butter 5T,soy-sauce 2T,lime 1,chilli 0.5|c12 s5 B2:15 B3:6 B4:1 b1:8 h9 x6789 w:80 N Y12345 J6 T
+id-gado-gado|40|l|firm-tofu 200g,potato 300g,green-beans 150g,bean-sprouts 100g,cucumber 0.5,peanut-butter 5T,soy-sauce 2T,lime 1,chilli 0.5|c12 s5 B2:15 B3:10 B4:1 b1:8 h9 x6789 w:80 N Y12345 J6 T
 id-tempe-orek|25|m|tempeh 250g,soy-sauce 3T,brown-sugar 1T,chilli 1,garlic 2,ginger 1t,sunflower-oil 5T,rice 150g|L8:16 c1 s456 d1:8 f456:1 a231 w:50 m:4 T v8
 id-sayur-lodeh|35|s|coconut-milk 1tin,green-beans 100g,aubergine 1,white-cabbage 150g,tempeh 150g,garlic 2,turmeric 1t,lemongrass 1,chilli 0.5|c2345 h69 f69:2 i7 a18 w:300 a235 m:12 a4 m:6 T
-id-pecel|25|l|spinach 200g,bean-sprouts 100g,green-beans 150g,peanut-butter 5T,chilli 0.5,tamarind 1t,brown-sugar 1T,garlic 1,rice 150g|L9:16 B3:6 B12:1 h58 x45678 w:100 N J4 T v9
+id-pecel|25|l|spinach 200g,bean-sprouts 100g,green-beans 150g,peanut-butter 5T,chilli 0.5,tamarind 1t,brown-sugar 1T,garlic 1,rice 150g|L9:16 B3:10 B12:1 h58 x45678 w:100 N J4 T v9
 jp-agedashi-tofu|25|k|firm-tofu 300g,cornstarch 4T,soy-sauce 2T,daikon 80g,ginger 1t,spring-onion 1,sunflower-oil 150ml,kombu 1s|w:250 a8 m:8 a3 A1 c1 y12 d1:6 g45 h6 z456 v3
-jp-shojin-ryori|40|s|firm-tofu 200g,shiitake 150g,pumpkin 300g,green-beans 100g,soy-sauce 2T,sesame 2T,brown-sugar 1t,rice 150g|L8:16 c123 a235 w:400 a17 m:15 a4 m:5 t6:2 z6 T v8
+jp-shojin-ryori|40|s|firm-tofu 200g,shiitake 150g,pumpkin 300g,green-beans 100g,soy-sauce 2T,sesame 2T,brown-sugar 1t,rice 150g|L8:16 c123 a235 w:400 a17 m:15 a4 m:10 t6:2 z6 T v8
 jp-nasu-dengaku|40|o|aubergine 2,miso 3T,maple-syrup 1T,rice-vinegar 1t,sesame 1T,sunflower-oil 3T,rice 150g|L7:16 c1 J6 o1:25 x234 J2 o1:5 z5 v7
 jp-kappa-maki|40|k|sushi-rice 160g,rice-vinegar 2T,brown-sugar 1t,nori 4,cucumber 0.5,soy-sauce 2T,wasabi 0.5t|w:220 l1:15 x123 r:10 s5 W154 v67
 jp-zaru-soba|15|n|soba 200g,soy-sauce 3T,rice-vinegar 1T,maple-syrup 1t,nori 1,wasabi 0.5t,spring-onion 1,sesame 1T|B1:5 U1 x234 w:60 h7 s5 z578 v26
@@ -206,12 +206,12 @@ kr-bibimbap|40|r|rice 160g,spinach 150g,carrot 1,bean-sprouts 100g,shiitake 100g
 kr-kongguksu|30|n|spaghetti 180g,soy-drink 500ml,silken-tofu 200g,peanut-butter 1T,cucumber 0.5,sesame 1T,tomato 1|u2346 C:20 B1:9 U1 s57 J2 z57 T
 kr-japchae|30|n|rice-noodles 160g,spinach 150g,shiitake 100g,carrot 1,onion 0.5,soy-sauce 3T,brown-sugar 1T,sesame-oil 2T,sesame 1T|K1:10 s345 B2:1 b345:6 a126 a78 b1:3 z9 T
 kr-tteokbokki-without-fish-cake|25|m|gnocchi 400g,white-cabbage 150g,sriracha 2T,soy-sauce 1T,brown-sugar 1T,garlic 2,spring-onion 2,sesame 1T|c2 h67 x3456 w:350 a2 m:6 a1 m:5 z78 T
-la-tam-mak-hoong-without-fish-sauce|20|l|papaya 1,tomato 2,green-beans 80g,lime 1,chilli 0.5,garlic 1,soy-sauce 1T,brown-sugar 1t|B3:4 g1 c2 h56 x123568 J47 T
+la-tam-mak-hoong-without-fish-sauce|20|l|papaya 1,tomato 2,green-beans 80g,lime 1,chilli 0.5,garlic 1,soy-sauce 1T,brown-sugar 1t|B3:10 g1 c2 h56 x123568 J47 T
 mm-tohu-thoke|50|l|chickpea-flour 120g,turmeric 0.25t,tamarind 1T,chilli 0.5,coriander 1h,red-onion 0.5,peanut 1h,soy-sauce 1T,lime 1|x12 w:480 N n1 m:10 X C:30 c1 s6 h45 x1346 J89 z57 T
 mn-mushroom-khuushuur|65|k|flour 220g,mushroom 250g,white-cabbage 150g,onion 1,garlic 2,caraway 0.5t,sunflower-oil 150ml|k1:8 r:25 h2345 b24:8 a356 f3:5 R F2 d:6 T
 my-rojak-without-shrimp-paste|20|l|pineapple 0.25,cucumber 0.5,apple 1,bean-sprouts 80g,tamarind 1T,peanut 50g,brown-sugar 1T,soy-sauce 1T,chilli 0.5|B4:1 c123 h69 x5789 x1234 J5 z6 T
 ph-ginataang-langka|40|s|jackfruit 1tin,coconut-milk 1tin,ginger 1T,garlic 3,onion 1,spinach 150g,chilli 0.5,rice 150g|L8:16 D1 h3457 f345:6 a127 m:18 a6 m:3 T v8
-th-som-tam-jay|20|l|papaya 1,lime 1,chilli 0.5,peanut 50g,tomato 2,green-beans 80g,garlic 1,soy-sauce 1T,brown-sugar 1t|B6:4 g1 c5 h347 x135679 J28 z4 T
+th-som-tam-jay|20|l|papaya 1,lime 1,chilli 0.5,peanut 50g,tomato 2,green-beans 80g,garlic 1,soy-sauce 1T,brown-sugar 1t|B6:10 g1 c5 h347 x135679 J28 z4 T
 th-pad-pak-ruam|25|m|broccoli 200g,carrot 1,mushroom 150g,mangetout 100g,garlic 4,soy-sauce 2T,cornstarch 1t,brown-sugar 1t,rice 150g|L9:16 c13 s2 h5 b123:5 a45 b4:2 x678 w:60 n1 T v9
 th-khao-niao-mamuang|35|w|sushi-rice 150g,coconut-milk 250ml,brown-sugar 3T,mango 1,sesame 1t|w:200 l1:15 a23 r:10 c4 z45
 th-pad-thai-jay|30|n|rice-noodles 160g,firm-tofu 200g,tamarind 2T,soy-sauce 2T,brown-sugar 1T,garlic 2,bean-sprouts 100g,peanut 40g,lime 1|K1:10 A2 c2 h68 x345 b2:7 f6:1 a13 b1:3 a7 b7:1 z8 J9 T
@@ -231,7 +231,7 @@ co-patacones|25|k|plantain 2,garlic 1,lime 1,sunflower-oil 200ml,avocado 1|s1 d1
 cr-gallo-pinto|25|r|rice 150g,black-beans 1tin,onion 1,red-pepper 1,garlic 2,cumin 0.5t,coriander 1h,sunflower-oil 2T|L1:16 h3457 D2 f345:7 i6 a2 w:60 m:3 a1 b1:4 z7 T
 cu-moros-y-cristianos|40|r|black-beans 1tin,rice 170g,onion 1,red-pepper 1,garlic 3,cumin 1t,oregano 1t,bay-leaf 1,olive-oil 3T|h345 D1 f345:8 i67 a218 w:350 l2:18 T
 ec-llapingachos-without-cheese|45|m|potato 600g,onion 0.5,paprika 1t,cornstarch 1T,peanut-butter 4T,tomato 1,sunflower-oil 3T|B1:20 q1 h2 f2:6 i3 x124 P:5 x5 w:100 N m5:3 c6 v56 T
-gt-pepian-with-vegetables|50|s|pumpkin-seeds 60g,sesame 2T,tomato 4,potato 300g,green-beans 150g,carrot 1,chilli 0.5,cinnamon 0.5t,garlic 2|t12:4 o379:20 u123789 c456 a1 w:400 a46 m:15 a5 m:8 T
+gt-pepian-with-vegetables|50|s|pumpkin-seeds 60g,sesame 2T,tomato 4,potato 300g,green-beans 150g,carrot 1,chilli 0.5,cinnamon 0.5t,garlic 2|t12:4 o379:20 u123789 c456 a1 w:400 a46 m:15 a5 m:10 T
 ht-diri-ak-djon-djon|45|r|rice 180g,porcini 20g,peas 100g,thyme 1t,onion 1,garlic 2,clove 1,sunflower-oil 2T|w:400 K2:15 h256 f56:6 a21473 l1:18 T
 jm-ital-stew|45|s|coconut-milk 1tin,pumpkin 300g,kidney-beans 1tin,sweet-potato 1,onion 1,garlic 2,thyme 1t,allspice 0.5t,spinach 150g|c24 h56 D3 f56:8 i78 a124 w:200 m:20 a39 m:5 T
 jm-rice-and-peas|35|r|rice 180g,kidney-beans 1tin,coconut-milk 200ml,spring-onion 3,thyme 1t,allspice 0.5t,garlic 2|h47 D2 a1234567 w:180 l1:18 r:5 T

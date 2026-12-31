@@ -53,7 +53,7 @@ chicory|vvwn|bc|rfog||endive,rocket,fennel|f10 o25 g6|p130 c90 s130|h
 fennel|vvwb|wgc|rfobg||celery,leek,kohlrabi|f12 o30 b12|p250 c90 s150|c
 asparagus|vvgb|g|rbsfog||green-beans,broccoli,mangetout|b5 s6 f6 o14 g6|p20 c135 s200|g
 artichoke|vvgc|be|bso||jerusalem-artichoke,fennel|b35 s40|p300 s300|h
-green-beans|vvgb|gc|bsf||mangetout,broad-beans,asparagus|b7 s8 f8|c110 s150|g
+green-beans|vvgb|gc|bsf||mangetout,broad-beans,asparagus|b10 s12 f12|c110 s150|g
 peas|vvgb|wg|rbsfp||edamame,broad-beans,mangetout|b3 s4 f3|c145 s100|i
 mangetout|vvgb|wc|rfsb||peas,green-beans|f3 b2 s3|c65 s100|g
 broad-beans|vmgb|e|bsp||peas,butter-beans,edamame|b5|c150 s120|a

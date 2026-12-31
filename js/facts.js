@@ -12,6 +12,8 @@ export const COLOURS = [['g', 'Green'], ['r', 'Red'], ['o', 'Orange'], ['y', 'Ye
 export const LEAVE = [['nuts', 'No nuts'], ['soy', 'No soy'], ['gluten', 'No gluten'], ['sesame', 'No sesame'], ['mustard', 'No mustard'], ['celery', 'No celery'], ['lupin', 'No lupin'], ['sulphites', 'No sulphites']];
 // Never eat these raw. Most dried beans, green beans, cassava, yam and elderberries can make people ill when they are not cooked well.
 export const COOK_WELL = new Set(['kidney-beans', 'white-beans', 'black-beans', 'pinto-beans', 'butter-beans', 'green-beans', 'cassava', 'yam', 'elderberry']);
+// Beans with the lectin that official advice warns about.
+export const BEANS = new Set(['kidney-beans', 'white-beans', 'black-beans', 'pinto-beans', 'butter-beans', 'green-beans']);
 export const SOAKED = new Set(['chickpeas', 'white-beans', 'black-beans', 'kidney-beans', 'pinto-beans', 'butter-beans', 'black-eyed-beans']);
 // Most kitchens have these, so they never count as missing.
 export const BASIC = new Set(['olive-oil', 'sunflower-oil', 'black-pepper', 'vinegar', 'garlic', 'onion', 'flour', 'vegetable-stock', 'cumin', 'paprika', 'cinnamon', 'oregano', 'thyme', 'mustard', 'soy-sauce', 'turmeric']);

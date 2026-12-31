@@ -12626,4 +12626,85 @@ Cela mérite l'attention. Dans une grande étude britannique, les véganes se ca
 
 A large American cancer institute says that soy foods are safe, also after breast cancer.
 Un grand institut américain contre le cancer dit que le soja est sans danger, même après un cancer du sein.
+
+The time is for dried beans that soaked overnight. Throw that water away. Boil them in fresh water for at least 30 minutes, also when they are soft sooner. From a tin they are ready to eat.
+Le temps vaut pour des haricots secs trempés toute la nuit. Jette cette eau. Fais-les bouillir dans de l'eau propre au moins 30 minutes, même s'ils sont tendres avant. En boîte, ils sont prêts à manger.
+
+Based on: <0>{}</0>, <1>{}</1>.
+D'après : <0>{}</0>, <1>{}</1>.
+
+Based on: <0>{}</0>, <1>{}</1>, <2>{}</2>.
+D'après : <0>{}</0>, <1>{}</1>, <2>{}</2>.
+
+Based on: <0>{}</0>.
+D'après : <0>{}</0>.
+
+Iodine is easy to miss. Look for salt or plant drinks with added iodine, or ask a pharmacist about a supplement. Go easy on seaweed: kelp and other brown kinds at most once a week, because they hold far too much.
+On manque facilement d'iode. Cherche du sel ou des boissons végétales enrichis, ou demande un complément en pharmacie. Doucement avec les algues : le kelp et les autres algues brunes au plus une fois par semaine, car elles en contiennent beaucoup trop.
+
+Your muscles. In a Dutch study, people over 65 who put together their own vegan menu for twelve weeks ate much less protein, and lost muscle. Those who also did strength training lost less, but still some.
+À tes muscles. Dans une étude néerlandaise, des personnes de plus de 65 ans qui composaient elles-mêmes leur menu végane pendant douze semaines mangeaient bien moins de protéines, et ont perdu du muscle. Celles qui faisaient aussi de la musculation en ont perdu moins, mais un peu quand même.
+
+Pregnant? Then the Dutch nutrition centre says: at most three small glasses of soy drink a day, and tofu, tempeh or soybeans at most twice a week.
+Enceinte ? Le centre de nutrition néerlandais dit : au plus trois petits verres de boisson au soja par jour, et tofu, tempeh ou graines de soja au plus deux fois par semaine.
+
+Where this comes from
+D'où ça vient
+
+Every source, and what we wrote ourselves
+Chaque source, et ce que nous avons écrit nous-mêmes
+
+What we take from others gets their name. What has no name next to it, we wrote ourselves.
+Ce que nous prenons aux autres porte leur nom. Ce qui n'a pas de nom, nous l'avons écrit nous-mêmes.
+
+Written by us, with AI help
+Écrit par nous, avec l'aide d'une IA
+
+Recipes, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
+Recettes, plats du monde et leur origine, ingrédients, temps de cuisson, saisons, conservation, culture, phrases et traductions. Cela vient de connaissances générales, pas d'une source que nous pouvons nommer, et personne n'a encore tout vérifié. Prends-les comme un début.
+
+From others, free to share
+Des autres, libre de partage
+
+What we looked up
+Ce que nous avons cherché
+
+Facts about food, animals and the earth
+Des faits sur la nourriture, les animaux et la terre
+
+Safe in the kitchen, and on the label
+La sécurité en cuisine et sur l'étiquette
+
+Plans for change
+Des plans pour changer
+
+Rules and laws
+Règles et lois
+
+We read the source before we use it, and say it in our own words.
+Nous lisons la source avant de l'utiliser, et le disons avec nos mots.
+
+We also show what doesn't suit us.
+Nous montrons aussi ce qui ne nous arrange pas.
+
+We copy no recipes, texts or photos that aren't free to share.
+Nous ne copions ni recettes, ni textes, ni photos qui ne sont pas libres de partage.
+
+A computer checks every week if the links still work.
+Un ordinateur vérifie chaque semaine si les liens marchent encore.
+
+Is something wrong, or is a name missing?
+Quelque chose est faux, ou un nom manque ?
+
+Tell us. We put it right, and we thank you by name if you like.
+Dis-le-nous. Nous corrigeons, et nous te remercions par ton nom si tu veux.
+
+The free recipe library: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
+La bibliothèque libre de recettes : <0>Wikibooks Cookbook</0>, par ses bénévoles, <1>CC BY-SA 4.0</1>
+
+Places to eat: © <0>OpenStreetMap contributors</0>, ODbL
+Où manger : © <0>contributeurs d'OpenStreetMap</0>, ODbL
+
+The letters: Bricolage Grotesque and Figtree, SIL Open Font License 1.1
+Les caractères : Bricolage Grotesque et Figtree, SIL Open Font License 1.1
 `;

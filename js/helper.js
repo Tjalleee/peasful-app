@@ -1,5 +1,5 @@
 // The working part of the food guide: a shopping list per shelf, meals from what you have, a meal builder, cooking times, measures and one search.
-import { ALL, COLOURS, COOK_WELL, FACT, LEAVE, SOAKED, TASTES, WAYS, addTo, balance, bestToBuy, buildMeal, byShelf, findFood, forPeople, mealsFrom, round, searchAll, swaps, toGrams } from './facts.js';
+import { ALL, COLOURS, BEANS, COOK_WELL, FACT, LEAVE, SOAKED, TASTES, WAYS, addTo, balance, bestToBuy, buildMeal, byShelf, findFood, forPeople, mealsFrom, round, searchAll, swaps, toGrams } from './facts.js';
 import { ALL_SHOP, IDEAS, MEAL_KINDS, SAUCE_KINDS, SHELVES, blocked, food, holds, slug } from './food.js';
 import { listAsText } from './planner.js';
 
@@ -7,6 +7,7 @@ import { inLang } from './words.js';
 const FREEZER = { y: 'Freezes well.', b: 'Boil it briefly before you freeze it.', c: 'Freeze it once it is cooked.', n: 'Better not in the freezer.' };
 const PICK = { a: 'Firm and smooth, without soft spots.', b: 'Heavy for its size.', c: 'Fresh leaves that stand up, not limp or yellow.', d: 'It gives a little when you press it softly.', e: 'It smells good at the stem.', f: 'Dry and hard, without sprouts.', g: 'The stems snap when you bend them.', h: 'Tight and closed.', i: 'A deep, even colour.', j: 'Small ones are the most tender.', k: 'Look under the box too, for mould or wet spots.' };
 const HOLD = { nuts: 'nuts or peanuts', soy: 'soy', gluten: 'gluten', sesame: 'sesame', mustard: 'mustard', celery: 'celery', lupin: 'lupin', sulphites: 'sulphites' };
+const BEAN_SOURCE = '<p class="small">Based on: <a href="https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa" target="_blank" rel="noreferrer" translate="no">EFSA</a>, <a href="https://www.fsai.ie/News-and-Alerts/Latest-News/FSAI-provides-precautionary-advice-on-uncooked-or" target="_blank" rel="noreferrer" translate="no">FSAI</a>.</p>';
 export const UNITS = [['piece', 'pieces'], ['cup', 'cups'], ['half', 'half cups'], ['quarter', 'quarter cups'], ['tbsp', 'tablespoons'], ['tsp', 'teaspoons'], ['oz', 'ounces'], ['lb', 'pounds'], ['person', 'people'], ['g', 'grams']];
 
 export function createHelper({ h, press, ui, lang, locale, tr, store, send, copy, toast, go, startTimer, clock, month, region, planItems, avoid, order }) {
@@ -21,7 +22,7 @@ export function createHelper({ h, press, ui, lang, locale, tr, store, send, copy
   const ask = (n) => `<div class="person"><p>${n === 1 ? '1 person' : `${n} people`}</p><div class="chips"><button class="chip" data-act="how-many" data-v="-1" aria-label="Fewer people">−</button><button class="chip" data-act="how-many" data-v="1" aria-label="More people">+</button></div></div>`;
   const mealRow = ({ m, missing, instead }) => `<section class="card"><p class="title" translate="no">${links(m.list)}</p>${instead.map(([f, s]) => `<p class="small">You have <span translate="no">${h(say(s.name))}</span>, so use that for <span translate="no">${h(say(f.name))}</span>.</p>`).join('')}<p class="small">${missing.length ? `You still need: <span translate="no">${h(missing.map((f) => say(f.name)).join(', '))}</span>` : 'You have everything'}</p><div class="chips">${missing.length ? `<button class="chip" data-act="buy" data-v="${missing.map((f) => f.id).join(' ')}">Put it on my list</button>` : ''}<button class="chip" data-act="send-meal" data-v="${m.id}">Send it</button></div></section>`;
   const mins = (f) => FACT.get(f.id).mins.map(([w, n]) => `<button class="chip" data-act="cook-timer" data-v="${f.id} ${n}" aria-label="${WAYS.find((x) => x[0] === w)[1]}, ${n} min">${WAYS.find((x) => x[0] === w)[1]}, ${n} min</button>`).join('');
-  const care = (f) => `${COOK_WELL.has(f.id) ? '<p class="alert"><b>Always cook this well.</b> Raw or half cooked it can make you ill.</p>' : ''}${SOAKED.has(f.id) ? '<p class="small">The time is for dried beans that soaked overnight in plenty of water. Let them boil hard for the first ten minutes, and check that they are soft. From a tin they are ready to eat.</p>' : ''}`;
+  const care = (f) => `${COOK_WELL.has(f.id) ? '<p class="alert"><b>Always cook this well.</b> Raw or half cooked it can make you ill.</p>' : ''}${BEANS.has(f.id) ? BEAN_SOURCE : ''}${SOAKED.has(f.id) ? '<p class="small">The time is for dried beans that soaked overnight. Throw that water away. Boil them in fresh water for at least 30 minutes, also when they are soft sooner. From a tin they are ready to eat.</p>' : ''}`;
 
   // More for the page of one ingredient.
   const card = (f) => {
