@@ -20,7 +20,7 @@ The Big Lunch|https://www.edenproject.com/mission/our-projects/the-big-lunch|pla
 Neighbours eat together outside, once a year, all on the same weekend.|Buren eten één keer per jaar samen buiten, allemaal in hetzelfde weekend.|Nachbarn essen einmal im Jahr zusammen draußen, alle am selben Wochenende.|Los vecinos comen juntos al aire libre una vez al año, todos el mismo fin de semana.|Des voisins mangent dehors ensemble une fois par an, tous le même week-end.
 One long table for the street, with a card at every dish.|Eén lange tafel voor de straat, met een kaartje bij elk gerecht.|Ein langer Tisch für die Straße, mit einer Karte an jedem Gericht.|Una mesa larga para la calle, con una tarjeta en cada plato.|Une longue table pour la rue, avec une carte à chaque plat.
 
-Plant-Based Universities|https://www.plantbaseduniversities.org/join|plan-campus
+Plant-Based Universities|https://www.plantbaseduniversities.org/|plan-campus
 Students talk with the kitchen for months, and then let everyone vote.|Studenten praten maandenlang met de keuken, en laten dan iedereen stemmen.|Studierende sprechen monatelang mit der Küche und lassen dann alle abstimmen.|Los estudiantes hablan meses con la cocina, y luego votan todos.|Des étudiants parlent des mois avec la cuisine, puis tout le monde vote.
 The steps for your own school, without shame for who eats differently.|De stappen voor je eigen school, zonder schaamte voor wie anders eet.|Die Schritte für deine Schule, ohne jemanden zu beschämen, der anders isst.|Los pasos para tu propia escuela, sin avergonzar a quien come distinto.|Les étapes pour ton école, sans faire honte à ceux qui mangent autrement.
 
