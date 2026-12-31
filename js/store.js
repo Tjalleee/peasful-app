@@ -26,7 +26,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), plus: cleanPlus(null), since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), plus: cleanPlus(null), read: {}, mute: [], draft: null, since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -95,6 +95,9 @@ export function clean(raw) {
   s.blocked = [...new Set((Array.isArray(r.blocked) ? r.blocked : []).filter(isId))].slice(0, 500);
   // Earlier versions kept points per idea, or three picks. Each of those is now simply one vote.
   const refs = (v) => { const seen = new Set(); return (Array.isArray(v) ? v : []).map((x) => ({ id: plain(x).id, name: text(plain(x).name, 100) })).filter((x) => isId(x.id) && x.name && !seen.has(x.id) && seen.add(x.id)).slice(0, 200); };
+  for (const [k, v] of Object.entries(plain(r.read)).slice(0, 500)) if (isId(k) && Number.isInteger(v) && v > 0) s.read[k] = v;
+  s.mute = [...new Set((Array.isArray(r.mute) ? r.mute : []).filter((x) => typeof x === 'string').map((x) => text(x, 40).toLowerCase()).filter((x) => x.length > 1))].slice(0, 50);
+  const dr = plain(r.draft); if (typeof dr.body === 'string' && (dr.body || dr.title)) s.draft = { kind: /^[a-z]{2,10}$/.test(dr.kind) ? dr.kind : 'talk', aud: ['friends', 'me', 'all'].includes(dr.aud) ? dr.aud : 'friends', title: text(dr.title, 100), body: dr.body.slice(0, 4000), tags: text(dr.tags, 120) };
   s.follows = refs(r.follows); s.keeps = refs(r.keeps);
   const B64 = /^[A-Za-z0-9+/]+=*$/, keys = (v) => Object.fromEntries(Object.entries(plain(v)).filter(([k, x]) => isId(k) && typeof x === 'string' && x.length === 44 && B64.test(x)).slice(-200));
   const pair = plain(r.pair), circle = plain(r.circle);

@@ -48,6 +48,17 @@ export function openDb(file = ':memory:') {
     CREATE INDEX IF NOT EXISTS guide_open ON guide(state, lang, created);
     CREATE INDEX IF NOT EXISTS guide_author ON guide(author, created);
     CREATE TABLE IF NOT EXISTS guidevotes(line TEXT NOT NULL REFERENCES guide(id) ON DELETE CASCADE, user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, ok INTEGER NOT NULL, PRIMARY KEY(line, user)) STRICT, WITHOUT ROWID;
+    -- Messages between two friends. The server only holds a locked parcel, and lets go of it on the day the writer chose.
+    CREATE TABLE IF NOT EXISTS mail(n INTEGER PRIMARY KEY AUTOINCREMENT, id TEXT UNIQUE NOT NULL, a TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, b TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, sealed TEXT NOT NULL, days INTEGER NOT NULL, created INTEGER NOT NULL, ends INTEGER NOT NULL) STRICT;
+    CREATE INDEX IF NOT EXISTS mail_a ON mail(a, n);
+    CREATE INDEX IF NOT EXISTS mail_b ON mail(b, n);
+    CREATE INDEX IF NOT EXISTS mail_ends ON mail(ends);
+    -- Questions to the team. Only the person who asks and the team can read them.
+    CREATE TABLE IF NOT EXISTS help(id TEXT PRIMARY KEY, user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, topic TEXT NOT NULL, ref TEXT NOT NULL, created INTEGER NOT NULL, changed INTEGER NOT NULL, done INTEGER NOT NULL DEFAULT 0, turn TEXT NOT NULL DEFAULT 'team') STRICT;
+    CREATE INDEX IF NOT EXISTS help_user ON help(user, changed);
+    CREATE INDEX IF NOT EXISTS help_open ON help(done, turn, changed);
+    CREATE TABLE IF NOT EXISTS helplines(n INTEGER PRIMARY KEY AUTOINCREMENT, ticket TEXT NOT NULL REFERENCES help(id) ON DELETE CASCADE, team INTEGER NOT NULL, body TEXT NOT NULL, created INTEGER NOT NULL) STRICT;
+    CREATE INDEX IF NOT EXISTS helplines_ticket ON helplines(ticket, n);
     CREATE TABLE IF NOT EXISTS fkeys(user TEXT PRIMARY KEY, pub TEXT NOT NULL, priv TEXT NOT NULL, actor TEXT NOT NULL, created INTEGER NOT NULL) STRICT;
     CREATE TABLE IF NOT EXISTS followers(user TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, actor TEXT NOT NULL, inbox TEXT NOT NULL, shared TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(user, actor)) STRICT, WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS likes(post TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE, actor TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(post, actor)) STRICT, WITHOUT ROWID;

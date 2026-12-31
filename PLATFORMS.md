@@ -31,3 +31,22 @@ The whole app is smaller than one photo. The free library opens recipes from Wik
 | Apple App Store | $99 a year | A real app around the web app. Apple refuses apps that are only a website, so this needs extra work |
 
 First we need a fixed web address, because the store versions are tied to it. A store version is mainly useful for being found.
+
+## F-Droid
+
+The AGPL fits: F-Droid takes free and open source apps, and also accepts openly licensed fonts and art. What F-Droid asks (read on 31 December 2026 in its [inclusion policy](https://f-droid.org/docs/Inclusion_Policy/)):
+
+- It builds the app itself from public code, with only open tools. So we need a small Android shell in this repository that shows the app from its own files. A shell that needs Google Chrome or Play Services won't do.
+- No Google Play Services, Firebase, ads or trackers. We have none.
+- Links for gifts have to be checked by the maker, for example with a line in this repository. There are separate fields for a gift page, Liberapay and Open Collective.
+
+Notifications there can't go through Google. Until there is another way, the calendar and the news screen do the work.
+
+## Gifts per place
+
+| Where | How | Status |
+|---|---|---|
+| Web app | A link to the gift page | Waits for a page |
+| F-Droid | The same link, and the fields in its listing | Waits for the Android version |
+| Google Play | Check the rules before we show a link | To find out |
+| Apple | No button until we are an approved nonprofit. `PLATFORM = 'ios'` in `js/config.js` hides it | Done |

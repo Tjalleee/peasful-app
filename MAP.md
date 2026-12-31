@@ -114,3 +114,55 @@ Read this with care. A description is what a maker says about their own app. A w
 ## What the map showed was missing
 
 Peasful had stories about 260 dishes from around the world, and only 39 recipes that you could cook. For an app about food that was the biggest gap. Version 0.33.0 therefore adds amounts, steps, times and a shopping list to 254 of those dishes.
+
+## Social apps, chat apps and good causes
+
+On the same day we also read the App Store descriptions of 93 private messengers, 160 social and forum apps, and 182 apps about charity and volunteering. The lists come from searching the store, so some apps in them don't quite belong. The numbers are the share of apps that mention something.
+
+| Function | Chat | Social | Good causes | Peasful |
+|---|---|---|---|---|
+| Disappearing messages | 33% | 3% | 0% | New in 0.34: 1, 7 or 30 days |
+| End-to-end encryption | 66% | 4% | 0% | New in 0.34 |
+| Voice notes | 38% | 3% | 0% | Later |
+| Read receipts control | 6% | 0% | 0% | We never show them |
+| Typing/online status | 10% | 2% | 0% | We never show it |
+| Reply to one message / threads | 13% | 24% | 0% | Answers under a post |
+| Reactions | 19% | 12% | 0% | One kind: a vote |
+| Group chats | 48% | 12% | 1% | Later, needs a stronger protocol |
+| Polls | 11% | 19% | 0% | Yes |
+| Message requests/unknown senders | 9% | 2% | 0% | Only friends can write to you |
+| No phone number needed | 37% | 2% | 1% | Yes, and no email |
+| Screen lock | 25% | 2% | 4% | Later |
+| Edit/delete/unsend | 5% | 4% | 0% | New in 0.34 for messages |
+| Search messages | 14% | 27% | 15% | Search in public posts |
+| Pin | 20% | 8% | 1% | Later |
+| Drafts/scheduled | 11% | 13% | 10% | New in 0.34: your draft is kept |
+| Mute/filter words | 5% | 22% | 4% | New in 0.34 |
+| Block/report | 25% | 14% | 12% | Yes, and an appeal in 0.34 |
+| Lists | 14% | 25% | 4% | Following and tags |
+| Bookmarks | 0% | 14% | 0% | Yes |
+| Follow topics/hashtags | 9% | 28% | 5% | Yes |
+| Chronological feed | 1% | 5% | 0% | Yes, newest first by default |
+| Content warnings | 8% | 8% | 1% | Later |
+| Alt text/access | 3% | 8% | 4% | Yes, asked with every photo |
+| Notifications control | 24% | 35% | 10% | Yes, everything off at first |
+| Multiple accounts | 2% | 11% | 0% | No |
+| Translate posts | 8% | 10% | 2% | Later, only on the phone itself |
+| Events/shifts signup | 9% | 26% | 48% | Yes, events with seats |
+| Impact shown | 3% | 4% | 38% | Pod and challenge, without ranking |
+| Hours log | 23% | 14% | 34% | No |
+| Transparency where money goes | 13% | 3% | 13% | New in 0.34: the open book |
+| Recurring gifts | 9% | 9% | 8% | No, one gift is enough |
+| Receipts/tax | 8% | 0% | 9% | When there is a foundation |
+| Fundraise with friends | 0% | 0% | 15% | No |
+| Petitions/advocacy | 0% | 1% | 4% | Letters and our statement |
+| Updates from the project | 30% | 28% | 22% | Newsletter and What is new |
+| Teams | 27% | 10% | 14% | Pods |
+| Badges/certificates | 1% | 5% | 5% | Supporter badge only |
+| Near you/map | 15% | 25% | 24% | Yes, for places |
+| Support contact | 8% | 11% | 6% | New in 0.34: help bot, and a person |
+| Open source/nonprofit | 13% | 8% | 23% | Open source now, foundation planned |
+| No ads/no tracking | 31% | 11% | 1% | Yes |
+| Backup/move phone | 27% | 4% | 3% | Yes |
+
+What stood out: two in three private messengers promise locked messages, and one in three lets them disappear. Good causes talk about taking part (48%) and what it achieves (38%). Few say where the money goes (13%).

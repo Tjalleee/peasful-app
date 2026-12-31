@@ -11390,4 +11390,475 @@ Subir
 
 This link is not complete. Ask for a new one.
 Este enlace no está completo. Pide otro.
+
+<0>0 requests so far.</0> We give nothing unless the law forces us, we tell the person if we may, and we count it here. Of locked things we can only give the lock, not what is inside.
+<0>0 solicitudes hasta ahora.</0> No damos nada salvo que la ley nos obligue, avisamos a la persona si se nos permite, y lo contamos aquí. De lo cerrado solo podemos dar el cierre, no lo que hay dentro.
+
+<0>In danger now?</0> Call the emergency number where you are. We are not here day and night.
+<0>¿En peligro ahora?</0> Llama al número de emergencias donde estés. No estamos día y noche.
+
+<0>This is a draft.</0> A lawyer has to read it before accounts open. Until then nobody can make an account, and we hold nothing about you.
+<0>Esto es un borrador.</0> Un jurista tiene que leerlo antes de abrir las cuentas. Hasta entonces nadie puede crear una cuenta, y no guardamos nada sobre ti.
+
+<0>This is public.</0> On our project page everyone can read your question and the answers. Leave out anything private. You need an account there.
+<0>Esto es público.</0> En la página del proyecto cualquiera puede leer tu pregunta y las respuestas. No pongas nada privado. Necesitas una cuenta allí.
+
+<0>Not open yet.</0> The address comes here as soon as someone reads it every day. We won't show an address that nobody answers.
+<0>Aún no está abierto.</0> La dirección aparecerá aquí en cuanto alguien la lea cada día. No mostramos una dirección que nadie responde.
+
+<0>Their key has changed.</0> That can happen, but it can also be someone in between. You can't send anything until you remove them and become friends again.
+<0>Su clave ha cambiado.</0> Puede pasar, pero también puede haber alguien en medio. No puedes enviar nada hasta que la quites y volváis a ser amistades.
+
+A challenge, an update or a table that you send
+Un reto, una novedad o una mesa que envías
+
+A question
+Una pregunta
+
+A search for places or in the free library
+Buscar lugares o en la biblioteca libre
+
+A message from a friend
+Un mensaje de una amistad
+
+A message from, <0>{}</0>
+Un mensaje de <0>{}</0>
+
+An answer from the team
+Una respuesta del equipo
+
+Add something
+Añadir algo
+
+Add this, so we can find it: <0>{}</0>
+Añadir esto para que podamos encontrarlo: <0>{}</0>
+
+After that time it is gone, for both of you. Your friend can still copy it or take a picture of the screen.
+Después desaparece, para los dos. Tu amistad aún puede copiarlo o hacer una foto de la pantalla.
+
+Answers
+Respuestas
+
+Appeals in the last 30 days
+Recursos en los últimos 30 días
+
+Ask
+Preguntar
+
+Ask something about my data
+Preguntar algo sobre mis datos
+
+Ask the help bot
+Pregunta al bot de ayuda
+
+By email
+Por correo
+
+Came in
+Entró
+
+Check-ins, how you feel, plans, week, kitchen, garden, notes
+Registros, cómo te sientes, planes, semana, cocina, huerto, notas
+
+Close it
+Cerrar
+
+Closed. It is deleted after 180 days.
+Cerrada. Se borra tras 180 días.
+
+Compare your numbers
+Comparad vuestros números
+
+Delete it
+Borrarla
+
+Deleted.
+Borrado.
+
+Draft of 31 December 2026
+Borrador del 31 de diciembre de 2026
+
+Find a friend
+Busca una amistad
+
+For you and your friends. Nobody else can write to you.
+Para ti y tus amistades. Nadie más puede escribirte.
+
+Friends posts, with their photos
+Publicaciones para amistades, con fotos
+
+Gifts go to <0>{}</0><1> until the foundation exists. The button always says who receives it.</1>
+Los donativos van a <0>{}</0><1> hasta que exista la fundación. Junto al botón siempre dice quién los recibe.</1>
+
+until the foundation exists. The button always says who receives it.
+hasta que exista la fundación. Junto al botón siempre dice quién los recibe.
+
+Your gift goes to <0>{}</0>.
+Tu donativo va a <0>{}</0>.
+
+Go there
+Ir allí
+
+Hidden by the team
+Ocultado por el equipo
+
+How Peasful is run, also where it isn't good enough yet.
+Cómo se lleva Peasful, también donde aún no es suficiente.
+
+How can we help?
+¿Cómo podemos ayudar?
+
+How long does it stay?
+¿Cuánto tiempo se queda?
+
+I don't agree with a decision
+No estoy de acuerdo con una decisión
+
+I don't agree. Look again, please
+No estoy de acuerdo. Miradlo otra vez, por favor
+
+I don't feel safe
+No me siento a salvo
+
+I got this message from
+Recibí este mensaje de
+
+I have no answer to that. A person may know.
+No tengo respuesta a eso. Quizá una persona sí.
+
+I want to help
+Quiero ayudar
+
+If someone gets hold of your phone or your key, they can read the messages that still exist.
+Quien consiga tu teléfono o tu clave puede leer los mensajes que aún existan.
+
+In the open
+En abierto
+
+Keeping it kind
+Mantenerlo amable
+
+Locked on your phone. We can't read it. Our server does see who is friends with whom, and when something was shared.
+Cerrado en tu teléfono. No podemos leerlo. Nuestro servidor sí ve quién es amistad de quién y cuándo se compartió algo.
+
+Locked on your phone. We can't read it. Our server does see who writes to whom, and when.
+Cerrado en tu teléfono. No podemos leerlo. Nuestro servidor sí ve quién escribe a quién y cuándo.
+
+Messages
+Mensajes
+
+Money
+Dinero
+
+Money or gifts
+Dinero o donativos
+
+My data
+Mis datos
+
+Never ask for someone's key or code. If you hid the post yourself, let another person look at the appeal.
+Nunca pidas la clave o el código de nadie. Si ocultaste tú la publicación, deja que otra persona mire el recurso.
+
+No outside expert has checked our locks yet. For something that could put you in danger, use Signal.
+Nadie de fuera ha revisado aún nuestros cierres. Para algo que pueda ponerte en peligro, usa Signal.
+
+Nobody has given anything yet, because giving isn't open. The founder pays the costs, such as the web address.
+Nadie ha dado nada todavía, porque aún no se puede. Los costes, como la dirección web, los paga quien fundó el proyecto.
+
+Nothing here yet. Say hello, or ask what they are eating tonight.
+Aún no hay nada. Saluda, o pregunta qué cenará hoy.
+
+Nothing is sent yet. Read it, add what you want, and send it if you are sure.
+Aún no se ha enviado nada. Léelo, añade lo que quieras y envíalo si lo tienes claro.
+
+Nothing leaves this phone until you send it. Whoever has your message or link can read what is in it.
+Nada sale de este teléfono hasta que lo envías. Quien tenga tu mensaje o enlace puede leer lo que contiene.
+
+On every screen where you do something, the same label says who can see it. This is the whole list.
+En cada pantalla donde haces algo, la misma etiqueta dice quién puede verlo. Esta es la lista completa.
+
+One word or phrase per line
+Una palabra o frase por línea
+
+Only who you send it to
+Solo a quien se lo envíes
+
+Only you
+Solo tú
+
+Only you and the team
+Solo tú y el equipo
+
+Only you and this friend
+Solo tú y esta amistad
+
+Only your friends
+Solo tus amistades
+
+Open my email
+Abrir mi correo
+
+Open the project page
+Abrir la página del proyecto
+
+Others don't see it. Whoever runs the server could look it up.
+Los demás no lo ven. Quien gestiona el servidor podría consultarlo.
+
+People from the team can read this. It is not locked, because they have to be able to answer.
+La gente del equipo puede leer esto. No está cerrado, porque tienen que poder responder.
+
+People in the team
+Personas en el equipo
+
+People who can't write any more
+Personas que ya no pueden escribir
+
+People with an account
+Personas con cuenta
+
+Posts with these words stay out of your list. Nobody knows, and nothing is removed for others.
+Las publicaciones con estas palabras no salen en tu lista. Nadie lo sabe, y para los demás no se quita nada.
+
+Privacy statement
+Declaración de privacidad
+
+Private
+Privado
+
+Private messages
+Mensajes privados
+
+Private messages are locked on your phone, and only your friend can open them. We see who writes to whom, and when. After 1, 7 or 30 days they are gone. Locked, they can stay in a backup for up to 31 more days.
+Los mensajes privados se cierran en tu teléfono y solo tu amistad puede abrirlos. Vemos quién escribe a quién y cuándo. Tras 1, 7 o 30 días desaparecen. Cerrados, pueden seguir en una copia hasta 31 días más.
+
+Private, between you and a friend
+En privado, entre tú y una amistad
+
+Private, but not locked
+Privado, pero sin cerrar
+
+Public
+Público
+
+Public posts
+Publicaciones públicas
+
+Questions about food and cooking
+Preguntas sobre comida y cocina
+
+Questions people often have
+Preguntas frecuentes
+
+Questions to the team
+Preguntas al equipo
+
+Questions to the team, and an appeal
+Preguntas al equipo y recursos
+
+Questions waiting for an answer
+Preguntas a la espera de respuesta
+
+Questions, recipes, events, ideas and polls in the community
+Preguntas, recetas, eventos, ideas y encuestas en la comunidad
+
+Read the answer
+Leer la respuesta
+
+Reports in the last 30 days
+Denuncias en los últimos 30 días
+
+See it for everything
+Verlo para todo
+
+Send
+Enviar
+
+Send it to the team
+Enviar al equipo
+
+Send it, locked
+Enviar, cerrado
+
+Sent.
+Enviado.
+
+Sent. The answer comes here, and under What's new.
+Enviado. La respuesta llega aquí y en Novedades.
+
+Shopping list and saved dishes
+Lista de la compra y platos guardados
+
+Something doesn't work
+Algo no funciona
+
+Taken back. If they saw it already, they may remember it.
+Retirado. Si ya lo vio, puede que lo recuerde.
+
+Tell us in your own words
+Cuéntalo con tus palabras
+
+That solved it
+Eso lo resolvió
+
+The official one, with your rights
+La oficial, con tus derechos
+
+The open book
+El libro abierto
+
+The team
+El equipo
+
+The team answered you
+El equipo te ha respondido
+
+The team answered you, <0>{}</0>
+El equipo te ha respondido <0>{}</0>
+
+The whole list, private and public
+La lista completa, privado y público
+
+They
+La persona
+
+They are locked on your phone and opened on your friend's phone. We can't read them.
+Se cierran en tu teléfono y se abren en el de tu amistad. No podemos leerlos.
+
+This is a program, not a person, and not AI. It looks for answers that are already written. Your question stays on this phone.
+Esto es un programa, no una persona ni una IA. Busca respuestas ya escritas. Tu pregunta se queda en este teléfono.
+
+This is public. Anyone can read and copy it, also without an account.
+Esto es público. Cualquiera puede leerlo y copiarlo, también sin cuenta.
+
+This phone can't open this message. It was locked for another key.
+Este teléfono no puede abrir este mensaje. Estaba cerrado para otra clave.
+
+This message is too long. Cut it in two.
+Este mensaje es demasiado largo. Divídelo en dos.
+
+Tips and corrections in the food guide
+Consejos y correcciones en la guía
+
+Totals only. Never who.
+Solo totales. Nunca quién.
+
+Volunteers answer. It can take a few days.
+Responden personas voluntarias. Puede tardar unos días.
+
+Waiting for the team
+Esperando al equipo
+
+Want to be sure that it is really them? <0>Compare your numbers</0>
+¿Quieres asegurarte de que es esa persona? <0>Comparad vuestros números</0>
+
+We do see who writes to whom, and when.
+Sí vemos quién escribe a quién y cuándo.
+
+We don't show whether someone has read it, and not when someone was here.
+No mostramos si alguien lo ha leído ni cuándo estuvo aquí.
+
+Went out
+Salió
+
+What is it about?
+¿De qué se trata?
+
+What is not finished
+Lo que no está terminado
+
+What you ask the team is not locked, so that the team can answer. Only you and the team can read it. Closed questions go after 180 days.
+Lo que preguntas al equipo no está cerrado, para que pueda responder. Solo tú y el equipo podéis leerlo. Las preguntas cerradas se borran tras 180 días.
+
+What you asked
+Lo que preguntaste
+
+What you search here goes to that service. The screen says which one. We don't see it.
+Lo que buscas aquí va a ese servicio. La pantalla dice cuál. Nosotros no lo vemos.
+
+What you should know about these messages
+Lo que debes saber sobre estos mensajes
+
+When a government asks for data
+Cuando un gobierno pide datos
+
+Who can see this?
+¿Quién puede ver esto?
+
+Who can see what?
+¿Quién puede ver qué?
+
+Who decides
+Quién decide
+
+Who decides, what came in and went out, and what is not finished
+Quién decide, qué entró y salió, y qué no está terminado
+
+Who your friends are, your votes and your reports
+Quiénes son tus amistades, tus votos y tus denuncias
+
+With an account, only you and the team can read your question, and the answer comes back here.
+Con una cuenta, solo tú y el equipo podéis leer tu pregunta, y la respuesta llega aquí.
+
+Words I don't want to see
+Palabras que no quiero ver
+
+1 post is hidden by your own words
+1 publicación oculta por tus propias palabras
+
+# posts are hidden by your own words
+# publicaciones ocultas por tus propias palabras
+
+Write a message
+Escribir un mensaje
+
+Write the first message
+Escribe el primer mensaje
+
+You
+Tú
+
+You and our server
+Tú y nuestro servidor
+
+You can't send this now. Look at Friends first.
+No puedes enviar esto ahora. Mira primero en Amistades.
+
+You checked that it is really them.
+Has comprobado que es esa persona.
+
+You have no friends here yet. <0>Find a friend</0>
+Aún no tienes amistades aquí. <0>Busca una amistad</0>
+
+You, and one other service
+Tú y otro servicio
+
+You, and our server
+Tú y nuestro servidor
+
+It stays on this phone. With an account it is also in your locked copy, which we can't read.
+Se queda en este teléfono. Con cuenta también está en tu copia cerrada, que no podemos leer.
+
+Your message
+Tu mensaje
+
+Your name, username, profile and Ripe
+Tu nombre, usuario, perfil y Ripe
+
+Your own recipes, until you share them
+Tus propias recetas, hasta que las compartas
+
+Your post goes along, so we know what it is about.
+Tu publicación va incluida, para que sepamos de qué se trata.
+
+decides now, and asks everyone for their votes. From a hundred active people on, every result is published, with the reason when the decision is different. In the end a foundation takes over.
+decide ahora y pide el voto de todo el mundo. A partir de cien personas activas, se publica cada resultado, con el motivo si se decide otra cosa. Al final, una fundación toma el relevo.
+
+gone on {}
+desaparece el {}
+
+# new
+# nuevos
+
+To <0>{}</0>. The team reads it, and we see your email address.
+A <0>{}</0>. Lo lee el equipo, y vemos tu dirección de correo.
 `;

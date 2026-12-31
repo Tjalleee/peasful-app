@@ -11,14 +11,16 @@ import { HOSTS } from './push.mjs';
 
 const DAY = 86400000;
 // What people can choose to hear about. In the app everything is on except votes, on the phone everything is off.
-export const NEWS = ['answer', 'seat', 'ask', 'friend', 'vote', 'away'];
-const choices = (v) => { let x = {}; try { x = JSON.parse(v || '{}'); } catch { /* start again */ } return { app: Array.isArray(x.app) ? x.app : ['answer', 'seat', 'ask', 'friend', 'away'], phone: Array.isArray(x.phone) ? x.phone : [] }; };
-export const LIMITS = { copy: 1500000, room: 60000, posts: 5, firstDayPosts: 2, replies: 40, votes: 200, reports: 20, hideAfter: 3, page: 20, roomDays: 180, photo: 400000, photoDays: 30, moved: 300, lines: 10, firstDayLines: 3, right: 3 };
+export const NEWS = ['answer', 'seat', 'ask', 'friend', 'vote', 'away', 'mail', 'help'];
+const choices = (v) => { let x = {}; try { x = JSON.parse(v || '{}'); } catch { /* start again */ } return { app: Array.isArray(x.app) ? x.app : ['answer', 'seat', 'ask', 'friend', 'away', 'mail', 'help'], phone: Array.isArray(x.phone) ? x.phone : [] }; };
+export const LIMITS = { copy: 1500000, room: 60000, posts: 5, firstDayPosts: 2, replies: 40, votes: 200, reports: 20, hideAfter: 3, page: 20, roomDays: 180, photo: 400000, photoDays: 30, moved: 300, lines: 10, firstDayLines: 3, right: 3, mail: 300, mailSize: 12000, mailKept: 500, help: 5, helpLines: 20, helpDays: 180 };
 // Words that ask for an extra pair of eyes, in five languages. Too many hits is fine, a miss is not.
 const CAREFUL = /alerg|celía|cœliaque|coeliaque|veneno|tóxic|toxique|\bcrud[oa]|\bcrue?s?\b|beb[eé]|niñ[oa]|enfant|embaraz|enceinte|lactan|allait|medicamento|médicament|salud|santé|\bcura|guéri|enferm|malad|segur|sécurité|danger|conserv|cáncer|sangre|\bsang\b|corazón|cœur|hierro|\bfer\b|proteín|protéin|calcio|yodo|\biode|silvestre|sauvage|moho|moisi|fuego|\bfeu\b|nuez|nueces|noix|cacahu|allerg|intoler|gluten|coeliac|celia|zöliak|poison|toxic|giftig|vergift|\braw\b|rauw|\broh|baby|child|\bkind(er|ern|eren|je|jes)\b|\b(je|jouw|een|het|ein|dein|das|dem) kind\b|pregnan|zwanger|schwanger|breastfe|borstvoed|stillen|medicin|medicijn|medikament|health|gezond|gesund|\bcure|genees|heil|vitamin|disease|illness|ziek|krank|\bsafe|unsafe|veilig|sicher|botul|preserv|\bcann|inmaak|einmach|wecken|ferment|diabet|suikerziek|cancer|kanker|krebs|blood|bloed|\bblut|heart|\bhart|herz|\biron|ijzer|eisen|protein|eiwit|eiweiß|calci|iod|jood|\bjod|wild|forag|pluk|sammel|mould|mold|schimmel|fire|brand|\bnuts?\b|noten|nüsse|soja|\bsoy/i;
 // What people can organise. Food is in it for the first two only.
 export const EVENTS = ['eat', 'cook', 'garden', 'walk', 'market', 'film', 'help', 'action'];
 export const KINDS = ['talk', 'question', 'idea', 'recipe', 'challenge', 'vote', 'event', 'share', 'poll'];
+// What someone can ask the team about. An appeal is about something the team hid or someone it stopped.
+export const TOPICS = ['question', 'broken', 'account', 'safety', 'appeal', 'privacy', 'money', 'hands', 'other'];
 const STATUS = ['', 'looking', 'planned', 'built', 'no'];
 const REASONS = ['unkind', 'animals', 'unsafe', 'spam', 'private', 'illegal', 'other'];
 const hash = (v) => createHash('sha256').update(v).digest('hex');
@@ -104,6 +106,9 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
   const lineOf = (id) => (isId(id) && db.get('SELECT * FROM guide WHERE id = ?', id)) || no(404, 'not-found');
   const setLine = (l, state) => { if (state === 'in' && l.kind === 'fix') db.run("UPDATE guide SET state = 'old', changed = ? WHERE kind = 'fix' AND about = ? AND lang = ? AND state = 'in' AND id <> ?", now(), l.about, l.lang, l.id); db.run('UPDATE guide SET state = ?, changed = ? WHERE id = ?', state, now(), l.id); };
   const exists = (kind, id) => builtIn[kind]?.has(id) || (id.startsWith('x-') && !!db.get("SELECT 1 FROM guide WHERE id = ? AND kind = 'new' AND about = ? AND state = 'in' AND hidden = ''", id.slice(2), `${kind}:new`));
+
+  const showHelp = (t) => ({ id: t.id, topic: t.topic, ref: t.ref, created: t.created, changed: t.changed, done: !!t.done, turn: t.turn, lines: db.all('SELECT team, body, created FROM helplines WHERE ticket = ? ORDER BY n', t.id).map((x) => ({ ...x, team: !!x.team })) });
+  const helpOf = (id, u) => { const t = isId(id) && db.get('SELECT * FROM help WHERE id = ?', id); if (!t || (t.user !== u.id && u.role !== 'team')) no(404, 'not-found'); return t; };
 
   const routes = {
     'GET /guide': ({ query }) => { const after = Number(query.get('after')) || 0, rows = db.all("SELECT * FROM guide WHERE changed >= ? AND state <> 'open' ORDER BY changed, id LIMIT 1001", after), page = rows.slice(0, 1000), last = page.at(-1)?.changed ?? after;
@@ -234,6 +239,7 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
     'POST /account/profile': ({ user, body }) => { member(user); const words = lines(body.words, 300), show = ['list', 'grid', 'both'].includes(body.show) ? body.show : no(400, 'bad-choice'); noSpam(user, words); db.run('UPDATE users SET words = ?, show = ? WHERE id = ?', words, show, user.id); return meOf({ ...user, words, show }); },
     'GET /account/all': ({ user }) => { member(user); return {
       me: meOf(user), followers: db.all('SELECT actor, created FROM followers WHERE user = ?', user.id), outside: db.all('SELECT actor, say FROM awaypeople WHERE user = ?', user.id), posts: db.all('SELECT id, kind, title, body, data, created, hidden, fedi FROM posts WHERE author = ?', user.id), replies: db.all('SELECT id, post, body, created, hidden FROM replies WHERE author = ?', user.id),
+      help: db.all('SELECT * FROM help WHERE user = ?', user.id).map(showHelp), mail: db.all('SELECT a, b, sealed, days, created, ends FROM mail WHERE a = ?1 OR b = ?1', user.id),
       guide: db.all('SELECT kind, about, lang, name, body, more, state, created FROM guide WHERE author = ?', user.id), checks: db.all('SELECT line, ok FROM guidevotes WHERE user = ?', user.id), votes: db.all('SELECT target, created FROM votes WHERE user = ?', user.id), ballots: db.all('SELECT post, choice FROM ballots WHERE user = ?', user.id), seats: db.all('SELECT post, n FROM seats WHERE user = ?', user.id), photos: db.all('SELECT id, post, alt, created FROM photos WHERE owner = ?', user.id), reports: db.all('SELECT target, reason, created FROM reports WHERE user = ?', user.id) }; },
     'DELETE /account': ({ user }) => { member(user); return db.together(() => {
       const touched = db.all('SELECT DISTINCT post FROM replies WHERE author = ?', user.id), votes = db.all('SELECT target FROM votes WHERE user = ?', user.id);
@@ -390,6 +396,8 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
         ...on('ask', () => db.all("SELECT created, a AS author, '' AS post, '' AS title, '' AS circle FROM friends WHERE b = ? AND ok = 0 ORDER BY created DESC LIMIT 30", user.id)),
         ...on('friend', () => db.all("SELECT created, author, id AS post, '' AS title, circle FROM posts WHERE circle = 'friends' AND author IN (SELECT b FROM friends WHERE a = ?1 AND ok = 1 UNION SELECT a FROM friends WHERE b = ?1 AND ok = 1) ORDER BY n DESC LIMIT 30", user.id)),
         ...on('away', () => db.all('SELECT a.created, a.address, a.ok, NULL AS author, p.id AS post, p.title, p.circle FROM away a JOIN posts p ON p.id = a.post WHERE p.author = ? ORDER BY a.created DESC LIMIT 30', user.id)),
+        ...on('mail', () => db.all('SELECT max(created) AS created, count(*) AS many, a AS author, \'\' AS post, \'\' AS title, \'friends\' AS circle FROM mail WHERE b = ? AND ends > ? GROUP BY a ORDER BY created DESC LIMIT 30', user.id, now())),
+        ...on('help', () => db.all("SELECT changed AS created, NULL AS author, '' AS post, '' AS title, 'team' AS circle FROM help WHERE user = ? AND turn = 'you' ORDER BY changed DESC LIMIT 10", user.id)),
         // Votes are counted, not named: who voted stays private.
         ...on('vote', () => db.all('SELECT max(v.created) AS created, count(*) AS many, NULL AS author, p.id AS post, p.title, p.circle FROM votes v JOIN posts p ON p.id = v.target WHERE p.author = ? GROUP BY p.id ORDER BY created DESC LIMIT 30', user.id)),
       ].sort((a, b) => b.created - a.created).slice(0, 40);
@@ -427,6 +435,28 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
       if (!(p.kind === 'poll' ? JSON.parse(p.data).choices.map((_, i) => String(i)) : ['yes', 'no', 'blank']).includes(body.choice)) no(400, 'bad-choice');
       db.run('INSERT INTO ballots(post, user, choice) VALUES(?1, ?2, ?3) ON CONFLICT(post, user) DO UPDATE SET choice = ?3', id, user.id, body.choice); return showPost(p, user, true); },
 
+    // Messages between friends. They arrive locked and leave locked: we see who writes to whom and when, never what.
+    'GET /mail': ({ user, query }) => { member(user); db.run('DELETE FROM mail WHERE ends <= ?', now()); const after = Number(query.get('after')) || 0;
+      return { mail: db.all(`SELECT * FROM (SELECT n, id, a, b, sealed, days, created, ends FROM mail WHERE (a = ?1 OR b = ?1) AND n > ?2 ORDER BY n DESC LIMIT ${LIMITS.mailKept}) ORDER BY n`, user.id, after) }; },
+    'POST /mail/:id': ({ user, id, body }) => { speaker(user); if (!areFriends(user.id, id)) no(403, 'not-friends'); if (!isId(body.id) || !SEALED.test(body.sealed ?? '') || ![1, 7, 30].includes(body.days)) no(400, 'bad-copy'); if (body.sealed.length > LIMITS.mailSize) no(413, 'letter-long');
+      if (since('mail', user.id, 'a') >= LIMITS.mail) no(429, 'enough-today'); if (db.get('SELECT 1 FROM mail WHERE id = ?', body.id)) no(409, 'bad-copy');
+      db.run('INSERT INTO mail(id, a, b, sealed, days, created, ends) VALUES(?, ?, ?, ?, ?, ?, ?)', body.id, user.id, id, body.sealed, body.days, now(), now() + body.days * DAY); tell(id, 'mail'); return { sent: true, created: now(), ends: now() + body.days * DAY }; },
+    // Taking back removes it for both. Only the writer can.
+    'DELETE /mail/:id': ({ user, id }) => { member(user); if (!isId(id) || !db.run('DELETE FROM mail WHERE id = ? AND a = ?', id, user.id).changes) no(404, 'not-found'); return { gone: true }; },
+
+    // Asking the team something. Also open to someone who was stopped, because they must be able to say that we are wrong.
+    'GET /help': ({ user }) => { member(user); return { asked: db.all('SELECT * FROM help WHERE user = ? ORDER BY changed DESC LIMIT 50', user.id).map(showHelp) }; },
+    'POST /help': ({ user, body }) => { member(user); const topic = body.topic, text = lines(body.body, 3000), ref = isId(body.ref) ? body.ref : ''; if (!TOPICS.includes(topic)) no(400, 'bad-choice'); if (!text) no(400, 'empty'); if (since('help', user.id, 'user') >= LIMITS.help) no(429, 'enough-today');
+      if (topic === 'appeal' && ref) { const { row } = target(ref, user); if (row.author !== user.id || !row.hidden) no(403, 'not-yours'); }
+      const id = newId(); db.together(() => { db.run('INSERT INTO help(id, user, topic, ref, created, changed) VALUES(?, ?, ?, ?, ?, ?)', id, user.id, topic, ref, now(), now()); db.run('INSERT INTO helplines(ticket, team, body, created) VALUES(?, 0, ?, ?)', id, text, now()); }); for (const t of db.all("SELECT id FROM users WHERE role = 'team'")) tell(t.id, 'help'); return showHelp(db.get('SELECT * FROM help WHERE id = ?', id)); },
+    'POST /help/:id': ({ user, id, body }) => { member(user); const t = helpOf(id, user), text = lines(body.body, 3000), mine = t.user === user.id; if (!text) no(400, 'empty'); if (db.get('SELECT count(*) AS n FROM helplines WHERE ticket = ? AND created > ?', id, now() - DAY).n >= LIMITS.helpLines) no(429, 'enough-today');
+      db.together(() => { db.run('INSERT INTO helplines(ticket, team, body, created) VALUES(?, ?, ?, ?)', id, mine ? 0 : 1, text, now()); db.run('UPDATE help SET changed = ?, turn = ?, done = 0 WHERE id = ?', now(), mine ? 'team' : 'you', id); }); if (!mine) tell(t.user, 'help'); return showHelp(db.get('SELECT * FROM help WHERE id = ?', id)); },
+    'POST /help/:id/done': ({ user, id }) => { member(user); helpOf(id, user); db.run('UPDATE help SET done = 1, changed = ? WHERE id = ?', now(), id); return { ok: true }; },
+    'DELETE /help/:id': ({ user, id }) => { member(user); if (!db.run('DELETE FROM help WHERE id = ? AND user = ?', id, user.id).changes) no(404, 'not-found'); return { gone: true }; },
+    'GET /team/help': ({ user }) => { team(user); return { asked: db.all("SELECT * FROM help WHERE done = 0 ORDER BY turn = 'team' DESC, topic IN ('safety', 'privacy', 'appeal') DESC, changed LIMIT 100").map((t) => ({ ...showHelp(t), by: person(t.user) ?? { id: t.user, name: '' } })) }; },
+    // Numbers that everyone may see. Totals only, never who.
+    'GET /open': () => { const n = (sql, ...a) => db.get(`SELECT count(*) AS n FROM ${sql}`, ...a).n, month = now() - 30 * DAY; return { people: n('users'), names: n("users WHERE name <> ''"), posts: n("posts WHERE circle = '' AND title <> ''"), hiddenByTeam: n("posts WHERE hidden NOT IN ('', 'waiting')") + n("replies WHERE hidden NOT IN ('', 'waiting')"), waiting: n("posts WHERE hidden = 'waiting'") + n("replies WHERE hidden = 'waiting'"), stopped: n("users WHERE stopped <> ''"), reports: n('reports WHERE created > ?', month), asked: n('help WHERE created > ?', month), appeals: n("help WHERE topic = 'appeal' AND created > ?", month), open: n("help WHERE done = 0 AND turn = 'team'"), team: n("users WHERE role = 'team'") }; },
+
     'GET /team/reports': ({ user }) => { team(user); return { reports: db.all('SELECT target, group_concat(DISTINCT reason) AS reasons, count(*) AS n, min(created) AS first FROM reports WHERE done = 0 GROUP BY target ORDER BY n DESC, first LIMIT 100').map((r) => {
       const post = db.get('SELECT * FROM posts WHERE id = ?', r.target), row = post ?? db.get('SELECT * FROM replies WHERE id = ?', r.target) ?? db.get('SELECT *, NULL AS author FROM away WHERE id = ?', r.target) ?? db.get("SELECT *, name AS title, '' AS post, 1 AS guide FROM guide WHERE id = ?", r.target);
       return row && { id: r.target, post: post ? row.id : row.post, reasons: r.reasons.split(','), n: r.n, first: r.first, guide: !!row.guide, title: row.guide ? row.name || row.about : row.title ?? '', body: row.body || JSON.parse(row.more ?? '[]').join(', '), by: person(row.author), hidden: row.hidden };
@@ -459,6 +489,7 @@ export function createApi(db, { now = () => Date.now(), bell = () => {}, vapid =
       db.run("DELETE FROM photos WHERE post = '' AND created < ?", now() - DAY);
       // Friends have their own copy by now. The words of the post stay, the photo goes.
       db.run('DELETE FROM photos WHERE locked = 1 AND created < ?', now() - LIMITS.photoDays * DAY);
+      db.run('DELETE FROM mail WHERE ends <= ?', now()); db.run('DELETE FROM help WHERE done = 1 AND changed < ?', now() - LIMITS.helpDays * DAY);
       fedi?.tidy();
       db.run('DELETE FROM reports WHERE done = 1 AND created < ?', now() - 180 * DAY);
     },

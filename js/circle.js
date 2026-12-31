@@ -10,9 +10,9 @@ const hexId = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) =>
 export async function newPair() { const k = await crypto.subtle.generateKey(CURVE, true, ['deriveBits']); return { pub: b64(await crypto.subtle.exportKey('raw', k.publicKey)), priv: b64(await crypto.subtle.exportKey('pkcs8', k.privateKey)) }; }
 export const newCircle = () => ({ kid: hexId(), key: b64(crypto.getRandomValues(new Uint8Array(32))) });
 
-async function shared(priv, pub, from, to) {
+async function shared(priv, pub, from, to, salt = 'peasful.box.1') {
   const bits = await crypto.subtle.deriveBits({ name: 'ECDH', public: await openKey(pub) }, priv, 256), base = await crypto.subtle.importKey('raw', bits, 'HKDF', false, ['deriveKey']);
-  return crypto.subtle.deriveKey({ name: 'HKDF', hash: 'SHA-256', salt: enc('peasful.box.1'), info: enc(`${from}|${to}`) }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  return crypto.subtle.deriveKey({ name: 'HKDF', hash: 'SHA-256', salt: enc(salt), info: enc(`${from}|${to}`) }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
 }
 const mine = (pair) => crypto.subtle.importKey('pkcs8', unb64(pair.priv), CURVE, false, ['deriveBits']);
 // Both the giver's and the taker's keys are in the lock, so a box can't be passed off as someone else's.
@@ -28,6 +28,18 @@ const circleKey = (key) => crypto.subtle.importKey('raw', unb64(key), 'AES-GCM',
 // The author is part of the lock too: nobody can copy a locked post and pretend it is theirs.
 export async function lockPost(key, author, value) { const iv = crypto.getRandomValues(new Uint8Array(12)); return `${b64(iv)}.${b64(await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: enc(author) }, await circleKey(key), enc(JSON.stringify(value))))}`; }
 export async function openPost(key, author, text) { const [iv, data] = text.split('.'); return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(iv), additionalData: enc(author) }, await circleKey(key), unb64(data)))); }
+
+// A message for one friend. Who wrote it, who it is for, its number and its last day are all part of the lock, so nobody can turn it around, copy it or keep it open longer.
+// Empty space hides how long it is. There is one weakness we tell people about: whoever steals a phone's key can also open older messages that still exist.
+const label = (from, to, id, days) => enc(['peasful.letter.1', from, to, id, days].join('|')), LETTER = 'peasful.letter.1';
+export async function lockLetter(pair, pub, { from, to, id, days }, value) {
+  const iv = crypto.getRandomValues(new Uint8Array(12)), raw = JSON.stringify(value), bytes = enc(raw).length, full = enc(raw + ' '.repeat(255 - (bytes % 256)));
+  return `${b64(iv)}.${b64(await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: label(from, to, id, days) }, await shared(await mine(pair), pub, pair.pub, pub, LETTER), full))}`;
+}
+export async function openLetter(pair, pub, { from, to, id, days }, sealed, wroteIt) {
+  const [iv, data] = sealed.split('.'), key = await shared(await mine(pair), pub, wroteIt ? pair.pub : pub, wroteIt ? pub : pair.pub, LETTER);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(iv), additionalData: label(from, to, id, days) }, key, unb64(data))));
+}
 
 // A number two friends can compare, to be sure nobody sits in between. The same on both phones.
 export async function checkNumber(a, b) {

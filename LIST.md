@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **203 done, 91 an AI tool can do, 62 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **215 done, 96 an AI tool can do, 67 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -442,3 +442,28 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [x] 354. Twelve checklists
 - [x] 355. A quiet minute
 - [ ] 356. **Person:** Cooks from the countries themselves check the 254 dishes, and someone cooks them
+
+## Added in version 0.34.0
+
+- [x] 357. A label on every screen that says who can see it, and a test that fails when one is missing
+- [x] 358. One page with who can see what
+- [x] 359. Private messages between friends, locked on the phone, gone after 1, 7 or 30 days
+- [x] 360. Take a message back, report one with your own copy, and a warning when a key changes
+- [x] 361. Help: a bot without AI that finds written answers, 16 questions about the app
+- [x] 362. Ask a person: private questions to the team, with answers in the app
+- [x] 363. Appeal when the team hides a post, also for someone who was stopped
+- [x] 364. Privacy statement in five languages, as a draft
+- [x] 365. The open book: who decides, money, moderation in numbers, what is not finished
+- [x] 366. The gift button says who receives it, and is off in Apple's store
+- [x] 367. Words I don't want to see
+- [x] 368. What you were writing is kept
+- [ ] 369. Group chats, with a protocol made for it (MLS)
+- [ ] 370. Messages that stay safe when a key is stolen later (forward secrecy)
+- [ ] 371. A help account on the Fediverse that answers with the help bot, and says that it is a bot
+- [ ] 372. An Android version that F-Droid can build from the open code
+- [ ] 373. Cover for posts that not everyone wants to see at once
+- [ ] 374. **Person:** Make the mailbox support@peasful.org and choose who reads it every day, then fill in SUPPORT_EMAIL
+- [ ] 375. **Person:** Open a page for gifts, then fill in DONATE_URL and RECEIVER
+- [ ] 376. **Person:** A lawyer reads the privacy statement, and the registration number, address and host go in
+- [ ] 377. **Person:** An outside expert checks the locks of the messages
+- [ ] 378. **Person:** Two people for the team, so nobody judges an appeal about their own decision

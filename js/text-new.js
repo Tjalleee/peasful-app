@@ -4067,4 +4067,632 @@ Nach oben
 This link is not complete. Ask for a new one.
 Deze link is niet compleet. Vraag om een nieuwe.
 Dieser Link ist nicht vollständig. Bitte um einen neuen.
+
+<0>0 requests so far.</0> We give nothing unless the law forces us, we tell the person if we may, and we count it here. Of locked things we can only give the lock, not what is inside.
+<0>Tot nu toe 0 verzoeken.</0> We geven niets tenzij de wet ons dwingt, we zeggen het de persoon als dat mag, en we tellen het hier. Van wat op slot zit kunnen we alleen het slot geven, niet wat erin zit.
+<0>Bisher 0 Anfragen.</0> Wir geben nichts heraus, außer das Gesetz zwingt uns, wir sagen es der Person, wenn wir dürfen, und zählen es hier. Von Verschlossenem können wir nur das Schloss geben, nicht den Inhalt.
+
+<0>In danger now?</0> Call the emergency number where you are. We are not here day and night.
+<0>Nu in gevaar?</0> Bel het alarmnummer waar je bent. Wij zijn er niet dag en nacht.
+<0>Jetzt in Gefahr?</0> Ruf den Notruf an deinem Ort an. Wir sind nicht Tag und Nacht da.
+
+<0>This is a draft.</0> A lawyer has to read it before accounts open. Until then nobody can make an account, and we hold nothing about you.
+<0>Dit is een concept.</0> Een jurist moet het lezen voordat accounts opengaan. Tot dan kan niemand een account maken en bewaren we niets over jou.
+<0>Das ist ein Entwurf.</0> Eine juristische Fachperson muss ihn lesen, bevor Konten öffnen. Bis dahin kann niemand ein Konto anlegen, und wir speichern nichts über dich.
+
+<0>This is public.</0> On our project page everyone can read your question and the answers. Leave out anything private. You need an account there.
+<0>Dit is openbaar.</0> Op onze projectpagina kan iedereen je vraag en de antwoorden lezen. Laat alles weg wat privé is. Je hebt daar een account nodig.
+<0>Das ist öffentlich.</0> Auf unserer Projektseite können alle deine Frage und die Antworten lesen. Lass alles Private weg. Du brauchst dort ein Konto.
+
+<0>Not open yet.</0> The address comes here as soon as someone reads it every day. We won't show an address that nobody answers.
+<0>Nog niet open.</0> Het adres komt hier zodra iemand het elke dag leest. We tonen geen adres waar niemand op antwoordt.
+<0>Noch nicht offen.</0> Die Adresse steht hier, sobald sie jemand täglich liest. Wir zeigen keine Adresse, auf der niemand antwortet.
+
+<0>Their key has changed.</0> That can happen, but it can also be someone in between. You can't send anything until you remove them and become friends again.
+<0>De sleutel is veranderd.</0> Dat kan gebeuren, maar er kan ook iemand tussen zitten. Je kunt niets sturen tot je de vriendschap stopt en opnieuw vrienden wordt.
+<0>Der Schlüssel hat sich geändert.</0> Das kann vorkommen, es kann aber auch jemand dazwischen sein. Du kannst nichts senden, bis du die Freundschaft beendest und neu schließt.
+
+A challenge, an update or a table that you send
+Een uitdaging, update of tafel die je verstuurt
+Eine Challenge, ein Update oder ein Tisch, den du schickst
+
+A question
+Een vraag
+Eine Frage
+
+A search for places or in the free library
+Zoeken naar plekken of in de vrije bibliotheek
+Suche nach Orten oder in der freien Bibliothek
+
+A message from a friend
+Een bericht van een vriend
+Eine Nachricht von Freunden
+
+A message from, <0>{}</0>
+Een bericht van <0>{}</0>
+Eine Nachricht von <0>{}</0>
+
+An answer from the team
+Een antwoord van het team
+Eine Antwort vom Team
+
+Add something
+Iets toevoegen
+Etwas hinzufügen
+
+Add this, so we can find it: <0>{}</0>
+Stuur dit mee, dan kunnen we het vinden: <0>{}</0>
+Das mitschicken, damit wir es finden: <0>{}</0>
+
+After that time it is gone, for both of you. Your friend can still copy it or take a picture of the screen.
+Daarna is het weg, voor jullie allebei. Je vriend kan het wel kopiëren of een foto van het scherm maken.
+Danach ist sie weg, für euch beide. Die andere Person kann sie aber kopieren oder den Bildschirm fotografieren.
+
+Answers
+Antwoorden
+Antworten
+
+Appeals in the last 30 days
+Bezwaren in de laatste 30 dagen
+Widersprüche in den letzten 30 Tagen
+
+Ask
+Vraag
+Fragen
+
+Ask something about my data
+Iets vragen over mijn gegevens
+Etwas zu meinen Daten fragen
+
+Ask the help bot
+Vraag het de hulpbot
+Frag den Hilfe-Bot
+
+By email
+Per e-mail
+Per E-Mail
+
+Came in
+Binnengekomen
+Eingegangen
+
+Check-ins, how you feel, plans, week, kitchen, garden, notes
+Check-ins, hoe je je voelt, plannen, week, keuken, tuin, notities
+Check-ins, wie du dich fühlst, Pläne, Woche, Küche, Garten, Notizen
+
+Close it
+Sluit het af
+Abschließen
+
+Closed. It is deleted after 180 days.
+Afgesloten. Het wordt na 180 dagen verwijderd.
+Abgeschlossen. Wird nach 180 Tagen gelöscht.
+
+Compare your numbers
+Vergelijk jullie nummers
+Vergleicht eure Nummern
+
+Delete it
+Verwijder het
+Löschen
+
+Deleted.
+Verwijderd.
+Gelöscht.
+
+Draft of 31 December 2026
+Concept van 31 december 2026
+Entwurf vom 31. Dezember 2026
+
+Find a friend
+Zoek een vriend
+Freunde finden
+
+For you and your friends. Nobody else can write to you.
+Voor jou en je vrienden. Niemand anders kan je schrijven.
+Für dich und deine Freunde. Niemand sonst kann dir schreiben.
+
+Friends posts, with their photos
+Berichten voor vrienden, met foto's
+Beiträge für Freunde, mit Fotos
+
+Gifts go to <0>{}</0><1> until the foundation exists. The button always says who receives it.</1>
+Giften gaan naar <0>{}</0><1> tot de stichting er is. Bij de knop staat altijd wie het krijgt.</1>
+Spenden gehen an <0>{}</0><1>, bis es die Stiftung gibt. Beim Knopf steht immer, wer sie bekommt.</1>
+
+until the foundation exists. The button always says who receives it.
+tot de stichting er is. Bij de knop staat altijd wie het krijgt.
+, bis es die Stiftung gibt. Beim Knopf steht immer, wer sie bekommt.
+
+Your gift goes to <0>{}</0>.
+Je gift gaat naar <0>{}</0>.
+Deine Spende geht an <0>{}</0>.
+
+Go there
+Ga erheen
+Dorthin
+
+Hidden by the team
+Verborgen door het team
+Vom Team versteckt
+
+How Peasful is run, also where it isn't good enough yet.
+Hoe Peasful wordt geleid, ook waar het nog niet goed genoeg is.
+Wie Peasful geführt wird, auch wo es noch nicht gut genug ist.
+
+How can we help?
+Hoe kunnen we helpen?
+Wie können wir helfen?
+
+How long does it stay?
+Hoelang blijft het staan?
+Wie lange bleibt sie?
+
+I don't agree with a decision
+Ik ben het niet eens met een besluit
+Ich bin mit einer Entscheidung nicht einverstanden
+
+I don't agree. Look again, please
+Ik ben het niet eens. Kijk nog eens
+Ich bin nicht einverstanden. Bitte noch einmal ansehen
+
+I don't feel safe
+Ik voel me niet veilig
+Ich fühle mich nicht sicher
+
+I got this message from
+Ik kreeg dit bericht van
+Ich habe diese Nachricht bekommen von
+
+I have no answer to that. A person may know.
+Daar heb ik geen antwoord op. Een mens misschien wel.
+Darauf habe ich keine Antwort. Ein Mensch vielleicht.
+
+I want to help
+Ik wil helpen
+Ich möchte helfen
+
+If someone gets hold of your phone or your key, they can read the messages that still exist.
+Wie je telefoon of je sleutel in handen krijgt, kan de berichten lezen die er nog zijn.
+Wer dein Handy oder deinen Schlüssel in die Hände bekommt, kann die Nachrichten lesen, die es noch gibt.
+
+In the open
+In het openbaar
+Öffentlich
+
+Keeping it kind
+Het vriendelijk houden
+Freundlich bleiben
+
+Locked on your phone. We can't read it. Our server does see who is friends with whom, and when something was shared.
+Op slot op je telefoon. Wij kunnen het niet lezen. Onze server ziet wel wie met wie bevriend is, en wanneer iets is gedeeld.
+Auf deinem Handy verschlossen. Wir können es nicht lesen. Unser Server sieht aber, wer mit wem befreundet ist und wann etwas geteilt wurde.
+
+Locked on your phone. We can't read it. Our server does see who writes to whom, and when.
+Op slot op je telefoon. Wij kunnen het niet lezen. Onze server ziet wel wie aan wie schrijft, en wanneer.
+Auf deinem Handy verschlossen. Wir können es nicht lesen. Unser Server sieht aber, wer wem schreibt und wann.
+
+Messages
+Berichten
+Nachrichten
+
+Money
+Geld
+Geld
+
+Money or gifts
+Geld of giften
+Geld oder Spenden
+
+My data
+Mijn gegevens
+Meine Daten
+
+Never ask for someone's key or code. If you hid the post yourself, let another person look at the appeal.
+Vraag nooit om iemands sleutel of code. Heb je het bericht zelf verborgen, laat dan iemand anders naar het bezwaar kijken.
+Frag nie nach Schlüssel oder Code. Hast du den Beitrag selbst versteckt, lass jemand anderen den Widerspruch ansehen.
+
+No outside expert has checked our locks yet. For something that could put you in danger, use Signal.
+Nog geen expert van buiten heeft onze sloten gecontroleerd. Gebruik Signal voor iets waarmee je gevaar loopt.
+Noch hat niemand von außen unsere Schlösser geprüft. Nimm Signal für alles, was dich in Gefahr bringen könnte.
+
+Nobody has given anything yet, because giving isn't open. The founder pays the costs, such as the web address.
+Nog niemand heeft iets gegeven, want geven kan nog niet. De oprichter betaalt de kosten, zoals het webadres.
+Noch hat niemand etwas gegeben, weil Spenden noch nicht offen ist. Die Kosten, etwa für die Webadresse, zahlt die gründende Person.
+
+Nothing here yet. Say hello, or ask what they are eating tonight.
+Hier staat nog niets. Zeg hallo, of vraag wat er vanavond op tafel komt.
+Noch nichts hier. Sag Hallo oder frag, was es heute Abend gibt.
+
+Nothing is sent yet. Read it, add what you want, and send it if you are sure.
+Er is nog niets verstuurd. Lees het, vul aan wat je wilt en verstuur het als je het zeker weet.
+Noch ist nichts gesendet. Lies es, ergänze, was du willst, und sende es, wenn du sicher bist.
+
+Nothing leaves this phone until you send it. Whoever has your message or link can read what is in it.
+Niets verlaat deze telefoon tot je het verstuurt. Wie je bericht of link heeft, kan lezen wat erin staat.
+Nichts verlässt dieses Handy, bis du es schickst. Wer deine Nachricht oder deinen Link hat, kann lesen, was drinsteht.
+
+On every screen where you do something, the same label says who can see it. This is the whole list.
+Op elk scherm waar je iets doet, zegt hetzelfde label wie het kan zien. Dit is de hele lijst.
+Auf jedem Bildschirm, auf dem du etwas tust, sagt dasselbe Schild, wer es sehen kann. Das ist die ganze Liste.
+
+One word or phrase per line
+Eén woord of zinnetje per regel
+Ein Wort oder Ausdruck pro Zeile
+
+Only who you send it to
+Alleen wie je het stuurt
+Nur wem du es schickst
+
+Only you
+Alleen jij
+Nur du
+
+Only you and the team
+Alleen jij en het team
+Nur du und das Team
+
+Only you and this friend
+Alleen jij en deze vriend
+Nur du und diese Person
+
+Only your friends
+Alleen je vrienden
+Nur deine Freunde
+
+Open my email
+Open mijn e-mail
+Meine E-Mail öffnen
+
+Open the project page
+Open de projectpagina
+Projektseite öffnen
+
+Others don't see it. Whoever runs the server could look it up.
+Anderen zien het niet. Wie de server beheert, zou het kunnen opzoeken.
+Andere sehen es nicht. Wer den Server betreibt, könnte es nachsehen.
+
+People from the team can read this. It is not locked, because they have to be able to answer.
+Mensen van het team kunnen dit lezen. Het zit niet op slot, want ze moeten kunnen antwoorden.
+Menschen aus dem Team können das lesen. Es ist nicht verschlossen, weil sie antworten können müssen.
+
+People in the team
+Mensen in het team
+Menschen im Team
+
+People who can't write any more
+Mensen die niet meer kunnen schrijven
+Menschen, die nicht mehr schreiben können
+
+People with an account
+Mensen met een account
+Menschen mit Konto
+
+Posts with these words stay out of your list. Nobody knows, and nothing is removed for others.
+Berichten met deze woorden blijven uit je lijst. Niemand weet het, en voor anderen verdwijnt er niets.
+Beiträge mit diesen Wörtern bleiben aus deiner Liste. Niemand weiß es, und für andere verschwindet nichts.
+
+Privacy statement
+Privacyverklaring
+Datenschutzerklärung
+
+Private
+Privé
+Privat
+
+Private messages
+Privéberichten
+Private Nachrichten
+
+Private messages are locked on your phone, and only your friend can open them. We see who writes to whom, and when. After 1, 7 or 30 days they are gone. Locked, they can stay in a backup for up to 31 more days.
+Privéberichten gaan op je telefoon op slot, en alleen je vriend kan ze openen. We zien wie aan wie schrijft, en wanneer. Na 1, 7 of 30 dagen zijn ze weg. Op slot kunnen ze nog hoogstens 31 dagen in een back-up zitten.
+Private Nachrichten werden auf deinem Handy verschlossen, und nur die andere Person kann sie öffnen. Wir sehen, wer wem schreibt und wann. Nach 1, 7 oder 30 Tagen sind sie weg. Verschlossen können sie noch bis zu 31 Tage in einer Sicherung bleiben.
+
+Private, between you and a friend
+Privé, tussen jou en een vriend
+Privat, zwischen dir und einer befreundeten Person
+
+Private, but not locked
+Privé, maar niet op slot
+Privat, aber nicht verschlossen
+
+Public
+Openbaar
+Öffentlich
+
+Public posts
+Openbare berichten
+Öffentliche Beiträge
+
+Questions about food and cooking
+Vragen over eten en koken
+Fragen zu Essen und Kochen
+
+Questions people often have
+Vragen die mensen vaak hebben
+Häufige Fragen
+
+Questions to the team
+Vragen aan het team
+Fragen an das Team
+
+Questions to the team, and an appeal
+Vragen aan het team, en bezwaar
+Fragen an das Team und Widerspruch
+
+Questions waiting for an answer
+Vragen die op antwoord wachten
+Fragen, die auf Antwort warten
+
+Questions, recipes, events, ideas and polls in the community
+Vragen, recepten, evenementen, ideeën en peilingen in de community
+Fragen, Rezepte, Events, Ideen und Umfragen in der Community
+
+Read the answer
+Lees het antwoord
+Antwort lesen
+
+Reports in the last 30 days
+Meldingen in de laatste 30 dagen
+Meldungen in den letzten 30 Tagen
+
+See it for everything
+Bekijk het voor alles
+Für alles ansehen
+
+Send
+Verstuur
+Senden
+
+Send it to the team
+Stuur het naar het team
+An das Team senden
+
+Send it, locked
+Verstuur het, op slot
+Verschlossen senden
+
+Sent.
+Verstuurd.
+Gesendet.
+
+Sent. The answer comes here, and under What's new.
+Verstuurd. Het antwoord komt hier, en bij Wat is er nieuw.
+Gesendet. Die Antwort kommt hier und unter Neues für dich.
+
+Shopping list and saved dishes
+Boodschappenlijst en bewaarde gerechten
+Einkaufsliste und gespeicherte Gerichte
+
+Something doesn't work
+Er werkt iets niet
+Etwas funktioniert nicht
+
+Taken back. If they saw it already, they may remember it.
+Teruggehaald. Wie het al zag, kan het nog weten.
+Zurückgenommen. Wer sie schon gesehen hat, erinnert sich vielleicht.
+
+Tell us in your own words
+Vertel het in je eigen woorden
+Erzähl es in deinen eigenen Worten
+
+That solved it
+Dat heeft geholpen
+Das hat geholfen
+
+The official one, with your rights
+De officiële, met je rechten
+Die offizielle, mit deinen Rechten
+
+The open book
+Het open boek
+Das offene Buch
+
+The team
+Het team
+Das Team
+
+The team answered you
+Het team heeft je geantwoord
+Das Team hat dir geantwortet
+
+The team answered you, <0>{}</0>
+Het team heeft je geantwoord <0>{}</0>
+Das Team hat dir geantwortet <0>{}</0>
+
+The whole list, private and public
+De hele lijst, privé en openbaar
+Die ganze Liste, privat und öffentlich
+
+They
+De vrager
+Die Person
+
+They are locked on your phone and opened on your friend's phone. We can't read them.
+Ze gaan op jouw telefoon op slot en open op die van je vriend. Wij kunnen ze niet lezen.
+Sie werden auf deinem Handy verschlossen und auf dem anderen geöffnet. Wir können sie nicht lesen.
+
+This is a program, not a person, and not AI. It looks for answers that are already written. Your question stays on this phone.
+Dit is een programma, geen mens en geen AI. Het zoekt antwoorden die al geschreven zijn. Je vraag blijft op deze telefoon.
+Das ist ein Programm, kein Mensch und keine KI. Es sucht Antworten, die schon geschrieben sind. Deine Frage bleibt auf diesem Handy.
+
+This is public. Anyone can read and copy it, also without an account.
+Dit is openbaar. Iedereen kan het lezen en kopiëren, ook zonder account.
+Das ist öffentlich. Alle können es lesen und kopieren, auch ohne Konto.
+
+This phone can't open this message. It was locked for another key.
+Deze telefoon kan dit bericht niet openen. Het zat op slot voor een andere sleutel.
+Dieses Handy kann diese Nachricht nicht öffnen. Sie war für einen anderen Schlüssel verschlossen.
+
+This message is too long. Cut it in two.
+Dit bericht is te lang. Maak er twee van.
+Diese Nachricht ist zu lang. Teile sie in zwei.
+
+Tips and corrections in the food guide
+Tips en verbeteringen in de voedselgids
+Tipps und Korrekturen im Essensführer
+
+Totals only. Never who.
+Alleen totalen. Nooit wie.
+Nur Summen. Nie wer.
+
+Volunteers answer. It can take a few days.
+Vrijwilligers antwoorden. Het kan een paar dagen duren.
+Freiwillige antworten. Es kann ein paar Tage dauern.
+
+Waiting for the team
+Wacht op het team
+Wartet auf das Team
+
+Want to be sure that it is really them? <0>Compare your numbers</0>
+Zeker weten dat die persoon het echt is? <0>Vergelijk jullie nummers</0>
+Willst du sicher sein, dass es wirklich die Person ist? <0>Vergleicht eure Nummern</0>
+
+We do see who writes to whom, and when.
+We zien wel wie aan wie schrijft, en wanneer.
+Wir sehen aber, wer wem schreibt und wann.
+
+We don't show whether someone has read it, and not when someone was here.
+We tonen niet of iemand het gelezen heeft, en ook niet wanneer iemand er was.
+Wir zeigen nicht, ob jemand sie gelesen hat, und auch nicht, wann jemand da war.
+
+Went out
+Uitgegeven
+Ausgegeben
+
+What is it about?
+Waar gaat het over?
+Worum geht es?
+
+What is not finished
+Wat nog niet af is
+Was noch nicht fertig ist
+
+What you ask the team is not locked, so that the team can answer. Only you and the team can read it. Closed questions go after 180 days.
+Wat je aan het team vraagt zit niet op slot, zodat het team kan antwoorden. Alleen jij en het team kunnen het lezen. Afgesloten vragen gaan na 180 dagen weg.
+Was du das Team fragst, ist nicht verschlossen, damit es antworten kann. Nur du und das Team können es lesen. Abgeschlossene Fragen werden nach 180 Tagen gelöscht.
+
+What you asked
+Wat je vroeg
+Was du gefragt hast
+
+What you search here goes to that service. The screen says which one. We don't see it.
+Wat je hier zoekt, gaat naar die dienst. Op het scherm staat welke. Wij zien het niet.
+Was du hier suchst, geht an diesen Dienst. Auf dem Bildschirm steht, welcher. Wir sehen es nicht.
+
+What you should know about these messages
+Wat je over deze berichten moet weten
+Was du über diese Nachrichten wissen solltest
+
+When a government asks for data
+Als een overheid om gegevens vraagt
+Wenn eine Behörde Daten verlangt
+
+Who can see this?
+Wie kan dit zien?
+Wer kann das sehen?
+
+Who can see what?
+Wie kan wat zien?
+Wer kann was sehen?
+
+Who decides
+Wie beslist
+Wer entscheidet
+
+Who decides, what came in and went out, and what is not finished
+Wie beslist, wat er binnenkwam en uitging, en wat nog niet af is
+Wer entscheidet, was hereinkam und hinausging und was noch nicht fertig ist
+
+Who your friends are, your votes and your reports
+Wie je vrienden zijn, je stemmen en je meldingen
+Wer deine Freunde sind, deine Stimmen und Meldungen
+
+With an account, only you and the team can read your question, and the answer comes back here.
+Met een account kunnen alleen jij en het team je vraag lezen, en komt het antwoord hier terug.
+Mit Konto können nur du und das Team deine Frage lesen, und die Antwort kommt hier an.
+
+Words I don't want to see
+Woorden die ik niet wil zien
+Wörter, die ich nicht sehen will
+
+1 post is hidden by your own words
+1 bericht is verborgen door je eigen woorden
+1 Beitrag ist durch deine eigenen Wörter versteckt
+
+# posts are hidden by your own words
+# berichten zijn verborgen door je eigen woorden
+# Beiträge sind durch deine eigenen Wörter versteckt
+
+Write a message
+Schrijf een bericht
+Nachricht schreiben
+
+Write the first message
+Schrijf het eerste bericht
+Schreib die erste Nachricht
+
+You
+Jij
+Du
+
+You and our server
+Jij en onze server
+Du und unser Server
+
+You can't send this now. Look at Friends first.
+Je kunt dit nu niet versturen. Kijk eerst bij Vrienden.
+Du kannst das jetzt nicht senden. Schau zuerst unter Freunde.
+
+You checked that it is really them.
+Je hebt gecontroleerd dat die persoon het echt is.
+Du hast geprüft, dass es wirklich die Person ist.
+
+You have no friends here yet. <0>Find a friend</0>
+Je hebt hier nog geen vrienden. <0>Zoek een vriend</0>
+Du hast hier noch keine Freunde. <0>Freunde finden</0>
+
+You, and one other service
+Jij, en één andere dienst
+Du und ein anderer Dienst
+
+You, and our server
+Jij, en onze server
+Du und unser Server
+
+It stays on this phone. With an account it is also in your locked copy, which we can't read.
+Het blijft op deze telefoon. Met een account staat het ook in je kopie op slot, die wij niet kunnen lezen.
+Es bleibt auf diesem Handy. Mit Konto ist es auch in deiner verschlossenen Kopie, die wir nicht lesen können.
+
+Your message
+Je bericht
+Deine Nachricht
+
+Your name, username, profile and Ripe
+Je naam, gebruikersnaam, profiel en Ripe
+Dein Name, Benutzername, Profil und Ripe
+
+Your own recipes, until you share them
+Je eigen recepten, tot je ze deelt
+Deine eigenen Rezepte, bis du sie teilst
+
+Your post goes along, so we know what it is about.
+Je bericht gaat mee, dan weten we waar het over gaat.
+Dein Beitrag geht mit, damit wir wissen, worum es geht.
+
+decides now, and asks everyone for their votes. From a hundred active people on, every result is published, with the reason when the decision is different. In the end a foundation takes over.
+beslist nu, en vraagt iedereen om te stemmen. Vanaf honderd actieve mensen wordt elke uitslag openbaar, met de reden als het besluit anders is. Uiteindelijk neemt een stichting het over.
+entscheidet jetzt und bittet alle um ihre Stimme. Ab hundert aktiven Menschen wird jedes Ergebnis veröffentlicht, mit dem Grund, wenn anders entschieden wird. Am Ende übernimmt eine Stiftung.
+
+gone on {}
+weg op {}
+weg am {}
+
+# new
+# nieuw
+# neu
+
+To <0>{}</0>. The team reads it, and we see your email address.
+Naar <0>{}</0>. Het team leest het, en we zien je e-mailadres.
+An <0>{}</0>. Das Team liest es, und wir sehen deine E-Mail-Adresse.
 `;
