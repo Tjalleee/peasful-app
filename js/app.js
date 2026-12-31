@@ -501,7 +501,8 @@ function route() {
   if (hash.startsWith('free-') && cleanWiki(hash.slice(5))) return ['free-recipe', cleanWiki(hash.slice(5))];
   if (hash.startsWith('post-')) return ['post', hash.slice(5)];
   if (hash.startsWith('food-') && hash !== 'food-guide') return ['food', hash.slice(5)];
-  for (const k of ['sauce', 'dish']) if (hash.startsWith(`${k}-`)) return [k, hash.slice(k.length + 1)];
+  if (hash.startsWith('sauce-')) return ['sauce', hash.slice(6)];
+  if (hash.startsWith('world-')) return ['world-dish', hash.slice(6)];
   if (hash.startsWith('tool-')) return ['tool', hash.slice(5)];
   if (hash.startsWith('say-')) return ['say', hash.slice(4)];
   if (hash.startsWith('lists-')) return ['lists', hash.slice(6)];

@@ -235,3 +235,11 @@ test('a reminder rings once a day for as long as the challenge lasts', async () 
   const { reminderFile } = await import('../js/invite.js'), f = reminderFile({ id: 'x1', title: 'Soup, together; yes', start: '2027-01-02', days: 7, time: '17:30' });
   assert.match(f, /DTSTART:20270102T173000\r\n/); assert.match(f, /RRULE:FREQ=DAILY;COUNT=7/); assert.match(f, /SUMMARY:Soup\\, together\\; yes/);
 });
+
+test('no part of the app takes over a screen, button or form of another part', async () => {
+  const { readFileSync } = await import('node:fs'), src = readFileSync(new URL('../js/app.js', import.meta.url), 'utf8'), block = (name) => { const a = src.indexOf(`const ${name} = {`), b = src.indexOf('\n};', a); return src.slice(a, b); };
+  const keys = (name) => new Set([...block(name).matchAll(/^  (?:async )?(?:'([\w-]+)'|([\w-]+))(?=\(|:)/gm)].map((m) => m[1] ?? m[2]).concat([...block(name).matchAll(/[,}] '?([\w-]+)'?: (?:async )?\(/g)].map((m) => m[1])));
+  const none = new Proxy(function () {}, { get: (t, k) => (k === Symbol.toPrimitive ? () => '' : none), apply: () => none }), seen = { views: keys('views'), acts: keys('acts'), forms: keys('forms') };
+  assert.ok(seen.views.has('dish') && seen.views.has('cookbook') && seen.acts.has('share-dish') && seen.forms.has('dish'));
+  for (const [file, make] of [['food', 'createFood'], ['helper', 'createHelper'], ['wiki', 'createWiki']]) { const made = (await import(`../js/${file}.js`))[make](file === 'food' ? { helper: { HOLD: {} } } : { storage: { getItem: () => null }, net: {}, ui: {}, store: none }); for (const kind of ['views', 'acts', 'forms']) for (const k of Object.keys(made[kind] ?? {})) { assert.ok(!seen[kind].has(k), `${file} takes over ${kind} "${k}"`); seen[kind].add(k); } }
+});
