@@ -14,7 +14,7 @@ import { scaleLine } from './scale.js';
 import { findRecipes, openRecipe } from './library.js';
 import { FIRST, HELP, ART, wordsIn } from './learn.js';
 import { REWARDS, isOpen, nextReward, justOpened, ECONOMY, CANTEEN, HOST, COMPOST } from './rewards.js';
-import { LISTS, questionOf, say as pick } from './ideas.js';
+import { LISTS, questionOf, weekOf, say as pick } from './ideas.js';
 import { calendarFile, reminderFile, decodeIdea, encodeIdea } from './invite.js';
 import { GUIDE, TOPICS, findAnswers } from './guide.js';
 import { GOALS } from './goals.js';
@@ -112,6 +112,7 @@ const views = {
       ${timeToAsk(s, canGive) ? `<section class="card" aria-label="A question about supporting Peasful"><h2>Enjoying Peasful?</h2><p>You can support it once with ${AMOUNT}. It keeps the app free for everyone, without ads. If you'd rather not, nothing changes.</p><a class="plain" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Yes, give ${AMOUNT} once</a><button class="plain" data-act="not-now">No, continue for free</button><button class="link" data-act="gave">I already gave, don't ask again</button></section>` : ''}
       ${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}
       <section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. <span>${h(f.k)}</span>.</p><button class="link" data-act="fact">Another one</button></section>
+      ${now().region === 'sh' ? '' : `<section class="card"><h2>This week</h2><p translate="no">${h(pick(LISTS.find((x) => x.id === 'week').list[weekOf(dayKey())], s.lang || 'en'))}</p><button class="plain" data-act="send-idea" data-v="week:${weekOf(dayKey())}">Do it with someone</button><a class="back" href="#lists-week">The whole year</a></section>`}
       <section class="card"><h2>Question of the day</h2><p translate="no">${h(pick(questionOf(dayKey()), s.lang || 'en'))}</p><button class="plain" data-act="send-question">Send it to someone</button><a class="back" href="#lists-table">More questions</a></section>
       <a class="door" href="#lists"><b>Ideas for every day</b><span>Questions for the table, leftovers, themes for a dinner, and small things that help</span></a><a class="dark" href="#guide">Ask anything: the help guide</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
@@ -133,7 +134,7 @@ const views = {
   lists(id) {
     const l = store.get().lang || 'en', t = store.get().tried, g = LISTS.find((x) => x.id === id), count = (x) => x.list.filter((_, i) => t.includes(`idea-${x.id}-${i}`)).length;
     if (!g) return ['Ideas for every day', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Ideas for every day</h1><p>Pick a list. Tick what you did, or send one to a friend.</p><div class="list">${LISTS.map((x) => `<a class="door" href="#lists-${x.id}"><b translate="no">${h(pick(x.name, l))}</b><span>${count(x) ? `${x.list.length} ideas, ${count(x)} done` : `${x.list.length} ideas`}</span></a>`).join('')}</div>`, 'today'];
-    return [pick(g.name, l), `<a class="back" href="#lists">All lists</a><h1 tabindex="-1" translate="no">${h(pick(g.name, l))}</h1><p translate="no">${h(pick(g.what, l))}</p><section class="card">${g.list.map((x, i) => `<div class="person"><label class="check" translate="no"><input type="checkbox" id="idea-${g.id}-${i}" data-act="tried" data-v="idea-${g.id}-${i}" ${t.includes(`idea-${g.id}-${i}`) ? 'checked' : ''}>${h(pick(x, l))}</label><button class="link" data-act="send-idea" data-v="${g.id}:${i}">Send it</button></div>`).join('')}</section>`, 'today'];
+    return [pick(g.name, l), `<a class="back" href="#lists">All lists</a><h1 tabindex="-1" translate="no">${h(pick(g.name, l))}</h1><p translate="no">${h(pick(g.what, l))}</p><button class="main" data-act="any-idea" data-v="${g.id}">Pick one for me</button>${g.list[ui.ideaPick?.[g.id]] ? `<section class="good" aria-live="polite"><p translate="no">${h(pick(g.list[ui.ideaPick[g.id]], l))}</p></section>` : ''}<section class="card">${g.list.map((x, i) => `<div class="person"><label class="check" translate="no"><input type="checkbox" id="idea-${g.id}-${i}" data-act="tried" data-v="idea-${g.id}-${i}" ${t.includes(`idea-${g.id}-${i}`) ? 'checked' : ''}>${h(pick(x, l))}</label><button class="link" data-act="send-idea" data-v="${g.id}:${i}">Send it</button></div>`).join('')}</section>`, 'today'];
   },
   back() {
     const s = store.get(), rows = [['Days you checked in', Object.keys(s.checkins).length], ['Peas you filled', s.peas], ['Recipes you would cook again', Object.values(s.made).filter((x) => x === 'yes').length], ['Recipes you wrote', s.dishes.filter((d) => d.own).length], ['Ideas you tried', s.tried.length], ['Tables you set', s.tables.filter((t) => t.own).length]].filter(([, n]) => n), again = RECIPES.filter((r) => s.made[r.id] === 'yes');
@@ -148,7 +149,7 @@ const views = {
       <ul class="items">${r.items.map(([n, u, name]) => `<li><b>${h(amount((n * ui.people) / 2, u))}</b> ${h(name)}</li>`).join('')}</ul></section>
       <section class="card"><h2>How to make it</h2><ol class="steps">${r.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${cookButton(`recipe:${id}`)}${wordList([...r.items.map((x) => `${x[1]} ${x[2]}`), ...r.steps])}
       <p><b>Allergens:</b> ${h(r.allergens)} Always check the packets.</p><button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button><button class="plain" data-act="share-card" data-v="recipe:${id}">Make a picture to post</button><button class="plain" data-act="print">Print it</button>
-      ${made(id)}${wiki.extra(`recipe:${id}`)}<p class="small">Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.</p>`, 'cook'];
+      ${made(id)}<a class="back" href="#rescue">What went wrong?</a>${wiki.extra(`recipe:${id}`)}<p class="small">Written for Peasful. Not yet test-cooked, so taste as you go and tell us what to improve.</p>`, 'cook'];
   },
   gallery() {
     const s = store.get(), own = s.dishes.filter((d) => d.own && !animalWords(d.items).length), g = ui.gallery, chosen = own.filter((d) => !g.out.includes(d.id));
@@ -624,6 +625,7 @@ const acts = {
   print: () => { window.print(); },
   'dish-kind': (v) => { ui.dishKind = ui.dishKind === v ? '' : v; if (ui.dishKind) ui.filters = ui.filters.filter((x) => x !== 'season'); },
   'send-idea': (v) => { const [g, i] = v.split(':'); return send(pick(LISTS.find((x) => x.id === g).list[i], store.get().lang || 'en'), '', 'Copied. Paste it to someone.'); },
+  'any-idea': (v) => { const g = LISTS.find((x) => x.id === v), t = store.get().tried, open = g.list.map((_, i) => i).filter((i) => !t.includes(`idea-${v}-${i}`)), from = open.length ? open : g.list.map((_, i) => i); ui.ideaPick = { ...ui.ideaPick, [v]: from[Math.floor(Math.random() * from.length)] }; },
   'send-question': () => send(pick(questionOf(dayKey()), store.get().lang || 'en'), '', 'Copied. Paste it to someone.'),
   look: (v) => { store.update((s) => { s.look = v; }); },
   have: (v) => { ui.have = flip(ui.have, v); }, 'have-none': () => { ui.have = []; },
@@ -830,7 +832,8 @@ document.addEventListener('input', (e) => {
   if (k === 'body') ui.letter.body = e.target.value; else ui[k] = e.target.value;
   // Someone who looks for a dish wants to see it, in season or not.
   if (k === 'cookText' && ui.cookText) ui.filters = ui.filters.filter((x) => x !== 'season');
-  if (k === 'swapText' || k === 'guideText' || k === 'cookText' || ['foodText', 'toolText', 'mealText', 'worldText', 'insteadText'].includes(k)) { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
+  if (k === 'ripeMonth') { ui.ripeMonth = Number(e.target.value); render(); $('#ripemonth')?.focus(); return; }
+  if (k === 'swapText' || k === 'guideText' || k === 'cookText' || ['foodText', 'toolText', 'sauceText', 'rescueText', 'abroadText', 'mealText', 'worldText', 'insteadText'].includes(k)) { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
 });
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ui.installer = e; if (route()[0] === 'install') render(); });
 addEventListener('hashchange', () => { ui.hint = null; ui.draft = null; ui.drop = ''; ui.asked = ''; club.reset(); render(true); });

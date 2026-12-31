@@ -75,7 +75,7 @@ export function clean(raw) {
   s.plan = r.plan ? cleanPlan(r.plan) : null;
   s.dishes = cleanDishes(r.dishes);
   s.tables = cleanTables(r.tables);
-  s.tried = slugs(r.tried, 500);
+  s.tried = slugs(r.tried, 2000);
   // A date in the future would silence or repeat the question forever.
   if (typeof r.since === 'string' && DATE.test(r.since) && r.since <= s.since) s.since = r.since;
   if (typeof r.askedOn === 'string' && DATE.test(r.askedOn) && r.askedOn <= dayKey()) s.askedOn = r.askedOn;

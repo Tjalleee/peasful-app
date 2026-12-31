@@ -1871,4 +1871,124 @@ Bitte lass Links weg.
 What you add to the food guide is public, with your name. If you delete your account, the text stays and your name goes.
 Wat je aan de eetgids toevoegt is openbaar, met je naam. Verwijder je je account, dan blijft de tekst en verdwijnt je naam.
 Was du zum Essensführer beiträgst, ist öffentlich, mit deinem Namen. Löschst du dein Konto, bleibt der Text und dein Name verschwindet.
+
+This week
+Deze week
+Diese Woche
+
+The whole year
+Het hele jaar
+Das ganze Jahr
+
+Pick one for me
+Kies er een voor mij
+Such eine für mich aus
+
+At home and in the shop
+Thuis en in de winkel
+Zu Hause und im Laden
+
+In season all year.
+Het hele jaar in het seizoen.
+Das ganze Jahr in Saison.
+
+In season in north-west Europe: <0>{}</0>
+In het seizoen in Noordwest-Europa: <0>{}</0>
+Saison in Nordwesteuropa: <0>{}</0>
+
+In season now
+Nu in het seizoen
+Jetzt in Saison
+
+What comes from the field each month
+Wat er elke maand van het land komt
+Was jeden Monat vom Feld kommt
+
+Sauces and spice mixes
+Sauzen en kruidenmixen
+Soßen und Gewürzmischungen
+
+A good sauce turns anything into dinner
+Met een goede saus is alles een maaltijd
+Mit guter Soße wird alles zum Essen
+
+What went wrong?
+Wat ging er mis?
+Was ging schief?
+
+Quick help when something fails in the kitchen
+Snelle hulp als er iets mislukt in de keuken
+Schnelle Hilfe, wenn in der Küche etwas misslingt
+
+Where does it go?
+Waar bewaar je het?
+Wohin damit?
+
+Counter, fridge, jar or a glass of water
+Aanrecht, koelkast, pot of een glas water
+Arbeitsfläche, Kühlschrank, Glas oder ein Glas Wasser
+
+Shopping abroad
+Boodschappen in het buitenland
+Einkaufen im Ausland
+
+What every ingredient is called in four more languages
+Hoe elk ingrediënt heet in nog vier talen
+Wie jede Zutat in vier weiteren Sprachen heißt
+
+Sauces and spice mixes with it
+Sauzen en kruidenmixen ermee
+Soßen und Gewürzmischungen damit
+
+Often holds: {}.
+Bevat vaak: {}.
+Enthält oft: {}.
+
+nuts or peanuts
+noten of pinda's
+Nüsse oder Erdnüsse
+
+gluten
+gluten
+Gluten
+
+sesame
+sesam
+Sesam
+
+For north-west Europe, from the field or from winter storage. A rough guide: weather and place change it.
+Voor Noordwest-Europa, van het land of uit de winteropslag. Een ruwe gids: weer en plek maken verschil.
+Für Nordwesteuropa, vom Feld oder aus dem Winterlager. Ein grober Anhalt: Wetter und Ort machen einen Unterschied.
+
+Month
+Maand
+Monat
+
+The right place keeps food good for longer, so less is thrown away. The date on the packet comes first.
+Op de goede plek blijft eten langer goed, dus gooi je minder weg. De datum op het pak gaat voor.
+Am richtigen Ort bleibt Essen länger gut, also landet weniger im Müll. Das Datum auf der Packung geht vor.
+
+Start with the first ingredient and add the rest bit by bit. Taste as you go. Salt is up to you.
+Begin met het eerste ingrediënt en voeg de rest beetje bij beetje toe. Proef tussendoor. Zout naar smaak.
+Fang mit der ersten Zutat an und gib den Rest nach und nach dazu. Probier zwischendurch. Salz nach Geschmack.
+
+Always check the packets.
+Kijk altijd op de verpakking.
+Prüf immer die Packung.
+
+It happens in every kitchen. Most of it can still be dinner.
+Het gebeurt in elke keuken. Meestal kun je het nog gewoon eten.
+Das passiert in jeder Küche. Meistens wird es trotzdem ein Abendessen.
+
+What is the problem?
+Wat is het probleem?
+Was ist das Problem?
+
+<0>Oil on fire?</0> Never use water. Get everyone out, close the door and call the fire brigade.
+<0>Olie in brand?</0> Gebruik nooit water. Haal iedereen naar buiten, doe de deur dicht en bel de brandweer.
+<0>Öl brennt?</0> Nie Wasser nehmen. Alle nach draußen, Tür zu und die Feuerwehr rufen.
+
+More help for beginners
+Meer hulp voor beginners
+Mehr Hilfe für den Anfang
 `;

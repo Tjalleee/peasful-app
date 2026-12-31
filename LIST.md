@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **160 done, 87 an AI tool can do, 52 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **170 done, 88 an AI tool can do, 55 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -364,3 +364,22 @@ The food guide becomes an encyclopedia of ingredients, kitchen things and recipe
 - [x] 297. Accepted lines stay on the phone and work offline
 - [ ] 298. Translate an accepted line into another language
 - [ ] 299. **Person:** Cooks check the texts about kitchen things
+
+## Added in version 0.29.0
+
+1,503 additions, counted line by line. Written with AI help and not yet checked by cooks or native speakers.
+
+- [x] 300. Where to keep each of the 272 ingredients
+- [x] 301. What each of the 272 ingredients is called in French, Spanish, Danish and Italian
+- [x] 302. Months in season for 95 ingredients in north-west Europe
+- [x] 303. 115 sauces, dressings and spice mixes
+- [x] 304. 177 more meal ideas, in eight new kinds
+- [x] 305. 170 more combinations that taste good together
+- [x] 306. 98 more dishes from around the world
+- [x] 307. 62 quick fixes for when something goes wrong
+- [x] 308. 234 more ideas: one for each week of the year, friendly requests to send, things for two, kitchen tricks, leftovers, answers and painting with food
+- [x] 309. Eight new things in the app: this week, in season now, where does it go, shopping abroad, sauces, what went wrong, pick one for me, and searching ingredients in seven languages
+- [ ] 310. **Person:** Native speakers check the French, Spanish, Danish and Italian names
+- [ ] 311. **Person:** A grower checks the months
+- [ ] 312. **Person:** A cook checks the sauces and quick fixes
+- [ ] 313. Months for other regions

@@ -134,3 +134,11 @@ test('meal ideas leave out what someone is allergic to', async () => {
   const is = (id, ...want) => assert.deepEqual(holds([food(id)]).sort(), want.sort(), id); is('peanut-butter', 'nuts'); is('soy-sauce', 'soy', 'gluten'); is('hummus', 'sesame'); is('tamarind'); is('nutmeg'); is('coconut-milk'); is('chickpea-flour'); is('rice-noodles');
   assert.ok(mealsFor({ words: 'kikkererwten spinazie' }).length > 2); assert.ok(mealsFor({ with: 'pumpkin' }).every((m) => m.list.some((x) => x.id === 'pumpkin')));
 });
+test('storage, seasons, shop names, sauces and quick fixes are complete', async () => {
+  const f = await import('../js/food.js'), { LISTS, weekOf } = await import('../js/ideas.js'), full = (l, n) => { assert.equal(l.length, n, l.join('|')); for (const x of l) assert.ok(x?.trim() && x === x.trim(), l.join('|')); };
+  for (const x of f.ALL) { const s = f.SHELVES.get(x.id); assert.ok(s, x.id); full(Object.values(s.shop), 4); assert.ok(!s.from || (s.from <= 12 && s.to >= 1 && s.to <= 12), x.id); } assert.equal(f.SHELVES.size, f.ALL.length); assert.equal(f.PLACES.flatMap((p) => p.list).length, f.ALL.length); for (const p of f.PLACES) full(p.name, 3);
+  const has = (id, m) => f.ripe(f.food(id), m); assert.deepEqual([has('kale', 1), has('kale', 6), has('strawberry', 6), has('strawberry', 12), has('banana', 6)], [true, false, true, false, false], 'winter runs over the new year');
+  const sauces = f.SAUCE_KINDS.flatMap((k) => k.list); assert.equal(new Set(sauces.map((s) => s.id)).size, sauces.length); for (const s of sauces) { full(s.name, 3); for (const x of s.list) assert.ok(!x.missing, x.missing); } assert.ok(f.holds(sauces.find((s) => s.id === 'peanut-sauce').list).includes('nuts'));
+  for (const g of f.FIXES) for (const x of g.list) { full(x.from, 3); full(x.to, 3); } const dishes = f.WORLD.flatMap((g) => g.list.map((d) => d.land + d.name)); assert.equal(new Set(dishes).size, dishes.length); assert.equal(new Set(f.MEAL_KINDS.map((k) => k.id)).size, f.MEAL_KINDS.length);
+  const weeks = LISTS.find((g) => g.id === 'week').list; assert.equal(weeks.length, 52); assert.deepEqual([weekOf('2027-01-01'), weekOf('2027-01-08'), weekOf('2028-12-31')], [0, 1, 51]); assert.match(weeks[weekOf('2027-11-01')][0], /World Vegan Day/); assert.match(weeks[weekOf('2027-10-16')][0], /World food day/);
+});

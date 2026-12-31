@@ -1,5 +1,7 @@
 // Short lists to browse, tick off and send: questions, leftovers, themes and small actions. Each line: English, Dutch, German.
 // Add new lines at the end of a list, because people's ticks remember the place in the list.
+import { ASK, DUO, LEFT, PAINT, SKILLS, TALK, WEEKS } from './ideas-more.js';
+const rows = (s) => s.trim().split('\n').map((l) => l.split('|'));
 export const LISTS = [
   { id: 'table', name: ['Questions for the table', 'Vragen voor aan tafel', 'Fragen für den Tisch'], what: ['Pick one and let everyone answer. No wrong answers, and passing is fine.', 'Kies er een en laat iedereen antwoorden. Foute antwoorden bestaan niet, en overslaan mag.', 'Such eine aus und lass alle antworten. Falsche Antworten gibt es nicht, und passen ist in Ordnung.'], list: [
     ['What did the kitchen of your childhood smell like?', 'Hoe rook de keuken van je jeugd?', 'Wie roch die Küche deiner Kindheit?'],
@@ -178,6 +180,13 @@ export const LISTS = [
     ['"Come over on Friday. I\'ll cook, you judge."', '"Kom vrijdag langs. Ik kook, jij keurt."', '"Komm am Freitag vorbei. Ich koche, du urteilst."'],
     ['"That\'s a fair point. I still like it this way."', '"Daar heb je een punt. Toch vind ik dit fijner."', '"Da ist was dran. Mir gefällt es trotzdem so."']] },
 ];
+for (const [id, more] of [['left', LEFT], ['talk', TALK], ['paint', PAINT]]) LISTS.find((g) => g.id === id).list.push(...rows(more));
+LISTS.push({ id: 'week', name: ["A year of weeks", "Een jaar vol weken", "Ein Jahr voller Wochen"], what: ["One small thing for each week of the year. The seasons are those of northern Europe, so pick any week that fits where you live.", "Eén klein ding voor elke week van het jaar. De seizoenen zijn die van Noord-Europa, dus kies gerust een week die bij jou past.", "Eine kleine Sache für jede Woche im Jahr. Die Jahreszeiten sind die von Nordeuropa, also wähl gern eine Woche, die zu deinem Ort passt."], list: rows(WEEKS) });
+LISTS.push({ id: 'ask', name: ["Ask for it", "Vraag erom", "Frag danach"], what: ["Friendly lines for a restaurant, shop, school or council. Send one as it is, or make it your own.", "Vriendelijke zinnen voor een restaurant, winkel, school of gemeente. Stuur er een zoals hij is, of maak hem van jou.", "Freundliche Sätze für Restaurant, Laden, Schule oder Stadt. Schick einen, wie er ist, oder mach ihn zu deinem."], list: rows(ASK) });
+LISTS.push({ id: 'duo', name: ["Do it together", "Doe het samen", "Macht es zusammen"], what: ["Small things for you and your buddy, at one table or far apart.", "Kleine dingen voor jou en je maatje, aan één tafel of ver uit elkaar.", "Kleine Dinge für dich und deine Begleitung, an einem Tisch oder weit entfernt."], list: rows(DUO) });
+LISTS.push({ id: 'skill', name: ["Tricks from the kitchen", "Trucs uit de keuken", "Tricks aus der Küche"], what: ["One at a time. Tick what your hands know by now.", "Eén tegelijk. Vink aan wat je handen al kunnen.", "Eins nach dem anderen. Hak ab, was deine Hände schon können."], list: rows(SKILLS) });
+// Which of the 52 weeks it is. Week 1 starts on 1 January, and the last day or two belong to week 52.
+export const weekOf = (day) => Math.min(51, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${day.slice(0, 4)}-01-01T00:00:00Z`)) / 604800000));
 const at = { en: 0, nl: 1, de: 2 };
 export const say = (row, lang) => row[at[lang] ?? 0];
 // One question a day, the same for everyone who opens the app that day.
