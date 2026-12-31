@@ -1940,9 +1940,9 @@ Sauces and spice mixes with it
 Sauzen en kruidenmixen ermee
 Soßen und Gewürzmischungen damit
 
-Often holds: {}.
-Bevat vaak: {}.
-Enthält oft: {}.
+Often holds: <0>{}</0>
+Bevat vaak: <0>{}</0>
+Enthält oft: <0>{}</0>
 
 nuts or peanuts
 noten of pinda's
@@ -1991,4 +1991,728 @@ Was ist das Problem?
 More help for beginners
 Meer hulp voor beginners
 Mehr Hilfe für den Anfang
+
+Search everything
+Zoek in alles
+Alles durchsuchen
+
+An ingredient, dish, recipe or question
+Een ingrediënt, gerecht, recept of vraag
+Eine Zutat, ein Gericht, Rezept oder eine Frage
+
+1 found
+1 gevonden
+1 gefunden
+
+# found
+# gevonden
+# gefunden
+
+Ingredient
+Ingrediënt
+Zutat
+
+Kitchen thing
+Keukenspul
+Küchending
+
+Sauce or mix
+Saus of mix
+Soße oder Mischung
+
+Dish
+Gerecht
+Gericht
+
+Quick fix
+Snelle hulp
+Schnelle Hilfe
+
+Cook now
+Nu koken
+Jetzt kochen
+
+Shop and keep
+Kopen en bewaren
+Einkaufen und lagern
+
+Help while you cook
+Hulp tijdens het koken
+Hilfe beim Kochen
+
+Look things up
+Dingen opzoeken
+Nachschlagen
+
+Meals from what I have
+Eten van wat ik heb
+Essen aus dem, was ich habe
+
+And the one thing to buy that gives you the most
+En dat ene ding waar je het meeste aan hebt
+Und die eine Zutat, die dir am meisten bringt
+
+Build a meal
+Stel een maaltijd samen
+Stell ein Essen zusammen
+
+Five parts that taste good together
+Vijf delen die samen lekker zijn
+Fünf Teile, die zusammen schmecken
+
+More than a thousand ideas you can filter
+Meer dan duizend ideeën die je kunt filteren
+Über tausend Ideen zum Filtern
+
+Cook with one colour
+Kook met één kleur
+Koch mit einer Farbe
+
+Everything green, or orange, or purple
+Alles groen, of oranje, of paars
+Alles grün, orange oder lila
+
+My shopping list
+Mijn boodschappenlijst
+Meine Einkaufsliste
+
+In the order of the shop, for as many people as you like
+Op volgorde van de winkel, voor zoveel mensen als je wilt
+In der Reihenfolge des Ladens, für beliebig viele Personen
+
+What every ingredient is called in eight more languages
+Hoe elk ingrediënt heet in nog acht talen
+Wie jede Zutat in acht weiteren Sprachen heißt
+
+What can go in the freezer?
+Wat kan in de vriezer?
+Was kann ins Gefrierfach?
+
+And what better not
+En wat beter niet
+Und was besser nicht
+
+How long does it take?
+Hoelang duurt het?
+Wie lange dauert es?
+
+Times for boiling, steaming, frying and roasting, with a timer
+Tijden voor koken, stomen, bakken en roosteren, met een wekker
+Zeiten zum Kochen, Dämpfen, Braten und Rösten, mit Wecker
+
+Cups, spoons and grams
+Kopjes, lepels en grammen
+Tassen, Löffel und Gramm
+
+Turn a foreign recipe into grams
+Reken een buitenlands recept om naar gram
+Rechne ein ausländisches Rezept in Gramm um
+
+What is it missing?
+Wat mist er nog?
+Was fehlt noch?
+
+Find what your dish needs
+Vind wat je gerecht nodig heeft
+Finde, was dein Gericht braucht
+
+Fruit, vegetables and herbs
+Groente, fruit en kruiden
+Obst, Gemüse und Kräuter
+
+Pasta, grains and beans
+Pasta, granen en bonen
+Nudeln, Getreide und Bohnen
+
+Tins and jars
+Blik en glas
+Dosen und Gläser
+
+Oil, sauces and stock
+Olie, sauzen en bouillon
+Öl, Soßen und Brühe
+
+Spices
+Specerijen
+Gewürze
+
+Nuts, seeds and dried fruit
+Noten, zaden en gedroogd fruit
+Nüsse, Samen und Trockenfrüchte
+
+Baking and sweet
+Bakken en zoet
+Backen und Süßes
+
+Plant drinks and cream
+Plantaardige drank en room
+Pflanzendrinks und Sahne
+
+Other things
+Andere dingen
+Anderes
+
+Boil
+Koken
+Kochen
+
+Steam
+Stomen
+Dämpfen
+
+Fry
+Bakken
+Braten
+
+Oven
+Oven
+Ofen
+
+Grill
+Grillen
+Grillen
+
+Raw
+Rauw
+Roh
+
+Blend
+Pureren
+Pürieren
+
+Pickle
+Inleggen
+Einlegen
+
+Boil, # min
+Koken, # min
+Kochen, # Min.
+
+Steam, # min
+Stomen, # min
+Dämpfen, # Min.
+
+Fry, # min
+Bakken, # min
+Braten, # Min.
+
+Oven, # min
+Oven, # min
+Ofen, # Min.
+
+Grill, # min
+Grillen, # min
+Grillen, # Min.
+
+Salty
+Zout
+Salzig
+
+Sweet
+Zoet
+Süß
+
+Sour
+Zuur
+Sauer
+
+Deep and savoury
+Diep en hartig
+Tief und herzhaft
+
+Creamy or rich
+Romig of vol
+Cremig oder reichhaltig
+
+Fresh
+Fris
+Frisch
+
+Crunchy
+Knapperig
+Knackig
+
+Hot
+Pittig
+Scharf
+
+Bitter
+Bitter
+Bitter
+
+Smoky
+Rokerig
+Rauchig
+
+Earthy
+Aards
+Erdig
+
+Green
+Groen
+Grün
+
+Red
+Rood
+Rot
+
+Orange
+Oranje
+Orange
+
+Yellow
+Geel
+Gelb
+
+Purple
+Paars
+Lila
+
+White
+Wit
+Weiß
+
+Brown
+Bruin
+Braun
+
+No mustard
+Geen mosterd
+Kein Senf
+
+No celery
+Geen selderij
+Kein Sellerie
+
+No lupin
+Geen lupine
+Keine Lupine
+
+No sulphites
+Geen sulfiet
+Kein Sulfit
+
+lupin
+lupine
+Lupine
+
+sulphites
+sulfiet
+Sulfit
+
+Freezes well.
+Kan goed in de vriezer.
+Lässt sich gut einfrieren.
+
+Boil it briefly before you freeze it.
+Kook het kort voordat je het invriest.
+Vor dem Einfrieren kurz kochen.
+
+Freeze it once it is cooked.
+Vries het in als het gekookt is.
+Gekocht einfrieren.
+
+Better not in the freezer.
+Liever niet in de vriezer.
+Besser nicht einfrieren.
+
+Firm and smooth, without soft spots.
+Stevig en glad, zonder zachte plekken.
+Fest und glatt, ohne weiche Stellen.
+
+Heavy for its size.
+Zwaar voor zijn grootte.
+Schwer für die Größe.
+
+Fresh leaves that stand up, not limp or yellow.
+Frisse blaadjes die rechtop staan, niet slap of geel.
+Frische Blätter, die stehen, nicht welk oder gelb.
+
+It gives a little when you press it softly.
+Het geeft een beetje mee als je zacht drukt.
+Es gibt etwas nach, wenn du sanft drückst.
+
+It smells good at the stem.
+Het ruikt lekker bij het steeltje.
+Es duftet am Stielansatz.
+
+Dry and hard, without sprouts.
+Droog en hard, zonder uitlopers.
+Trocken und hart, ohne Triebe.
+
+The stems snap when you bend them.
+De stengels knappen als je ze buigt.
+Die Stängel knacken beim Biegen.
+
+Tight and closed.
+Strak en dicht.
+Fest und geschlossen.
+
+A deep, even colour.
+Een diepe, gelijke kleur.
+Eine tiefe, gleichmäßige Farbe.
+
+Small ones are the most tender.
+Kleine zijn het zachtst.
+Kleine sind am zartesten.
+
+Look under the box too, for mould or wet spots.
+Kijk ook onder het bakje, naar schimmel of natte plekken.
+Schau auch unter die Schale, nach Schimmel oder nassen Stellen.
+
+pieces
+stuks
+Stück
+
+cups
+kopjes (cups)
+Tassen (Cups)
+
+half cups
+halve kopjes
+halbe Tassen
+
+quarter cups
+kwart kopjes
+Vierteltassen
+
+tablespoons
+eetlepels
+Esslöffel
+
+teaspoons
+theelepels
+Teelöffel
+
+ounces
+ounces
+Unzen
+
+pounds
+Engelse ponden
+Pfund (englisch)
+
+people
+personen
+Personen
+
+grams
+gram
+Gramm
+
+Remembered for the whole food guide. Always check the packets: we can miss things.
+Wordt onthouden voor de hele eetgids. Kijk altijd op de verpakking: we kunnen iets missen.
+Gilt für den ganzen Essensführer. Prüf immer die Packung: Wir können etwas übersehen.
+
+On your shopping list.
+Staat op je boodschappenlijst.
+Steht auf deiner Einkaufsliste.
+
+1 person
+1 persoon
+1 Person
+
+You have <0>{}</0>, so use that for <1>{}</1>.
+Je hebt <0>{}</0>, dus gebruik dat voor <1>{}</1>.
+Du hast <0>{}</0>, also nimm das für <1>{}</1>.
+
+You still need: <0>{}</0>
+Je hebt nog nodig: <0>{}</0>
+Du brauchst noch: <0>{}</0>
+
+Put it on my list
+Zet op mijn lijst
+Auf meine Liste
+
+On my shopping list
+Op mijn boodschappenlijst
+Auf meiner Einkaufsliste
+
+I have this
+Dit heb ik
+Das habe ich
+
+<0>Always cook this well.</0> Raw or half cooked it can make you ill.
+<0>Kook dit altijd goed gaar.</0> Rauw of half gaar kun je er ziek van worden.
+<0>Immer gut durchgaren.</0> Roh oder halb gar kann es krank machen.
+
+The time is for dried beans that soaked overnight in plenty of water. Let them boil hard for the first ten minutes, and check that they are soft. From a tin they are ready to eat.
+De tijd is voor gedroogde bonen die een nacht in veel water stonden. Laat ze de eerste tien minuten flink koken en kijk of ze zacht zijn. Uit blik kun je ze zo eten.
+Die Zeit gilt für getrocknete Bohnen, die über Nacht in viel Wasser lagen. Lass sie die ersten zehn Minuten sprudelnd kochen und prüf, ob sie weich sind. Aus der Dose sind sie fertig.
+
+How long?
+Hoelang?
+Wie lange?
+
+Tap a time to start the timer. Then taste: size and stove make a difference.
+Tik op een tijd om de wekker te starten. Proef daarna: grootte en fornuis maken verschil.
+Tipp auf eine Zeit, um den Wecker zu starten. Dann probier: Größe und Herd machen einen Unterschied.
+
+Don't have it?
+Niet in huis?
+Nicht da?
+
+Buying, weighing and freezing
+Kopen, wegen en invriezen
+Kaufen, wiegen und einfrieren
+
+One piece is about # g.
+Eén stuk weegt ongeveer # g.
+Ein Stück wiegt etwa # g.
+
+One cup is about # g.
+Eén cup is ongeveer # g.
+Eine Tasse (Cup) sind etwa # g.
+
+For one person: about # g.
+Voor één persoon: ongeveer # g.
+Für eine Person: etwa # g.
+
+Done shopping: I have these now
+Klaar met winkelen: dit heb ik nu
+Fertig eingekauft: Das habe ich jetzt
+
+Empty the list
+Maak de lijst leeg
+Liste leeren
+
+The list is empty.
+De lijst is leeg.
+Die Liste ist leer.
+
+Nothing on it yet. Add something here, or tap "Put it on my list" with a meal, a dish or an ingredient.
+Er staat nog niets op. Voeg hier iets toe, of tik op "Zet op mijn lijst" bij een maaltijd, gerecht of ingrediënt.
+Noch nichts drauf. Füg hier etwas hinzu oder tipp auf „Auf meine Liste“ bei einem Essen, Gericht oder einer Zutat.
+
+What do you need?
+Wat heb je nodig?
+Was brauchst du?
+
+Shopping abroad? Show a second language
+Boodschappen in het buitenland? Toon een tweede taal
+Einkaufen im Ausland? Zweite Sprache zeigen
+
+Add the list from my cooking plan
+Voeg de lijst van mijn kookplan toe
+Liste aus meinem Kochplan hinzufügen
+
+Add it to my shopping list
+Voeg toe aan mijn boodschappenlijst
+Zu meiner Einkaufsliste hinzufügen
+
+What can I make with what I have?
+Wat kan ik maken met wat ik heb?
+Was kann ich aus dem machen, was ich habe?
+
+It stays on your phone for next time. Oil, onion, garlic and the usual spices don't count as missing.
+Het blijft op je telefoon voor de volgende keer. Olie, ui, knoflook en gewone specerijen tellen niet als missend.
+Es bleibt für das nächste Mal auf deinem Handy. Öl, Zwiebel, Knoblauch und übliche Gewürze zählen nicht als fehlend.
+
+What you have
+Wat je hebt
+Was du hast
+
+Buy one thing, cook more
+Koop één ding, kook meer
+Eins kaufen, mehr kochen
+
+<0>{}</0>: 1 more meal
+<0>{}</0>: 1 maaltijd erbij
+<0>{}</0>: 1 Essen mehr
+
+<0>{}</0>: # more meals
+<0>{}</0>: # maaltijden erbij
+<0>{}</0>: # Essen mehr
+
+You have everything for 1 meal.
+Je hebt alles voor 1 maaltijd.
+Du hast alles für 1 Essen.
+
+You have everything for # meals.
+Je hebt alles voor # maaltijden.
+Du hast alles für # Essen.
+
+Recipes with what I have
+Recepten met wat ik heb
+Rezepte mit dem, was ich habe
+
+Something filling, beans or tofu, vegetables, a sauce and something on top. Parts that taste good together find each other.
+Iets vullends, bonen of tofu, groente, een saus en iets erop. Wat samen lekker is, vindt elkaar.
+Etwas Sättigendes, Bohnen oder Tofu, Gemüse, eine Soße und etwas obendrauf. Was zusammen schmeckt, findet sich.
+
+Cook with one colour?
+Koken met één kleur?
+Mit einer Farbe kochen?
+
+Any colour
+Elke kleur
+Jede Farbe
+
+Build one
+Stel er een samen
+Zusammenstellen
+
+Keep
+Houd
+Behalten
+
+Sauce: <0>{}</0>
+Saus: <0>{}</0>
+Soße: <0>{}</0>
+
+To make it even better
+Om het nog lekkerder te maken
+Damit es noch besser wird
+
+Put in what is in your pan. We look at which tastes are there and what could go with it.
+Vul in wat er in je pan zit. We kijken welke smaken er al zijn en wat erbij past.
+Gib ein, was in deinem Topf ist. Wir schauen, welche Geschmäcker da sind und was passen könnte.
+
+What is in it?
+Wat zit erin?
+Was ist drin?
+
+Already there
+Zit er al in
+Schon da
+
+Worth a try
+De moeite waard
+Einen Versuch wert
+
+Everything is in there. Taste it, and trust your tongue.
+Alles zit erin. Proef, en vertrouw op je tong.
+Alles ist drin. Probier und vertrau deiner Zunge.
+
+Add a little, taste, then decide. Salt often does the most.
+Voeg een beetje toe, proef, en beslis dan. Zout doet vaak het meest.
+Gib wenig dazu, probier und entscheide dann. Salz bewirkt oft am meisten.
+
+How do you cook it?
+Hoe maak je het klaar?
+Wie bereitest du es zu?
+
+Minutes for normal pieces. Oven at 200 °C, steam and water already hot. Tap to start the timer.
+Minuten voor gewone stukken. Oven op 200 °C, stoom en water al heet. Tik om de wekker te starten.
+Minuten für normale Stücke. Ofen bei 200 °C, Dampf und Wasser schon heiß. Tippen startet den Wecker.
+
+Also possible, until it tastes good
+Kan ook, tot het lekker is
+Geht auch, bis es schmeckt
+
+What you can use
+Wat je kunt gebruiken
+Was du nehmen kannst
+
+Dried beans: soak them overnight first, and never eat them half cooked.
+Gedroogde bonen: week ze eerst een nacht, en eet ze nooit half gaar.
+Getrocknete Bohnen: erst über Nacht einweichen und nie halb gar essen.
+
+What?
+Wat?
+Was?
+
+How much?
+Hoeveel?
+Wie viel?
+
+Of what?
+Waarvan?
+Wovon?
+
+That is about # pieces.
+Dat is ongeveer # stuks.
+Das sind etwa # Stück.
+
+We don't know that weight yet.
+Dat gewicht weten we nog niet.
+Dieses Gewicht kennen wir noch nicht.
+
+Choose an ingredient from the list.
+Kies een ingrediënt uit de lijst.
+Wähl eine Zutat aus der Liste.
+
+Rough kitchen weights. A cup is 240 ml. For baking, a scale is better.
+Ruwe keukengewichten. Een cup is 240 ml. Voor bakken is een weegschaal beter.
+Grobe Küchengewichte. Eine Cup sind 240 ml. Zum Backen ist eine Waage besser.
+
+The oven
+De oven
+Der Ofen
+
+With a fan, take 20 degrees less.
+Met hete lucht 20 graden minder.
+Mit Umluft 20 Grad weniger.
+
+Colour
+Kleur
+Farbe
+
+Meal ideas
+Maaltijdideeën
+Essensideen
+
+Paint with food
+Schilderen met eten
+Malen mit Essen
+
+Freeze small portions, write the date on them, and thaw them in the fridge.
+Vries kleine porties in, schrijf de datum erop en ontdooi ze in de koelkast.
+Frier kleine Portionen ein, schreib das Datum drauf und tau sie im Kühlschrank auf.
+
+We don't know that one yet. Pick a word from the list.
+Die kennen we nog niet. Kies een woord uit de lijst.
+Das kennen wir noch nicht. Wähl ein Wort aus der Liste.
+
+In season where you live: <0>{}</0>
+In het seizoen waar jij woont: <0>{}</0>
+Saison bei dir: <0>{}</0>
+
+What it is called elsewhere
+Hoe het elders heet
+Wie es anderswo heißt
+
+Dishes of the world with it
+Wereldgerechten ermee
+Gerichte der Welt damit
+
+From the field or from winter storage, for the region you chose. A rough guide: weather and place change it.
+Van het land of uit de winteropslag, voor de regio die je koos. Een ruwe gids: weer en plek maken verschil.
+Vom Feld oder aus dem Winterlager, für die Region, die du gewählt hast. Ein grober Anhalt: Wetter und Ort machen einen Unterschied.
+
+Change where you live
+Verander waar je woont
+Ändern, wo du wohnst
+
+Mostly made of
+Vooral gemaakt van
+Hauptsächlich aus
+
+Family of this dish
+Familie van dit gerecht
+Verwandte dieses Gerichts
+
+Not a recipe, but a start. When you eat out, always ask about butter, stock, egg and fish sauce.
+Geen recept, wel een begin. Vraag buiten de deur altijd naar boter, bouillon, ei en vissaus.
+Kein Rezept, aber ein Anfang. Frag beim Essengehen immer nach Butter, Brühe, Ei und Fischsoße.
+
+The timer is running. Keep the app open.
+De wekker loopt. Houd de app open.
+Der Wecker läuft. Lass die App offen.
+
+Your shopping list, what you have at home and what you leave out stay on this phone. With an account they are also in your locked copy, which we can't read.
+Je boodschappenlijst, wat je in huis hebt en wat je weglaat blijven op deze telefoon. Met een account staan ze ook in je kopie op slot, die wij niet kunnen lezen.
+Deine Einkaufsliste, was du zu Hause hast und was du weglässt, bleiben auf diesem Handy. Mit einem Konto liegen sie auch in deiner gesperrten Kopie, die wir nicht lesen können.
+
+Tastes: <0>{}</0>
+Smaakt: <0>{}</0>
+Schmeckt: <0>{}</0>
+
+Take {} off the list
+Haal {} van de lijst
+{} von der Liste nehmen
+
+Good with
+Lekker bij
+Gut zu
 `;

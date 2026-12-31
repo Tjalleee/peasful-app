@@ -24,7 +24,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -75,7 +75,8 @@ export function clean(raw) {
   s.plan = r.plan ? cleanPlan(r.plan) : null;
   s.dishes = cleanDishes(r.dishes);
   s.tables = cleanTables(r.tables);
-  s.tried = slugs(r.tried, 2000);
+  s.tried = slugs(r.tried, 2000); s.have = slugs(r.have, 300); s.leave = slugs(r.leave, 20).filter((x) => ['nuts', 'soy', 'gluten', 'sesame', 'mustard', 'celery', 'lupin', 'sulphites'].includes(x));
+  s.basket = (Array.isArray(r.basket) ? r.basket : []).map(plain).filter((x, i, l) => typeof x.id === 'string' && /^[a-z0-9-]{1,60}$/.test(x.id) && l.findIndex((y) => y.id === x.id) === i).slice(0, 200).map((x) => ({ id: x.id, own: text(x.own, 60), n: whole(x.n, 0, 99999, 0), done: x.done === true })).filter((x) => x.own || !x.id.startsWith('own-'));
   // A date in the future would silence or repeat the question forever.
   if (typeof r.since === 'string' && DATE.test(r.since) && r.since <= s.since) s.since = r.since;
   if (typeof r.askedOn === 'string' && DATE.test(r.askedOn) && r.askedOn <= dayKey()) s.askedOn = r.askedOn;

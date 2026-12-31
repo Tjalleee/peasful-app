@@ -1,6 +1,6 @@
 # Everything on our list
 
-What we want to do, in one list. Status on 31 December 2026: **170 done, 88 an AI tool can do, 55 that need a person.**
+What we want to do, in one list. Status on 31 December 2026: **179 done, 89 an AI tool can do, 58 that need a person.**
 
 "Done" means built and tested by a computer. It does not mean online, or tried by real people.
 
@@ -383,3 +383,21 @@ The food guide becomes an encyclopedia of ingredients, kitchen things and recipe
 - [ ] 311. **Person:** A grower checks the months
 - [ ] 312. **Person:** A cook checks the sauces and quick fixes
 - [ ] 313. Months for other regions
+
+## Added in version 0.30.0
+
+5,045 additions, counted line by line, and all of them are used by something you can do in the app. Times, weights and swaps are normal kitchen values, written with AI help and not yet checked by a cook.
+
+- [x] 314. 2,524 facts about the 272 ingredients: shop shelf, part of the meal, colour, freezer, taste, ways to cook, what it may hold, what to use instead, minutes, weight and how to choose a fresh one
+- [x] 315. What each ingredient is called in Swedish, Norwegian, Portuguese and Polish (272)
+- [x] 316. 318 everyday words, so a search for eggplant or cilantro finds the right thing
+- [x] 317. Months in season in southern Europe for 87 ingredients
+- [x] 318. What 85 sauces are good with
+- [x] 319. The main ingredients of all 260 dishes of the world
+- [x] 320. 1,279 more meal ideas
+- [x] 321. 206 more combinations that taste good together
+- [x] 322. Fourteen new functions: search everything, my shopping list per shelf, a second language on that list, meals from what I have, the one thing to buy, build a meal, what is it missing, cooking times with a timer, cups to grams, cook with one colour, the freezer, leave out eight allergens everywhere, swaps, and seasons for the region you chose
+- [ ] 323. **Person:** A cook checks the times, weights and swaps
+- [ ] 324. **Person:** Someone who knows allergies checks what each ingredient may hold
+- [ ] 325. **Person:** Native speakers check the Swedish, Norwegian, Portuguese and Polish names
+- [ ] 326. Share a shopping list that two people can tick off
