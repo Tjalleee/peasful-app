@@ -1,50 +1,4 @@
-// Recipes, swaps and facts. Every recipe is one that people made and rated: see js/loved-data.js and AGENTS.md.
-import { RATED } from './loved-data.js';
-
-export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-
-// A rough guide per region, including produce kept in storage. Needs a check by
-// people who live there: see PLAN.md. Month 1 is the first list.
-const northWest = [
-  'kale, leeks, Brussels sprouts, carrots, beetroot, cabbage', 'kale, leeks, parsnips, carrots, beetroot, cabbage', 'leeks, spinach, carrots, beetroot, cabbage',
-  'rhubarb, spinach, radishes, spring onions', 'asparagus, rhubarb, spinach, radishes', 'strawberries, peas, asparagus, new potatoes, courgettes',
-  'tomatoes, courgettes, green beans, berries, peas, carrots', 'tomatoes, courgettes, peppers, sweetcorn, plums, carrots', 'pumpkin, tomatoes, courgettes, peppers, plums, beetroot, apples',
-  'pumpkin, apples, leeks, beetroot, carrots, cabbage', 'pumpkin, kale, leeks, parsnips, beetroot, carrots', 'kale, leeks, Brussels sprouts, pumpkin, carrots, beetroot',
-].map((x) => x.split(', '));
-const south = [
-  'oranges, artichokes, cauliflower, leeks, spinach, carrots', 'oranges, artichokes, fennel, broccoli, spinach, carrots', 'artichokes, asparagus, fennel, oranges, spinach, carrots',
-  'asparagus, artichokes, peas, strawberries, spinach', 'asparagus, peas, strawberries, courgettes, cherries', 'tomatoes, courgettes, peppers, green beans, apricots, cherries',
-  'tomatoes, courgettes, peppers, aubergines, green beans, melons', 'tomatoes, courgettes, peppers, aubergines, figs, melons', 'tomatoes, courgettes, peppers, aubergines, figs, grapes, pumpkin',
-  'pumpkin, grapes, fennel, spinach, apples', 'pumpkin, oranges, cauliflower, broccoli, fennel, carrots', 'oranges, artichokes, cauliflower, broccoli, leeks, carrots',
-].map((x) => x.split(', '));
-export const REGIONS = {
-  nw: { name: 'North-west Europe', months: northWest },
-  south: { name: 'Southern Europe', months: south },
-  sh: { name: 'Southern Australia, New Zealand and similar', months: northWest.map((_, i) => northWest[(i + 6) % 12]) },
-  other: { name: 'Somewhere else', months: null },
-};
-
-// Amounts are for two people. [amount, unit, ingredient]; amount 0 = no number.
-export const RECIPES = [
-  ...RATED,
-];
-
-// [what people love about it, what gives you that]
-export const SWAPS = [
-  { name: 'Lasagne', title: 'Deep, dark lentil lasagne', allergens: 'walnuts, soy, wheat and oats', s: [['For the rich, meaty layer', 'Brown lentils and walnuts, fried until dark'], ['For the depth', 'Tomato paste and a spoon of miso'], ['For the creamy top', 'Olive oil, flour, oat milk and nutmeg']] },
-  { name: 'Carbonara', title: 'Silky, smoky carbonara', allergens: 'soy and wheat', s: [['For the silky sauce', 'Silken tofu blended with hot pasta water'], ['For the smoky bites', 'Smoked tofu, fried crisp with soy sauce'], ['For the cheesy, eggy taste', 'Yeast flakes and a pinch of black salt']] },
-  { name: 'Schnitzel', title: 'Golden, crunchy schnitzel', allergens: 'celery, soy, mustard and wheat', s: [['For the tender middle', 'Thick celeriac slices, boiled until soft'], ['For the coating that sticks', 'Flour, soy milk and mustard'], ['For the crunch', 'Breadcrumbs, shallow fried, with lemon']] },
-  { name: 'Butter chicken', title: 'Creamy tomato butter curry', allergens: 'soy and cashews', s: [['For the filling bites', 'Torn tofu, spiced and roasted'], ['For the creamy sauce', 'Cashews blended into the tomatoes'], ['For the buttery finish', 'Vegan butter and dried fenugreek leaves']] },
-  { name: 'Spaghetti bolognese', title: 'Slow-cooked lentil bolognese', allergens: 'wheat, soy and celery', s: [['For the bite', 'Brown lentils, fried until they catch a little'], ['For the savoury depth', 'Soy sauce and well-browned tomato paste'], ['For the cheese on top', 'Yeast flakes blended with nuts and salt']] },
-  { name: 'Burger', title: 'Smoky black bean burger', allergens: 'oats, soy and wheat', s: [['For the browned crust', 'Black beans dried in the oven first, then fried hot'], ['For holding together', 'Oats and ground linseed'], ['For the smoky taste', 'Smoked paprika, soy sauce and fried onion']] },
-  { name: 'Döner', title: 'Crispy, spiced döner', allergens: 'soy or wheat, and sesame', s: [['For the crispy strips', 'Seitan or oyster mushrooms, fried hard'], ['For the döner taste', 'Cumin, paprika, oregano and garlic'], ['For the cool sauce', 'Soy yoghurt, garlic and lemon, or tahini']] },
-  { name: 'Pancakes', title: 'Fluffy weekend pancakes', allergens: 'wheat and soy', s: [['For the rise', 'Baking powder and a spoon of vinegar'], ['For the egg', 'Soy milk and a spoon of oil'], ['For the golden edge', 'Vegan butter in a medium-hot pan']] },
-  { name: 'Mac and cheese', title: 'Velvety mac and cheese', allergens: 'wheat, cashews and mustard', s: [['For the velvety sauce', 'Boiled potato and carrot, blended with cashews'], ['For the cheesy tang', 'Yeast flakes, mustard and lemon'], ['For the crust', 'Breadcrumbs with oil, grilled until brown']] },
-  { name: 'Scrambled eggs', title: 'Soft golden scramble', allergens: 'soy', s: [['For the soft curds', 'Crumbled firm tofu with a little silken tofu'], ['For the colour', 'A pinch of turmeric'], ['For the eggy taste', 'Black salt, added at the end']] },
-  { name: 'Tuna salad', title: 'Seaside chickpea salad', allergens: 'mustard, and soy if your mayonnaise has it', s: [['For the flaky texture', 'Chickpeas crushed with a fork'], ['For the taste of the sea', 'Nori flakes and capers'], ['For the creaminess', 'Vegan mayonnaise and mustard']] },
-  { name: 'Chocolate mousse', title: 'Dark, airy chocolate mousse', allergens: 'often soy, in the chocolate', s: [['For the airiness', 'Chickpea water, whisked until stiff'], ['For the richness', 'Good dark chocolate without milk'], ['For the balance', 'A pinch of salt and a little sugar']] },
-];
-
+// Facts, things to try and ideas to vote for. The recipes are in js/recipes.js.
 // strength: how sure we can be. Facts that don't flatter vegan diets belong here too.
 export const FACTS = [
   { t: 'Eating plants is kind to plants too. Of all the calories in the food crops we feed to animals, only about 12% come back to people as meat, milk and eggs.', s: 'University of Minnesota, 2013', u: 'https://iopscience.iop.org/article/10.1088/1748-9326/8/3/034015', k: 'Study of the world\'s most important crops. Grass is not included' },
@@ -79,10 +33,10 @@ export const IDEAS = [
 // Small things to try, in any order, without a deadline. [id, what, where it leads]
 export const CHALLENGES = [
   { id: 'firsts', name: 'Five tasty firsts', intro: 'For anyone who is curious. No rules about the rest of your day.', steps: [
-    ['first-soup', 'Cook one pot of something warm', 'loved'], ['first-swap', 'Find the plant version of a dish you love', 'swap'],
+    ['first-soup', 'Cook one pot of something warm', 'loved'], ['first-swap', 'Find the plant version of a dish you love', 'cook'],
     ['first-milk', 'Try a plant milk in your coffee, tea or porridge', ''], ['first-out', 'Order something with plants when you eat out', 'eat-out'], ['first-share', 'Let someone else have a taste', '']] },
   { id: 'budget', name: 'Good food, small budget', intro: 'Three days of cooking with one shopping list.', steps: [
-    ['budget-plan', 'Plan three days', 'plan'], ['budget-twice', 'Cook once, eat twice', 'plan'], ['budget-season', 'Cook something that is in season now', 'cook']] },
+    ['budget-plan', 'Plan three days', 'plan'], ['budget-twice', 'Cook once, eat twice', 'plan'], ['budget-have', 'Cook with what you already have', 'home']] },
   { id: 'table', name: 'Bring people together', intro: 'Food tastes better with company.', steps: [
     ['table-recipe', 'Send a friend a recipe', 'cookbook'], ['table-pod', 'Start a pod', 'together'], ['table-open', 'Set a table, big or small', 'new-table']] },
 ];

@@ -3,23 +3,20 @@ import { createPod, encodePod, decodePod, mergePods, joinPod, podTotal } from '.
 import { lock, unlock } from './backup.js';
 import { findPlaces } from './places.js';
 import { writeLetter, ASKS, ANIMAL_ASKS, LANGUAGES } from './letter.js';
-import { RECIPES, SWAPS, FACTS, MONTHS, REGIONS, IDEAS, CHALLENGES } from './content.js';
+import { FACTS, IDEAS, CHALLENGES } from './content.js';
+import { LICENCES, MAKERS, RECIPES, TONGUES, loadRecipes, pageOf, state as book } from './recipes.js';
 import { cleanTable, encodeTable, decodeTable, encodeRequest, decodeRequest, addRequest, decide, free, MAX_GROUP } from './table.js';
 import { cleanDish, cleanTags, TAG_IDEAS, cleanWiki, cleanVideo, sayPlant, encodeDish, decodeDish, animalWords, LIMITS } from './cookbook.js';
 import { MAKER, SOURCE_URL, DONATE_URL, AMOUNT, RECEIVER, PLATFORM, APP } from './config.js';
 import { KINDS, LENGTHS, cleanChallenge, dayOf, goalText, running, toggleDay } from './challenge.js';
 import { timeToAsk } from './support.js';
-import { growing, guessRegion, inSeason, suggest } from './season.js';
 import { scaleLine } from './scale.js';
 import { findRecipes, openRecipe } from './library.js';
-import { FIRST, HELP, ART, wordsIn } from './learn.js';
 import { REWARDS, isOpen, nextReward, justOpened, ECONOMY, CANTEEN, HOST, COMPOST } from './rewards.js';
-import { LISTS, questionOf, weekOf, say as pick } from './ideas.js';
 import { calendarFile, reminderFile, decodeIdea, encodeIdea } from './invite.js';
 import { GUIDE, TOPICS, findAnswers } from './guide.js';
 import { GOALS } from './goals.js';
 import { FRIENDS, FRIEND_KINDS } from './friends.js';
-import { FUN, goalOf, nameOf } from './fun.js';
 import { LINKS } from './links.js';
 import { DEVICES, deviceOf } from './install.js';
 import { galleryPage, plateArt } from './gallery.js';
@@ -34,18 +31,15 @@ import { createPlans } from './plans.js';
 import { createWild, line } from './wild.js';
 import { createHealth } from './health.js';
 import { createLoved } from './loved.js';
-import { ratedPage } from './loved-data.js';
 import { createSources } from './sources.js';
 import { createLearned } from './learned.js';
 import { inStep } from './kitchen.js';
-import { LABEL_WORDS } from './kitchen-data.js';
-import { blocked, seasonal } from './food.js';
-import { findFood } from './facts.js';
+import { food, holdsIn, words } from './food.js';
 import { createHelper } from './helper.js';
 import { createWiki } from './wiki.js';
 import { createCommunity, say as trouble } from './community.js';
-import { locale, setLanguage, translate, tr, NAMES, loadLanguage, guessLanguage } from './words.js';
-import { PANTRY, cookWith, WANTS, AVOID, byId, rank, makePlan, changeMeal, amount, shoppingList, listAsText } from './planner.js';
+import { locale, setLanguage, translate, tr, inLang, NAMES, loadLanguage, guessLanguage } from './words.js';
+import { WANTS, AVOID, DINNER, byId, linesFor, rank, makePlan, changeMeal, shoppingList, suggest, listAsText } from './planner.js';
 
 let storage;
 try { storage = window.localStorage; } catch { storage = { getItem: () => null, setItem() { throw new Error('off'); }, removeItem() {} }; }
@@ -55,18 +49,17 @@ let soon;
 const syncSoon = (ms = 3000) => { if (!net.on()) return; clearTimeout(soon); soon = setTimeout(() => net.sync().then(() => { club.keepFriends(); wiki.sync(); }), ms); };
 store.watch(() => syncSoon());
 const ui = {
-  gallery: { name: '', words: '', out: [] }, timers: [], have: [], filters: ['season'], cookText: '', dishKind: '', swap: 'Lasagne', swapText: '', people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
-  form: { days: 3, people: 2, wants: ['season'], avoid: [], twice: false },
+  gallery: { name: '', words: '', out: [] }, timers: [], have: [], filters: [], cookText: '', dishKind: '', shown: 30, people: store.get().plan?.people ?? 2, fact: Math.floor(Math.random() * FACTS.length),
+  form: { days: 3, people: 2, wants: [], avoid: [], twice: false },
   why: '', asks: ['veg', 'switch', 'meals'], topic: '', canteen: CANTEEN, lang: store.get().lang || 'en', letter: null, places: null, placeNote: '', area: '', invite: null, wipe: false, dish: null, drop: '', idea: '', buddy: { kind: 'meal', days: 7, start: '', own: '' }, table: null, asked: '',
-  free: { list: null, search: '', note: '', name: '', dish: null }, guideText: '', tag: '', installer: null, steps: null, question: '', art: Math.floor(Math.random() * ART.length),
+  free: { list: null, search: '', note: '', name: '', dish: null }, guideText: '', tag: '', installer: null, steps: null, question: '',
 };
 const PLANT_NOTE = (steps) => { const odd = animalWords(steps).filter((w) => w !== 'mince'); return odd.length ? `<p class="small">The steps mention ${odd.map(h).join(', ')}. Use the plant version, or leave it out.</p>` : ''; };
-const wordList = (lines) => { const w = wordsIn(lines); return w.length ? `<details class="card"><summary>Kitchen words in this recipe</summary><dl>${w.map(([k, v]) => `<dt><b>${h(k)}</b></dt><dd>${h(v)}</dd>`).join('')}</dl></details>` : ''; };
 const cookButton = (from) => `<button class="dark" data-act="cook-along" data-v="${h(from)}">Cook it step by step</button>`;
 const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 const wikiPage = (name) => `https://en.wikibooks.org/wiki/${encodeURIComponent(`Cookbook:${name}`.replace(/ /g, '_'))}`;
 const credit = (d) => `<p class="small">Recipe by the volunteers of the <a href="${h(wikiPage(d.wiki))}" target="_blank" rel="noreferrer">Wikibooks Cookbook</a>, free to share under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Shown as plain text. The page may have more tips. We didn't test or check it, so check allergens yourself.</p>`;
-const recipeBody = (d) => `${d.warn ? `<section class="good"><p><b>Good to know first:</b> ${h(d.warn)}</p></section>` : ''}<section class="card"><h2>What you need</h2><ul class="items">${d.items.map((x) => `<li>${x.endsWith(':') ? `<b>${h(x)}</b>` : h(x)}</li>`).join('')}</ul></section><section class="card"><h2>How to make it</h2><ol class="steps">${d.steps.map((x) => (x.endsWith(':') && x.length < 60 ? `<li class="part"><b>${h(x)}</b></li>` : `<li>${h(x)}</li>`)).join('')}</ol>${PLANT_NOTE(d.steps)}</section>${cookButton(`free:${d.wiki}`)}${wordList([...d.items, ...d.steps])}`;
+const recipeBody = (d) => `${d.warn ? `<section class="good"><p><b>Good to know first:</b> ${h(d.warn)}</p></section>` : ''}<section class="card"><h2>What you need</h2><ul class="items">${d.items.map((x) => `<li>${x.endsWith(':') ? `<b>${h(x)}</b>` : h(x)}</li>`).join('')}</ul></section><section class="card"><h2>How to make it</h2><ol class="steps">${d.steps.map((x) => (x.endsWith(':') && x.length < 60 ? `<li class="part"><b>${h(x)}</b></li>` : `<li>${h(x)}</li>`)).join('')}</ol>${PLANT_NOTE(d.steps)}</section>${cookButton(`free:${d.wiki}`)}`;
 const shortDate = (d) => { const [y, m, n] = d.split('-').map(Number); return new Intl.DateTimeFormat(locale(), { weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(y, m - 1, n)); };
 function challengeCard(s) {
   const { pod } = s, c = pod.challenge, d = dayOf(c), me = pod.members[s.me.id];
@@ -74,14 +67,14 @@ function challengeCard(s) {
   const who = others.length ? `With ${others.map(h).join(', ')}` : 'Just you, for now';
   if (d < 0) return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>${h(goalText(c))}</b>, ${c.days} days. ${who}.</p><p>You start on ${shortDate(c.start)}. Time to plan something tasty.</p></section>`;
   const done = me.done.includes(d);
-  return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>Day ${d + 1} of ${c.days}.</b> ${h(goalText(c))}. ${who}.</p><button class="pea-button" data-act="done" aria-pressed="${done}">${done ? 'Done today' : 'Mark today as done'}</button><p aria-live="polite">${done ? (others.length ? 'Easy peasy. Let the others know?' : 'Lovely. What was the best bite?') : 'Skipping a day is fine. Tomorrow is a new one.'}</p>${c.kind === 'compost' ? '<p><a href="#compost">How composting works</a></p>' : c.kind === 'local' ? '<p><a href="#cook">See what is in season</a></p>' : ''}<p class="small"><a href="#rewards">${rewardLine(s.peas)}</a></p></section>`;
+  return `<section class="deep">${podPicture(pod, s.me.id)}<p><b>Day ${d + 1} of ${c.days}.</b> ${h(goalText(c))}. ${who}.</p><button class="pea-button" data-act="done" aria-pressed="${done}">${done ? 'Done today' : 'Mark today as done'}</button><p aria-live="polite">${done ? (others.length ? 'Easy peasy. Let the others know?' : 'Lovely. What was the best bite?') : 'Skipping a day is fine. Tomorrow is a new one.'}</p>${c.kind === 'compost' ? '<p><a href="#compost">How composting works</a></p>' : ''}<p class="small"><a href="#rewards">${rewardLine(s.peas)}</a></p></section>`;
 }
 const rewardLine = (peas) => { const n = nextReward(peas); return n ? `${n.need - peas} more ${n.need - peas === 1 ? 'pea opens' : 'peas open'}: ${n.name}` : 'You opened everything. See your rewards'; };
 const canGive = /^https:\/\//.test(DONATE_URL) && PLATFORM !== 'ios';
 const LOOKS = ['orange', 'green', 'gold', 'pink', 'red'];
 const $ = (s, root = document) => root.querySelector(s);
 const h = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const now = () => ({ month: new Date().getMonth() + 1, region: store.get().region || guessRegion() });
+const now = () => ({ month: new Date().getMonth() + 1 });
 const press = (act, v, label, on, cls = 'chip') => `<button class="${cls}" data-act="${act}" data-v="${h(v)}" aria-pressed="${!!on}">${h(label)}</button>`;
 const flip = (list, v) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
 const plate = (look) => `<svg class="${h(look)}" viewBox="0 0 72 72" aria-hidden="true"><circle class="p" cx="36" cy="36" r="35"/><circle class="f" cx="36" cy="36" r="25"/><circle class="b" cx="28" cy="31" r="6"/><circle class="b" cx="43" cy="29" r="5"/><circle class="b" cx="38" cy="45" r="7"/></svg>`;
@@ -90,10 +83,17 @@ const made = (id) => {
   return `<section class="card"><h2>I made this</h2><p>Would you cook it again?</p><div class="three">${press('made', `${id}:yes`, 'Yes', v === 'yes', 'pick')}${press('made', `${id}:tweak`, 'With changes', v === 'tweak', 'pick')}${press('made', `${id}:no`, 'No', v === 'no', 'pick')}</div><p class="small" aria-live="polite">${{ yes: 'Lovely. You can find it under "Cook again".', tweak: 'Tell others what you changed: make your own version.', no: 'Good to know. Not every dish is for everyone.' }[v] ?? 'Only saved on this phone for now.'}</p><a class="back" href="#version-${id}">Make my own version</a></section>`;
 };
 const servings = (n) => `<div class="person"><h2>For ${n} ${n === 1 ? 'person' : 'people'}</h2><div class="chips"><button class="chip" data-act="fewer" aria-label="Fewer people">−</button><button class="chip" data-act="more" aria-label="More people">+</button></div></div>`;
-const DISHES = [['breakfast', 'Breakfast'], ['soup', 'Soup and stew'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['pulses', 'Beans and lentils'], ['tofu', 'Tofu'], ['grill', 'For the grill'], ['bake', 'Baking'], ['sweet', 'Something sweet'], ['side', 'Side dishes'], ['snack', 'Snacks']];
-const effort = (r) => [r.cost === 1 ? 'Low cost' : 'Medium cost', r.needs.length ? { true: 'in season', false: 'not in season' }[inSeason(r, now())] : 'all year', `${r.min} min`, r.pots === 1 ? 'one pot' : ''].filter(Boolean).join(', ');
-const ratedAs = (r) => `${r.rated[0].toLocaleString(locale(), { maximumFractionDigits: 2 })} out of 5, ${r.rated[1].toLocaleString(locale())} ratings`;
-const recipeCard = (r, extra = '') => `<a class="recipe" href="#recipe-${r.id}">${plate(r.look)}<div><b class="title">${h(r.name)}</b><p class="small">${h(extra || effort(r))}</p>${r.rated ? `<p class="small">${ratedAs(r)}</p>` : ''}</div></a>`;
+const DISHES = [['dish', 'Main dishes'], ['soup', 'Soup and stew'], ['pasta', 'Pasta and noodles'], ['curry', 'Curry'], ['rice', 'Rice and grains'], ['salad', 'Salads'], ['side', 'Vegetables and sides'], ['dip', 'Sauces and spreads'], ['bread', 'Bread and pizza'], ['sweet', 'Something sweet']];
+const IN = { fr: 'In French', en: 'In English', de: 'In German' }, VOICE = { fr: 'fr-FR', en: 'en-GB', de: 'de-DE' };
+const effort = (r) => [DISHES.find(([k]) => k === r.kind)[1], r.min ? `${r.min} min` : '', IN[r.lang]].filter(Boolean).map((x) => tr(x)).join(', ');
+const lookOf = (r) => LOOKS[DISHES.findIndex(([k]) => k === r.kind) % LOOKS.length];
+// data-own: the words of the maker. Our translation leaves them alone, but the translator of a browser may read them.
+const recipeCard = (r, extra = '') => `<a class="recipe" href="#recipe-${r.id}">${plate(lookOf(r))}<div><b class="title" data-own lang="${r.lang}">${h(r.name)}</b>${extra ? `<p class="small" translate="no">${h(tr(extra, false))}</p>` : ''}<p class="small" translate="no">${h(effort(r))}</p>${r.votes ? `<p class="small">${r.votes === 1 ? '1 vote' : `${r.votes} votes`}</p>` : ''}</div></a>`;
+// Languages someone can cook from. Nothing chosen means all of them.
+const reads = (r) => { const t = store.get().tongues; return !t.length || t.includes(r.lang); };
+const mineFirst = (a, b) => (b.lang === (store.get().lang || 'en')) - (a.lang === (store.get().lang || 'en'));
+const waiting = () => (book.ready ? '' : `<p role="status">${book.failed ? 'The recipes could not be opened. Check your connection and open the app again.' : 'Opening the recipes…'}</p>`);
+const tongues = () => `<div class="chips" role="group" aria-label="Which languages can you cook from?">${TONGUES.map((l) => press('tongue', l, IN[l], store.get().tongues.includes(l))).join('')}</div>`;
 
 function podPicture(pod, meId) {
   const others = Object.entries(pod?.members ?? {}).filter(([id]) => id !== meId).slice(0, 4).map(([, m]) => dayKey(new Date(m.at)) === dayKey());
@@ -109,8 +109,7 @@ const views = {
       <button class="main" data-act="start" data-v="people">Do it with someone</button>
       <h2>Or start with the food</h2><div class="list">
       <button class="door" data-act="start-tonight"><b>Something good for tonight</b><span>One recipe, one tap</span></button>
-      <button class="door" data-act="start" data-v="recipes"><b>Just great recipes</b><span>Cook, plan and shop. Nothing else needed.</span></button>
-      <button class="door" data-act="start" data-v="learn"><b>I never really cook</b><span>Start from scratch. Every step explained.</span></button></div>
+      <button class="door" data-act="start" data-v="recipes"><b>Just great recipes</b><span>Cook, plan and shop. Nothing else needed.</span></button></div>
       <a class="back" href="#fit">Bigger letters, more contrast, or read to me</a>
       <p class="small">You can do all of it later too. Everything stays on this phone. We hope for a world where nobody uses animals for food, and you're welcome here whatever you eat.</p><a class="back" href="#health">Is it healthy? And protein?</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}${languageForm()}`, 'today'];
   },
@@ -118,7 +117,7 @@ const views = {
   tonight() {
     const kind = TONIGHT.find(([k]) => k === ui.tonight), l = tonight(), r = l[(ui.tonightAt ?? 0) % (l.length || 1)];
     return ['Something good for tonight', `<a class="back" href="#cook">Cook</a><h1 tabindex="-1">Something good for tonight</h1><p>Tap what you feel like. You get one recipe.</p><div class="chips" role="group" aria-label="What do you feel like?">${TONIGHT.map(([k, t]) => press('tonight', k, t, kind?.[0] === k)).join('')}</div>
-      <div aria-live="polite">${r ? r.card : '<p>Nothing fits what you leave out. Try another kind.</p>'}</div>
+      <div aria-live="polite">${r ? r.card : waiting() || '<p>Nothing fits what you leave out. Try another kind.</p>'}</div>
       ${r ? `<button class="main" data-act="cook-along" data-v="${r.ref}">Cook it step by step</button>${l.length > 1 ? '<button class="dark" data-act="tonight-next">Something else</button>' : ''}<button class="plain" data-act="recipe-list" data-v="${r.ref}">Put the shopping on my list</button><a class="back" href="#${r.ref.replace(':', '-')}">See the whole recipe</a>${r.items}` : ''}`, 'cook'];
   },
   challenges() {
@@ -137,38 +136,28 @@ const views = {
       dinner: `${kitchen.today()}`,
       plan: `${next ? recipeCard(next, 'First in your cooking plan') : '<a class="main" href="#plan">Plan a few days of cooking</a>'}`,
       fact: `<section class="stack"><p class="small"><b>Good to know</b></p><p>${h(f.t)}</p><p class="small"><a href="${h(f.u)}" target="_blank" rel="noreferrer">${h(f.s)}</a>. <span>${h(f.k)}</span>.</p><button class="link" data-act="fact">Another one</button></section>`,
-      week: `${now().region === 'sh' ? '' : `<section class="card"><h2>This week</h2><p translate="no">${h(pick(LISTS.find((x) => x.id === 'week').list[weekOf(dayKey())], s.lang || 'en'))}</p><button class="plain" data-act="send-idea" data-v="week:${weekOf(dayKey())}">Do it with someone</button><a class="back" href="#lists-week">The whole year</a></section>`}`,
-      question: `<section class="card"><h2>Question of the day</h2><p translate="no">${h(pick(questionOf(dayKey()), s.lang || 'en'))}</p><button class="plain" data-act="send-question">Send it to someone</button><a class="back" href="#lists-table">More questions</a></section>`,
-      lists: `<a class="door" href="#lists"><b>Ideas for every day</b><span>Questions for the table, leftovers, themes for a dinner, and small things that help</span></a>`,
     };
     return ['Today', `<div class="top"><h1 tabindex="-1">Hello${s.me.name ? ` ${h(s.me.name)}` : ''}, good to see you</h1><a class="round" href="#saving" aria-label="Your data and backup"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a></div>
-      ${s.pod?.challenge && dayOf(s.pod.challenge) < s.pod.challenge.days ? challengeCard(s) : ''}${s.pod?.challenge ? '' : quiet ? suggest({ made: s.made, saved: s.saved, avoid: s.plan?.avoid, ...now() }).slice(0, 1).map((t) => recipeCard(t.r, t.why)).join('') : `<section class="deep"><p><b>${s.pod ? `Your pod: ${h(s.pod.name)}` : 'Your pod is just you, for now'}</b></p>${podPicture(s.pod, s.me.id)}${s.pod ? '' : '<p><a href="#together">Start a pod with a friend</a></p>'}</section>`}
+      ${s.pod?.challenge && dayOf(s.pod.challenge) < s.pod.challenge.days ? challengeCard(s) : ''}${s.pod?.challenge ? '' : quiet ? tips().slice(0, 1).map((t) => recipeCard(t.r, t.why)).join('') : `<section class="deep"><p><b>${s.pod ? `Your pod: ${h(s.pod.name)}` : 'Your pod is just you, for now'}</b></p>${podPicture(s.pod, s.me.id)}${s.pod ? '' : '<p><a href="#together">Start a pod with a friend</a></p>'}</section>`}
       ${plus.goOn()}${timeToAsk(s, canGive) ? `<section class="card" aria-label="A question about supporting Peasful"><h2>Enjoying Peasful?</h2><p>You can support it once with ${AMOUNT}. It keeps the app free for everyone, without ads. If you'd rather not, nothing changes.</p><a class="plain" href="${h(DONATE_URL)}" target="_blank" rel="noreferrer">Yes, give ${AMOUNT} once</a><button class="plain" data-act="not-now">No, continue for free</button><button class="link" data-act="gave">I already gave, don't ask again</button></section>` : ''}
       ${plus.arrange(parts)}
-      <a class="dark" href="#help">Help</a><details><summary>More to do here</summary><a class="back" href="#fit">Make it fit you</a><a class="back" href="#front">Choose what you see here</a><a class="back" href="#checks">Checklists</a><a class="back" href="#quiet">A quiet minute</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}</details>
+      <a class="dark" href="#help">Help</a><details><summary>More to do here</summary><a class="back" href="#fit">Make it fit you</a><a class="back" href="#front">Choose what you see here</a><a class="back" href="#quiet">A quiet minute</a><a class="back" href="#back">Look back</a><a class="back" href="#challenges">Little things to try</a><a class="back" href="#decide">Help decide what we build next</a><a class="back" href="#support">Support Peasful</a>${installed() ? '' : '<a class="back" href="#install">Put Peasful on your device</a>'}</details>
       ${shown > 1 ? `<p class="small">You've checked in on ${shown} days. There is no streak to lose.</p>` : ''}`, 'today'];
   },
   cook() {
-    const { month, region } = now(), s = store.get(), saved = s.saved, on = ui.filters, fresh = growing({ month, region });
-    const tips = suggest({ made: s.made, saved, avoid: s.plan?.avoid ?? ui.form.avoid, month, region });
-    const tests = { cheap: (r) => r.cost === 1, season: (r) => inSeason(r, now()) !== false, quick: (r) => r.min <= 30, pot: (r) => r.pots <= 1, saved: (r) => saved.includes(r.id), again: (r) => store.get().made[r.id] === 'yes', cold: (r) => !HEATS.oven.test(r.steps.join(' ')), plain: (r) => !HEATS.blend.test(r.steps.join(' ')) };
-    const q = ui.cookText.trim().toLowerCase(), hit = (r) => !q || [r.name, ...r.items.map((i) => i[2])].some((x) => `${x} ${tr(x, false)}`.toLowerCase().includes(q));
-    const list = RECIPES.filter((r) => hit(r) && (!ui.dishKind || r.tags.includes(ui.dishKind)) && on.every((k) => tests[k](r))).sort(({ quick: (a, b) => a.min - b.min, name: (a, b) => tr(a.name, false).localeCompare(tr(b.name, false)), old: (a, b) => lastMade(a).localeCompare(lastMade(b)) })[ui.cookSort] ?? (() => 0));
-    const names = [['cheap', 'Low cost'], ['season', 'In season'], ['quick', 'Under 30 min'], ['pot', 'One pot'], ['saved', 'Saved'], ['again', 'Cook again'], ['cold', 'Without an oven'], ['plain', 'Without a blender']];
+    const s = store.get(), on = ui.filters, a = [...kitchen.avoid(), ...kitchen.nope()], q = ui.cookText.trim(), likes = tips();
     const box = `<div class="field" role="search"><label for="cooktext">Search recipes</label><input id="cooktext" data-in="cookText" value="${h(ui.cookText)}" maxlength="60" autocomplete="off" placeholder="A dish or an ingredient"></div>`;
-    if (q) return ['Cook', `<h1 tabindex="-1">Find a recipe</h1>${box}${loved.results(q)}`, 'cook'];
-    return ['Cook', `<h1 tabindex="-1">What's growing now</h1>${box}<p>${fresh ? `${MONTHS[month - 1]}: ${fresh.join(', ')}.` : "We don't know yet what grows where you live. Your local market does."}</p><details><summary>${h(REGIONS[region].name)}. Change this</summary><div class="field"><label for="region">Where do you live?</label><select id="region" data-in="region">${Object.entries(REGIONS).map(([k, r]) => `<option value="${k}" ${k === region ? 'selected' : ''}>${h(r.name)}</option>`).join('')}</select></div><p class="small">${s.region ? '' : "We guessed this from your phone's clock. "}A rough guide. It stays on this phone.</p></details>
-      <a class="main" href="#tonight">Something good for tonight</a><a class="door" href="#loved"><b>Loved by many cooks</b><span>Recipes with the best ratings we could find</span></a><a class="door" href="#free"><b>The free recipe library</b><span>Hundreds of vegan recipes from all over the world, opened right here.</span></a><a class="door extra" href="#choose"><b>Choose together</b><span>Everyone says yes or no, and you see what you all want</span></a><div class="two"><a class="dark" href="#home">Cook with what I have</a><a class="dark" href="#swap">Make my dish vegan</a><a class="dark" href="#basket">My shopping list</a><a class="dark" href="#week">My week</a></div><a class="door extra" href="#health"><b>Health and protein</b><span>What is true, and what to watch</span></a><a class="door extra" href="#wild"><b>Wild food</b><span>Eight plants that are hard to mistake</span></a><a class="door" href="#food-guide"><b>The food guide</b><span>Ingredients, meal ideas, dishes from around the world and phrases for eating out</span></a><details><summary>More in the kitchen</summary><div class="two"><a class="dark" href="#plan">Plan my cooking and shopping</a><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#kept">What I kept</a><a class="dark" href="#new-dish">Share my recipe</a><a class="dark" href="#eat-out">Eat out for less</a></div><a class="door" href="#learn"><b>New to cooking? Start here</b><span>Five first dishes, from toast to curry. Every step explained.</span></a></details>
-      ${tips.length ? `<h2>Tips for you</h2><div class="list">${tips.map((t) => recipeCard(t.r, t.why)).join('')}</div><p class="small">Worked out on this phone, from what you saved and would cook again.</p><h2>All recipes</h2>` : ''}
-      <div class="chips" role="group" aria-label="Kind of dish">${DISHES.filter(([k]) => RECIPES.some((r) => r.tags.includes(k))).map(([k, l]) => press('dish-kind', k, l, ui.dishKind === k)).join('')}</div>
-      <div class="chips extra" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
-      <div class="field extra"><label for="cooksort">In which order?</label><select id="cooksort" data-in="cookSort">${[['', 'Rated highest first'], ['quick', 'Quickest first'], ['name', 'A to Z'], ['old', 'Not cooked for a long time']].map(([k, l]) => `<option value="${k}" ${(ui.cookSort ?? '') === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div><button class="plain" data-act="any-recipe">Surprise me with a recipe</button>
-      <p class="small" aria-live="polite">${list.length === 1 ? '1 recipe' : `${list.length} recipes`}</p><div class="list">${list.map((r) => recipeCard(r)).join('') || '<p>Nothing fits all of that. Try fewer filters.</p>'}</div>`, 'cook'];
-  },
-  lists(id) {
-    const l = store.get().lang || 'en', t = store.get().tried, g = LISTS.find((x) => x.id === id), count = (x) => x.list.filter((_, i) => t.includes(`idea-${x.id}-${i}`)).length;
-    if (!g) return ['Ideas for every day', `<a class="back" href="#today">Today</a><h1 tabindex="-1">Ideas for every day</h1><p>Pick a list. Tick what you did, or send one to a friend.</p><div class="list">${LISTS.map((x) => `<a class="door" href="#lists-${x.id}"><b translate="no">${h(pick(x.name, l))}</b><span>${count(x) ? `${x.list.length} ideas, ${count(x)} done` : `${x.list.length} ideas`}</span></a>`).join('')}</div>`, 'today'];
-    return [pick(g.name, l), `<a class="back" href="#lists">All lists</a><h1 tabindex="-1" translate="no">${h(pick(g.name, l))}</h1><p translate="no">${h(pick(g.what, l))}</p><button class="main" data-act="any-idea" data-v="${g.id}">Pick one for me</button>${g.list[ui.ideaPick?.[g.id]] ? `<section class="good" aria-live="polite"><p translate="no">${h(pick(g.list[ui.ideaPick[g.id]], l))}</p></section>` : ''}<section class="card">${g.list.map((x, i) => `<div class="person"><label class="check" translate="no"><input type="checkbox" id="idea-${g.id}-${i}" data-act="tried" data-v="idea-${g.id}-${i}" ${t.includes(`idea-${g.id}-${i}`) ? 'checked' : ''}>${h(pick(x, l))}</label><button class="link" data-act="send-idea" data-v="${g.id}:${i}">Send it</button></div>`).join('')}</section>`, 'today'];
+    if (q) return ['Cook', `<h1 tabindex="-1">Find a recipe</h1>${box}${waiting()}${loved.results(q)}`, 'cook'];
+    const tests = { quick: (r) => r.min > 0 && r.min <= 30, saved: (r) => s.saved.includes(r.id), again: (r) => s.made[r.id] === 'yes', cold: (r) => !r.oven }, names = [['quick', 'Under 30 min'], ['cold', 'Without an oven'], ['saved', 'Saved'], ['again', 'Cook again']];
+    const all = RECIPES.filter((r) => reads(r) && fits(r, a)), list = all.filter((r) => (!ui.dishKind || r.kind === ui.dishKind) && on.every((k) => tests[k](r))).sort(({ quick: (x, y) => (x.min || 999) - (y.min || 999), name: (x, y) => x.name.localeCompare(y.name), old: (x, y) => lastMade(x).localeCompare(lastMade(y)) })[ui.cookSort] ?? mineFirst);
+    return ['Cook', `<h1 tabindex="-1">What shall we cook?</h1><p>${RECIPES.length ? `${RECIPES.length} recipes that people made and gave to everyone.` : ''}</p>${box}${waiting()}<a class="main" href="#tonight">Something good for tonight</a><div class="two"><a class="dark" href="#home">Cook with what I have</a><a class="dark" href="#plan">Plan my cooking and shopping</a><a class="dark" href="#basket">My shopping list</a><a class="dark" href="#week">My week</a></div>
+      <a class="door" href="#loved"><b>Loved by many cooks</b><span>The best rated recipes on other sites</span></a><details><summary>More in the kitchen</summary><div class="two"><a class="dark" href="#cookbook">My cookbook</a><a class="dark" href="#new-dish">Share my recipe</a><a class="dark" href="#kept">What I kept</a><a class="dark" href="#choose">Choose together</a><a class="dark" href="#eat-out">Eat out for less</a><a class="dark" href="#food-guide">Kitchen helpers</a></div><a class="door" href="#free"><b>Look on Wikibooks</b><span>More free recipes in English. Opens right here.</span></a><a class="door" href="#health"><b>Health and protein</b><span>What is true, and what to watch</span></a><a class="door" href="#wild"><b>Wild food</b><span>Eight plants that are hard to mistake</span></a></details>
+      ${likes.length ? `<h2>Tips for you</h2><div class="list">${likes.map((t) => recipeCard(t.r, t.why)).join('')}</div><p class="small">Worked out on this phone, from what you saved and would cook again.</p>` : ''}
+      <h2>All recipes</h2><p class="small">They are in the language of the person who wrote them. Which can you cook from?</p>${tongues()}
+      <div class="chips" role="group" aria-label="Kind of dish">${DISHES.map(([k, l]) => press('dish-kind', k, l, ui.dishKind === k)).join('')}</div>
+      <div class="chips" role="group" aria-label="Filter recipes">${names.map(([k, l]) => press('filter', k, l, on.includes(k))).join('')}</div>
+      <div class="field extra"><label for="cooksort">In which order?</label><select id="cooksort" data-in="cookSort">${[['', 'Best liked first'], ['quick', 'Quickest first'], ['name', 'A to Z'], ['old', 'Not cooked for a long time']].map(([k, l]) => `<option value="${k}" ${(ui.cookSort ?? '') === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div><button class="plain" data-act="any-recipe">Surprise me with a recipe</button>
+      <p class="small" aria-live="polite">${list.length === 1 ? '1 recipe' : `${list.length} recipes`}</p><div class="list">${list.slice(0, ui.shown).map((r) => recipeCard(r)).join('') || waiting() || '<p>Nothing fits all of that. Try fewer filters.</p>'}</div>${list.length > ui.shown ? '<button class="plain" data-act="more-recipes">Show more</button>' : ''}<p class="small">Votes come from visitors of Cuisine Libre, the site these recipes were made for. The other makers don't count votes.</p>`, 'cook'];
   },
   back() {
     const s = store.get(), rows = [['Days you checked in', Object.keys(s.checkins).length], ['Peas you filled', s.peas], ['Recipes you would cook again', Object.values(s.made).filter((x) => x === 'yes').length], ['Recipes you wrote', s.dishes.filter((d) => d.own).length], ['Ideas you tried', s.tried.length], ['Tables you set', s.tables.filter((t) => t.own).length]].filter(([, n]) => n), again = RECIPES.filter((r) => s.made[r.id] === 'yes');
@@ -176,14 +165,16 @@ const views = {
   },
   recipe(id) {
     const r = byId(id);
-    if (!r) return views.cook();
-    const saved = store.get().saved.includes(id);
-    return [r.name, `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1">${h(r.name)}</h1><p>${h(effort(r))}</p>
-      <section class="card">${servings(ui.people)}
-      <ul class="items">${r.items.map(([n, u, name]) => `<li><b>${h(amount((n * ui.people) / 2, u))}</b> ${h(name)}</li>`).join('')}</ul></section>
-      <section class="card"><h2>How to make it</h2><ol class="steps">${r.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${cookButton(`recipe:${id}`)}${wordList([...r.items.map((x) => `${x[1]} ${x[2]}`), ...r.steps])}
-      <p><b>Allergens:</b> ${h(r.allergens)} Always check the packets.</p><button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button><button class="plain" data-act="share-card" data-v="recipe:${id}">Make a picture to post</button><button class="plain" data-act="print">Print it</button>
-      ${made(id)}${kitchen.extra(`recipe:${id}`, tr(r.name, false), r.items.map(([n, u, name]) => `${amount((n * ui.people) / 2, u)} ${tr(name, false)}`.trim()))}${near(r)}<a class="back" href="#rescue">What went wrong?</a>${wiki.extra(`recipe:${id}`)}<section class="card"><h2>Where this comes from</h2><p>${ratedAs(r)}</p><p>Made by <b translate="no">${h(r.rated[2])}</b>, part of the American government. Its recipes are free for everyone.</p><p>Visitors rated it on MyPlate Kitchen, the government's recipe site, until that closed in January 2026.</p><p class="small">We changed cups to grams, made it for two and wrote the steps in our own words. We have not cooked it ourselves yet.</p>${r.ours ? `<p class="small">${h(r.ours)}</p>` : ''}<a class="plain" href="${h(ratedPage(r))}" target="_blank" rel="noreferrer">See the original on MyPlate.food</a></section>`, 'cook'];
+    if (!r) return book.ready ? views.cook() : ['Cook', `<h1 tabindex="-1">Cook</h1>${waiting()}`, 'cook'];
+    const saved = store.get().saved.includes(id), lines = linesFor(r, ui.people), own = `data-own lang="${r.lang}"`, has = holdsIn(r), names = r.foods.map((x) => inLang(food(x).name, store.get().lang || 'en')), [lic, licUrl] = LICENCES[r.lic], [maker] = MAKERS[r.src];
+    return [r.name, `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1" ${own}>${h(r.name)}</h1><p translate="no">${h(effort(r))}</p>${r.votes ? `<p>${r.votes === 1 ? '1 vote' : `${r.votes} votes`}</p>` : ''}
+      ${r.lang !== (store.get().lang || 'en') && names.length ? `<section class="good"><p><b>The main ingredients:</b> <span translate="no">${h(names.join(', '))}</span></p></section>` : ''}
+      <section class="card">${r.serves ? servings(ui.people) : '<h2>What you need</h2>'}<ul class="items" ${own}>${lines.map((x) => `<li>${x.endsWith(':') ? `<b>${h(x)}</b>` : h(x)}</li>`).join('')}</ul>${r.serves ? '' : '<p class="small">The maker doesn\'t say for how many people.</p>'}</section>
+      ${r.beans ? `<section class="good"><p><b>Cooking dried beans?</b> Soak them for 6 to 12 hours, throw that water away, and boil them for at least 30 minutes in fresh water. Raw or half-cooked beans can make you ill.</p><p class="small"><a href="https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa" target="_blank" rel="noreferrer">EFSA, 2026</a></p></section>` : ''}
+      <section class="card"><h2>How to make it</h2><ol class="steps" ${own}>${r.steps.map((x) => (x.endsWith(':') && x.length < 60 ? `<li class="part"><b>${h(x)}</b></li>` : `<li>${h(x)}</li>`)).join('')}</ol>${r.note ? `<p ${own}>${h(r.note)}</p>` : ''}</section>${cookButton(`recipe:${id}`)}
+      <section class="card"><h2>Allergies</h2><p>${has.length ? `<b>May hold:</b> <span translate="no">${h(has.map((x) => tr(ALLERGEN[x])).join(', '))}</span>` : 'We found none of the allergens we look for.'}</p><p class="small">A computer read the ingredients, and it can miss something. Always check the packets yourself.</p></section>
+      <button class="${saved ? 'plain' : 'main'}" data-act="save" data-v="${id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save this recipe'}</button><button class="plain" data-act="share-card" data-v="recipe:${id}">Make a picture to post</button><button class="plain" data-act="print">Print it</button>
+      ${made(id)}${kitchen.extra(`recipe:${id}`, r.name, lines.filter((x) => !x.endsWith(':')))}${near(r)}${wiki.extra(`recipe:${id}`)}<section class="card"><h2>Where this comes from</h2><p>${r.by ? `By <b translate="no">${h(r.by)}</b>, from <b translate="no">${h(maker)}</b>` : `From <b translate="no">${h(maker)}</b>`}. Free to share under <a href="${licUrl}" target="_blank" rel="noreferrer" translate="no">${lic}</a>.</p><p class="small">We changed nothing in the recipe, only how it looks. The amounts change when you choose for how many. We have not cooked it ourselves.</p><a class="plain" href="${h(pageOf(r))}" target="_blank" rel="noreferrer">See the original page</a>${r.src === 'c' ? '<p class="small">Their own site is being repaired, so this opens the copy in the Internet Archive.</p>' : ''}</section>`, 'cook'];
   },
   gallery() {
     const s = store.get(), own = s.dishes.filter((d) => d.own && !animalWords(d.items).length), g = ui.gallery, chosen = own.filter((d) => !g.out.includes(d.id));
@@ -229,7 +220,7 @@ const views = {
     return [g.q, `<a class="back" href="#guide">Help</a><h1 tabindex="-1">${h(g.q)}</h1><section class="card">${g.a.map((x) => `<p>${h(x)}</p>`).join('')}</section>
       ${g.src.length ? `<p class="small">Based on: ${g.src.map(([n, u]) => `<a href="${h(u)}" target="_blank" rel="noreferrer">${h(n)}</a>`).join(', ')}.</p>` : ''}${g.topic === 'body' ? '<p class="small"><b>Draft.</b> No dietitian has checked this text yet. It is general information, not medical advice.</p>' : '<p class="small">From kitchen knowledge. Not yet test-cooked, so taste as you go.</p>'}
       <section class="stack" role="group" aria-label="Did this help?"><b>Did this help?</b><div class="chips">${press('helped', `${id}:yes`, 'Yes', v === 'yes')}${press('helped', `${id}:no`, 'Not yet', v === 'no')}</div>${v === 'no' ? '<p>Thanks for saying so. <button class="link" data-act="ask-person" data-v="' + id + '">Ask someone about it</button></p>' : ''}</section>
-      <h2>People also wonder</h2><div class="list">${next.map((x) => `<a class="door" href="#guide-${x.id}"><b>${h(x.q)}</b></a>`).join('')}</div>${g.topic === 'swap' ? '<a class="back" href="#swap">Find the plant version of a whole dish</a>' : ''}`, 'today'];
+      <h2>People also wonder</h2><div class="list">${next.map((x) => `<a class="door" href="#guide-${x.id}"><b>${h(x.q)}</b></a>`).join('')}</div>`, 'today'];
   },
   host_country() {
     return ['Bring Peasful to your country', `<a class="back" href="#decide">Help decide</a><h1 tabindex="-1">Bring Peasful to your country</h1><p>Food is local. We need people who know what grows, what is on the table and how people talk about it where you live.</p>
@@ -257,19 +248,11 @@ const views = {
   host() {
     return ['Start something', `<a class="back" href="#rewards">Rewards</a><h1 tabindex="-1">Start something where you live</h1><p>One dinner a month. That is how a lot of good things began.</p><section class="card"><ol class="steps">${HOST.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section><a class="main" href="#new-table">Set the first table</a>`, 'together'];
   },
-  learn() {
-    return ['Start from scratch', `<a class="back" href="#cook">Cook</a><h1 tabindex="-1">You can cook. Let's start.</h1><p>Never held a proper knife? Lived on snacks and takeaway? Good, then there is a lot of fun ahead. Take one dish, take your time, and ask anything.</p>
-      <h2>Five first dishes</h2><p>Recipes that people made and rated. Easiest first.</p><div class="list">${FIRST.map(([id, learn]) => recipeCard(byId(id), learn)).join('')}</div>
-      <section class="deep"><h2>Easier with someone next to you</h2><p>Ask a friend who cooks to come over, or call them while you do it.</p><a class="main" href="#buddy">Do it with someone</a></section>
-      <section class="card"><h2>Help, what now?</h2><a class="back" href="#guide">Questions about food and your body</a>${HELP.map(([q, a, url, src]) => `<details><summary>${h(q)}</summary><p>${h(a)}</p>${url ? `<p class="small"><a href="${h(url)}" target="_blank" rel="noreferrer">${h(src)}</a></p>` : ''}</details>`).join('')}</section>
-      <section class="card" id="art"><h2>Play with your food</h2><p aria-live="polite">${h(ART[ui.art])}</p><button class="plain" data-act="art">Another idea</button><p class="small">A plate is a canvas you can eat. There is no wrong way.</p></section>`, 'cook'];
-  },
   steps() {
-    const c = ui.steps, n = c.steps.length, last = c.i === n - 1, w = wordsIn([c.steps[c.i]]), needs = inStep(c.steps[c.i], c.items);
-    return [c.name, `<a class="back" href="#${h(c.back)}">Stop cooking</a><h1 tabindex="-1">${h(c.name)}</h1><section class="deep"><p class="small">Step ${c.i + 1} of ${n}</p><p class="now" aria-live="polite">${h(c.steps[c.i])}</p>${clock(true)}${`<div class="chips">${minutesIn(c.steps[c.i]).map((m) => `<button class="chip light" data-act="timer" data-v="${m}">Timer: ${m} min</button>`).join('')}${'speechSynthesis' in window ? '<button class="chip light" data-act="read">Read it to me</button>' : ''}</div>`}<button class="main" data-act="step" data-v="1">${last ? 'Done, let\'s eat' : 'Next step'}</button></section>${c.i ? '<button class="plain" data-act="step" data-v="-1">Back one step</button>' : ''}${needs.length ? `<section class="card"><h2>For this step</h2><ul class="items">${needs.map((x) => `<li>${h(x)}</li>`).join('')}</ul></section>` : ''}
-      ${w.length ? `<section class="card"><dl>${w.map(([k, v]) => `<dt><b>${h(k)}</b></dt><dd>${h(v)}</dd>`).join('')}</dl></section>` : ''}
-      <details class="card"><summary>What you need</summary><ul class="items">${c.items.map((x) => `<li>${h(x)}</li>`).join('')}</ul></details>
-      <form class="card" data-form="question"><div class="field"><label for="ask">Not sure? Ask someone</label><textarea id="ask" name="q" rows="2" maxlength="300" data-in="question" placeholder="Is it supposed to look like this?">${h(ui.question)}</textarea></div><button class="plain">Send my question</button><p class="small">No question is too small. It goes to someone you choose, with this step added. <a href="#learn">Quick help</a></p></form>`, 'cook'];
+    const c = ui.steps, n = c.steps.length, last = c.i === n - 1, needs = inStep(c.steps[c.i], c.items), mine = c.lang ? `data-own lang="${c.lang}"` : '';
+    return [c.name, `<a class="back" href="#${h(c.back)}">Stop cooking</a><h1 tabindex="-1" ${mine}>${h(c.name)}</h1><section class="deep"><p class="small">Step ${c.i + 1} of ${n}</p><p class="now" aria-live="polite" ${mine}>${h(c.steps[c.i])}</p>${clock(true)}${`<div class="chips">${minutesIn(c.steps[c.i]).map((m) => `<button class="chip light" data-act="timer" data-v="${m}">Timer: ${m} min</button>`).join('')}${'speechSynthesis' in window ? '<button class="chip light" data-act="read">Read it to me</button>' : ''}</div>`}<button class="main" data-act="step" data-v="1">${last ? 'Done, let\'s eat' : 'Next step'}</button></section>${c.i ? '<button class="plain" data-act="step" data-v="-1">Back one step</button>' : ''}${needs.length ? `<section class="card"><h2>For this step</h2><ul class="items" ${mine}>${needs.map((x) => `<li>${h(x)}</li>`).join('')}</ul></section>` : ''}
+      <details class="card"><summary>What you need</summary><ul class="items" ${mine}>${c.items.map((x) => `<li>${h(x)}</li>`).join('')}</ul></details>
+      <form class="card" data-form="question"><div class="field"><label for="ask">Not sure? Ask someone</label><textarea id="ask" name="q" rows="2" maxlength="300" data-in="question" placeholder="Is it supposed to look like this?">${h(ui.question)}</textarea></div><button class="plain">Send my question</button><p class="small">No question is too small. It goes to someone you choose, with this step added.</p></form>`, 'cook'];
   },
   install() {
     const mine = deviceOf(navigator.userAgent, navigator.maxTouchPoints), order = Object.keys(DEVICES).sort((a, b) => (b === mine) - (a === mine));
@@ -291,7 +274,7 @@ const views = {
       <div class="field"><label for="dfrom">Inspired by (optional)</label><input id="dfrom" name="from" maxlength="120" value="${v('from')}" placeholder="A person, book or website"></div>
       <div class="field"><label for="dvideo">Link to a video (optional)</label><input id="dvideo" name="video" type="url" maxlength="200" value="${v('video')}" placeholder="YouTube or Vimeo"></div>
       <div class="field"><label for="dby">Your first name or nickname</label><input id="dby" name="by" maxlength="24" value="${h(ui.draft?.by ?? d?.by ?? store.get().me.name)}"></div>
-      ${ui.hint ? `<section class="good" role="alert"><p><b>Recipes here are fully plant-based.</b> We noticed: ${ui.hint.map(h).join(', ')}.</p><button type="button" class="dark" data-act="say-plant">I mean the plant version</button><p>Or change it above. <a href="#swap">Get ideas for swaps</a></p></section>` : ''}
+      ${ui.hint ? `<section class="good" role="alert"><p><b>Recipes here are fully plant-based.</b> We noticed: ${ui.hint.map(h).join(', ')}.</p><button type="button" class="dark" data-act="say-plant">I mean the plant version</button><p>Or change it above.</p></section>` : ''}
       <button class="main">Save</button><p class="small">Use your own words for the steps. It stays on this phone until you share it.</p></form>`, 'cook'];
   },
   dish(id) {
@@ -304,17 +287,19 @@ const views = {
     if (ui.eatersOf !== d.id) { ui.eatersOf = d.id; ui.eaters = d.serves; }
     return [d.name, `<a class="back" href="#cookbook">My cookbook</a><h1 tabindex="-1">${h(d.name)}</h1><p>${d.by ? `By ${h(d.by)}. ` : ''}${d.min} min, for ${d.serves} ${d.serves === 1 ? 'person' : 'people'}.${d.from ? ` Inspired by ${h(d.from)}.` : ''}</p>
       ${odd.length ? `<section class="good"><p><b>Not plant-based yet:</b> it mentions ${odd.map(h).join(', ')}. ${kept?.own ? 'Change that before you share it.' : 'Give it a plant-based twist and it can go in your cookbook.'}</p><a class="dark" href="#${kept?.own ? 'edit' : 'version'}-${d.id}">${kept?.own ? 'Change it' : 'Make a plant-based version'}</a></section>` : ''}
-      <section class="card">${servings(ui.eaters)}<ul class="items">${d.items.map((x) => `<li>${h(scaleLine(x, ui.eaters / (d.serves || ui.eaters)))}</li>`).join('')}</ul></section>${d.video ? `<a class="plain" href="${h(d.video)}" target="_blank" rel="noreferrer">Watch the video on ${d.video.includes('vimeo') ? 'Vimeo' : 'YouTube'}</a><p class="small">Opens another website, with its own ads and rules. Nothing loads from there until you tap.</p>` : ''}<section class="card"><h2>How to make it</h2><ol class="steps">${d.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${odd.length ? '' : cookButton(`dish:${d.id}`)}${wordList([...d.items, ...d.steps])}
+      <section class="card">${servings(ui.eaters)}<ul class="items">${d.items.map((x) => `<li>${h(scaleLine(x, ui.eaters / (d.serves || ui.eaters)))}</li>`).join('')}</ul></section>${d.video ? `<a class="plain" href="${h(d.video)}" target="_blank" rel="noreferrer">Watch the video on ${d.video.includes('vimeo') ? 'Vimeo' : 'YouTube'}</a><p class="small">Opens another website, with its own ads and rules. Nothing loads from there until you tap.</p>` : ''}<section class="card"><h2>How to make it</h2><ol class="steps">${d.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol></section>${odd.length ? '' : cookButton(`dish:${d.id}`)}
       ${kept ? `${made(d.id)}${kitchen.extra(`my:${d.id}`, d.name, d.items.map((x) => scaleLine(x, ui.eaters / (d.serves || ui.eaters))))}` : ''}${kept ? `${odd.length ? '' : `<button class="main" data-act="share-dish" data-v="${d.id}">Send to friends</button><button class="plain" data-act="share-card" data-v="dish:${d.id}">Make a picture to post</button>`}${d.own ? `<a class="plain" href="#edit-${d.id}">Change it</a>` : ''}${ui.drop === d.id ? `<section class="card"><p><b>Remove this recipe?</b></p><button class="main" data-act="drop-yes" data-v="${d.id}">Yes, remove it</button><button class="plain" data-act="drop-no">Keep it</button></section>` : `<button class="link" data-act="drop" data-v="${d.id}">Remove</button>`}` : `${odd.length ? '' : '<button class="main" data-act="keep-dish">Keep in my cookbook</button>'}<button class="link" data-act="no-dish">No thanks</button>`}
       ${d.tags.length ? `<p class="small">Tags: ${d.tags.map(h).join(', ')}</p>` : ''}<p class="small">Written by a person, not checked by us. Check allergens yourself.</p>`, 'cook'];
   },
   plan() {
+    if (!book.ready) return ['Plan', `<h1 tabindex="-1">Plan your cooking</h1>${waiting()}`, 'cook'];
     const kept = store.get().plan, p = kept?.meals.some((m) => byId(m.id)) ? kept : null, f = ui.form;
     if (!p) return ['Plan', `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1">Plan your cooking</h1><p>Tell us a little, and you get the meals and one shopping list.</p>
       <section class="card"><div class="person"><h2>${f.days} ${f.days === 1 ? 'day' : 'days'}</h2><div class="chips"><button class="chip" data-act="days" data-v="-1" aria-label="Fewer days">−</button><button class="chip" data-act="days" data-v="1" aria-label="More days">+</button></div></div>
       <div class="person"><h2>${f.people} ${f.people === 1 ? 'person' : 'people'}</h2><div class="chips"><button class="chip" data-act="eaters" data-v="-1" aria-label="Fewer people">−</button><button class="chip" data-act="eaters" data-v="1" aria-label="More people">+</button></div></div>
       <label class="check"><input type="checkbox" id="twice" data-act="twice" ${f.twice ? 'checked' : ''}>Cook once, eat twice</label></section>
       <section class="card"><h2>What do you feel like?</h2><div class="chips">${WANTS.map(([k, l]) => press('want', k, l, f.wants.includes(k))).join('')}</div></section>
+      <section class="card"><h2>Which languages can you cook from?</h2>${tongues()}</section>
       <section class="card"><h2>Leave out</h2><div class="chips">${AVOID.map(([k, l]) => press('avoid', k, l, f.avoid.includes(k))).join('')}</div><p class="small">For an allergy, please also read every packet. Traces aren't covered here.</p></section>
       <button class="main" data-act="make">Make my plan</button>`, 'cook'];
     const groups = shoppingList(p), count = groups.flatMap((g) => g.items);
@@ -323,25 +308,11 @@ const views = {
       <div class="list">${p.meals.map((m, i) => {
         const r = byId(m.id), label = m.days === 2 ? `Days ${day} and ${day + 1}, cook once` : `Day ${day}`;
         day += m.days;
-        return r ? `<div class="stack">${recipeCard(r, `${label}. ${r.min} min`)}<button class="link" data-act="other" data-v="${i}" aria-label="Pick something else instead of ${h(r.name)}">Something else</button></div>` : '';
+        return r ? `<div class="stack">${recipeCard(r, label)}<button class="link" data-act="other" data-v="${i}" aria-label="Pick something else instead of ${h(r.name)}">Something else</button></div>` : '';
       }).join('')}</div>${p.twice ? '<p class="small">Cool leftovers quickly, keep them in the fridge and eat them the next day, piping hot.</p>' : ''}
       <section class="card"><h2>Shopping list</h2><p class="small" aria-live="polite">${count.filter((i) => p.ticked.includes(i.key)).length} of ${count.length} in the basket</p>
-      ${groups.map((g) => `<fieldset><legend>${h(g.title)}</legend>${g.items.map((i) => `<label class="check"><input type="checkbox" id="t-${i.key}" data-act="tick" data-v="${i.key}" ${p.ticked.includes(i.key) ? 'checked' : ''}>${h(i.label)}</label>`).join('')}</fieldset>`).join('')}
+      ${groups.map((g) => `<fieldset data-own lang="${g.lang}"><legend>${h(g.title)}</legend>${g.items.map((i) => `<label class="check"><input type="checkbox" id="t-${i.key}" data-act="tick" data-v="${i.key}" ${p.ticked.includes(i.key) ? 'checked' : ''}>${h(i.label)}</label>`).join('')}</fieldset>`).join('')}
       <button class="plain" data-act="plan-to-list">Add it to my shopping list</button><button class="plain" data-act="copy-list">Copy the list</button></section><button class="link" data-act="new-plan">Start a new plan</button>`, 'cook'];
-  },
-  pantry() {
-    const found = cookWith(ui.have, store.get().plan?.avoid ?? ui.form.avoid);
-    return ['Cook with what I have', `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1">What do you have at home?</h1><p>Tap what needs eating. Oil, spices and stock don't count.</p>
-      <div class="chips" role="group" aria-label="Ingredients">${PANTRY.map((x) => press('have', x, x, ui.have.includes(x))).join('')}</div>
-      <p class="small" role="status">${found.length ? 'The best matches first' : ui.have.length ? 'No recipe uses that yet. Try the free recipe library.' : 'Nothing chosen yet'}</p><div class="list">${found.map(({ r, missing }) => recipeCard(r, missing.length ? `You still need: ${missing.join(', ')}` : 'You have everything')).join('')}</div>${ui.have.length ? '<button class="link" data-act="have-none">Start again</button>' : ''}`, 'cook'];
-  },
-  swap() {
-    const q = ui.swapText.trim().toLowerCase(), list = SWAPS.filter((x) => x.name.toLowerCase().includes(q)), x = SWAPS.find((d) => d.name === ui.swap);
-    return ['Make my dish vegan', `<a class="back" href="#cook">All recipes</a><h1 tabindex="-1">What dish do you love?</h1>
-      <div class="field"><label for="dish">Find a dish</label><input id="dish" data-in="swapText" value="${h(ui.swapText)}" autocomplete="off" placeholder="For example lasagne"></div>
-      <div class="chips" id="dishes">${list.map((d) => press('swap', d.name, d.name, d.name === ui.swap)).join('') || `<p>We don't have that one yet. Think about what you love in it: creamy, smoky or crunchy? The dishes below show how to get each.</p>${SWAPS.map((d) => press('swap', d.name, d.name, d.name === ui.swap)).join('')}`}</div>
-      <section class="deep" aria-live="polite"><h2>${h(x.title)}</h2><dl class="swap">${x.s.map(([w, u]) => `<dt>${h(w)}</dt><dd>${h(u)}</dd>`).join('')}</dl></section>
-      <p class="small">Contains ${h(x.allergens)}. Ideas, not recipes. Written with AI help and not yet tried by a cook.</p>`, 'cook'];
   },
   'eat-out'() {
     const kinds = { kitchen: 'Community or soup kitchen', vegan: 'All vegan', options: 'Vegan options' }, own = store.get().places;
@@ -353,17 +324,10 @@ const views = {
       <section class="card"><h2>My own places</h2>${own.map((p) => `<div class="person"><div><b>${h(p.name)}</b>${p.note ? `<p class="small">${h(p.note)}</p>` : ''}${press('place-been', p.id, 'Been there', p.been)}</div><button class="link" data-act="drop-place" data-v="${p.id}" aria-label="Remove ${h(p.name)}">Remove</button></div>`).join('')}
       <form class="list" data-form="place"><div class="field"><label for="pname">Name</label><input id="pname" name="name" required maxlength="60"></div><div class="field"><label for="pnote">What's good there?</label><input id="pnote" name="note" maxlength="160"></div><button class="plain">Keep this place</button></form><p class="small">Only you can see these.</p></section>`, 'cook'];
   },
-  fun() {
-    const l = store.get().lang || 'en', groups = FUN.filter((g) => !ui.funKind || g.id === ui.funKind);
-    return ['Fun challenges', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What sounds like fun?</h1><p>Pick one and ask someone to do it with you. They can join from your link, without an account.</p>
-      <button class="main" data-act="fun-any">Surprise me</button><div class="chips" role="group" aria-label="Kinds">${press('fun-kind', '', 'All of them', !ui.funKind)}${FUN.map((g) => press('fun-kind', g.id, nameOf(g, l), ui.funKind === g.id)).join('')}</div>
-      ${groups.map((g) => `<h2 translate="no">${h(nameOf(g, l))}</h2><div class="list">${g.list.map((x, i) => `<button class="door" data-act="fun" data-v="${g.id}:${i}"><b translate="no">${h(goalOf(x, l))}</b><span>${x[0]} days</span></button>`).join('')}</div>`).join('')}
-      <a class="back" href="#buddy">Make up your own</a>`, 'together'];
-  },
   buddy() {
     const f = ui.buddy;
     if (store.get().pod) return views.together();
-    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><a class="dark" href="#fun">Show me fun challenges</a><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
+    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
       <form class="card" data-form="buddy"><fieldset><legend>Our goal</legend>${Object.entries(KINDS).map(([k, l]) => `<label class="check"><input type="radio" name="kind" id="kind-${k}" value="${k}" data-act="kind" data-v="${k}" ${f.kind === k ? 'checked' : ''}>${l}</label>`).join('')}</fieldset>
       ${f.kind === 'own' ? `<div class="field"><label for="own">What is it?</label><input id="own" name="own" required maxlength="60" value="${h(f.own)}" data-in="buddyOwn" placeholder="For example no alcohol, or ten minutes of quiet"></div>` : ''}
       <div class="stack" role="group" aria-label="For how long?"><b>For how long?</b><div class="chips">${LENGTHS.map((n) => press('length', n, `${n} days`, f.days === n)).join('')}</div></div>
@@ -378,7 +342,7 @@ const views = {
     const who = `<div class="field"><label for="me">Your first name or nickname</label><input id="me" name="me" required maxlength="24" value="${h(s.me.name)}" autocomplete="given-name"></div>`;
     const paste = `<form class="card" data-form="paste"><h2>${pod ? 'Got an update from a friend?' : 'Got an invite?'}</h2><div class="field"><label for="code">Paste their message</label><textarea id="code" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>`;
     if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. ${ui.invite.challenge ? `<b>${h(goalText(ui.invite.challenge))}</b>, ${ui.invite.challenge.days} days, from ${shortDate(ui.invite.challenge.start)}.` : `The goal is ${ui.invite.goal} plant-based meals together.`}</p>${store.get().start || pod ? '' : '<section class="good"><p><b>New here?</b> Peasful is a free app for eating more plants together. No account needed, and you can skip any day.</p></section>'}${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
-    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1>${talk()}<a class="door" href="#fun"><b>Fun challenges</b><span>Around the world, make it yourself, play with colour, and more</span></a><a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#events">Events: come, or start one</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
+    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1>${talk()}<a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#events">Events: come, or start one</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
       <form class="card" data-form="pod"><h2>Or collect meals with a group</h2>${who}<div class="field"><label for="podname">Name of your pod</label><input id="podname" name="name" required maxlength="40" placeholder="Sunday Soup Club"></div><div class="field"><label for="goal">Plant-based meals to reach together</label><input id="goal" name="goal" type="number" inputmode="numeric" min="1" max="9999" value="50" required></div><button class="main">Start</button></form>${paste}<a class="back" href="#statement">See our statement</a>`, 'together'];
     if (pod.challenge) {
       const c = pod.challenge, d = dayOf(c), alone = Object.keys(pod.members).length === 1, all = Object.values(pod.members).reduce((n, m) => n + m.done.length, 0);
@@ -386,7 +350,7 @@ const views = {
         ${alone && d < c.days ? `<section class="good"><h2>Who will you ask?</h2><p>Someone you eat with, see at work or call often. You only need one person who says "sure, why not".</p><button class="dark" data-act="share">Send the invitation</button><p>No one in mind yet? Start on your own and ask someone along the way. Or meet people at an <a href="#tables">open table</a>.</p></section>` : ''}
         <section class="card">${Object.entries(pod.members).map(([id, m]) => `<div class="stack"><div class="person"><b>${h(m.name)}${id === s.me.id ? ' (you)' : ''}</b><span>${m.done.length} of ${c.days}</span></div><div class="peas" aria-hidden="true">${Array.from({ length: c.days }, (_, i) => `<i class="${m.done.includes(i) ? 'full' : i === d ? 'now' : ''}"></i>`).join('')}</div></div>`).join('')}</section>
         ${alone ? '' : `<button class="main" data-act="share">Send my update</button><button class="plain" data-act="help">Ask for a hand</button><p class="small">${net.on() ? 'Friends with an account see your progress by itself. Everyone else needs a message from you.' : 'Your friends see your progress when you send an update. The message holds nicknames, the goal and which days are done.'}</p>`}${paste}
-        ${d < c.days ? `<details class="card"><summary>Remind me</summary><form class="stack wide" data-form="remind"><p>Your own calendar can ring each day. We don't see it.</p><div class="field"><label for="rtime">At what time?</label><input id="rtime" name="time" type="time" required value="17:30"></div><button class="plain">Put it in my calendar</button></form></details>` : ''}<a class="door" href="#lists-buddy"><b translate="no">${h(pick(LISTS[1].name, s.lang || 'en'))}</b></a>
+        ${d < c.days ? `<details class="card"><summary>Remind me</summary><form class="stack wide" data-form="remind"><p>Your own calendar can ring each day. We don't see it.</p><div class="field"><label for="rtime">At what time?</label><input id="rtime" name="time" type="time" required value="17:30"></div><button class="plain">Put it in my calendar</button></form></details>` : ''}
         ${talk()}<a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#events">Events: come, or start one</a><a class="dark" href="#tables">Eat together: open tables</a><a class="back" href="#rewards">What your peas open</a><button class="link" data-act="leave">Stop this challenge</button>`, 'together'];
     }
     const total = podTotal(pod), mine = pod.members[s.me.id]?.meals ?? 0, done = total >= pod.goal;
@@ -532,19 +496,13 @@ function route() {
   if (/^checks-[a-z]+$/.test(hash)) return ['checks', hash.slice(7)];
   if (/^list-[\w-]+$/.test(hash)) { kitchen.openList(hash); history.replaceState(null, '', '#got-list'); return ['got-list']; }
   if (hash.startsWith('books-')) return ['books', hash.slice(6)];
-  if (hash.startsWith('grow-')) return ['grow', hash.slice(5)];
   if (hash.startsWith('dish-')) { openDish(location.hash); return ui.dish ? ['dish'] : ['cookbook']; }
   if (hash.startsWith('dinner-') || hash.startsWith('guest-')) { const to = openTable(location.hash); return to ? ['table', to.slice(6)] : ['tables']; }
   if (hash.startsWith('table-')) return ['table', hash.slice(6)];
   if (hash.startsWith('free-') && cleanWiki(hash.slice(5))) return ['free-recipe', cleanWiki(hash.slice(5))];
   if (hash.startsWith('post-')) return ['post', hash.slice(5)];
   if (hash.startsWith('food-') && hash !== 'food-guide') return ['food', hash.slice(5)];
-  if (hash.startsWith('sauce-')) return ['sauce', hash.slice(6)];
   if (/^wild-[a-z]+$/.test(hash)) return ['wild-plant', hash.slice(5)];
-  if (hash.startsWith('world-')) return ['world-dish', hash.slice(6)];
-  if (hash.startsWith('tool-')) return ['tool', hash.slice(5)];
-  if (hash.startsWith('say-')) return ['say', hash.slice(4)];
-  if (hash.startsWith('lists-')) return ['lists', hash.slice(6)];
   if (hash === 'events') { ui.club.kind = 'event'; ui.club.list = null; ui.club.tag = ''; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
   if (hash === 'ideas') { ui.club.kind = 'idea'; ui.club.sort = 'top'; ui.club.list = null; ui.club.error = ''; history.replaceState(null, '', '#community'); return ['community']; }
   if (hash.startsWith('person-')) return ['person', hash.slice(7)];
@@ -562,7 +520,7 @@ function route() {
   if (hash.startsWith('edit-')) return ['new-dish', hash.slice(5)];
   if (hash.startsWith('recipe-')) return ['recipe', hash.slice(7)];
   if ((!hash || hash === 'today') && !store.get().start) return ['welcome'];
-  return [Object.hasOwn(views, hash) && hash !== 'recipe' && hash !== 'free-recipe' && hash !== 'post' && hash !== 'person' && hash !== 'answer' && (hash !== 'steps' || ui.steps) && hash !== 'table' && (hash !== 'dish' || ui.dish) ? hash : 'today'];
+  return [GONE.has(hash.split('-')[0]) && !Object.hasOwn(views, hash) ? 'cook' : Object.hasOwn(views, hash) && hash !== 'recipe' && hash !== 'free-recipe' && hash !== 'post' && hash !== 'person' && hash !== 'answer' && (hash !== 'steps' || ui.steps) && hash !== 'table' && (hash !== 'dish' || ui.dish) ? hash : 'today'];
 }
 let here = '';
 function render(moved = false) {
@@ -605,7 +563,7 @@ setInterval(tick, 500);
 // Times in a step, such as "Simmer for 15 to 20 minutes": the shortest one, so you look in time.
 // So a phone that falls asleep or an app that closes doesn't lose your place.
 const keepPlace = () => { const c = ui.steps; if (c?.ref) store.update((s) => { s.plus.going = { ref: c.ref, i: c.i, on: dayKey() }; }); };
-const minutesIn = (step) => [...new Set([...step.matchAll(/(\d+)(?: to \d+| ?[-–] ?\d+)? ?(?:more )?min(?:ute)?s?\b/gi)].map((m) => Number(m[1])).filter((n) => n > 0 && n <= 240))].slice(0, 3);
+const minutesIn = (step) => [...new Set([...step.matchAll(/(\d+)(?: (?:to|à|bis) \d+| ?[-–] ?\d+)? ?(?:more )?min(?:ute[sn]?|s)?\b/gi)].map((m) => Number(m[1])).filter((n) => n > 0 && n <= 240))].slice(0, 3);
 const go = (name) => { if (location.hash === `#${name}`) render(true); else location.hash = name; };
 async function copy(value, done) { try { await navigator.clipboard.writeText(value); toast(done); } catch { toast("Copying didn't work here. Select the text and copy it by hand."); } }
 
@@ -639,7 +597,7 @@ function versionOf(id) {
   if (!id) return null;
   const d = store.get().dishes.find((x) => x.id === id) ?? (ui.dish?.id === id ? ui.dish : null), r = byId(id);
   if (d) return { ...d, from: text(`${d.name}${d.by ? ` by ${d.by}` : ''}${d.from ? `, inspired by ${d.from}` : ''}`, 120), ...(d.wiki ? { name: text(d.name, 60), from: d.from } : {}) };
-  return r ? { name: r.name, serves: 2, min: r.min, items: r.items.map(([n, u, x]) => `${amount(n, u)} ${x}`.trim()), steps: r.steps, from: `${r.name} by Peasful` } : null;
+  return r ? { name: r.name.slice(0, 60), serves: r.serves || 4, min: r.min || 30, items: r.items, steps: r.steps, from: `${r.name.slice(0, 50)}, ${MAKERS[r.src][0]}, ${LICENCES[r.lic][0]}`.slice(0, 120) } : null;
 }
 function openDish(value) {
   ui.dish = decodeDish(value);
@@ -649,9 +607,13 @@ function openDish(value) {
 const addMeals = (n) => store.update((s) => { const m = s.pod.members[s.me.id]; m.meals = Math.max(0, Math.min(9999, m.meals + n)); m.at = Date.now(); });
 const step = (obj, key, by, max) => { obj[key] = Math.min(max, Math.max(1, obj[key] + Number(by))); };
 
+// Screens that were written by AI, and are gone. An old link opens the recipes.
+const GONE = new Set('grow garden sauce sauces world tool tools say lists learn fun swap pantry meals rescue abroad instead ripe keep find build taste times colours freezer riddle practice checks'.split(' '));
+const ALLERGEN = { nuts: 'nuts or peanuts', soy: 'soy', gluten: 'gluten', sesame: 'sesame', mustard: 'mustard', celery: 'celery', lupin: 'lupin', sulphites: 'sulphites' };
 const acts = {
+  tongue: (v) => { store.update((s) => { s.tongues = flip(s.tongues, v); }); ui.shown = 30; }, 'more-recipes': () => { ui.shown += 30; },
   tonight: (v) => { ui.tonight = ui.tonight === v ? '' : v; ui.tonightAt = 0; }, 'tonight-next': () => { ui.tonightAt = (ui.tonightAt ?? 0) + 1; }, 'start-tonight': () => { store.update((s) => { s.start = 'recipes'; }); go('tonight'); },
-  start: (v) => { store.update((s) => { s.start = v; }); go({ recipes: 'cook', try: 'challenges', people: 'buddy', learn: 'learn' }[v]); },
+  start: (v) => { store.update((s) => { s.start = v; }); go({ recipes: 'cook', try: 'challenges', people: 'buddy' }[v]); },
   tried: (v) => store.update((s) => { s.tried = flip(s.tried, v); }),
   'say-plant': () => {
     const items = sayPlant($('#ditems').value.split('\n'));
@@ -662,33 +624,33 @@ const acts = {
   eat: (v) => store.update((s) => { s.checkins[dayKey()] = v; }),
   fact: () => { ui.fact = (ui.fact + 1) % FACTS.length; },
   filter: (v) => { ui.filters = flip(ui.filters, v); },
-  swap: (v) => { ui.swap = v; },
+  
   save: (v) => store.update((s) => { s.saved = flip(s.saved, v); }),
   fewer: () => (route()[0] === 'dish' ? step(ui, 'eaters', -1, 50) : step(ui, 'people', -1, 12)), more: () => (route()[0] === 'dish' ? step(ui, 'eaters', 1, 50) : step(ui, 'people', 1, 12)),
   made: (v) => { const [id, a] = v.split(':'); store.update((s) => { if (s.made[id] === a) delete s.made[id]; else s.made[id] = a; }); },
   days: (v) => step(ui.form, 'days', v, 7), eaters: (v) => step(ui.form, 'people', v, 12),
   twice: () => { ui.form.twice = !ui.form.twice; },
   want: (v) => { ui.form.wants = flip(ui.form.wants, v); }, avoid: (v) => { ui.form.avoid = flip(ui.form.avoid, v); },
-  make: () => { store.update((s) => { s.plan = makePlan({ ...ui.form, ...now() }); }); ui.people = ui.form.people; render(true); },
-  other: (v) => { const old = store.get().plan, next = changeMeal(old, Number(v), now()); if (next === old) toast('No other dish fits. Try a new plan with fewer things left out.'); else store.update((s) => { s.plan = next; }); },
+  make: () => { store.update((s) => { s.plan = makePlan({ ...ui.form, ok }); }); ui.people = ui.form.people; render(true); },
+  other: (v) => { const old = store.get().plan, next = changeMeal(old, Number(v), ok); if (next === old) toast('No other dish fits. Try a new plan with fewer things left out.'); else store.update((s) => { s.plan = next; }); },
   'show-dish': (v) => { const f = $('[data-form=gallery]'); Object.assign(ui.gallery, { name: $('#gname', f).value, words: $('#gwords', f).value, out: flip(ui.gallery.out, v) }); },
   async 'share-card'(v) {
     const [kind, id] = v.split(':'), d = kind === 'recipe' ? byId(id) : store.get().dishes.find((x) => x.id === id);
-    const blob = await shareCard({ title: d.name, small: `${d.min} min. ${tr('All plants. Who wants a taste?')}`, foot: 'Peasful' }), file = new File([blob], 'peasful.png', { type: 'image/png' });
+    const blob = await shareCard({ title: d.name, small: `${d.min ? `${d.min} min. ` : ''}${tr('All plants. Who wants a taste?')}`, foot: kind === 'recipe' ? `${MAKERS[d.src][0]}, ${LICENCES[d.lic][0]}` : 'Peasful' }), file = new File([blob], 'peasful.png', { type: 'image/png' });
     if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
     download('peasful.png', 'image/png', blob); toast('Picture saved. You can post it anywhere.');
   },
-  'any-recipe': () => { const a = kitchen.avoid(), l = RECIPES.filter((r) => fits(r, a)); go(`recipe-${l[Math.floor(Math.random() * l.length)].id}`); }, 'place-been': (v) => store.update((s) => { const p = s.places.find((x) => x.id === v); if (p) p.been = !p.been; }),
+  'any-recipe': () => { const l = RECIPES.filter(ok); if (l.length) go(`recipe-${l[Math.floor(Math.random() * l.length)].id}`); }, 'place-been': (v) => store.update((s) => { const p = s.places.find((x) => x.id === v); if (p) p.been = !p.been; }),
   timer: (v) => { startTimer(Number(v), `${tr(ui.steps.name, false)}, ${ui.steps.i + 1}`); },
-  read: () => { if (!sayAloud(tr(ui.steps.steps[ui.steps.i], false), locale())) toast(NO_VOICE); },
+  read: () => { if (!(ui.steps.lang ? sayAloud(ui.steps.steps[ui.steps.i], VOICE[ui.steps.lang]) : sayAloud(tr(ui.steps.steps[ui.steps.i], false), locale()))) toast(NO_VOICE); },
   aloud: () => { if (ui.reading) { hush(); ui.reading = false; return; } const text = [...$('#view').querySelectorAll('h1, h2, h3, p, li, dt, dd, label, summary, .door, .recipe')].filter((e) => !e.closest('.who, [hidden]') && !e.parentElement.closest('p, li, label, .door, .recipe') && e.offsetParent).map((e) => e.innerText.replace(/\n+/g, '. ').trim()).filter(Boolean).map((x) => (/[.!?:]$/.test(x) ? x : `${x}.`)).join('\n'); ui.reading = sayAloud(text, locale(), () => { ui.reading = false; render(); }); if (!ui.reading) toast(NO_VOICE); },
   print: () => { window.print(); },
-  'dish-kind': (v) => { ui.dishKind = ui.dishKind === v ? '' : v; if (ui.dishKind) ui.filters = ui.filters.filter((x) => x !== 'season'); },
-  'send-idea': (v) => { const [g, i] = v.split(':'); return send(pick(LISTS.find((x) => x.id === g).list[i], store.get().lang || 'en'), '', 'Copied. Paste it to someone.'); },
-  'any-idea': (v) => { const g = LISTS.find((x) => x.id === v), t = store.get().tried, open = g.list.map((_, i) => i).filter((i) => !t.includes(`idea-${v}-${i}`)), from = open.length ? open : g.list.map((_, i) => i); ui.ideaPick = { ...ui.ideaPick, [v]: from[Math.floor(Math.random() * from.length)] }; },
-  'send-question': () => send(pick(questionOf(dayKey()), store.get().lang || 'en'), '', 'Copied. Paste it to someone.'),
+  'dish-kind': (v) => { ui.dishKind = ui.dishKind === v ? '' : v; ui.shown = 30; },
+  
+  
+  
   look: (v) => { store.update((s) => { s.look = v; }); },
-  have: (v) => { ui.have = flip(ui.have, v); }, 'have-none': () => { ui.have = []; },
+  
   tick: (v) => store.update((s) => { s.plan.ticked = flip(s.plan.ticked, v); }),
   'copy-list': () => copy(listAsText(shoppingList(store.get().plan)), 'Shopping list copied.'),
   'new-plan': () => { store.update((s) => { s.plan = null; }); render(true); },
@@ -701,17 +663,17 @@ const acts = {
     return send(msg, `${page()}#pod-${encodePod(pod)}`, 'Message copied. Paste it to your friends.');
   },
   'share-dish': (v) => { const d = store.get().dishes.find((x) => x.id === v); return send(`Have you tried this yet? ${d.name}.`, `${page()}#dish-${encodeDish(d)}`, 'Recipe copied. Paste it to your friends.'); },
-  art: () => { ui.art = (ui.art + 1) % ART.length; },
+  
   'cook-along': (v) => {
     const at = v.indexOf(':'), kind = v.slice(0, at), id = v.slice(at + 1), all = store.get().dishes;
-    const r = kind === 'recipe' ? byId(id) : null, d = r ? { name: r.name, steps: r.steps, items: r.items.map(([n, u, name]) => `${amount((n * ui.people) / 2, u)} ${name}`.trim()) }
+    const r = kind === 'recipe' ? byId(id) : null, d = r ? { name: r.name, steps: r.steps, items: linesFor(r, ui.people).filter((x) => !x.endsWith(':')), lang: r.lang }
       : kind === 'free' ? all.find((x) => x.wiki === id) ?? ui.free.dish : all.find((x) => x.id === id) ?? ui.dish;
     if (!d) return;
     // Small headings such as "Sauce:" join the step that follows.
     const steps = []; let head = '';
     for (const x of d.steps) if (x.endsWith(':') && x.length < 60) head = `${x} `; else { steps.push(head + x); head = ''; }
     const factor = kind === 'dish' && d.serves ? ui.eaters / d.serves : 1;
-    ui.steps = { name: d.name, items: d.items.map((x) => scaleLine(x, factor)), steps, i: 0, back: location.hash.slice(1) || 'cook', ref: { recipe: v, dish: all.some((x) => x.id === id) ? `my:${id}` : '' }[kind] ?? '' }; ui.question = ''; keepPlace(); go('steps');
+    ui.steps = { name: d.name, items: d.items.map((x) => scaleLine(x, factor)), steps, i: 0, lang: d.lang ?? '', back: location.hash.slice(1) || 'cook', ref: { recipe: v, dish: all.some((x) => x.id === id) ? `my:${id}` : '' }[kind] ?? '' }; ui.question = ''; keepPlace(); go('steps');
   },
   step: (v) => {
     const c = ui.steps, to = c.i + Number(v);
@@ -749,8 +711,8 @@ const acts = {
   'guest-no': (v) => onTable(v, (t, id) => decide(t, id, false)),
   tell: (v) => { const [tid, gid] = v.split(':'), t = store.get().tables.find((x) => x.id === tid), g = t.guests.find((x) => x.id === gid); return send(`Hi ${g.name}, you're welcome${g.n > 1 ? ` with your group of ${g.n}` : ''}! ${t.dish}, ${when(t)}. The address is: `, '', 'Copied. Add the address and send it to your guest.'); },
   'table-yes': (v) => { store.update((s) => { s.tables = s.tables.filter((t) => t.id !== v); }); ui.drop = ''; go('tables'); },
-  fun: (v) => { const [g, i] = v.split(':'), x = FUN.find((a) => a.id === g).list[i]; Object.assign(ui.buddy, { kind: 'own', own: goalOf(x, store.get().lang || 'en'), days: x[0] }); if (store.get().pod) { toast('Nice idea. You can start it when this challenge is done.'); return; } go('buddy'); },
-  'fun-any': () => { const g = FUN[Math.floor(Math.random() * FUN.length)]; return acts.fun(`${g.id}:${Math.floor(Math.random() * g.list.length)}`); },
+  
+  
   'fun-kind': (v) => { ui.funKind = v; },
   kind: (v) => { ui.buddy.kind = v; }, length: (v) => { ui.buddy.days = Number(v); },
   done: () => {
@@ -869,27 +831,29 @@ const wiki = createWiki({ net, storage, h, press, ui, render, toast, go, lang: (
 // Several timers at once, each with a name. They ring while the app is open. Without minutes, the timer with that number stops.
 function startTimer(min, name) { if (!min) { ui.timers = (ui.timers ?? []).filter((t) => t.id !== name); return; } ui.timers = [...(ui.timers ?? []), { id: newId(), end: Date.now() + min * 60000, name }].slice(-6); ui.sound ??= new (window.AudioContext ?? window.webkitAudioContext)(); toast('The timer is running. Keep the app open.'); }
 const clock = (inside = false) => { const l = (ui.timers ?? []).map((t, i) => `<div class="person"><p><span class="small" translate="no">${h(t.name)}</span><br><span class="big" ${i ? '' : 'id="clock"'} data-clock="${t.id}" role="timer"></span></p><button class="chip" data-act="stop-timer" data-v="${t.id}">Stop the timer</button></div>`).join(''); return l && (inside ? l : `<section class="deep">${l}</section>`); };
-const HEATS = { oven: /\boven\b|\broast\b|\bbake\b/i, blend: /blend|purée|puree|food processor/i }, lastMade = (r) => store.get().kitchen.log.filter((x) => x.ref === `recipe:${r.id}`).map((x) => x.on).sort().at(-1) ?? '';
-// A recipe fits when none of its ingredients is, or often holds, something to leave out. Names we don't know are read as words.
-const fits = (r, avoid) => !r.has.some((x) => avoid.includes(x)) && r.items.every(([, , name]) => { const f = findFood(name); return !(f && blocked([f], avoid)) && !avoid.some((x) => LABEL_WORDS[x] && new RegExp(`(?<!\\p{L})(?:${LABEL_WORDS[x]})`, 'iu').test(name)); });
-const TONIGHT_ALL = [['soup', 'A warm soup'], ['pasta', 'Pasta or noodles'], ['curry', 'A curry'], ['fast', 'Ready fast'], ['oven', 'Something from the oven'], ['sweet', 'Something sweet']];
-const TONIGHT = TONIGHT_ALL.filter(([k]) => (k === 'fast' ? RECIPES.some((r) => r.min <= 25) : k === 'oven' ? RECIPES.some((r) => HEATS.oven.test(r.steps.join(' '))) : RECIPES.some((r) => r.tags.includes(k))));
-const tonight = () => { const a = [...kitchen.avoid(), ...kitchen.nope()], k = ui.tonight; const all = [...rank({ wants: ['season'], avoid: a, ...now() }, () => 0), ...RECIPES.filter((r) => r.tags.includes('sweet'))].filter((r, i, l) => l.indexOf(r) === i); /* the same order all day, so the recipe doesn't change under your thumb */ const l = all.filter((r) => fits(r, a) && (k === 'fast' ? r.min <= 25 : k === 'oven' ? HEATS.oven.test(r.steps.join(' ')) : k ? r.tags.includes(k) : !r.tags.some((t) => ['breakfast', 'sweet', 'snack', 'side'].includes(t)))), by = l.length ? Number(dayKey().slice(8)) % Math.min(3, l.length) : 0; const own = [...l.slice(by), ...l.slice(0, by)].map((r) => ({ ref: `recipe:${r.id}`, card: recipeCard(r), items: `<ul class="items">${r.items.map(([n, u, name]) => `<li><b>${h(amount((n * ui.people) / 2, u))}</b> ${h(name)}</li>`).join('')}</ul>` }));
-  return own; };
-const near = (r) => { const ids = (x) => new Set(x.items.map((i) => findFood(i[2])?.id).filter(Boolean)), a = ids(r), l = RECIPES.filter((x) => x !== r).map((x) => ({ x, n: [...ids(x)].filter((i) => a.has(i)).length + x.tags.filter((t) => r.tags.includes(t)).length * 2 })).sort((p, q) => q.n - p.n).slice(0, 3); return `<h2>More like this</h2><div class="list">${l.map(({ x }) => recipeCard(x)).join('')}</div>`; };
-const kitchen = createKitchen({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, toast, go, download, page, month: () => now().month, amount, plan: () => { const a = [...kitchen.avoid(), ...kitchen.nope()]; return rank({ wants: [], avoid: a, ...now() }).filter((r) => fits(r, a)); } });
-const plus = createPlus({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send: (words, to) => send(words, to ? page(to.slice(1)) : undefined), toast, go, leave: () => [...kitchen.avoid(), ...kitchen.nope()], kitchen: () => kitchen, recipeCard, inSeason: (f) => seasonal(f, now().month, now().region), cook: (ref, i) => { acts['cook-along'](ref.replace(/^my:/, 'dish:')); if (ui.steps) ui.steps.i = Math.min(i, ui.steps.steps.length - 1); } });
-ui.fitsRecipe = fits; ui.canSay = 'speechSynthesis' in window;
+const lastMade = (r) => store.get().kitchen.log.filter((x) => x.ref === `recipe:${r.id}`).map((x) => x.on).sort().at(-1) ?? '';
+// A recipe fits when none of its ingredients is, or often holds, something to leave out.
+const fits = (r, avoid) => !avoid.length || !(r.foods.some((x) => avoid.includes(x)) || holdsIn(r).some((x) => avoid.includes(x)));
+const ok = (r) => reads(r) && fits(r, [...kitchen.avoid(), ...kitchen.nope()]);
+const tips = () => suggest({ made: store.get().made, saved: store.get().saved, ok });
+const TONIGHT = [['soup', 'A warm soup'], ['pasta', 'Pasta or noodles'], ['curry', 'A curry'], ['fast', 'Ready fast'], ['oven', 'Something from the oven'], ['sweet', 'Something sweet']];
+// The same order all day, so the recipe doesn't change under your thumb.
+const tonight = () => { const k = ui.tonight, l = RECIPES.filter((r) => ok(r) && r.items.length > 4 && (k === 'sweet' ? r.kind === 'sweet' : DINNER.includes(r.kind) && (k === 'fast' ? r.min > 0 && r.min <= 30 : k === 'oven' ? r.oven : k ? r.kind === k : true))).sort(mineFirst), by = l.length ? Math.floor(Date.now() / 864e5) % Math.min(12, l.length) : 0;
+  return [...l.slice(by), ...l.slice(0, by)].slice(0, 40).map((r) => ({ ref: `recipe:${r.id}`, card: recipeCard(r), items: `<ul class="items" data-own lang="${r.lang}">${linesFor(r, ui.people).map((x) => `<li>${h(x)}</li>`).join('')}</ul>` })); };
+const near = (r) => { const a = new Set(r.foods), l = RECIPES.filter((x) => x !== r && ok(x)).map((x) => ({ x, n: x.foods.filter((i) => a.has(i)).length + (x.kind === r.kind) * 2 })).sort((p, q) => q.n - p.n).slice(0, 3); return l.length ? `<h2>More like this</h2><div class="list">${l.map(({ x }) => recipeCard(x)).join('')}</div>` : ''; };
+const kitchen = createKitchen({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, toast, go, download, page, plan: () => rank({ wants: [], avoid: [], ok }) });
+const plus = createPlus({ h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send: (words, to) => send(words, to ? page(to.slice(1)) : undefined), toast, go, leave: () => [...kitchen.avoid(), ...kitchen.nope()], kitchen: () => kitchen, recipeCard, cook: (ref, i) => { acts['cook-along'](ref.replace(/^my:/, 'dish:')); if (ui.steps) ui.steps.i = Math.min(i, ui.steps.steps.length - 1); } });
+ui.fitsRecipe = (r) => ok(r); ui.canSay = 'speechSynthesis' in window;
 const linked = (words, to) => send(words, to ? page(to.slice(1)) : undefined);
 const fit = createFit({ h, press, ui, store, send: (w, to) => send(tr(w, false), page(to.slice(1))), toast, go });
 const plans = createPlans({ h, press, ui, store, send: linked, toast, go, lang: () => store.get().lang || 'en', locale, newId, today: () => dayKey(), share: (body) => { Object.assign(ui.club, { write: 'talk', aud: 'all', draft: { body } }); go('write'); } });
 const wild = createWild({ h, lang: () => store.get().lang || 'en', locale, month: () => now().month });
-const health = createHealth({ h, lang: () => store.get().lang || 'en', fits: (r) => fits(r, [...kitchen.avoid(), ...kitchen.nope()]), card: (r) => recipeCard(r) });
-const helper = createHelper({ avoid: () => [...kitchen.avoid(), ...kitchen.nope()], order: () => store.get().kitchen.order, h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, copy, toast, go, startTimer, clock, month: () => now().month, region: () => now().region, planItems: () => (store.get().plan ? shoppingList(store.get().plan).flatMap((g) => g.items).filter((i) => !store.get().plan.ticked.includes(i.key)) : []) });
-const guide = createFood({ helper: { ...helper, howTo: (id) => plus.howTo(id) }, leave: () => [...kitchen.avoid(), ...kitchen.nope()], region: () => now().region, wiki, h, press, ui, lang: () => store.get().lang || 'en', locale, tr, recipeCard, send, toast });
+const health = createHealth({ h, lang: () => store.get().lang || 'en', fits: ok, card: (r) => recipeCard(r) });
+const helper = createHelper({ avoid: () => [...kitchen.avoid(), ...kitchen.nope()], order: () => store.get().kitchen.order, h, press, ui, lang: () => store.get().lang || 'en', locale, tr, store, send, copy, toast, go, startTimer, clock, recipeCard, fits: ok, planItems: () => (store.get().plan ? shoppingList(store.get().plan).flatMap((g) => g.items).filter((i) => !store.get().plan.ticked.includes(i.key)) : []) });
+const guide = createFood({ helper, wiki, h, ui, lang: () => store.get().lang || 'en', locale, tr, recipeCard, fits: ok });
 const social = createSocial({ net, store, h, press, tr, ui, render, toast, go, lang: () => store.get().lang || 'en', locale, copy, version: () => APP, club, date: (ms) => shortDate(dayKey(new Date(ms))) });
-const loved = createLoved({ h, press, ui, locale, tr, recipeCard, leave: () => [...kitchen.avoid(), ...kitchen.nope()], fits });
-for (const [to, from] of [[views, loved.views], [acts, loved.acts], [views, wild.views], [views, health.views], [views, createSources({ h }).views], [views, createLearned({ h, lang: () => store.get().lang || 'en' }).views], [views, fit.views], [acts, fit.acts], [views, plans.views], [acts, plans.acts], [forms, plans.forms], [views, social.views], [acts, social.acts], [forms, social.forms], [views, plus.views], [acts, plus.acts], [forms, plus.forms]]) Object.assign(to, from);
+const loved = createLoved({ h, press, ui, locale, tr, recipeCard, fits: ok, names: (ids) => ids.flatMap((x) => words(food(x))) });
+for (const [to, from] of [[views, loved.views], [acts, loved.acts], [views, wild.views], [views, health.views], [views, createSources({ h }).views], [views, createLearned({ h, lang: () => store.get().lang || 'en' }).views], [views, fit.views], [acts, fit.acts], [views, plans.views], [acts, plans.acts], [forms, plans.forms], [views, social.views], [acts, social.acts], [forms, social.forms], [views, plus.views], [acts, plus.acts]]) Object.assign(to, from);
 Object.assign(views, kitchen.views, helper.views, guide.views, wiki.views, club.views); Object.assign(acts, kitchen.acts, helper.acts, wiki.acts); Object.assign(forms, kitchen.forms, helper.forms); Object.assign(forms, wiki.forms); Object.assign(acts, guide.acts); Object.assign(acts, club.acts); Object.assign(forms, club.forms);
 
 document.addEventListener('click', async (e) => {
@@ -917,14 +881,10 @@ document.addEventListener('input', (e) => {
   if (social.input(k, e.target.value)) return;
   if (k === 'clubReply') { ui.club.draft.reply = e.target.value; return; }
   if (k === 'ulang') { store.update((s) => { s.lang = e.target.value; }); ui.lang = e.target.value; render(); speak(); return; }
-  if (k === 'region') { store.update((s) => { s.region = e.target.value; }); render(); return; }
   if (k.startsWith('sum:')) { ui.sums = { ...ui.sums, [k.slice(4)]: e.target.value }; const id = e.target.id, at = e.target.selectionStart; render(); const el = $(`#${id}`); if (el?.tagName === 'INPUT') el.setSelectionRange(at, at); return; }
   if (k === 'body') ui.letter.body = e.target.value; else ui[k] = e.target.value;
-  // Someone who looks for a dish wants to see it, in season or not.
-  if (k === 'cookText' && ui.cookText) ui.filters = ui.filters.filter((x) => x !== 'season');
-  if (['listLang', 'cookSort', 'readyAt', 'homeKind', 'buildColour', 'measureUnit'].includes(k)) { ui[k] = e.target.value; const id = e.target.id; render(); const el = $(`#${id}`), d = el?.closest('details'); if (d) d.open = true; el?.focus(); return; }
-  if (k === 'ripeMonth') { ui.ripeMonth = Number(e.target.value); render(); $('#ripemonth')?.focus(); return; }
-  if (k === 'swapText' || k === 'guideText' || k === 'cookText' || ['labelText', 'findText', 'timeText', 'measureFood', 'measureN', 'foodText', 'toolText', 'sauceText', 'rescueText', 'abroadText', 'mealText', 'dishText', 'worldText', 'insteadText'].includes(k)) { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
+  if (['listLang', 'cookSort', 'readyAt'].includes(k)) { ui[k] = e.target.value; const id = e.target.id; render(); const el = $(`#${id}`), d = el?.closest('details'); if (d) d.open = true; el?.focus(); return; }
+  if (k === 'guideText' || k === 'cookText' || ['labelText', 'foodText'].includes(k)) { const at = e.target.selectionStart, id = e.target.id; render(); $(`#${id}`).setSelectionRange(at, at); }
 });
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ui.installer = e; if (route()[0] === 'install') render(); });
 document.addEventListener('click', (e) => { if (e.target.closest('#toast button')) $('#toast').hidden = true; if (e.target.closest('#ring button')) { $('#ring').hidden = true; clearInterval(buzz); } });
@@ -939,4 +899,5 @@ if (net.on()) { syncSoon(0); net.load().then(() => render()).catch(() => {}); }
 if (!store.get().start && !store.get().lang) store.update((s) => { s.lang = guessLanguage(navigator.languages); });
 await loadLanguage(store.get().lang || 'en').catch(() => {});
 render();
+loadRecipes().catch(() => {}).then(() => { if (!document.activeElement?.closest?.('form')) render(); });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

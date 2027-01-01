@@ -5,8 +5,7 @@ import { BLOCKS } from '../js/languages.js';
 import { guessLanguage, inLang, loadLanguage, readBook, setLanguage, tr } from '../js/words.js';
 import { animalWords } from '../js/cookbook.js';
 import * as k from '../js/kitchen.js';
-import { ALL, TOOLS, WORLD } from '../js/food.js';
-import { LISTS } from '../js/ideas.js';
+import { ALL, TOOLS } from '../js/food.js';
 import { clean } from '../js/store.js';
 
 const LANGS = ['es', 'fr'], books = Object.fromEntries(await Promise.all(LANGS.map(async (l) => [l, readBook((await import(`../js/text-${l}.js`)).default)])));
@@ -14,11 +13,10 @@ test('Spanish and French have every line, with the same marks and numbers', () =
   const marks = (s) => (s.match(/#|\{\d?\}|<\/?\d>/g) ?? []).map((m) => m.replace(/\d(?=\})/, '')).sort().join(' '), digits = (s) => (s.replace(/(\d)[,.\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1').match(/\d+/g) ?? []).sort().join(' ');
   for (const l of LANGS) for (const [en] of BLOCKS) { const t = books[l][en]; assert.ok(t?.trim(), `${l}: ${en}`); assert.equal(marks(t), marks(en), t); if (!/billion/.test(en)) assert.equal(digits(t), digits(en), t); assert.ok(!/[<>](?!\/?\d>)(?!$)/.test(t.replace(/<\/?\d>/g, '')), t); }
 });
-test('the screen Today has no English left in Spanish and French', () => { for (const l of LANGS) for (const id of ['week', 'table']) for (const [en] of LISTS.find((x) => x.id === id).list) assert.ok(books[l][en], `${l}: ${en}`); });
-test('every ingredient, tool and dish can be read in Spanish and French, warnings included', () => { for (const l of LANGS) for (const row of [...ALL, ...TOOLS].flatMap((x) => [x.name, x.tip]).concat(WORLD.flatMap((g) => g.list.map((d) => d.what)))) assert.ok(row[l] ?? books[l][row[0]], `${l}: ${row[0]}`); assert.match(books.es['Peel and always cook it well. Never eat it raw.'], /nunca cruda/); assert.match(books.fr['Dried: soak, throw the water away, then boil hard for 10 minutes before simmering.'], /jette l'eau.*10 minutes/); });
+test('every ingredient and tool has a name in Spanish and French', () => { for (const l of LANGS) for (const x of [...ALL, ...TOOLS]) assert.ok(x.name[l] ?? books[l][x.name[0]], `${l}: ${x.name[0]}`); });
 test('a language loads when it is chosen, and the app starts in the language of the phone', async () => {
   setLanguage('es'); assert.equal(tr('Today'), 'Today', 'still on its way'); for (const l of LANGS) { assert.equal(await loadLanguage(l), true); assert.equal(await loadLanguage(l), false); } assert.equal(await loadLanguage('nl'), false); assert.equal(await loadLanguage('constructor'), false);
-  setLanguage('es'); assert.equal(tr('Today'), 'Hoy'); assert.equal(tr('December: kale, leeks.'), 'Diciembre: kale, puerros.'); setLanguage('fr'); assert.equal(tr('Today'), "Aujourd'hui"); assert.equal(inLang(['Vegetables', 'Groenten', 'Gemüse'], 'fr'), 'Légumes'); assert.equal(inLang(['x', 'y', 'z'], 'de'), 'z'); assert.equal(inLang(['No such row', 'y', 'z'], 'fr'), 'No such row'); setLanguage('en');
+  setLanguage('es'); assert.equal(tr('Today'), 'Hoy'); setLanguage('fr'); assert.equal(tr('Today'), "Aujourd'hui"); assert.equal(inLang(['Vegetables', 'Groenten', 'Gemüse'], 'fr'), 'Légumes'); assert.equal(inLang(['x', 'y', 'z'], 'de'), 'z'); assert.equal(inLang(['No such row', 'y', 'z'], 'fr'), 'No such row'); setLanguage('en');
   assert.equal(guessLanguage(['fr-CA', 'en']), 'fr'); assert.equal(guessLanguage(['da', 'de-AT']), 'de'); assert.equal(guessLanguage(['__proto__', 'da']), 'en'); assert.equal(guessLanguage(undefined), 'en'); assert.equal(clean({ lang: 'fr' }).lang, 'fr'); assert.notEqual(clean({ lang: 'xx' }).lang, 'xx');
 });
 test('every language file is kept for offline use', () => { const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8'); for (const l of LANGS) assert.ok(sw.includes(`'text-${l}'`)); });

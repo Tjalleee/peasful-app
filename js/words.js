@@ -41,7 +41,7 @@ export function tr(text, note = true) {
   if (note && found === null && /\p{L}{2}/u.test(text)) missing.add(text.trim());
   return found ?? text;
 }
-const skip = (el) => el.closest('[translate=no]') || ['TEXTAREA', 'SCRIPT', 'svg'].includes(el.tagName);
+const skip = (el) => el.closest('[translate=no],[data-own]') || ['TEXTAREA', 'SCRIPT', 'svg'].includes(el.tagName);
 
 export function translate(root) {
   if (lang === 'en' && !root.dataset.lang) return;

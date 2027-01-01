@@ -496,18 +496,6 @@ Organisations that promised to help
 Organisaties die hulp hebben beloofd
 Organisationen, die Hilfe zugesagt haben
 
-Fun challenges
-Leuke uitdagingen
-Lustige Challenges
-
-What sounds like fun?
-Wat lijkt je leuk?
-Was klingt nach Spaß?
-
-Pick one and ask someone to do it with you. They can join from your link, without an account.
-Kies er een en vraag iemand om mee te doen. Met jouw link kan diegene zo aansluiten, zonder account.
-Such dir eine aus und frag jemanden, ob er mitmacht. Mit deinem Link geht das sofort, ohne Konto.
-
 Surprise me
 Verras me
 Überrasch mich
@@ -523,14 +511,6 @@ Alle zusammen
 Make up your own
 Bedenk er zelf een
 Denk dir selbst eine aus
-
-Show me fun challenges
-Laat leuke uitdagingen zien
-Zeig mir lustige Challenges
-
-Around the world, make it yourself, play with colour, and more
-De wereld rond, zelf maken, spelen met kleur, en meer
-Um die Welt, selbst gemacht, Spiel mit Farbe und mehr
 
 <0>New here?</0> Peasful is a free app for eating more plants together. No account needed, and you can skip any day.
 <0>Nieuw hier?</0> Peasful is een gratis app om samen meer planten te eten. Je hebt geen account nodig en je mag elke dag overslaan.
@@ -920,14 +900,6 @@ Wir reparieren etwas. Du kannst alles lesen und bald wieder schreiben. Was du au
 # cm {}
 # cm {}
 
-1 tin
-1 blik
-1 Dose
-
-1 tin {}
-1 blik {}
-1 Dose {}
-
 # tin
 # blikken
 # Dosen
@@ -936,14 +908,6 @@ Wir reparieren etwas. Du kannst alles lesen und bald wieder schreiben. Was du au
 # blikken {}
 # Dosen {}
 
-1 stick
-1 stengel
-1 Stange
-
-1 stick {}
-1 stengel {}
-1 Stange {}
-
 # stick
 # stengels
 # Stangen
@@ -951,14 +915,6 @@ Wir reparieren etwas. Du kannst alles lesen und bald wieder schreiben. Was du au
 # stick {}
 # stengels {}
 # Stangen {}
-
-1 slice
-1 snee
-1 Scheibe
-
-1 slice {}
-1 snee {}
-1 Scheibe {}
 
 # slice
 # sneetjes
@@ -1148,53 +1104,13 @@ The food guide
 De eetgids
 Der Essensführer
 
-Ingredients, meal ideas, dishes from around the world and phrases for eating out
-Ingrediënten, ideeën voor een maaltijd, gerechten van over de wereld en zinnen voor uit eten
-Zutaten, Ideen für Mahlzeiten, Gerichte aus aller Welt und Sätze fürs Restaurant
-
-Made to be corrected by everyone. Works offline.
-Gemaakt om door iedereen te verbeteren. Werkt offline.
-Gemacht, um von allen verbessert zu werden. Funktioniert offline.
-
-Made with AI help. Cooks and native speakers still need to check it, so tell us what is wrong.
-Gemaakt met hulp van AI. Koks en moedertaalsprekers moeten het nog nakijken, dus vertel ons wat niet klopt.
-Mit KI-Hilfe gemacht. Köche und Muttersprachler müssen es noch prüfen, also sag uns, was nicht stimmt.
-
 Ingredients from A to Z
 Ingrediënten van A tot Z
 Zutaten von A bis Z
 
-What to do with them, and what they taste good with
-Wat je ermee doet, en waar ze lekker bij zijn
-Was man damit macht, und wozu sie schmecken
-
 What shall we eat?
 Wat zullen we eten?
 Was essen wir?
-
-Hundreds of ideas you can filter by what you have
-Honderden ideeën, te filteren op wat je in huis hebt
-Hunderte Ideen, filterbar nach dem, was du hast
-
-Dishes from around the world
-Gerechten van over de hele wereld
-Gerichte aus aller Welt
-
-Plant-based by tradition, or almost
-Van oudsher plantaardig, of bijna
-Traditionell pflanzlich, oder fast
-
-What to use for milk, eggs, cheese, meat and fish
-Wat je neemt voor melk, ei, kaas, vlees en vis
-Was du für Milch, Eier, Käse, Fleisch und Fisch nimmst
-
-Say it when you eat out
-Zeg het als je uit eten gaat
-Sag es, wenn du essen gehst
-
-What you eat, in many languages
-Wat je eet, in veel talen
-Was du isst, in vielen Sprachen
 
 Search an ingredient
 Zoek een ingrediënt
@@ -1212,14 +1128,6 @@ Recipes with it
 Recepten ermee
 Rezepte damit
 
-Meal ideas with it
-Maaltijdideeën ermee
-Essensideen damit
-
-Ideas, not recipes. Take the words as a start and make it yours.
-Ideeën, geen recepten. Begin met de woorden en maak er iets van jezelf van.
-Ideen, keine Rezepte. Nimm die Wörter als Anfang und mach etwas Eigenes daraus.
-
 No nuts
 Geen noten
 Keine Nüsse
@@ -1235,38 +1143,6 @@ Kein Gluten
 No sesame
 Geen sesam
 Kein Sesam
-
-1 idea. Always check the packets.
-1 idee. Kijk altijd op de verpakking.
-1 Idee. Schau immer auf die Packung.
-
-# ideas. Always check the packets.
-# ideeën. Kijk altijd op de verpakking.
-# Ideen. Schau immer auf die Packung.
-
-Every home makes them differently. When you eat out, always ask about butter, stock, egg and fish sauce.
-Elk huis maakt ze anders. Eet je buiten de deur, vraag dan altijd naar boter, bouillon, ei en vissaus.
-Jedes Zuhause macht sie anders. Frag auswärts immer nach Butter, Brühe, Ei und Fischsauce.
-
-A country, a dish or an ingredient
-Een land, gerecht of ingrediënt
-Ein Land, ein Gericht oder eine Zutat
-
-What do you want to replace?
-Wat wil je vervangen?
-Was möchtest du ersetzen?
-
-Pick a language and show the screen to the cook.
-Kies een taal en laat het scherm aan de kok zien.
-Wähl eine Sprache und zeig der Küche den Bildschirm.
-
-Read it out
-Lees het voor
-Vorlesen
-
-<0>An allergy? Don't rely on this.</0> No native speaker has checked these lines yet.
-<0>Een allergie? Vertrouw hier niet op.</0> Nog geen moedertaalspreker heeft deze zinnen nagekeken.
-<0>Eine Allergie? Verlass dich nicht darauf.</0> Noch hat kein Muttersprachler diese Sätze geprüft.
 
 A guest for your event, {}
 Een gast voor je evenement, {}
@@ -1624,25 +1500,9 @@ This is an action, so we ask once more. Tick the box if it may go to the Fediver
 Dit is een actie, dus we vragen het nog een keer. Vink het vakje aan als het ook naar de Fediverse mag.
 Das ist eine Aktion, deshalb fragen wir noch einmal. Setz das Häkchen, wenn es auch ins Fediverse darf.
 
-Things for the kitchen
-Spullen voor de keuken
-Dinge für die Küche
-
-What each one is good for, and what works just as well
-Waar alles goed voor is, en wat net zo goed werkt
-Wofür alles gut ist, und was genauso gut geht
-
-Ours, and tips from everyone to make them better
-Die van ons, en tips van iedereen om ze beter te maken
-Unsere, und Tipps von allen, um sie besser zu machen
-
 Check what others wrote
 Kijk na wat anderen schreven
 Prüf, was andere geschrieben haben
-
-You need less than you think: a knife, a board, a pan and a pot.
-Je hebt minder nodig dan je denkt: een mes, een plank, een koekenpan en een kookpan.
-Du brauchst weniger, als du denkst: ein Messer, ein Brett, eine Pfanne und einen Topf.
 
 Add it
 Voeg toe
@@ -1671,10 +1531,6 @@ Ein Tipp, {}
 A better text, {}
 Een betere tekst, {}
 Ein besserer Text, {}
-
-Tastes good together, {}
-Samen lekker, {}
-Schmeckt gut zusammen, {}
 
 Something new, {}
 Iets nieuws, {}
@@ -1876,69 +1732,9 @@ This week
 Deze week
 Diese Woche
 
-The whole year
-Het hele jaar
-Das ganze Jahr
-
-Pick one for me
-Kies er een voor mij
-Such eine für mich aus
-
-At home and in the shop
-Thuis en in de winkel
-Zu Hause und im Laden
-
-In season all year.
-Het hele jaar in het seizoen.
-Das ganze Jahr in Saison.
-
-In season in north-west Europe: <0>{}</0>
-In het seizoen in Noordwest-Europa: <0>{}</0>
-Saison in Nordwesteuropa: <0>{}</0>
-
-In season now
-Nu in het seizoen
-Jetzt in Saison
-
-What comes from the field each month
-Wat er elke maand van het land komt
-Was jeden Monat vom Feld kommt
-
-Sauces and spice mixes
-Sauzen en kruidenmixen
-Soßen und Gewürzmischungen
-
-A good sauce turns anything into dinner
-Met een goede saus is alles een maaltijd
-Mit guter Soße wird alles zum Essen
-
-What went wrong?
-Wat ging er mis?
-Was ging schief?
-
-Quick help when something fails in the kitchen
-Snelle hulp als er iets mislukt in de keuken
-Schnelle Hilfe, wenn in der Küche etwas misslingt
-
-Where does it go?
-Waar bewaar je het?
-Wohin damit?
-
-Counter, fridge, jar or a glass of water
-Aanrecht, koelkast, pot of een glas water
-Arbeitsfläche, Kühlschrank, Glas oder ein Glas Wasser
-
 Shopping abroad
 Boodschappen in het buitenland
 Einkaufen im Ausland
-
-What every ingredient is called in four more languages
-Hoe elk ingrediënt heet in nog vier talen
-Wie jede Zutat in vier weiteren Sprachen heißt
-
-Sauces and spice mixes with it
-Sauzen en kruidenmixen ermee
-Soßen und Gewürzmischungen damit
 
 Often holds: <0>{}</0>
 Bevat vaak: <0>{}</0>
@@ -1956,49 +1752,9 @@ sesame
 sesam
 Sesam
 
-For north-west Europe, from the field or from winter storage. A rough guide: weather and place change it.
-Voor Noordwest-Europa, van het land of uit de winteropslag. Een ruwe gids: weer en plek maken verschil.
-Für Nordwesteuropa, vom Feld oder aus dem Winterlager. Ein grober Anhalt: Wetter und Ort machen einen Unterschied.
-
 Month
 Maand
 Monat
-
-The right place keeps food good for longer, so less is thrown away. The date on the packet comes first.
-Op de goede plek blijft eten langer goed, dus gooi je minder weg. De datum op het pak gaat voor.
-Am richtigen Ort bleibt Essen länger gut, also landet weniger im Müll. Das Datum auf der Packung geht vor.
-
-Start with the first ingredient and add the rest bit by bit. Taste as you go. Salt is up to you.
-Begin met het eerste ingrediënt en voeg de rest beetje bij beetje toe. Proef tussendoor. Zout naar smaak.
-Fang mit der ersten Zutat an und gib den Rest nach und nach dazu. Probier zwischendurch. Salz nach Geschmack.
-
-Always check the packets.
-Kijk altijd op de verpakking.
-Prüf immer die Packung.
-
-It happens in every kitchen. Most of it can still be dinner.
-Het gebeurt in elke keuken. Meestal kun je het nog gewoon eten.
-Das passiert in jeder Küche. Meistens wird es trotzdem ein Abendessen.
-
-What is the problem?
-Wat is het probleem?
-Was ist das Problem?
-
-<0>Oil on fire?</0> Never use water. Get everyone out, close the door and call the fire brigade.
-<0>Olie in brand?</0> Gebruik nooit water. Haal iedereen naar buiten, doe de deur dicht en bel de brandweer.
-<0>Öl brennt?</0> Nie Wasser nehmen. Alle nach draußen, Tür zu und die Feuerwehr rufen.
-
-More help for beginners
-Meer hulp voor beginners
-Mehr Hilfe für den Anfang
-
-Search everything
-Zoek in alles
-Alles durchsuchen
-
-An ingredient, dish, recipe or question
-Een ingrediënt, gerecht, recept of vraag
-Eine Zutat, ein Gericht, Rezept oder eine Frage
 
 1 found
 1 gevonden
@@ -2016,21 +1772,9 @@ Kitchen thing
 Keukenspul
 Küchending
 
-Sauce or mix
-Saus of mix
-Soße oder Mischung
-
 Dish
 Gerecht
 Gericht
-
-Quick fix
-Snelle hulp
-Schnelle Hilfe
-
-Cook now
-Nu koken
-Jetzt kochen
 
 Shop and keep
 Kopen en bewaren
@@ -2044,34 +1788,6 @@ Look things up
 Dingen opzoeken
 Nachschlagen
 
-Meals from what I have
-Eten van wat ik heb
-Essen aus dem, was ich habe
-
-And the one thing to buy that gives you the most
-En dat ene ding waar je het meeste aan hebt
-Und die eine Zutat, die dir am meisten bringt
-
-Build a meal
-Stel een maaltijd samen
-Stell ein Essen zusammen
-
-Five parts that taste good together
-Vijf delen die samen lekker zijn
-Fünf Teile, die zusammen schmecken
-
-More than a thousand ideas you can filter
-Meer dan duizend ideeën die je kunt filteren
-Über tausend Ideen zum Filtern
-
-Cook with one colour
-Kook met één kleur
-Koch mit einer Farbe
-
-Everything green, or orange, or purple
-Alles groen, of oranje, of paars
-Alles grün, orange oder lila
-
 My shopping list
 Mijn boodschappenlijst
 Meine Einkaufsliste
@@ -2079,42 +1795,6 @@ Meine Einkaufsliste
 In the order of the shop, for as many people as you like
 Op volgorde van de winkel, voor zoveel mensen als je wilt
 In der Reihenfolge des Ladens, für beliebig viele Personen
-
-What every ingredient is called in eight more languages
-Hoe elk ingrediënt heet in nog acht talen
-Wie jede Zutat in acht weiteren Sprachen heißt
-
-What can go in the freezer?
-Wat kan in de vriezer?
-Was kann ins Gefrierfach?
-
-And what better not
-En wat beter niet
-Und was besser nicht
-
-How long does it take?
-Hoelang duurt het?
-Wie lange dauert es?
-
-Times for boiling, steaming, frying and roasting, with a timer
-Tijden voor koken, stomen, bakken en roosteren, met een wekker
-Zeiten zum Kochen, Dämpfen, Braten und Rösten, mit Wecker
-
-Cups, spoons and grams
-Kopjes, lepels en grammen
-Tassen, Löffel und Gramm
-
-Turn a foreign recipe into grams
-Reken een buitenlands recept om naar gram
-Rechne ein ausländisches Rezept in Gramm um
-
-What is it missing?
-Wat mist er nog?
-Was fehlt noch?
-
-Find what your dish needs
-Vind wat je gerecht nodig heeft
-Finde, was dein Gericht braucht
 
 Fruit, vegetables and herbs
 Groente, fruit en kruiden
@@ -2184,22 +1864,6 @@ Pickle
 Inleggen
 Einlegen
 
-Boil, # min
-Koken, # min
-Kochen, # Min.
-
-Steam, # min
-Stomen, # min
-Dämpfen, # Min.
-
-Fry, # min
-Bakken, # min
-Braten, # Min.
-
-Oven, # min
-Oven, # min
-Ofen, # Min.
-
 Grill, # min
 Grillen, # min
 Grillen, # Min.
@@ -2216,37 +1880,13 @@ Sour
 Zuur
 Sauer
 
-Deep and savoury
-Diep en hartig
-Tief und herzhaft
-
-Creamy or rich
-Romig of vol
-Cremig oder reichhaltig
-
 Fresh
 Fris
 Frisch
 
-Crunchy
-Knapperig
-Knackig
-
-Hot
-Pittig
-Scharf
-
 Bitter
 Bitter
 Bitter
-
-Smoky
-Rokerig
-Rauchig
-
-Earthy
-Aards
-Erdig
 
 Green
 Groen
@@ -2263,10 +1903,6 @@ Orange
 Yellow
 Geel
 Gelb
-
-Purple
-Paars
-Lila
 
 White
 Wit
@@ -2300,66 +1936,6 @@ sulphites
 sulfiet
 Sulfit
 
-Freezes well.
-Kan goed in de vriezer.
-Lässt sich gut einfrieren.
-
-Boil it briefly before you freeze it.
-Kook het kort voordat je het invriest.
-Vor dem Einfrieren kurz kochen.
-
-Freeze it once it is cooked.
-Vries het in als het gekookt is.
-Gekocht einfrieren.
-
-Better not in the freezer.
-Liever niet in de vriezer.
-Besser nicht einfrieren.
-
-Firm and smooth, without soft spots.
-Stevig en glad, zonder zachte plekken.
-Fest und glatt, ohne weiche Stellen.
-
-Heavy for its size.
-Zwaar voor zijn grootte.
-Schwer für die Größe.
-
-Fresh leaves that stand up, not limp or yellow.
-Frisse blaadjes die rechtop staan, niet slap of geel.
-Frische Blätter, die stehen, nicht welk oder gelb.
-
-It gives a little when you press it softly.
-Het geeft een beetje mee als je zacht drukt.
-Es gibt etwas nach, wenn du sanft drückst.
-
-It smells good at the stem.
-Het ruikt lekker bij het steeltje.
-Es duftet am Stielansatz.
-
-Dry and hard, without sprouts.
-Droog en hard, zonder uitlopers.
-Trocken und hart, ohne Triebe.
-
-The stems snap when you bend them.
-De stengels knappen als je ze buigt.
-Die Stängel knacken beim Biegen.
-
-Tight and closed.
-Strak en dicht.
-Fest und geschlossen.
-
-A deep, even colour.
-Een diepe, gelijke kleur.
-Eine tiefe, gleichmäßige Farbe.
-
-Small ones are the most tender.
-Kleine zijn het zachtst.
-Kleine sind am zartesten.
-
-Look under the box too, for mould or wet spots.
-Kijk ook onder het bakje, naar schimmel of natte plekken.
-Schau auch unter die Schale, nach Schimmel oder nassen Stellen.
-
 pieces
 stuks
 Stück
@@ -2367,14 +1943,6 @@ Stück
 cups
 kopjes (cups)
 Tassen (Cups)
-
-half cups
-halve kopjes
-halbe Tassen
-
-quarter cups
-kwart kopjes
-Vierteltassen
 
 tablespoons
 eetlepels
@@ -2400,10 +1968,6 @@ grams
 gram
 Gramm
 
-Remembered for the whole food guide. Always check the packets: we can miss things.
-Wordt onthouden voor de hele eetgids. Kijk altijd op de verpakking: we kunnen iets missen.
-Gilt für den ganzen Essensführer. Prüf immer die Packung: Wir können etwas übersehen.
-
 On your shopping list.
 Staat op je boodschappenlijst.
 Steht auf deiner Einkaufsliste.
@@ -2411,14 +1975,6 @@ Steht auf deiner Einkaufsliste.
 1 person
 1 persoon
 1 Person
-
-You have <0>{}</0>, so use that for <1>{}</1>.
-Je hebt <0>{}</0>, dus gebruik dat voor <1>{}</1>.
-Du hast <0>{}</0>, also nimm das für <1>{}</1>.
-
-You still need: <0>{}</0>
-Je hebt nog nodig: <0>{}</0>
-Du brauchst noch: <0>{}</0>
 
 Put it on my list
 Zet op mijn lijst
@@ -2432,41 +1988,9 @@ I have this
 Dit heb ik
 Das habe ich
 
-<0>Always cook this well.</0> Raw or half cooked it can make you ill.
-<0>Kook dit altijd goed gaar.</0> Rauw of half gaar kun je er ziek van worden.
-<0>Immer gut durchgaren.</0> Roh oder halb gar kann es krank machen.
-
-The time is for dried beans that soaked overnight in plenty of water. Let them boil hard for the first ten minutes, and check that they are soft. From a tin they are ready to eat.
-De tijd is voor gedroogde bonen die een nacht in veel water stonden. Laat ze de eerste tien minuten flink koken en kijk of ze zacht zijn. Uit blik kun je ze zo eten.
-Die Zeit gilt für getrocknete Bohnen, die über Nacht in viel Wasser lagen. Lass sie die ersten zehn Minuten sprudelnd kochen und prüf, ob sie weich sind. Aus der Dose sind sie fertig.
-
 How long?
 Hoelang?
 Wie lange?
-
-Tap a time to start the timer. Then taste: size and stove make a difference.
-Tik op een tijd om de wekker te starten. Proef daarna: grootte en fornuis maken verschil.
-Tipp auf eine Zeit, um den Wecker zu starten. Dann probier: Größe und Herd machen einen Unterschied.
-
-Don't have it?
-Niet in huis?
-Nicht da?
-
-Buying, weighing and freezing
-Kopen, wegen en invriezen
-Kaufen, wiegen und einfrieren
-
-One piece is about # g.
-Eén stuk weegt ongeveer # g.
-Ein Stück wiegt etwa # g.
-
-One cup is about # g.
-Eén cup is ongeveer # g.
-Eine Tasse (Cup) sind etwa # g.
-
-For one person: about # g.
-Voor één persoon: ongeveer # g.
-Für eine Person: etwa # g.
 
 Done shopping: I have these now
 Klaar met winkelen: dit heb ik nu
@@ -2512,46 +2036,6 @@ What you have
 Wat je hebt
 Was du hast
 
-Buy one thing, cook more
-Koop één ding, kook meer
-Eins kaufen, mehr kochen
-
-<0>{}</0>: 1 more meal
-<0>{}</0>: 1 maaltijd erbij
-<0>{}</0>: 1 Essen mehr
-
-<0>{}</0>: # more meals
-<0>{}</0>: # maaltijden erbij
-<0>{}</0>: # Essen mehr
-
-You have everything for 1 meal.
-Je hebt alles voor 1 maaltijd.
-Du hast alles für 1 Essen.
-
-You have everything for # meals.
-Je hebt alles voor # maaltijden.
-Du hast alles für # Essen.
-
-Recipes with what I have
-Recepten met wat ik heb
-Rezepte mit dem, was ich habe
-
-Something filling, beans or tofu, vegetables, a sauce and something on top. Parts that taste good together find each other.
-Iets vullends, bonen of tofu, groente, een saus en iets erop. Wat samen lekker is, vindt elkaar.
-Etwas Sättigendes, Bohnen oder Tofu, Gemüse, eine Soße und etwas obendrauf. Was zusammen schmeckt, findet sich.
-
-Cook with one colour?
-Koken met één kleur?
-Mit einer Farbe kochen?
-
-Any colour
-Elke kleur
-Jede Farbe
-
-Build one
-Stel er een samen
-Zusammenstellen
-
 Keep
 Houd
 Behalten
@@ -2560,89 +2044,17 @@ Sauce: <0>{}</0>
 Saus: <0>{}</0>
 Soße: <0>{}</0>
 
-To make it even better
-Om het nog lekkerder te maken
-Damit es noch besser wird
-
-Put in what is in your pan. We look at which tastes are there and what could go with it.
-Vul in wat er in je pan zit. We kijken welke smaken er al zijn en wat erbij past.
-Gib ein, was in deinem Topf ist. Wir schauen, welche Geschmäcker da sind und was passen könnte.
-
-What is in it?
-Wat zit erin?
-Was ist drin?
-
-Already there
-Zit er al in
-Schon da
-
-Worth a try
-De moeite waard
-Einen Versuch wert
-
-Everything is in there. Taste it, and trust your tongue.
-Alles zit erin. Proef, en vertrouw op je tong.
-Alles ist drin. Probier und vertrau deiner Zunge.
-
-Add a little, taste, then decide. Salt often does the most.
-Voeg een beetje toe, proef, en beslis dan. Zout doet vaak het meest.
-Gib wenig dazu, probier und entscheide dann. Salz bewirkt oft am meisten.
-
-How do you cook it?
-Hoe maak je het klaar?
-Wie bereitest du es zu?
-
-Minutes for normal pieces. Oven at 200 °C, steam and water already hot. Tap to start the timer.
-Minuten voor gewone stukken. Oven op 200 °C, stoom en water al heet. Tik om de wekker te starten.
-Minuten für normale Stücke. Ofen bei 200 °C, Dampf und Wasser schon heiß. Tippen startet den Wecker.
-
-Also possible, until it tastes good
-Kan ook, tot het lekker is
-Geht auch, bis es schmeckt
-
 What you can use
 Wat je kunt gebruiken
 Was du nehmen kannst
-
-Dried beans: soak them overnight first, and never eat them half cooked.
-Gedroogde bonen: week ze eerst een nacht, en eet ze nooit half gaar.
-Getrocknete Bohnen: erst über Nacht einweichen und nie halb gar essen.
 
 What?
 Wat?
 Was?
 
-How much?
-Hoeveel?
-Wie viel?
-
-Of what?
-Waarvan?
-Wovon?
-
-That is about # pieces.
-Dat is ongeveer # stuks.
-Das sind etwa # Stück.
-
-We don't know that weight yet.
-Dat gewicht weten we nog niet.
-Dieses Gewicht kennen wir noch nicht.
-
-Choose an ingredient from the list.
-Kies een ingrediënt uit de lijst.
-Wähl eine Zutat aus der Liste.
-
-Rough kitchen weights. A cup is 240 ml. For baking, a scale is better.
-Ruwe keukengewichten. Een cup is 240 ml. Voor bakken is een weegschaal beter.
-Grobe Küchengewichte. Eine Cup sind 240 ml. Zum Backen ist eine Waage besser.
-
 The oven
 De oven
 Der Ofen
-
-With a fan, take 20 degrees less.
-Met hete lucht 20 graden minder.
-Mit Umluft 20 Grad weniger.
 
 Colour
 Kleur
@@ -2652,57 +2064,17 @@ Meal ideas
 Maaltijdideeën
 Essensideen
 
-Paint with food
-Schilderen met eten
-Malen mit Essen
-
-Freeze small portions, write the date on them, and thaw them in the fridge.
-Vries kleine porties in, schrijf de datum erop en ontdooi ze in de koelkast.
-Frier kleine Portionen ein, schreib das Datum drauf und tau sie im Kühlschrank auf.
-
 We don't know that one yet. Pick a word from the list.
 Die kennen we nog niet. Kies een woord uit de lijst.
 Das kennen wir noch nicht. Wähl ein Wort aus der Liste.
-
-In season where you live: <0>{}</0>
-In het seizoen waar jij woont: <0>{}</0>
-Saison bei dir: <0>{}</0>
 
 What it is called elsewhere
 Hoe het elders heet
 Wie es anderswo heißt
 
-Dishes of the world with it
-Wereldgerechten ermee
-Gerichte der Welt damit
-
-From the field or from winter storage, for the region you chose. A rough guide: weather and place change it.
-Van het land of uit de winteropslag, voor de regio die je koos. Een ruwe gids: weer en plek maken verschil.
-Vom Feld oder aus dem Winterlager, für die Region, die du gewählt hast. Ein grober Anhalt: Wetter und Ort machen einen Unterschied.
-
-Change where you live
-Verander waar je woont
-Ändern, wo du wohnst
-
-Mostly made of
-Vooral gemaakt van
-Hauptsächlich aus
-
-Family of this dish
-Familie van dit gerecht
-Verwandte dieses Gerichts
-
-Not a recipe, but a start. When you eat out, always ask about butter, stock, egg and fish sauce.
-Geen recept, wel een begin. Vraag buiten de deur altijd naar boter, bouillon, ei en vissaus.
-Kein Rezept, aber ein Anfang. Frag beim Essengehen immer nach Butter, Brühe, Ei und Fischsoße.
-
 The timer is running. Keep the app open.
 De wekker loopt. Houd de app open.
 Der Wecker läuft. Lass die App offen.
-
-Tastes: <0>{}</0>
-Smaakt: <0>{}</0>
-Schmeckt: <0>{}</0>
 
 Take {} off the list
 Haal {} van de lijst
@@ -2715,10 +2087,6 @@ Gut zu
 "May contain" warns about traces from the factory. It says nothing about the recipe itself.
 "Kan bevatten" waarschuwt voor sporen uit de fabriek. Het zegt niets over het recept zelf.
 „Kann enthalten“ warnt vor Spuren aus der Fabrik. Über das Rezept selbst sagt es nichts.
-
-<0>{}</0> flour, <1>{}</1> water, <2>{}</2> salt, <3>{}</3> dry yeast.
-<0>{}</0> bloem, <1>{}</1> water, <2>{}</2> zout, <3>{}</3> droge gist.
-<0>{}</0> Mehl, <1>{}</1> Wasser, <2>{}</2> Salz, <3>{}</3> Trockenhefe.
 
 <0>We found nothing from animals.</0> Our word list can miss things.
 <0>We vonden niets van dieren.</0> Onze woordenlijst kan iets missen.
@@ -2744,10 +2112,6 @@ A use-by date is about safety: after it, don't eat it. After a best-before date,
 Een "te gebruiken tot"-datum gaat over veiligheid: eet het daarna niet meer. Na een "ten minste houdbaar tot"-datum kijk, ruik en proef je eerst.
 Beim Verbrauchsdatum geht es um Sicherheit: danach nicht mehr essen. Nach dem Mindesthaltbarkeitsdatum erst schauen, riechen und probieren.
 
-A windowsill is enough to start. For north-west Europe, and a rough guide: look at the seed packet and at the weather.
-Een vensterbank is genoeg om te beginnen. Voor Noordwest-Europa, en een ruwe gids: kijk op het zaadzakje en naar het weer.
-Eine Fensterbank reicht zum Anfangen. Für Nordwesteuropa und nur grob: Schau auf die Samentüte und aufs Wetter.
-
 Add someone
 Voeg iemand toe
 Jemanden hinzufügen
@@ -2755,10 +2119,6 @@ Jemanden hinzufügen
 Add them all
 Voeg alles toe
 Alle hinzufügen
-
-After about # days
-Na ongeveer # dagen
-Nach etwa # Tagen
 
 All ready at the same time
 Alles tegelijk klaar
@@ -2772,10 +2132,6 @@ And what they leave out
 En wat ze weglaten
 Und was sie weglassen
 
-As they come
-Zoals ze komen
-Wie sie kommen
-
 Balcony
 Balkon
 Balkon
@@ -2787,10 +2143,6 @@ War schon da
 Bin
 Weggegooid
 Weggeworfen
-
-Bread dough
-Brooddeeg
-Brotteig
 
 Breakfast, choose something
 Ontbijt, kies iets
@@ -2848,10 +2200,6 @@ Date (optional)
 Datum (als je wilt)
 Datum (freiwillig)
 
-Eat only what you know for sure. Made with AI help, and not yet checked by a grower.
-Eet alleen wat je zeker kent. Gemaakt met hulp van AI, en nog niet nagekeken door een teler.
-Iss nur, was du sicher kennst. Mit KI-Hilfe gemacht und noch nicht von jemandem aus dem Gartenbau geprüft.
-
 Eat these first
 Eet dit eerst
 Das zuerst essen
@@ -2895,10 +2243,6 @@ Füll die leeren Abende für mich
 Every dinner has a plan already.
 Elke avond heeft al een plan.
 Jeder Abend ist schon geplant.
-
-First harvest
-Eerste oogst
-Erste Ernte
 
 For an allergy, always read the packet yourself. What you paste stays on this phone.
 Lees bij een allergie altijd zelf de verpakking. Wat je plakt blijft op deze telefoon.
@@ -2944,41 +2288,13 @@ Grams
 Gram
 Gramm
 
-Grams each
-Gram per stuk
-Gramm pro Stück
-
-Grow your own
-Kweek het zelf
-Selbst anbauen
-
 Harvest
 Oogsten
 Ernten
 
-How many cups, dry?
-Hoeveel kopjes, droog?
-Wie viele Tassen, trocken?
-
-How many grams?
-Hoeveel gram?
-Wie viel Gramm?
-
-How much for a group?
-Hoeveel voor een groep?
-Wie viel für eine Gruppe?
-
 How much, or a note (optional)
 Hoeveel, of een notitie (als je wilt)
 Wie viel, oder eine Notiz (freiwillig)
-
-How to cook it
-Hoe je het klaarmaakt
-So kochst du es
-
-I am growing this
-Ik kweek dit
-Das baue ich an
 
 I am in the shop
 Ik ben in de winkel
@@ -3039,10 +2355,6 @@ Weglassen
 Leaves out
 Laat weg
 Lässt weg
-
-Loaves
-Broden
-Brote
 
 Made once, <0>{}</0>
 Eén keer gemaakt, <0>{}</0>
@@ -3120,10 +2432,6 @@ Nothing planned
 Nog niets gepland
 Noch nichts geplant
 
-Nothing to sow this month. A good moment to plan, or to rest.
-Deze maand valt er niets te zaaien. Een goed moment om te plannen, of te rusten.
-Diesen Monat gibt es nichts zu säen. Ein guter Moment zum Planen oder Ausruhen.
-
 One thing on each line
 Eén ding per regel
 Eine Sache pro Zeile
@@ -3144,22 +2452,6 @@ Paste the ingredients and see what comes from animals
 Plak de ingrediënten en zie wat van dieren komt
 Zutaten einfügen und sehen, was von Tieren kommt
 
-Perhaps ready in # days
-Misschien klaar over # dagen
-Vielleicht in # Tagen so weit
-
-Perhaps ready to pick
-Misschien klaar om te plukken
-Vielleicht reif zum Pflücken
-
-Have a look, it may be ready
-Ga eens kijken, misschien is het klaar
-Schau nach, vielleicht ist es so weit
-
-Picked
-Geplukt
-Geerntet
-
 Plan breakfast, lunch and snacks too
 Plan ook ontbijt, lunch en tussendoor
 Auch Frühstück, Mittag und Snacks planen
@@ -3179,10 +2471,6 @@ In meine Woche
 Put the dates in my calendar
 Zet de datums in mijn agenda
 Die Daten in meinen Kalender
-
-Put the harvest days in my calendar
-Zet de oogstdagen in mijn agenda
-Die Erntetage in meinen Kalender
 
 Put the shopping on my list
 Zet de boodschappen op mijn lijst
@@ -3207,10 +2495,6 @@ Rezepte, die zusammengehören, wie Alltag, Geburtstag oder für Oma.
 Room
 Ruimte
 Platz
-
-# cm apart, # cm deep
-# cm uit elkaar, # cm diep
-# cm Abstand, # cm tief
 
 Round: only the width. Square or long: both sides, in cm.
 Rond: alleen de breedte. Vierkant of lang: beide kanten, in cm.
@@ -3252,22 +2536,6 @@ Sorted. Check it, and change what you like.
 Gesorteerd. Kijk het na en verander wat je wilt.
 Sortiert. Prüf es und ändere, was du magst.
 
-Sow inside
-Binnen zaaien
-Drinnen säen
-
-Sow or plant outside
-Buiten zaaien of planten
-Draußen säen oder pflanzen
-
-Sown or planted on
-Gezaaid of geplant op
-Gesät oder gepflanzt am
-
-Inside or outside
-Binnen of buiten
-Drinnen oder draußen
-
 Inside
 Binnen
 Drinnen
@@ -3284,17 +2552,9 @@ Surprise me with a recipe
 Verras me met een recept
 Überrasch mich mit einem Rezept
 
-Take <0># cups</0> of water. It gets about # times heavier.
-Neem <0># kopjes</0> water. Het wordt ongeveer # keer zo zwaar.
-Nimm <0># Tassen</0> Wasser. Es wird etwa #-mal so schwer.
-
 Take everything <0># times</0>. A thicker cake needs longer, a thinner one shorter.
 Neem alles <0># keer</0>. Een dikkere cake heeft langer nodig, een dunnere korter.
 Nimm alles <0>#-mal</0>. Ein dickerer Kuchen braucht länger, ein dünnerer kürzer.
-
-About <0>{}</0>, as one part of the meal. With many dishes on the table, half is enough.
-Ongeveer <0>{}</0>, als één deel van de maaltijd. Met veel gerechten op tafel is de helft genoeg.
-Etwa <0>{}</0>, als ein Teil der Mahlzeit. Bei vielen Gerichten auf dem Tisch reicht die Hälfte.
 
 Take it off the plan
 Haal het van het plan
@@ -3336,17 +2596,9 @@ The whole text
 De hele tekst
 Der ganze Text
 
-This one is finished
-Deze is klaar
-Das ist fertig
-
 Tip, in percent
 Fooi, in procent
 Trinkgeld, in Prozent
-
-To sow this month
-Deze maand zaaien
-Diesen Monat säen
 
 Together about <0>{}</0>
 Samen ongeveer <0>{}</0>
@@ -3360,29 +2612,9 @@ Use it
 Gebruik
 Verwenden
 
-Water for rice, a group, a cake tin, bread and the bill
-Water voor rijst, een groep, een bakvorm, brood en de rekening
-Wasser für Reis, eine Gruppe, eine Backform, Brot und die Rechnung
-
-Water for rice, grains and beans
-Water voor rijst, granen en bonen
-Wasser für Reis, Getreide und Bohnen
-
-Water, in percent of the flour
-Water, in procent van de bloem
-Wasser, in Prozent vom Mehl
-
 Weeks I kept
 Weken die ik bewaarde
 Wochen, die ich behalten habe
-
-Well grown. It is in your kitchen now.
-Goed gekweekt. Het ligt nu in je keuken.
-Gut gewachsen. Es ist jetzt in deiner Küche.
-
-What I am growing
-Wat ik kweek
-Was ich anbaue
 
 What I cooked
 Wat ik kookte
@@ -3404,10 +2636,6 @@ What often ends in the bin
 Wat vaak in de prullenbak komt
 Was oft im Müll landet
 
-What to sow now, from windowsill to garden
-Wat je nu zaait, van vensterbank tot tuin
-Was du jetzt säst, von Fensterbank bis Garten
-
 What we don't like
 Wat we niet lekker vinden
 Was wir nicht mögen
@@ -3423,10 +2651,6 @@ Wann möchtest du essen?
 When to start each dish
 Wanneer je met elk gerecht begint
 Wann du mit jedem Gericht anfängst
-
-Where, or a note (optional)
-Waar, of een notitie (als je wilt)
-Wo, oder eine Notiz (freiwillig)
 
 Which shop?
 Welke winkel?
@@ -3448,17 +2672,9 @@ With dates, so you see what to eat first
 Met datums, zodat je ziet wat eerst op moet
 Mit Daten, damit du siehst, was zuerst wegmuss
 
-Without a blender
-Zonder blender
-Ohne Mixer
-
 Without an oven
 Zonder oven
 Ohne Ofen
-
-You grew <0>{}</0> of your own food.
-Je kweekte <0>{}</0> van je eigen eten.
-Du hast <0>{}</0> selbst angebaut.
 
 You often buy
 Dit koop je vaak
@@ -3604,14 +2820,6 @@ Nothing fits what you leave out. Try another kind.
 Niets past bij wat je weglaat. Probeer iets anders.
 Nichts passt zu dem, was du weglässt. Versuch etwas anderes.
 
-A dish to discover
-Een gerecht om te ontdekken
-Ein Gericht zum Entdecken
-
-A quiet meal
-Een rustige maaltijd
-Eine ruhige Mahlzeit
-
 A quiet minute
 Een rustige minuut
 Eine ruhige Minute
@@ -3624,17 +2832,9 @@ About # minutes
 Ongeveer # minuten
 Etwa # Minuten
 
-An allergy? Don't rely on this.
-Een allergie? Vertrouw hier niet op.
-Eine Allergie? Verlass dich nicht darauf.
-
 <0>{}</0> No native speaker has checked these words yet.
 <0>{}</0> Nog geen moedertaalspreker heeft deze woorden nagekeken.
 <0>{}</0> Noch niemand mit dieser Muttersprache hat diese Wörter geprüft.
-
-Another clue
-Nog een hint
-Noch ein Hinweis
 
 Back one dish
 Eén gerecht terug
@@ -3643,10 +2843,6 @@ Ein Gericht zurück
 Back to how it was
 Terug naar hoe het was
 Zurück auf Anfang
-
-Bread and pancakes
-Brood en pannenkoeken
-Brot und Pfannkuchen
 
 Checklists
 Checklijstjes
@@ -3660,18 +2856,6 @@ Choose what you see here
 Kies wat je hier ziet
 Wähle, was du hier siehst
 
-Cook the world
-Kook de wereld
-Koch die Welt
-
-# dishes with amounts and steps, all without animals.
-# gerechten met hoeveelheden en stappen, allemaal zonder dieren.
-# Gerichte mit Mengen und Schritten, alle ohne Tiere.
-
-# dishes from # countries, with amounts and steps
-# gerechten uit # landen, met hoeveelheden en stappen
-# Gerichte aus # Ländern, mit Mengen und Schritten
-
 Dish # of #
 Gerecht # van #
 Gericht # von #
@@ -3680,33 +2864,17 @@ Dishes
 Gerechten
 Gerichte
 
-1 dish
-1 gerecht
-1 Gericht
-
 # dishes
 # gerechten
 # Gerichte
-
-All dishes
-Alle gerechten
-Alle Gerichte
 
 For you
 Voor jou
 Für dich
 
-Because you liked <0>{}</0>
-Omdat je <0>{}</0> lekker vond
-Weil dir <0>{}</0> geschmeckt hat
-
 Everyone says yes or no, and you see what you all want
 Iedereen zegt ja of nee, en je ziet wat jullie allemaal willen
 Alle sagen Ja oder Nein, und ihr seht, was alle wollen
-
-Filter dishes
-Gerechten filteren
-Gerichte filtern
 
 Forget this list
 Vergeet dit lijstje
@@ -3720,49 +2888,9 @@ Go on with step #
 Ga verder met stap #
 Weiter mit Schritt #
 
-Hear it
-Hoor het
-Anhören
-
-I have almost everything
-Ik heb bijna alles
-Ich habe fast alles
-
-I knew it
-Ik wist het
-Wusste ich
-
-Is it this?
-Is het dit?
-Ist es das?
-
 It has # letters
 Het heeft # letters
 Es hat # Buchstaben
-
-It starts with: <0>{}</0>
-Het begint met: <0>{}</0>
-Es beginnt mit: <0>{}</0>
-
-It tastes: <0>{}</0>
-Het smaakt: <0>{}</0>
-Es schmeckt: <0>{}</0>
-
-Its colour: <0>{}</0>
-De kleur: <0>{}</0>
-Die Farbe: <0>{}</0>
-
-In season in north-western Europe: <0>{}</0>
-In het seizoen in Noordwest-Europa: <0>{}</0>
-Saison in Nordwesteuropa: <0>{}</0>
-
-You find it in: <0>{}</0>
-Je vindt het in: <0>{}</0>
-Du findest es in: <0>{}</0>
-
-Not: <0>{}</0>
-Niet: <0>{}</0>
-Nicht: <0>{}</0>
 
 Keep this
 Bewaar dit
@@ -3780,18 +2908,6 @@ Taken off.
 Eraf gehaald.
 Entfernt.
 
-Learn what your food is called somewhere else
-Leer hoe je eten ergens anders heet
-Lerne, wie dein Essen anderswo heißt
-
-Learn what your food is called somewhere else. What you know comes back later, what you don't comes back soon.
-Leer hoe je eten ergens anders heet. Wat je kent komt later terug, wat je niet kent snel.
-Lerne, wie dein Essen anderswo heißt. Was du kannst, kommt später wieder, was nicht, bald.
-
-Let someone else guess
-Laat iemand anders raden
-Lass jemand anderen raten
-
 Looked at lately
 Laatst bekeken
 Zuletzt angesehen
@@ -3807,10 +2923,6 @@ Mein erster Bildschirm
 No, I'm done
 Nee, ik ben klaar
 Nein, ich bin fertig
-
-Not this one. Here is another clue.
-Deze niet. Hier is nog een hint.
-Das nicht. Hier ist noch ein Hinweis.
 
 Nothing to achieve here. Stop whenever you like.
 Hier valt niets te halen. Stop wanneer je wilt.
@@ -3852,33 +2964,13 @@ Salads
 Salades
 Salate
 
-See what you can do with it
-Kijk wat je ermee kunt doen
-Schau, was du damit machen kannst
-
 Send what we chose
 Stuur wat we kozen
 Schicken, was wir gewählt haben
 
-Show the word
-Laat het woord zien
-Wort zeigen
-
 Sit down. Look at your plate. Let your shoulders drop. Breathe the way it feels easy. Someone grew this, someone carried it, and now it is here.
 Ga zitten. Kijk naar je bord. Laat je schouders zakken. Adem zoals het makkelijk voelt. Iemand kweekte dit, iemand droeg het, en nu is het hier.
 Setz dich. Schau auf deinen Teller. Lass die Schultern sinken. Atme so, wie es leicht ist. Jemand hat das angebaut, jemand hat es getragen, und jetzt ist es hier.
-
-Small bites and wraps
-Kleine hapjes en wraps
-Kleine Häppchen und Wraps
-
-So you can stop trying to remember it all.
-Dan hoef je niet alles te onthouden.
-Damit du dir nicht alles merken musst.
-
-Solved. See you tomorrow, or not.
-Opgelost. Tot morgen, of niet.
-Gelöst. Bis morgen, oder auch nicht.
 
 Start choosing
 Begin met kiezen
@@ -3888,53 +2980,21 @@ Start one minute
 Start één minuut
 Eine Minute starten
 
-Start this list again
-Begin dit lijstje opnieuw
-Diese Liste neu beginnen
-
 Still cooking?
 Nog aan het koken?
 Noch am Kochen?
-
-Tell me
-Zeg het maar
-Sag es mir
-
-Tell us first what you have at home. <0>Cook with what I have</0>
-Vertel eerst wat je in huis hebt. <0>Koken met wat ik heb</0>
-Sag uns zuerst, was du zu Hause hast. <0>Kochen mit dem, was da ist</0>
 
 Ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
 Tien gerechten. Iedereen zegt ja of nee, en je ziet wat jullie allemaal willen. Nooit meer eindeloos "maakt mij niet uit".
 Zehn Gerichte. Alle sagen Ja oder Nein, und ihr seht, was alle wollen. Nie wieder endlos "Mir egal".
 
-Ten new dishes
-Tien nieuwe gerechten
-Zehn neue Gerichte
-
 That is all for today.
 Dat was het voor vandaag.
 Das war alles für heute.
 
-<0>{}</0> Come back whenever you like.
-<0>{}</0> Kom terug wanneer je wilt.
-<0>{}</0> Komm wieder, wann du magst.
-
 That was a minute. Enjoy your food.
 Dat was een minuut. Eet smakelijk.
 Das war eine Minute. Guten Appetit.
-
-The riddle of the day
-Het raadsel van de dag
-Das Rätsel des Tages
-
-The same riddle for everyone today. Take all the time you like.
-Vandaag voor iedereen hetzelfde raadsel. Neem alle tijd.
-Heute für alle dasselbe Rätsel. Nimm dir alle Zeit.
-
-Tomorrow there is a new one. Missing a day costs nothing.
-Morgen is er een nieuw. Een dag missen kost niets.
-Morgen gibt es ein neues. Einen Tag auszulassen kostet nichts.
 
 Too few dishes fit what you leave out.
 Te weinig gerechten passen bij wat je weglaat.
@@ -3944,17 +3004,9 @@ Twelve people is the most for one link.
 Twaalf mensen is het maximum voor één link.
 Zwölf Personen sind das Maximum für einen Link.
 
-Vegetables and dips
-Groenten en dips
-Gemüse und Dips
-
 What I kept
 Wat ik bewaarde
 Was ich behalten habe
-
-Nothing yet. Press "Keep this" under a dish, an ingredient or a sauce.
-Nog niets. Druk op "Bewaar dit" onder een gerecht, ingrediënt of saus.
-Noch nichts. Drück auf "Das behalten" unter einem Gericht, einer Zutat oder einer Soße.
 
 What shall we eat? Choose together
 Wat zullen we eten? Kies samen
@@ -3972,25 +3024,9 @@ What you and the people at your table leave out is already gone from the list. Y
 Wat jij en de mensen aan je tafel weglaten, is al van de lijst. Je antwoorden reizen mee in de link die je stuurt. Niets gaat langs een server.
 Was du und die Menschen an deinem Tisch weglassen, ist schon von der Liste. Eure Antworten reisen im Link mit, den du schickst. Nichts läuft über einen Server.
 
-Nobody said yes to anything. Try ten new dishes.
-Niemand zei ergens ja op. Probeer tien nieuwe gerechten.
-Niemand hat zu etwas Ja gesagt. Versucht zehn neue Gerichte.
-
 Closest to what everyone wants
 Het dichtst bij wat iedereen wil
 Am nächsten an dem, was alle wollen
-
-Which ingredient is this?
-Welk ingrediënt is dit?
-Welche Zutat ist das?
-
-Words for the market
-Woorden voor de markt
-Wörter für den Markt
-
-# words seen, # of them you know well
-# woorden gezien, # daarvan ken je goed
-# Wörter gesehen, # davon kannst du gut
 
 Yes, please
 Ja, graag
@@ -4004,34 +3040,6 @@ You have chosen
 Je hebt gekozen
 Du hast gewählt
 
-You needed # clues
-Je had # hints nodig
-Du hast # Hinweise gebraucht
-
-You needed one clue
-Je had één hint nodig
-Du hast einen Hinweis gebraucht
-
-I needed one clue.
-Ik had één hint nodig.
-Ich habe einen Hinweis gebraucht.
-
-I needed # clues.
-Ik had # hints nodig.
-Ich habe # Hinweise gebraucht.
-
-Guess the ingredient of the day with me on Peasful.
-Raad met mij het ingrediënt van de dag op Peasful.
-Rate mit mir die Zutat des Tages auf Peasful.
-
-We don't know that one. Try another word.
-Die kennen we niet. Probeer een ander woord.
-Das kennen wir nicht. Versuch ein anderes Wort.
-
-Your guess
-Jouw gok
-Dein Tipp
-
 # of # done
 # van # gedaan
 # von # erledigt
@@ -4043,10 +3051,6 @@ Abendessen und was zuerst weg muss
 Your cooking plan
 Je kookplan
 Dein Kochplan
-
-An idea for this week
-Een idee voor deze week
-Eine Idee für diese Woche
 
 Move up
 Omhoog
@@ -5360,14 +4364,6 @@ Beans and lentils weighed after cooking. Rounded, and brands differ. No need to 
 Bonen en linzen gewogen na het koken. Afgerond, en merken verschillen. Tellen hoeft niet: het laat alleen zien hoe snel het optelt.
 Bohnen und Linsen nach dem Kochen gewogen. Gerundet, und Marken unterscheiden sich. Zählen ist nicht nötig: Es zeigt nur, wie schnell es zusammenkommt.
 
-Before you cook
-Voor je kookt
-Bevor du kochst
-
-Best of all: cook for them. A full, happy belly explains more than numbers.
-Het allerbeste: kook voor ze. Een volle, blije buik zegt meer dan cijfers.
-Am besten: Koch für sie. Ein voller, zufriedener Bauch erklärt mehr als Zahlen.
-
 Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.
 Bramen nog warm van de zon, soep van jonge brandnetels, kastanjes van de bosgrond. We kozen acht planten waarbij je je moeilijk vergist.
 Brombeeren noch warm von der Sonne, Suppe aus jungen Brennnesseln, Kastanien vom Waldboden. Wir haben acht Pflanzen gewählt, die man kaum verwechselt.
@@ -5384,18 +4380,6 @@ Did you find a mistake that can hurt someone? Tell us right away. That goes befo
 Vond je een fout waar iemand ziek van kan worden? Zeg het ons meteen. Dat gaat voor alles.
 Hast du einen Fehler gefunden, der jemandem schaden kann? Sag es uns sofort. Das geht allem anderen vor.
 
-Did you pick it yourself? Then only use what you are completely sure of. If not, buy it.
-Zelf geplukt? Gebruik dan alleen wat je helemaal zeker weet. Anders koop je het.
-Selbst gepflückt? Dann nimm nur, was du ganz sicher kennst. Sonst kauf es.
-
-Dishes with plenty of it
-Gerechten met veel eiwit
-Gerichte mit viel Eiweiß
-
-Do they have a point? Then say so, and look it up together. Every health answer here has its source.
-Hebben ze een punt? Zeg dat dan, en zoek het samen op. Bij elk antwoord over gezondheid staat hier de bron.
-Haben sie recht? Dann sag es, und schaut es zusammen nach. Bei jeder Antwort zur Gesundheit steht hier die Quelle.
-
 Do you take medicine for your thyroid, or do you have a soy allergy? Ask your doctor.
 Slik je medicijnen voor je schildklier, of heb je een soja-allergie? Vraag je arts.
 Nimmst du Medikamente für die Schilddrüse, oder hast du eine Sojaallergie? Frag ärztlich nach.
@@ -5403,10 +4387,6 @@ Nimmst du Medikamente für die Schilddrüse, oder hast du eine Sojaallergie? Fra
 Eating only plants? Then take vitamin B12. Always.
 Eet je alleen planten? Slik dan vitamine B12. Altijd.
 Isst du nur Pflanzen? Dann nimm Vitamin B12. Immer.
-
-Eight plants that are hard to mistake, and ten dishes
-Acht planten waarbij je je moeilijk vergist, en tien gerechten
-Acht Pflanzen, die man kaum verwechselt, und zehn Gerichte
 
 Eight rules before you pick
 Acht regels voor je plukt
@@ -5536,10 +4516,6 @@ Read the label: look for enough protein, not too much salt, and added iron and B
 Lees het etiket: let op genoeg eiwit, niet te veel zout, en toegevoegd ijzer en B12.
 Lies das Etikett: genug Eiweiß, nicht zu viel Salz und zugesetztes Eisen und B12.
 
-Show what you eat on a normal day, and tell them that you take B12.
-Laat zien wat je op een gewone dag eet, en vertel dat je B12 slikt.
-Zeig, was du an einem normalen Tag isst, und erzähl, dass du B12 nimmst.
-
 So don't just leave the meat out. Put beans, tofu or soy in every meal, breakfast too, and use your muscles.
 Laat dus niet alleen het vlees weg. Doe bonen, tofu of soja in elke maaltijd, ook bij het ontbijt, en gebruik je spieren.
 Lass also nicht nur das Fleisch weg. Nimm Bohnen, Tofu oder Soja zu jeder Mahlzeit, auch zum Frühstück, und benutz deine Muskeln.
@@ -5547,10 +4523,6 @@ Lass also nicht nur das Fleisch weg. Nimm Bohnen, Tofu oder Soja zu jeder Mahlze
 Some of this research was done by people who work with the soy industry. That is good to know.
 Een deel van dit onderzoek is gedaan door mensen die met de soja-industrie werken. Dat is goed om te weten.
 Ein Teil dieser Forschung stammt von Menschen, die mit der Sojabranche arbeiten. Das ist gut zu wissen.
-
-Someone worries about my health
-Iemand maakt zich zorgen om mijn gezondheid
-Jemand sorgt sich um meine Gesundheit
 
 Such a study can't prove that the food was the cause. And chips with cola are plants too.
 Zo'n onderzoek kan niet bewijzen dat het door het eten komt. En friet met cola is ook plantaardig.
@@ -5572,17 +4544,9 @@ They differ a lot. In studies of up to eight weeks, people who swapped meat for 
 Ze verschillen erg. In onderzoeken van hooguit acht weken kregen mensen die vlees ervoor inruilden een lager cholesterol. Langere onderzoeken ontbreken, en sommige zijn betaald door makers.
 Sie sind sehr verschieden. In Studien von bis zu acht Wochen hatten Menschen, die Fleisch dagegen tauschten, niedrigeres Cholesterin. Längere Studien fehlen, und manche wurden von Herstellern bezahlt.
 
-They worry because they care. Start there, and thank them.
-Ze maken zich zorgen omdat ze om je geven. Begin daar, en bedank ze.
-Sie sorgen sich, weil du ihnen wichtig bist. Fang damit an, und dank ihnen.
-
 Through the year
 Door het jaar heen
 Durch das Jahr
-
-Two American cancer organisations say that women with breast cancer can eat soy foods safely.
-Twee Amerikaanse kankerorganisaties zeggen dat vrouwen met borstkanker veilig soja kunnen eten.
-Zwei amerikanische Krebsorganisationen sagen, dass Frauen mit Brustkrebs Sojaprodukte ohne Bedenken essen können.
 
 Vegan doesn't mean safe with a milk, egg or fish allergy. Traces can still be in there.
 Veganistisch betekent niet veilig bij een allergie voor melk, ei of vis. Er kunnen sporen in zitten.
@@ -5627,10 +4591,6 @@ Was ihr ähnlich sieht
 What people ask most
 Wat mensen het meest vragen
 Was am häufigsten gefragt wird
-
-What to cook with it
-Wat je ermee kookt
-Was du damit kochst
 
 What we can't do
 Wat we niet kunnen
@@ -5708,10 +4668,6 @@ A large American cancer institute says that soy foods are safe, also after breas
 Een groot Amerikaans kankerinstituut zegt dat soja veilig is, ook na borstkanker.
 Ein großes amerikanisches Krebsinstitut sagt, dass Sojaprodukte sicher sind, auch nach Brustkrebs.
 
-The time is for dried beans that soaked overnight. Throw that water away. Boil them in fresh water for at least 30 minutes, also when they are soft sooner. From a tin they are ready to eat.
-De tijd geldt voor gedroogde bonen die een nacht geweekt hebben. Gooi dat water weg. Kook ze in vers water minstens 30 minuten, ook als ze eerder zacht zijn. Uit blik kun je ze zo eten.
-Die Zeit gilt für getrocknete Bohnen, die über Nacht eingeweicht wurden. Gieß das Wasser weg. Koch sie in frischem Wasser mindestens 30 Minuten, auch wenn sie früher weich sind. Aus der Dose sind sie essfertig.
-
 Based on: <0>{}</0>, <1>{}</1>.
 Gebaseerd op: <0>{}</0>, <1>{}</1>.
 Beruht auf: <0>{}</0>, <1>{}</1>.
@@ -5739,22 +4695,6 @@ Schwanger? Dann rät das niederländische Ernährungszentrum: höchstens drei kl
 Where this comes from
 Waar dit vandaan komt
 Woher das kommt
-
-Every source, and what we wrote ourselves
-Elke bron, en wat we zelf schreven
-Jede Quelle, und was wir selbst geschrieben haben
-
-What we take from others gets their name. What has no name next to it, we wrote ourselves.
-Bij wat we van anderen halen, staat hun naam. Staat er geen naam bij, dan schreven we het zelf.
-Bei allem, was wir von anderen nehmen, steht ihr Name. Steht kein Name dabei, haben wir es selbst geschrieben.
-
-Written by us, with AI help
-Door ons geschreven, met hulp van AI
-Von uns geschrieben, mit KI-Hilfe
-
-Recipes, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
-Recepten, de gerechten van over de hele wereld en waar ze vandaan komen, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en nog niemand heeft alles nagekeken. Zie ze als een begin.
-Rezepte, die Gerichte aus aller Welt und ihre Herkunft, Zutaten, Kochzeiten, Saisons, Aufbewahren, Anbauen, Sätze und Übersetzungen. Sie stammen aus Allgemeinwissen, nicht aus einer Quelle, die wir nennen können, und noch hat niemand alles geprüft. Nimm sie als Anfang.
 
 From others, free to share
 Van anderen, vrij te delen
@@ -5803,10 +4743,6 @@ Stimmt etwas nicht, oder fehlt ein Name?
 Tell us. We put it right, and we thank you by name if you like.
 Vertel het ons. We zetten het recht, en bedanken je met naam als je dat wilt.
 Sag es uns. Wir stellen es richtig und danken dir mit Namen, wenn du magst.
-
-The free recipe library: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
-De vrije receptenbibliotheek: <0>Wikibooks Cookbook</0>, door de vrijwilligers, <1>CC BY-SA 4.0</1>
-Die freie Rezeptsammlung: <0>Wikibooks Cookbook</0>, von den Freiwilligen dort, <1>CC BY-SA 4.0</1>
 
 Places to eat: © <0>OpenStreetMap contributors</0>, ODbL
 Plekken om te eten: © <0>OpenStreetMap-bijdragers</0>, ODbL
@@ -5936,433 +4872,21 @@ Anyone who likes to walk
 Iedereen die graag wandelt
 Alle, die gern spazieren gehen
 
-Spring vegetables from the pan
-Lentegroenten uit de pan
-Frühlingsgemüse aus der Pfanne
-
-small new potatoes
-kleine nieuwe aardappels
-kleine neue Kartoffeln
-
-sugar snap peas
-sugarsnaps
-Zuckerschoten
-
-a pinch of dried dill, salt and pepper
-een snuf gedroogde dille, zout en peper
-eine Prise getrockneter Dill, Salz und Pfeffer
-
-Cut the potatoes and carrots small, and the asparagus and radishes into bites. Slice the onion.
-Snijd de aardappels en wortels klein, en de asperges en radijsjes in hapklare stukken. Snijd de ui in ringen.
-Schneide die Kartoffeln und Karotten klein, den Spargel und die Radieschen in Happen. Schneide die Zwiebel in Ringe.
-
-Fry the onion in the oil for 2 minutes. Add the chopped garlic for 1 minute more.
-Bak de ui 2 minuten in de olie. Bak de gehakte knoflook nog 1 minuut mee.
-Brate die Zwiebel 2 Minuten im Öl. Gib den gehackten Knoblauch für 1 weitere Minute dazu.
-
-Add the potatoes and carrots. Put the lid on, turn the heat down and cook until almost tender. Small pieces need about 4 minutes. Is it getting brown? Add a spoonful of water.
-Doe de aardappels en wortels erbij. Leg het deksel erop, zet het vuur laag en gaar tot ze bijna zacht zijn. Kleine stukjes hebben ongeveer 4 minuten nodig. Wordt het bruin? Doe er een lepel water bij.
-Gib die Kartoffeln und Karotten dazu. Deckel drauf, Hitze herunterdrehen und garen, bis sie fast weich sind. Kleine Stücke brauchen etwa 4 Minuten. Wird es braun? Gib einen Löffel Wasser dazu.
-
-Add the asparagus, sugar snaps, radishes, dill, salt and pepper. Stir often for about 4 minutes, until everything is just tender. Eat right away.
-Doe de asperges, sugarsnaps, radijsjes, dille, zout en peper erbij. Roer ongeveer 4 minuten vaak, tot alles net gaar is. Eet het meteen.
-Gib Spargel, Zuckerschoten, Radieschen, Dill, Salz und Pfeffer dazu. Rühre etwa 4 Minuten lang oft um, bis alles gerade gar ist. Iss es sofort.
-
-New Orleans red beans
-Rode bonen uit New Orleans
-Rote Bohnen aus New Orleans
-
-Celery.
-Selderij.
-Sellerie.
-
-We added the soaking and the hard boil, because that is safer.
-Het weken en hard koken hebben wij toegevoegd, omdat dat veiliger is.
-Das Einweichen und das kräftige Kochen haben wir ergänzt, weil es sicherer ist.
-
-dried red kidney beans
-gedroogde rode kidneybonen
-getrocknete rote Kidneybohnen
-
 bay leaf
 laurierblad
 Lorbeerblatt
-
-green pepper
-groene paprika
-grüne Paprika
-
-chopped parsley
-gehakte peterselie
-gehackte Petersilie
-
-dried thyme
-gedroogde tijm
-getrockneter Thymian
-
-salt and pepper
-zout en peper
-Salz und Pfeffer
-
-cooked rice, to serve
-gekookte rijst, voor erbij
-gekochter Reis, zum Servieren
-
-Soak the beans overnight in plenty of water. Throw that water away and rinse them.
-Week de bonen een nacht in ruim water. Gooi dat water weg en spoel ze af.
-Weiche die Bohnen über Nacht in viel Wasser ein. Gieße das Wasser weg und spüle sie ab.
-
-Bring the beans to the boil in the fresh water and let them boil hard for 30 minutes. Never skip this: beans that are not cooked through can make you ill.
-Breng de bonen aan de kook in het verse water en laat ze 30 minuten hard koken. Sla dit nooit over: van bonen die niet gaar zijn, kun je ziek worden.
-Bring die Bohnen im frischen Wasser zum Kochen und lass sie 30 Minuten kräftig kochen. Lass das nie aus: Bohnen, die nicht durchgegart sind, können krank machen.
-
-Add the chopped onion and celery and the bay leaf. Simmer with the lid on for 1 to 1.5 hours, until the beans are completely soft. Add water when it gets dry.
-Doe de gehakte ui en selderij en het laurierblad erbij. Laat 1 tot 1,5 uur pruttelen met het deksel erop, tot de bonen helemaal zacht zijn. Voeg water toe als het droog wordt.
-Gib die gehackte Zwiebel, den Sellerie und das Lorbeerblatt dazu. Lass alles zugedeckt 1 bis 1,5 Stunden köcheln, bis die Bohnen ganz weich sind. Gib Wasser dazu, wenn es trocken wird.
-
-Crush some of the beans against the side of the pan.
-Plet een deel van de bonen tegen de rand van de pan.
-Zerdrücke einen Teil der Bohnen am Topfrand.
-
-Stir in the chopped green pepper, garlic, parsley, thyme, salt and pepper. Simmer without the lid for 30 minutes, until creamy. Take out the bay leaf and serve with rice.
-Roer de gehakte groene paprika, knoflook, peterselie, tijm, zout en peper erdoor. Laat 30 minuten pruttelen zonder deksel, tot het romig is. Haal het laurierblad eruit en eet het met rijst.
-Rühre die gehackte grüne Paprika, Knoblauch, Petersilie, Thymian, Salz und Pfeffer unter. Lass es ohne Deckel 30 Minuten köcheln, bis es cremig ist. Nimm das Lorbeerblatt heraus und iss es mit Reis.
-
-Soft cabbage with onion and caraway
-Zachte kool met ui en karwij
-Weicher Kohl mit Zwiebel und Kümmel
-
-caraway seeds
-karwijzaad
-Kümmel
-
-Slice the onion and the cabbage.
-Snijd de ui en de kool in repen.
-Schneide die Zwiebel und den Kohl in Streifen.
-
-Fry the onion in the oil on medium heat for 5 to 6 minutes, until light brown.
-Bak de ui 5 tot 6 minuten in de olie op middelhoog vuur, tot hij lichtbruin is.
-Brate die Zwiebel bei mittlerer Hitze 5 bis 6 Minuten im Öl, bis sie hellbraun ist.
-
-Add the cabbage, caraway, salt and pepper. Cook for 30 minutes and stir now and then, until soft and sweet. Add a spoonful of water if it sticks.
-Doe de kool, karwij, zout en peper erbij. Bak 30 minuten en roer af en toe, tot de kool zacht en zoet is. Plakt het? Doe er een lepel water bij.
-Gib Kohl, Kümmel, Salz und Pfeffer dazu. Gare alles 30 Minuten und rühre ab und zu um, bis der Kohl weich und süß ist. Klebt es an? Gib einen Löffel Wasser dazu.
-
-Curtido, cabbage salad from El Salvador
-Curtido, koolsalade uit El Salvador
-Curtido, Krautsalat aus El Salvador
-
-a pinch of dried oregano, sugar and salt
-een snuf gedroogde oregano, suiker en zout
-eine Prise getrockneter Oregano, Zucker und Salz
-
-chilli flakes, if you like
-chilivlokken, als je wilt
-Chiliflocken, wenn du magst
-
-Chop the cabbage. Pour boiling water over it, wait 1 minute and drain it well.
-Hak de kool. Giet er kokend water over, wacht 1 minuut en laat hem goed uitlekken.
-Hacke den Kohl. Übergieße ihn mit kochendem Wasser, warte 1 Minute und lass ihn gut abtropfen.
-
-Grate the carrot and slice the onion thinly.
-Rasp de wortel en snijd de ui in dunne ringen.
-Reibe die Karotte und schneide die Zwiebel in dünne Ringe.
-
-Mix everything with the vinegar, water, oil, oregano, sugar, salt and chilli.
-Meng alles met de azijn, het water, de olie, oregano, suiker, zout en chili.
-Mische alles mit Essig, Wasser, Öl, Oregano, Zucker, Salz und Chili.
-
-Leave it in the fridge for at least 2 hours. It gets better with time.
-Zet het minstens 2 uur in de koelkast. Het wordt lekkerder met de tijd.
-Stell ihn mindestens 2 Stunden in den Kühlschrank. Mit der Zeit wird er besser.
-
-Mushrooms stuffed with chickpeas and herbs
-Champignons gevuld met kikkererwten en kruiden
-Champignons, gefüllt mit Kichererbsen und Kräutern
-
-Breadcrumbs (wheat, and some hold milk). Dried tomatoes can hold sulphites.
-Paneermeel (tarwe, en soms zit er melk in). In gedroogde tomaten kan sulfiet zitten.
-Paniermehl (Weizen, manche enthalten Milch). Getrocknete Tomaten können Sulfite enthalten.
-
-large mushrooms
-grote champignons
-große Champignons
-
-mixed dried herbs: parsley, sage, rosemary, thyme
-gemengde gedroogde kruiden: peterselie, salie, rozemarijn, tijm
-gemischte getrocknete Kräuter: Petersilie, Salbei, Rosmarin, Thymian
-
-vegan breadcrumbs
-vegan paneermeel
-veganes Paniermehl
-
-dried tomatoes
-gedroogde tomaten
-getrocknete Tomaten
-
-cooked chickpeas
-gekookte kikkererwten
-gekochte Kichererbsen
-
-Heat the oven to 190 °C. Wipe the mushrooms and take out the stems. Put the caps in the oven for 10 minutes, open side down.
-Verwarm de oven op 190 °C. Veeg de champignons schoon en haal de steeltjes eruit. Zet de hoedjes 10 minuten in de oven, met de open kant naar beneden.
-Heize den Ofen auf 190 °C vor. Wische die Champignons ab und löse die Stiele heraus. Gib die Hüte 10 Minuten in den Ofen, offene Seite nach unten.
-
-Chop the garlic, onion, stems and dried tomatoes small.
-Hak de knoflook, ui, steeltjes en gedroogde tomaten klein.
-Hacke Knoblauch, Zwiebel, Stiele und getrocknete Tomaten klein.
-
-Fry the garlic and onion in a third of the oil until soft. Add the herbs for the last minute.
-Bak de knoflook en ui zacht in een derde van de olie. Bak de kruiden de laatste minuut mee.
-Brate Knoblauch und Zwiebel in einem Drittel des Öls weich. Gib in der letzten Minute die Kräuter dazu.
-
-Mash the stems and chickpeas in a bowl. Mix in everything else.
-Prak de steeltjes en kikkererwten in een kom. Meng al het andere erdoor.
-Zerdrücke Stiele und Kichererbsen in einer Schüssel. Mische alles andere darunter.
-
-Fill the caps and bake them for 15 to 18 minutes, until golden brown.
-Vul de hoedjes en bak ze 15 tot 18 minuten, tot ze goudbruin zijn.
-Fülle die Hüte und backe sie 15 bis 18 Minuten goldbraun.
-
-Crusty rice with tofu and vegetables
-Knapperige rijst met tofu en groenten
-Knuspriger Reis mit Tofu und Gemüse
-
-We say to cool the rice quickly, because warm rice that stands around can make you ill.
-Wij zeggen erbij dat de rijst snel moet afkoelen, want van warme rijst die blijft staan, kun je ziek worden.
-Wir sagen dazu, den Reis schnell abzukühlen, denn warmer Reis, der herumsteht, kann krank machen.
 
 brown rice
 zilvervliesrijst
 Naturreis
 
-frozen sweetcorn
-mais uit de vriezer
-Mais aus dem Gefrierfach
-
-frozen peas
-doperwten uit de vriezer
-Erbsen aus dem Gefrierfach
-
-a few basil leaves
-een paar blaadjes basilicum
-ein paar Basilikumblätter
-
-Cook the rice as the packet says. Spread it on a plate so it cools quickly and dries a little.
-Kook de rijst zoals op het pak staat. Spreid hem uit op een bord, zodat hij snel afkoelt en wat opdroogt.
-Koche den Reis nach Packungsangabe. Verteile ihn auf einem Teller, damit er schnell abkühlt und etwas trocknet.
-
-Crumble the tofu. Slice the spring onions, white and green, and grate the carrot.
-Verkruimel de tofu. Snijd de lente-uitjes, wit en groen, in ringetjes en rasp de wortel.
-Zerbrösle den Tofu. Schneide die Frühlingszwiebeln, Weiß und Grün, in Ringe und reibe die Karotte.
-
-Mix the tofu with the vegetables, the basil and some salt. Then mix in the cold rice.
-Meng de tofu met de groenten, het basilicum en wat zout. Meng daarna de koude rijst erdoor.
-Mische den Tofu mit dem Gemüse, dem Basilikum und etwas Salz. Mische dann den kalten Reis darunter.
-
-Heat the oil in a wide pan. Press the rice flat in it, put the lid on and cook on low heat for 10 minutes.
-Verhit de olie in een brede pan. Druk de rijst er plat in, leg het deksel erop en bak 10 minuten op laag vuur.
-Erhitze das Öl in einer weiten Pfanne. Drücke den Reis darin flach, Deckel drauf und 10 Minuten bei kleiner Hitze braten.
-
-Press again, then turn the rice over in pieces. Cook for up to 20 minutes more, until you have crisp golden chunks and everything is hot.
-Druk nog eens aan en keer de rijst dan in stukken om. Bak nog tot 20 minuten, tot je knapperige gouden brokken hebt en alles heet is.
-Drücke noch einmal an und wende den Reis dann in Stücken. Brate bis zu 20 Minuten weiter, bis du knusprige goldene Stücke hast und alles heiß ist.
-
-Lemon potatoes from the oven
-Citroenaardappels uit de oven
-Zitronenkartoffeln aus dem Ofen
-
-Heat the oven to 190 °C. Peel the potatoes and cut them into cubes of 2 to 3 cm.
-Verwarm de oven op 190 °C. Schil de aardappels en snijd ze in blokjes van 2 tot 3 cm.
-Heize den Ofen auf 190 °C vor. Schäle die Kartoffeln und schneide sie in Würfel von 2 bis 3 cm.
-
-Mix the lemon juice, chopped garlic and oil. Keep half a spoonful apart.
-Meng het citroensap, de gehakte knoflook en de olie. Houd een halve lepel apart.
-Mische Zitronensaft, gehackten Knoblauch und Öl. Stell einen halben Löffel beiseite.
-
-Toss the potatoes in it in an oven dish. Bake for about 30 minutes, until tender.
-Schep de aardappels er in een ovenschaal doorheen. Bak ze ongeveer 30 minuten, tot ze gaar zijn.
-Wende die Kartoffeln darin in einer Ofenform. Backe sie etwa 30 Minuten, bis sie weich sind.
-
-Brush them with the rest of the lemon oil. Eat them warm.
-Bestrijk ze met de rest van de citroenolie. Eet ze warm.
-Bestreiche sie mit dem restlichen Zitronenöl. Iss sie warm.
-
-Red beans and rice with avocado
-Rode bonen en rijst met avocado
-Rote Bohnen und Reis mit Avocado
-
 kidney beans
 kidneybonen
 Kidneybohnen
 
-a pinch of ground cumin and salt
-een snuf gemalen komijn en zout
-eine Prise gemahlener Kreuzkümmel und Salz
-
-fresh coriander, if you like
-verse koriander, als je wilt
-frischer Koriander, wenn du magst
-
-Cook the rice as the packet says. Brown rice often needs 30 to 45 minutes.
-Kook de rijst zoals op het pak staat. Zilvervliesrijst heeft vaak 30 tot 45 minuten nodig.
-Koche den Reis nach Packungsangabe. Naturreis braucht oft 30 bis 45 Minuten.
-
-Fry the chopped garlic, onion and pepper in the oil with a spoonful of water for about 10 minutes, until golden.
-Bak de gehakte knoflook, ui en paprika met een lepel water ongeveer 10 minuten in de olie, tot ze goudbruin zijn.
-Brate gehackten Knoblauch, Zwiebel und Paprika mit einem Löffel Wasser etwa 10 Minuten im Öl, bis sie goldgelb sind.
-
-Add the chopped tomato, drained beans, cumin, salt and water. Simmer for 20 to 30 minutes, until the beans are very soft.
-Doe de gehakte tomaat, uitgelekte bonen, komijn, zout en water erbij. Laat 20 tot 30 minuten pruttelen, tot de bonen heel zacht zijn.
-Gib gehackte Tomate, abgetropfte Bohnen, Kreuzkümmel, Salz und Wasser dazu. Lass alles 20 bis 30 Minuten köcheln, bis die Bohnen sehr weich sind.
-
-Spoon it over the rice. Top with avocado and coriander.
-Schep het over de rijst. Leg er avocado en koriander op.
-Gib es über den Reis. Avocado und Koriander kommen obendrauf.
-
-Julia's garlicky greens
-Julia’s bladgroente met knoflook
-Julias Blattgemüse mit Knoblauch
-
-collard greens or spring greens
-bladkool of spitskool
-Blattkohl oder Spitzkohl
-
-a pinch of chilli flakes
-een snuf chilivlokken
-eine Prise Chiliflocken
-
-a pinch of dried herbs
-een snuf gedroogde kruiden
-eine Prise getrocknete Kräuter
-
-Cut off the thick stems. Wash the leaves, cut them into bites and let them drip dry. A little water may stay on them.
-Snijd de dikke stelen eraf. Was de bladeren, snijd ze in hapklare stukken en laat ze uitlekken. Er mag wat water aan blijven.
-Schneide die dicken Stiele ab. Wasche die Blätter, schneide sie in Happen und lass sie abtropfen. Etwas Wasser darf daran bleiben.
-
-Heat the oil in a wide pan on high heat. Turn the leaves in it for 1 minute.
-Verhit de olie in een brede pan op hoog vuur. Schep de bladeren er 1 minuut in om.
-Erhitze das Öl in einer weiten Pfanne bei großer Hitze. Wende die Blätter 1 Minute darin.
-
-Add the chopped garlic, chilli and herbs. Put the lid on until the leaves are half as high.
-Doe de gehakte knoflook, chili en kruiden erbij. Leg het deksel erop tot de bladeren half zo hoog zijn.
-Gib gehackten Knoblauch, Chili und Kräuter dazu. Deckel drauf, bis die Blätter auf die Hälfte zusammengefallen sind.
-
-Turn the heat down and let them steam until tender.
-Zet het vuur laag en laat ze gaar stomen.
-Dreh die Hitze herunter und lass sie weich dämpfen.
-
-Potato cakes from leftover mash
-Aardappelkoekjes van overgebleven puree
-Kartoffelküchlein aus übrigem Püree
-
-Wheat. Mash from a packet can hold milk or sulphites.
-Tarwe. In puree uit een pakje kan melk of sulfiet zitten.
-Weizen. Püree aus der Packung kann Milch oder Sulfite enthalten.
-
-plain cold mashed potato
-koude aardappelpuree zonder iets erin
-kaltes Kartoffelpüree ohne Zusätze
-
-Chop the onion very small. Mix it with the mash and the flour.
-Hak de ui heel klein. Meng hem met de puree en de bloem.
-Hacke die Zwiebel sehr klein. Mische sie mit dem Püree und dem Mehl.
-
-Pat it out on a floured board, about 1 cm thick. Cut out rounds with a glass.
-Druk het plat op een plank met bloem, ongeveer 1 cm dik. Steek er rondjes uit met een glas.
-Drücke die Masse auf einem bemehlten Brett etwa 1 cm dick aus. Stich mit einem Glas Kreise aus.
-
-Fry them in the oil on medium heat until both sides are brown. Eat them hot.
-Bak ze in de olie op middelhoog vuur tot beide kanten bruin zijn. Eet ze heet.
-Brate sie im Öl bei mittlerer Hitze, bis beide Seiten braun sind. Iss sie heiß.
-
-Chickpeas with spinach and tomato
-Kikkererwten met spinazie en tomaat
-Kichererbsen mit Spinat und Tomate
-
-frozen spinach
-spinazie uit de vriezer
-Spinat aus dem Gefrierfach
-
-Chop the onion, garlic, celery and carrot. Fry them in the oil for about 15 minutes, until soft and lightly browned.
-Hak de ui, knoflook, selderij en wortel. Bak ze ongeveer 15 minuten in de olie, tot ze zacht en lichtbruin zijn.
-Hacke Zwiebel, Knoblauch, Sellerie und Karotte. Brate sie etwa 15 Minuten im Öl, bis sie weich und leicht gebräunt sind.
-
-Turn up the heat. Add the tomatoes, drained chickpeas and water, and cook for 5 minutes.
-Zet het vuur hoger. Doe de tomaten, uitgelekte kikkererwten en het water erbij en kook 5 minuten.
-Dreh die Hitze hoch. Gib Tomaten, abgetropfte Kichererbsen und Wasser dazu und koche alles 5 Minuten.
-
-Turn the heat down and lay the spinach on top. Lid on for 10 minutes, until it is thawed and hot.
-Zet het vuur laag en leg de spinazie erop. Deksel erop, 10 minuten, tot hij ontdooid en heet is.
-Dreh die Hitze herunter und leg den Spinat obendrauf. Deckel drauf, 10 Minuten, bis er aufgetaut und heiß ist.
-
-Stir in the lemon juice and chilli. Good with rice or quinoa.
-Roer het citroensap en de chili erdoor. Lekker met rijst of quinoa.
-Rühre Zitronensaft und Chili unter. Gut mit Reis oder Quinoa.
-
-Apple and cranberry salad with walnuts
-Salade met appel, cranberry’s en walnoten
-Salat mit Apfel, Cranberrys und Walnüssen
-
-Walnuts. A bought dressing can hold mustard, sulphites or honey.
-Walnoten. In een gekochte dressing kan mosterd, sulfiet of honing zitten.
-Walnüsse. Ein gekauftes Dressing kann Senf, Sulfite oder Honig enthalten.
-
 lettuce
 sla
 Blattsalat
-
-dried cranberries
-gedroogde cranberry’s
-getrocknete Cranberrys
-
-dressing of oil and vinegar
-dressing van olie en azijn
-Dressing aus Öl und Essig
-
-Tear the lettuce. Slice the apple and the spring onion, and chop the walnuts.
-Scheur de sla. Snijd de appel en het lente-uitje in plakjes en hak de walnoten.
-Zupfe den Salat. Schneide Apfel und Frühlingszwiebel in Scheiben und hacke die Walnüsse.
-
-Mix it all in a big bowl with the cranberries.
-Meng alles in een grote kom met de cranberry’s.
-Mische alles in einer großen Schüssel mit den Cranberrys.
-
-Toss with the dressing and eat right away.
-Schep de dressing erdoor en eet meteen.
-Mit dem Dressing mischen und sofort essen.
-
-Autumn succotash with corn and beans
-Herfstsuccotash met mais en bonen
-Herbst-Succotash mit Mais und Bohnen
-
-frozen lima beans, or large white beans from a tin
-limabonen uit de vriezer, of grote witte bonen uit blik
-Limabohnen aus dem Gefrierfach oder weiße Riesenbohnen aus der Dose
-
-dried sage
-gedroogde salie
-getrockneter Salbei
-
-Cut all the vegetables into small cubes.
-Snijd alle groenten in kleine blokjes.
-Schneide das ganze Gemüse in kleine Würfel.
-
-Fry the onion in the oil for 2 minutes, until glassy.
-Bak de ui 2 minuten in de olie, tot hij glazig is.
-Brate die Zwiebel 2 Minuten im Öl, bis sie glasig ist.
-
-Add the garlic, pepper, courgette, beans and corn. Cook for at least 10 minutes and stir often, until tender. Frozen beans need as long as their packet says.
-Doe de knoflook, paprika, courgette, bonen en mais erbij. Bak minstens 10 minuten en roer vaak, tot alles gaar is. Bonen uit de vriezer hebben zo lang nodig als op het pak staat.
-Gib Knoblauch, Paprika, Zucchini, Bohnen und Mais dazu. Gare alles mindestens 10 Minuten und rühre oft um, bis es weich ist. Gefrorene Bohnen brauchen so lange, wie auf der Packung steht.
-
-Stir in the sage, salt and pepper.
-Roer de salie, zout en peper erdoor.
-Rühre Salbei, Salz und Pfeffer unter.
-
-Side dishes
-Bijgerechten
-Beilagen
 
 {} out of 5, {} ratings
 {} van de 5, {} beoordelingen
@@ -6375,10 +4899,6 @@ Von vielen geliebt
 Loved by many cooks
 Geliefd bij veel koks
 Bei vielen Köchen beliebt
-
-Recipes with the best ratings we could find
-Recepten met de beste beoordelingen die we konden vinden
-Rezepte mit den besten Bewertungen, die wir finden konnten
 
 Recipes that people really made, and rated very highly.
 Recepten die mensen echt hebben gemaakt, en heel hoog hebben beoordeeld.
@@ -6416,46 +4936,6 @@ Ratings read on 31 December 2026. They change, and people who like a recipe rate
 Beoordelingen gelezen op 31 december 2026. Ze veranderen, en wie een recept lekker vindt, geeft vaker een cijfer. We hebben deze niet zelf gekookt. Kijk bij de ingrediënten of je ergens allergisch voor bent.
 Bewertungen gelesen am 31. Dezember 2026. Sie ändern sich, und wer ein Rezept mag, bewertet es öfter. Wir haben diese nicht selbst gekocht. Prüfe die Zutaten auf deine Allergien.
 
-Free to use, right here
-Vrij te gebruiken, gewoon hier
-Frei nutzbar, gleich hier
-
-Made by the American government and rated by visitors of their site. Their ratings are lower: 3.6 to 4.2 out of 5.
-Gemaakt door de Amerikaanse overheid en beoordeeld door bezoekers van hun site. De cijfers zijn lager: 3,6 tot 4,2 van de 5.
-Von der US-Regierung gemacht und von Besuchern ihrer Seite bewertet. Die Bewertungen sind niedriger: 3,6 bis 4,2 von 5.
-
-Rated by people first
-Eerst wat mensen beoordeelden
-Zuerst, was Menschen bewertet haben
-
-Made by <0>{}</0>, part of the American government. Its recipes are free for everyone.
-Gemaakt door <0>{}</0>, een deel van de Amerikaanse overheid. Die recepten zijn vrij voor iedereen.
-Gemacht von <0>{}</0>, einem Teil der US-Regierung. Diese Rezepte sind frei für alle.
-
-Visitors rated it on MyPlate Kitchen, the government's recipe site, until that closed in January 2026.
-Bezoekers beoordeelden het op MyPlate Kitchen, de receptensite van die overheid, tot die in januari 2026 dichtging.
-Besucher haben es auf MyPlate Kitchen bewertet, der Rezeptseite der Regierung, bis sie im Januar 2026 schloss.
-
-We changed cups to grams, made it for two and wrote the steps in our own words. We have not cooked it ourselves yet.
-We maakten van cups grammen, rekenden het om naar twee personen en schreven de stappen in onze eigen woorden. Zelf hebben we het nog niet gekookt.
-Wir haben Cups in Gramm umgerechnet, es für zwei angepasst und die Schritte in eigenen Worten geschrieben. Selbst gekocht haben wir es noch nicht.
-
-See the original on MyPlate.food
-Bekijk het origineel op MyPlate.food
-Das Original auf MyPlate.food ansehen
-
-Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
-Recepten zonder beoordeling, de gerechten uit de hele wereld en waar ze vandaan komen, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en niemand heeft ze nog allemaal gecontroleerd. Zie ze als een begin.
-Rezepte ohne Bewertung, die Gerichte aus aller Welt und ihre Herkunft, Zutaten, Kochzeiten, Saison, Lagern, Anbauen, Sätze und Übersetzungen. Sie stammen aus allgemeinem Wissen, nicht aus einer Quelle, die wir nennen können, und noch niemand hat alles geprüft. Nimm sie als Anfang.
-
-Recipes with a rating: made by the American government (USDA, NIH and CDC), public domain. Ratings from MyPlate Kitchen, read on MyPlate.food
-Recepten met een beoordeling: gemaakt door de Amerikaanse overheid (USDA, NIH en CDC), publiek domein. Beoordelingen van MyPlate Kitchen, gelezen op MyPlate.food
-Rezepte mit Bewertung: von der US-Regierung gemacht (USDA, NIH und CDC), gemeinfrei. Bewertungen von MyPlate Kitchen, gelesen auf MyPlate.food
-
-Recipes with a rating, free to use
-Recepten met een beoordeling, vrij te gebruiken
-Rezepte mit Bewertung, frei nutzbar
-
 Loved recipes on other sites, only linked
 Geliefde recepten op andere sites, alleen een link
 Beliebte Rezepte auf anderen Seiten, nur verlinkt
@@ -6472,21 +4952,9 @@ Nothing found. Try one word, like beans or soup.
 Niets gevonden. Probeer één woord, zoals bonen of soep.
 Nichts gefunden. Versuch es mit einem Wort, wie Bohnen oder Suppe.
 
-Rated by people
-Door mensen beoordeeld
-Von Menschen bewertet
-
 Rated highest, on other sites
 Het hoogst beoordeeld, op andere sites
 Am besten bewertet, auf anderen Seiten
-
-There are more dishes. Add a word to find yours.
-Er zijn meer gerechten. Voeg een woord toe om dat van jou te vinden.
-Es gibt noch mehr Gerichte. Füge ein Wort hinzu, um deins zu finden.
-
-Look in the free library too
-Zoek ook in de vrije bibliotheek
-Auch in der freien Bibliothek suchen
 
 Your word then goes to Wikibooks. Everything else is searched on this phone.
 Je zoekwoord gaat dan naar Wikibooks. Al het andere wordt op deze telefoon doorzocht.
@@ -6604,49 +5072,9 @@ We can't filter other sites. Check there for your allergies.
 Andere sites kunnen we niet filteren. Kijk daar zelf of je ergens allergisch voor bent.
 Andere Seiten können wir nicht filtern. Prüfe dort selbst auf deine Allergien.
 
-How do you make it?
-Hoe maak je het?
-Wie macht man das?
-
-We don't have a recipe for this that people made and liked.
-We hebben hiervoor nog geen recept dat mensen hebben gemaakt en lekker vonden.
-Wir haben dafür noch kein Rezept, das Menschen gekocht und gemocht haben.
-
 Look for a recipe in the free library
 Zoek een recept in de vrije bibliotheek
 Ein Rezept in der freien Bibliothek suchen
-
-Its name then goes to Wikibooks.
-De naam gaat dan naar Wikibooks.
-Der Name geht dann an Wikibooks.
-
-Do you make this at home? Share your recipe
-Maak jij dit thuis? Deel je recept
-Kochst du das zu Hause? Teile dein Rezept
-
-Recipes that people made and rated. Easiest first.
-Recepten die mensen hebben gemaakt en beoordeeld. De makkelijkste eerst.
-Rezepte, die Menschen gekocht und bewertet haben. Das leichteste zuerst.
-
-No stove. You learn to cut and to mix.
-Zonder fornuis. Je leert snijden en mengen.
-Ohne Herd. Du lernst schneiden und mischen.
-
-One pan. You learn to fry gently.
-Eén pan. Je leert rustig bakken.
-Eine Pfanne. Du lernst sanft zu braten.
-
-You learn to shape and to turn.
-Je leert vormen en omkeren.
-Du lernst formen und wenden.
-
-One dish. You learn to use the oven.
-Eén schaal. Je leert de oven gebruiken.
-Eine Form. Du lernst den Ofen zu benutzen.
-
-One pot. You learn to build up flavour.
-Eén pan. Je leert smaak opbouwen.
-Ein Topf. Du lernst, Geschmack aufzubauen.
 
 Dishes with beans or tofu
 Gerechten met bonen of tofu
@@ -6664,19 +5092,227 @@ Other dishes
 Andere gerechten
 Andere Gerichte
 
-Rated highest first
-Hoogste cijfer eerst
-Beste Bewertung zuerst
-
-Contains {}. Ideas, not recipes. Written with AI help and not yet tried by a cook.
-Bevat {}. Ideeën, geen recepten. Geschreven met hulp van AI en nog niet geprobeerd door een kok.
-Enthält {}. Ideen, keine Rezepte. Mit KI-Hilfe geschrieben und noch von niemandem ausprobiert.
-
-What dishes from around the world are and where they come from, sauces and meal ideas, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
-Wat gerechten uit de hele wereld zijn en waar ze vandaan komen, sauzen en ideeën voor maaltijden, ingrediënten, kooktijden, seizoenen, bewaren, kweken, zinnetjes en vertalingen. Ze komen uit algemene kennis, niet uit één bron die we kunnen noemen, en niemand heeft ze nog allemaal gecontroleerd. Zie ze als een begin.
-Was Gerichte aus aller Welt sind und woher sie kommen, Soßen und Ideen für Mahlzeiten, Zutaten, Kochzeiten, Saison, Lagern, Anbauen, Sätze und Übersetzungen. Sie stammen aus allgemeinem Wissen, nicht aus einer Quelle, die wir nennen können, und noch niemand hat alles geprüft. Nimm sie als Anfang.
-
 Eight plants that are hard to mistake
 Acht planten waarbij je je moeilijk vergist
 Acht Pflanzen, die schwer zu verwechseln sind
+
+What shall we cook?
+Wat gaan we koken?
+Was kochen wir?
+
+# recipes that people made and gave to everyone.
+# recepten die mensen maakten en aan iedereen gaven.
+# Rezepte, die Menschen gemacht und allen geschenkt haben.
+
+In French
+In het Frans
+Auf Französisch
+
+Vegetables and sides
+Groenten en bijgerechten
+Gemüse und Beilagen
+
+Sauces and spreads
+Sauzen en smeersels
+Soßen und Aufstriche
+
+Bread and pizza
+Brood en pizza
+Brot und Pizza
+
+1 vote
+1 stem
+1 Stimme
+
+The recipes could not be opened. Check your connection and open the app again.
+De recepten konden niet open. Kijk of je verbinding hebt en open de app opnieuw.
+Die Rezepte ließen sich nicht öffnen. Prüf deine Verbindung und öffne die App noch einmal.
+
+Opening the recipes…
+De recepten gaan open…
+Die Rezepte werden geöffnet…
+
+Which languages can you cook from?
+Uit welke talen kun je koken?
+Aus welchen Sprachen kannst du kochen?
+
+They are in the language of the person who wrote them. Which can you cook from?
+Ze staan in de taal van wie ze schreef. Uit welke kun je koken?
+Sie stehen in der Sprache der Person, die sie geschrieben hat. Aus welcher kannst du kochen?
+
+The best rated recipes on other sites
+De best beoordeelde recepten op andere sites
+Die am besten bewerteten Rezepte auf anderen Seiten
+
+Look on Wikibooks
+Zoek op Wikibooks
+Auf Wikibooks suchen
+
+Look on Wikibooks too
+Zoek ook op Wikibooks
+Auch auf Wikibooks suchen
+
+More free recipes in English. Opens right here.
+Meer vrije recepten in het Engels. Opent gewoon hier.
+Mehr freie Rezepte auf Englisch. Öffnet sich direkt hier.
+
+Kitchen helpers
+Hulp in de keuken
+Küchenhelfer
+
+Best liked first
+Meest gewaardeerd eerst
+Beliebteste zuerst
+
+Votes come from visitors of Cuisine Libre, the site these recipes were made for. The other makers don't count votes.
+Stemmen komen van bezoekers van Cuisine Libre, de site waar die recepten voor gemaakt zijn. De andere makers tellen geen stemmen.
+Die Stimmen kommen von Besuchern von Cuisine Libre, der Seite, für die diese Rezepte gemacht wurden. Die anderen zählen keine Stimmen.
+
+The main ingredients:
+De belangrijkste ingrediënten:
+Die wichtigsten Zutaten:
+
+The maker doesn't say for how many people.
+De maker zegt niet voor hoeveel mensen het is.
+Es steht nicht dabei, für wie viele Personen es ist.
+
+<0>Cooking dried beans?</0> Soak them for 6 to 12 hours, throw that water away, and boil them for at least 30 minutes in fresh water. Raw or half-cooked beans can make you ill.
+<0>Kook je droge bonen?</0> Week ze 6 tot 12 uur, gooi dat water weg en kook ze minstens 30 minuten in vers water. Van rauwe of halfgare bonen kun je ziek worden.
+<0>Kochst du getrocknete Bohnen?</0> Weich sie 6 bis 12 Stunden ein, gieß das Wasser weg und koch sie mindestens 30 Minuten in frischem Wasser. Rohe oder halbgare Bohnen können krank machen.
+
+Allergies
+Allergieën
+Allergien
+
+May hold:
+Kan bevatten:
+Kann enthalten:
+
+We found none of the allergens we look for.
+We vonden geen van de allergenen waar we op letten.
+Wir haben keines der Allergene gefunden, auf die wir achten.
+
+A computer read the ingredients, and it can miss something. Always check the packets yourself.
+Een computer las de ingrediënten, en die kan iets missen. Kijk altijd zelf op de verpakking.
+Ein Computer hat die Zutaten gelesen und kann etwas übersehen. Schau immer selbst auf die Packung.
+
+By <0>{}</0>, from <1>{}</1>. Free to share under <2>{}</2>.
+Van <0>{}</0>, uit <1>{}</1>. Vrij te delen onder <2>{}</2>.
+Von <0>{}</0>, aus <1>{}</1>. Frei zu teilen unter <2>{}</2>.
+
+From <0>{}</0>. Free to share under <1>{}</1>.
+Uit <0>{}</0>. Vrij te delen onder <1>{}</1>.
+Aus <0>{}</0>. Frei zu teilen unter <1>{}</1>.
+
+We changed nothing in the recipe, only how it looks. The amounts change when you choose for how many. We have not cooked it ourselves.
+We veranderden niets aan het recept, alleen hoe het eruitziet. De hoeveelheden veranderen als je kiest voor hoeveel mensen. We hebben het niet zelf gekookt.
+Am Rezept haben wir nichts geändert, nur am Aussehen. Die Mengen ändern sich, wenn du wählst, für wie viele. Wir haben es nicht selbst gekocht.
+
+See the original page
+Bekijk de oorspronkelijke pagina
+Die Originalseite ansehen
+
+Their own site is being repaired, so this opens the copy in the Internet Archive.
+Hun eigen site wordt gerepareerd, dus dit opent de kopie in het Internet Archive.
+Ihre eigene Seite wird repariert, darum öffnet sich die Kopie im Internet Archive.
+
+Or change it above.
+Of verander het hierboven.
+Oder ändere es oben.
+
+Recipes with the fewest things missing
+Recepten waar je het minst voor mist
+Rezepte, für die am wenigsten fehlt
+
+A different cake tin, and sharing the bill
+Een andere bakvorm, en de rekening delen
+Eine andere Backform, und die Rechnung teilen
+
+Recipes with it, and tips from people
+Recepten ermee, en tips van mensen
+Rezepte damit, und Tipps von Leuten
+
+Every source and every maker
+Elke bron en elke maker
+Jede Quelle und alle, die etwas gemacht haben
+
+Oil, onion, garlic and the usual spices don't count as missing.
+Olie, ui, knoflook en de gewone kruiden tellen niet als ontbrekend.
+Öl, Zwiebeln, Knoblauch und übliche Gewürze zählen nicht als fehlend.
+
+Remembered everywhere. Always check the packets: we can miss things.
+Overal onthouden. Kijk altijd op de verpakking: we kunnen iets missen.
+Gilt überall. Schau immer auf die Packung: Wir können etwas übersehen.
+
+Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
+Druk op "Bewaar dit recept" onder een recept, of op "Bewaar dit" onder een ingrediënt.
+Tipp unter einem Rezept auf „Dieses Rezept speichern“ oder unter einer Zutat auf „Das behalten“.
+
+Free recipes, right here
+Vrije recepten, gewoon hier
+Freie Rezepte, direkt hier
+
+The recipes
+De recepten
+Die Rezepte
+
+All # recipes were written by people, and they gave them to everyone. Under each recipe you find who made it, the licence and the page it came from.
+Alle # recepten zijn door mensen geschreven, en zij gaven ze aan iedereen. Onder elk recept staat wie het maakte, de licentie en de pagina waar het vandaan komt.
+Alle # Rezepte wurden von Menschen geschrieben, und sie haben sie allen geschenkt. Unter jedem Rezept steht, wer es gemacht hat, die Lizenz und die Seite, von der es kommt.
+
+The site of Cuisine Libre is being repaired. CipherBliss saved its recipes as open data, under the Open Database License 1.0. We took the vegan ones from there.
+De site van Cuisine Libre wordt gerepareerd. CipherBliss bewaarde de recepten als open data, onder de Open Database License 1.0. Daar haalden we de vegan recepten vandaan.
+Die Seite von Cuisine Libre wird repariert. CipherBliss hat die Rezepte als offene Daten gerettet, unter der Open Database License 1.0. Von dort haben wir die veganen genommen.
+
+Made with AI help
+Gemaakt met hulp van AI
+Mit KI-Hilfe gemacht
+
+The app itself: its code, its buttons and short texts, and the translations. Also the names of ingredients, and the lists that guess allergens and shelves. Nobody has checked all of those yet. Recipes and cooking advice are never written by AI.
+De app zelf: de code, de knoppen en korte teksten, en de vertalingen. Ook de namen van ingrediënten, en de lijsten die allergenen en schappen raden. Nog niemand heeft die allemaal nagekeken. Recepten en kookadvies laten we nooit door AI schrijven.
+Die App selbst: der Code, die Knöpfe und kurzen Texte und die Übersetzungen. Auch die Namen der Zutaten und die Listen, die Allergene und Regale erraten. Noch niemand hat sie alle geprüft. Rezepte und Kochtipps schreibt bei uns nie eine KI.
+
+What we take from others gets their name.
+Wat we van anderen nemen, krijgt hun naam.
+Was wir von anderen nehmen, bekommt ihren Namen.
+
+More recipes, when you search there: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
+Meer recepten, als je daar zoekt: <0>Wikibooks Cookbook</0>, door de vrijwilligers, <1>CC BY-SA 4.0</1>
+Mehr Rezepte, wenn du dort suchst: <0>Wikibooks Cookbook</0>, von seinen Freiwilligen, <1>CC BY-SA 4.0</1>
+
+Check-ins, how you feel, plans, week, kitchen, notes
+Check-ins, hoe je je voelt, plannen, week, keuken, notities
+Check-ins, wie es dir geht, Pläne, Woche, Küche, Notizen
+
+Tips and corrections about food
+Tips en verbeteringen over eten
+Tipps und Korrekturen zum Essen
+
+Cook with what you already have
+Kook met wat je al hebt
+Koch mit dem, was du schon hast
+
+Cook a recipe, and write a tip under it
+Kook een recept en schrijf er een tip onder
+Koch ein Rezept und schreib einen Tipp darunter
+
+Anyone with a pan
+Iedereen met een pan
+Alle mit einem Topf
+
+Because you like {}
+Omdat je {} lekker vindt
+Weil du {} magst
+
+Days # and #, cook once
+Dag # en #, één keer koken
+Tag # und #, einmal kochen
+
+No question is too small. It goes to someone you choose, with this step added.
+Geen vraag is te klein. Hij gaat naar iemand die jij kiest, met deze stap erbij.
+Keine Frage ist zu klein. Sie geht an jemanden, den du auswählst, mit diesem Schritt dabei.
+
+Nothing yet. Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
+Nog niets. Druk op "Bewaar dit recept" onder een recept, of op "Bewaar dit" onder een ingrediënt.
+Noch nichts. Tipp unter einem Rezept auf „Dieses Rezept speichern“ oder unter einer Zutat auf „Das behalten“.
 `;

@@ -1,7 +1,6 @@
 // Every filled pea is a day someone did what they planned, on their own or with a friend.
 // Peas open something to do next. They never run out, and a missed day takes nothing away.
 export const REWARDS = [
-  { id: 'play', need: 1, name: 'Play with your food', what: 'Ideas to turn a plate into a canvas', to: 'learn' },
   { id: 'animals', need: 3, name: 'A letter for the animals', what: 'A template for the people who represent you', to: 'for-animals' },
   { id: 'economy', need: 7, name: 'Seven ways to a fairer food economy', what: 'Small things you can do where you live', to: 'economy' },
   { id: 'canteen', need: 14, name: 'A message to your canteen', what: 'Ask for a good plant-based dish at work or school', to: 'canteen' },

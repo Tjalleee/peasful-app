@@ -1,6 +1,7 @@
 // The questions people ask first: is it healthy, and where is the protein? Facts with a source, also when they don't help our cause.
-import { RECIPES } from './content.js';
+import { RECIPES } from './recipes.js';
 import { GUIDE } from './guide.js';
+import { DINNER } from './planner.js';
 import { food } from './food.js';
 import { inLang } from './words.js';
 import { links } from './wild.js';
@@ -12,12 +13,12 @@ export function createHealth({ h, lang, card, fits }) {
   const say = (id) => inLang(food(id).name, lang()), door = (id) => { const g = GUIDE.find((x) => x.id === id); return `<a class="door" href="#guide-${id}"><b>${h(g.q)}</b></a>`; };
   const views = {
     health() {
-      const some = RECIPES.filter((r) => r.tags.some((t) => t === 'pulses' || t === 'tofu') && fits(r)).slice(0, 4);
+      const some = RECIPES.filter((r) => DINNER.includes(r.kind) && r.foods.slice(0, 3).some((f) => /lentils|beans|chickpeas|tofu|tempeh/.test(f)) && fits(r)).slice(0, 4);
       return ['Health and protein', `<a class="back" href="#guide">Help</a><h1 tabindex="-1">Is it healthy, and where is the protein?</h1><p>Fair questions. Almost everyone asks them.</p>
         <section class="good"><h2>In short</h2><ul class="steps"><li>Adults can eat only plants and be well, if they plan it a little.</li><li>For protein: beans, lentils, tofu or soy at every main meal.</li><li>Eating only plants? Then take vitamin B12. Always.</li><li>A child, pregnant, ill or over 65? Ask a dietitian or doctor first.</li></ul></section>
         <h2>Protein on your plate</h2><section class="card"><ul class="items" translate="no">${PORTIONS.map(([id, g, n]) => `<li><b>${n} g</b> ${h(say(id))}, ${g} ${id === 'soy-drink' ? 'ml' : 'g'}</li>`).join('')}</ul><p class="small">Beans and lentils weighed after cooking. Rounded, and brands differ. No need to count: it only shows how quickly it adds up.</p></section>
         ${some.length ? `<h2>Dishes with beans or tofu</h2><div class="list">${some.map((c) => card(c)).join('')}</div>` : ''}
-        <h2>What people ask most</h2><div class="list">${['healthy', 'protein', 'b12', 'sport', 'older', 'soy', 'calcium', 'iron', 'iodine', 'substitutes', 'special', 'worried'].map(door).join('')}</div>
+        <h2>What people ask most</h2><div class="list">${['healthy', 'protein', 'b12', 'sport', 'older', 'soy', 'calcium', 'iron', 'iodine', 'substitutes', 'special'].map(door).join('')}</div>
         <section class="card"><h2>What we don't know</h2><p>Most studies follow people who chose to eat this way. They often smoke less and move more, and that makes it hard to say what the food did. Studies that lasted a lifetime don't exist.</p></section>
         <p class="small"><b>Draft.</b> No dietitian has checked this text yet. It is general information, not medical advice.</p><p class="small">Protein from: ${links([['Voedingscentrum / WUR', 'https://edepot.wur.nl/430378']])}.</p>`, 'today'];
     },

@@ -1,5 +1,5 @@
 // What plus.js keeps on this phone, and how it is checked. Apart, because the store needs it before anything else.
-export const PARTS = [['eat', 'How did you eat today?'], ['dinner', 'For dinner, and what to eat first'], ['plan', 'Your cooking plan'], ['dish', 'A dish to discover'], ['fact', 'Good to know'], ['week', 'An idea for this week'], ['question', 'Question of the day'], ['riddle', 'The riddle of the day'], ['lists', 'Ideas for every day']];
+export const PARTS = [['eat', 'How did you eat today?'], ['dinner', 'For dinner, and what to eat first'], ['plan', 'Your cooking plan'], ['fact', 'Good to know']];
 export const REF = /^(recipe|my|world|food|sauce):[a-z0-9-]{1,60}$/, DAY = /^\d{4}-\d{2}-\d{2}$/, plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {}), arr = (v) => (Array.isArray(v) ? v : []), int = (v, max) => (Number.isInteger(v) && v >= 0 && v <= max ? v : 0);
 export function cleanPlus(raw) {
   const r = plain(raw), refs = (v, n) => [...new Set(arr(v).filter((x) => typeof x === 'string' && REF.test(x)))].slice(0, n), go = plain(r.going), known = PARTS.map(([k]) => k);

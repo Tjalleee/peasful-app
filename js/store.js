@@ -28,7 +28,7 @@ const plain = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 
 export const empty = () => ({
   v: 1, me: { id: newId(), name: '' }, checkins: {}, feel: {}, b12: false,
-  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), plus: cleanPlus(null), fit: cleanFit(null), plans: cleanPlans(null), read: {}, mute: [], draft: null, since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
+  saved: [], places: [], pod: null, voice: false, plan: null, dishes: [], made: {}, picks: [], region: '', tongues: [], tables: [], start: '', tried: [], basket: [], have: [], leave: [], kitchen: cleanKitchen(null), plus: cleanPlus(null), fit: cleanFit(null), plans: cleanPlans(null), read: {}, mute: [], draft: null, since: dayKey(), askedOn: '', gave: false, peas: 0, early: [], helped: {}, lang: '', blocked: [], follows: [], keeps: [], look: '', big: false, signer: null, further: false, tags: [], town: '', airy: false, pair: null, circle: null, rings: {}, friends: [], diary: [],
 });
 
 export function cleanPod(raw, now = Date.now()) {
@@ -69,7 +69,7 @@ export function clean(raw) {
   }
   s.b12 = r.b12 === true;
   s.voice = r.voice === true;
-  if (Array.isArray(r.saved)) s.saved = [...new Set(r.saved.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,40}$/.test(x)))];
+  if (Array.isArray(r.saved)) s.saved = [...new Set(r.saved.filter((x) => typeof x === 'string' && /^[a-z0-9-]{1,60}$/.test(x)))];
   if (Array.isArray(r.places)) {
     s.places = r.places.slice(0, 200).map(plain)
       .map((p) => ({ id: isId(p.id) ? p.id : newId(), name: text(p.name, 60), note: text(p.note, 160), been: p.been === true }))
@@ -114,7 +114,8 @@ export function clean(raw) {
   s.big = r.big === true; s.town = text(r.town, 60); s.tags = [...new Set((Array.isArray(r.tags) ? r.tags : []).filter((x) => typeof x === 'string' && /^[\p{L}\p{N}-]{2,30}$/u.test(x)))].slice(0, 100); s.airy = r.airy === true;
   s.picks = slugs(Array.isArray(r.picks) ? r.picks : r.strategy ? Object.keys(plain(r.strategy)) : r.votes, 50);
   if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
-  for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,40}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
+  if (Array.isArray(r.tongues)) s.tongues = ['fr', 'en', 'de'].filter((x) => r.tongues.includes(x));
+  for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,60}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
   return s;
 }
 

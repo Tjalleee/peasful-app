@@ -14,8 +14,8 @@ Accounts, syncing between devices, a forum and votes are built as an optional se
 - **Today:** a one-tap check-in without streaks or judgment, plus sourced facts
 - **The kitchen:** a week plan, food with dates, a label reader, a vegetable garden, small sums, notes, collections and a diary. The sums are in `js/kitchen.js`, the screens in `js/kitchen-view.js`, the facts in `js/kitchen-data.js`. What we learned from other apps is in [FEATURES.md](FEATURES.md)
 - **Help while you cook and shop:** a shopping list per shelf, meals from what you have, a meal builder, cooking times with a timer, cups to grams, and one search over everything. The sums are in `js/facts.js`, the screens in `js/helper.js`, the facts in `js/facts-data.js`, `js/links-data.js` and `js/meals-data.js`
-- **The food guide:** ingredients, things for the kitchen, combinations, meal ideas, dishes from around the world, sauces, seasons, storage, quick fixes, swaps and phrases for eating out, all in `js/food-data.js`, `js/more-data.js` and `js/shelf-data.js` as plain lines that are easy to correct. With the server on, everyone can add and correct lines in the app (`js/wiki.js`), and others say if they are right
-- **Cook:** 13 recipes that people made and rated, 25 more as a link, with what is in season in your region, tips based on what you like, and filters. Amounts for any number of people
+- **Kitchen helpers:** shopping list, pantry with dates, week plan, label reader, timers, and the names of ingredients in many languages. Tips come from people, not from us
+- **Cook:** 576 vegan recipes that people wrote and gave to everyone, inside the app and offline: 399 in French, 154 in English and 23 in German. Each one shows its maker, licence and page. Search works in your own language. 25 top rated ones on other sites, as a link
 - **Start from scratch:** five first dishes for people who never cooked, one step at a time, with kitchen words explained and a way to ask someone
 - **The free recipe library:** opens more than 200 vegan recipes from the Wikibooks Cookbook inside the app, and leaves out the ones that mention animal ingredients
 - **On every device:** Android, iPhone, iPad, Mac, Windows and Linux, see [PLATFORMS.md](PLATFORMS.md)
@@ -49,7 +49,8 @@ There is nothing to install or build. To put it online, serve this folder over H
 | Path | What it is |
 | --- | --- |
 | `js/app.js` | Screens and actions |
-| `js/content.js` | Recipes, swaps, facts and seasons |
+| `js/content.js` | Facts, things to try and ideas to vote for |
+| `js/recipes.js`, `js/recipes-*.js` | The recipes, with maker, licence, page and votes |
 | `js/planner.js` | Meal planner and shopping list |
 | `js/store.js` | What is saved on the phone |
 | `js/pod.js` | Pods and update messages |
@@ -68,19 +69,16 @@ There is nothing to install or build. To put it online, serve this folder over H
 | `js/wild.js`, `js/wild-data.js` | Wild food, and the page about allergies and safety |
 | `js/health.js` | Health and protein; the answers are in `js/guide.js` |
 | `js/sources.js` | Where everything comes from |
-| `js/loved.js`, `js/loved-data.js` | Recipes that people made and rated: free ones in full, others as a link |
+| `js/loved.js`, `js/loved-data.js` | The search for all recipes, and top rated ones on other sites as a link |
 | `js/learned.js` | What we learned from other groups, and small jobs |
 | `js/who.js` | Who can see what, for every screen |
 | `js/text-es.js`, `js/text-fr.js` | The same lines in Spanish and French, loaded only when chosen |
 | `server/` | The optional server |
 | `sw.js` | Offline use. Change `VERSION` with every release |
-| `js/season.js` | What grows when and where, and suggestions |
 | `js/table.js` | Open tables, requests and seats |
 | `js/library.js` | Reads free recipes from Wikibooks as plain text |
-| `js/learn.js` | First dishes, kitchen words, quick help and creative ideas |
 | `js/links.js` | Other websites, checked weekly |
 | `js/install.js` | How to install the app on each device |
-| `js/fun.js` | Fun challenges in three languages |
 | `js/gallery.js` | A gallery page of someone's own recipes |
 | `js/picture.js` | Makes photos small and clean, and pictures to share |
 | `js/friends.js` | Organisations that promised to help |
@@ -108,10 +106,10 @@ There is nothing to install or build. To put it online, serve this folder over H
 
 Peasful was started by Gala Apps and is meant to belong to everyone who uses it. Read [CONTRIBUTING.md](CONTRIBUTING.md) to help, [GOVERNANCE.md](GOVERNANCE.md) for how we decide, and [AI.md](AI.md) for how we use AI tools.
 
-The code is open source under the AGPL 3.0 or later. Recipes and texts are under CC BY-SA 4.0. Details are in [LICENSING.md](LICENSING.md).
+The code is open source under the AGPL 3.0 or later. Our own texts are under CC BY-SA 4.0. Each recipe has its own free licence, shown under it. Details are in [LICENSING.md](LICENSING.md).
 
 ## Good to know
 
-- We have not cooked the recipes ourselves yet, the ideas for swaps come from an AI tool, and no dietitian has reviewed the health texts.
-- The free recipes are written by volunteers and not checked by us. The filter for animal ingredients is a word list, so it can miss something.
+- We have not cooked the recipes ourselves. No dietitian has reviewed the health texts.
+- The free recipes are written by volunteers and not checked by us. The filters for animal ingredients and allergens are word lists, so they can miss something.
 - The Eat out search has only been tested with sample data, not the live map service.

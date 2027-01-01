@@ -28,7 +28,7 @@ export function createWild({ h, lang, locale, month }) {
   const views = {
     wild() {
       const here = PLANTS.filter(now), later = PLANTS.filter((p) => !now(p));
-      return ['Wild food', `<a class="back" href="#food-guide">The food guide</a><h1 tabindex="-1">Wild food</h1><p>Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.</p>
+      return ['Wild food', `<a class="back" href="#food-guide">Kitchen helpers</a><h1 tabindex="-1">Wild food</h1><p>Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.</p>
         <section class="good"><h2>Not sure? Then don't eat it.</h2><p>Peasful can't tell you which plant is in front of you. Only you, a good book and someone who knows can.</p></section>${rules(true)}
         ${here.length ? `<h2>You may find this now</h2><div class="list">${here.map(door).join('')}</div>` : '<p>Little to pick this month. A good time to learn how to know them.</p>'}<h2>${here.length ? 'Later in the year' : 'Through the year'}</h2><div class="list">${later.map(door).join('')}</div>
         <p>You can also buy most of these, and then you don't have to be sure of anything.</p><a class="plain" href="#free">Look for a recipe in the free library</a>
@@ -39,7 +39,7 @@ export function createWild({ h, lang, locale, month }) {
       return [say(p.name), `<a class="back" href="#wild">Wild food</a><h1 tabindex="-1" translate="no">${h(say(p.name))}</h1><p>When: ${when(p)}</p><section class="card"><h2>How you know it</h2><p>${own(p.know)}</p></section><section class="good"><h2>What looks like it</h2><p>${own(p.double)}</p></section><section class="card"><h2>How to pick it</h2><p>${own(p.pick)}</p><h2>Watch out</h2><p>${own(p.watch)}</p><p class="small">Based on: ${links(PLANT_SOURCES[p.id])}.</p></section>${rules(false)}${NOTE}`, 'cook'];
     },
     safety() {
-      return ['Allergies and safety', `<a class="back" href="#food-guide">The food guide</a><h1 tabindex="-1">Allergies and safety</h1><p>We want everyone to eat well here, also if some food can make you ill. So this is what we do, and what we can't do.</p>
+      return ['Allergies and safety', `<a class="back" href="#food-guide">Kitchen helpers</a><h1 tabindex="-1">Allergies and safety</h1><p>We want everyone to eat well here, also if some food can make you ill. So this is what we do, and what we can't do.</p>
         <section class="good"><h2>If you have an allergy</h2><ul class="steps"><li>Read every packet, every time. Makers change what is in it.</li><li>Vegan doesn't mean safe with a milk, egg or fish allergy. Traces can still be in there.</li><li>Tell whoever cooks, before you come, and ask again at the table.</li><li>Keep your medicine with you.</li></ul><p><b>Trouble breathing, a swollen mouth or throat, or dizzy after eating? Call the emergency number at once.</b> In the EU that is <a href="tel:112" translate="no">112</a>.</p></section>
         <section class="card"><h2>What we do</h2><p>For each ingredient we note whether it often holds nuts, soy, gluten, sesame, mustard, celery, lupin or sulphites. You can leave those out everywhere.</p><p class="small">Based on: ${links([['EU 1169/2011', 'https://www.legislation.gov.uk/eur/2011/1169/annex/II']])}.</p><a class="plain" href="#at-my-table">Choose what to leave out</a></section>
         <section class="card"><h2>What we can't do</h2><ul class="steps"><li>We don't see your packets, your pan or your kitchen, so we can't promise that a dish is safe for you.</li><li>We don't mark other things people react to, such as peas, kiwi, corn or garlic.</li><li>Our notes can hold mistakes. Nobody who knows allergies has checked them yet, and nobody has test-cooked the recipes.</li><li>We don't check what people write in the community, or what they cook for a table or an event. Ask the person who made it.</li></ul></section>
@@ -51,5 +51,5 @@ export function createWild({ h, lang, locale, month }) {
   return { views };
 }
 // The screens where people decide what to eat get one line to the page above.
-export const NEEDS_LINE = new Set(['recipe', 'dish', 'world-dish', 'wild-dish', 'free-recipe', 'first', 'table', 'post', 'steps', 'sauce', 'tonight', 'welcome', 'new-table']);
+export const NEEDS_LINE = new Set(['recipe', 'dish', 'free-recipe', 'table', 'post', 'steps', 'tonight', 'welcome', 'new-table']);
 export const line = (name) => (NEEDS_LINE.has(name) ? '<a class="back" href="#safety">Allergies and safety</a>' : '');

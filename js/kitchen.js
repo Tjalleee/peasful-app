@@ -1,6 +1,6 @@
 // The planner, pantry, label reader, recipe reader, garden and small sums. No screens in here. Everything stays on the phone.
 import { dayKey, isId, text } from './store.js';
-import { ENUMBERS, GARDEN, HIDDEN, LABEL_WORDS, WATER } from './kitchen-data.js';
+import { ENUMBERS, HIDDEN, LABEL_WORDS } from './kitchen-data.js';
 import { animalWords } from './cookbook.js';
 import { fromB64, toB64 } from './pod.js';
 
@@ -92,15 +92,8 @@ export function readLabel(input) {
   return { animal: found.filter((x) => x.k === 'a'), unsure: found.filter((x) => x.k === 'm'), has, maybe, traces: !!traces };
 }
 
-const span = (m) => { const [a, b] = m.split('-').map(Number); return a ? { from: a, to: b } : null; }, inside = (s, m) => !!s && (s.from <= s.to ? m >= s.from && m <= s.to : m >= s.from || m <= s.to);
-export const CROPS = lines(GARDEN).map(([id, ins, out, harvest, days, apart, deep, where]) => ({ id, ins: span(ins), out: span(out), harvest: span(harvest), days: Number(days), apart: Number(apart), deep: Number(deep), where }));
-export const sowNow = (m, where = '') => CROPS.filter((c) => (inside(c.ins, m) || inside(c.out, m)) && (!where || c.where.includes(where))).map((c) => ({ ...c, inside: inside(c.ins, m), outside: inside(c.out, m) }));
-export const ready = (g) => addDays(g.on, CROPS.find((c) => c.id === g.crop)?.days ?? 90);
-
-export const GRAINS = new Map(lines(WATER).map(([id, w, x]) => [id, { water: Number(w), grows: Number(x) }]));
 // How much more batter a tin needs. Shapes: round (across) or square (two sides), in cm.
 export const tinFactor = (a, b) => { const area = (t) => (t.w ? t.d * t.w : Math.PI * (t.d / 2) ** 2), f = area(b) / area(a); return Number.isFinite(f) && f > 0 ? Math.round(f * 100) / 100 : null; };
-export const dough = (n, g, wet) => { const flour = (n * g) / (1 + wet / 100 + 0.02 + 0.005); return n > 0 && g > 0 && wet >= 40 && wet <= 100 ? { flour: Math.round(flour), water: Math.round((flour * wet) / 100), salt: Math.round(flour * 0.02), yeast: Math.max(1, Math.round(flour * 0.005)) } : null; };
 export const split = (total, n, tip) => { const cents = Math.round(total * (1 + tip / 100) * 100); return n >= 1 && cents >= 0 && Number.isFinite(cents) ? { all: cents / 100, each: Math.ceil(cents / n) / 100 } : null; };
 // When to start each dish, so everything is ready together. The longest one first.
 export function startTimes(at, dishes) { const m = /^(\d{1,2}):(\d{2})$/.exec(at); if (!m) return []; const end = Number(m[1]) * 60 + Number(m[2]), t = (x) => { const y = ((x % 1440) + 1440) % 1440; return `${String(Math.floor(y / 60)).padStart(2, '0')}:${String(y % 60).padStart(2, '0')}`; }; return dishes.map((d) => ({ ...d, start: t(end - d.min) })).sort((a, b) => b.min - a.min); }

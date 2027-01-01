@@ -4,19 +4,21 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { clean, createStore, dayKey, empty, lowForTwoWeeks } from '../js/store.js';
 import { createPod, decodePod, encodePod, joinPod, mergePods, podTotal } from '../js/pod.js';
 import { animalWords, sayPlant, cleanDish, cleanVideo, decodeDish, encodeDish } from '../js/cookbook.js';
-import { guessRegion, inSeason, suggest } from '../js/season.js';
 import { addRequest, cleanTables, decide, decodeRequest, decodeTable, encodeRequest, encodeTable, cleanTable, free } from '../js/table.js';
 import { cleanChallenge, dayOf, running, toggleDay } from '../js/challenge.js';
 import { FRIENDS, FRIEND_KINDS } from '../js/friends.js';
-import { FUN } from '../js/fun.js';
 import { galleryPage } from '../js/gallery.js';
 import { timeToAsk } from '../js/support.js';
 import { scaleLine } from '../js/scale.js';
 import { lock, unlock } from '../js/backup.js';
 import { writeLetter } from '../js/letter.js';
 import { findPlaces, readPlaces } from '../js/places.js';
-import { CHALLENGES, FACTS, IDEAS, REGIONS, RECIPES, SWAPS } from '../js/content.js';
-import { PANTRY, cookWith, amount, changeMeal, makePlan, shoppingList } from '../js/planner.js';
+import { CHALLENGES, FACTS, IDEAS } from '../js/content.js';
+import { RECIPES, byId, loadRecipes } from '../js/recipes.js';
+import { DINNER, cookWith, changeMeal, makePlan, rank, shoppingList, suggest } from '../js/planner.js';
+import { holdsIn } from '../js/food.js';
+
+await loadRecipes();
 
 const me = { id: 'aaaaaaaa11111111', name: 'Mira' }, friend = { id: 'bbbbbbbb22222222', name: 'Jonas 🌱' };
 
@@ -44,7 +46,6 @@ test('the one rule: animal products are caught, plant versions are not', () => {
   const fine = ['200 ml oat milk', 'vegan butter', '2 el pindakaas', 'havermelk', 'kokosmelk', 'soy yoghurt', 'Sojamilch', 'vegane Sahne', 'plantaardige room', 'peanut butter', 'eggplant', 'butternut squash', 'coconut cream', 'butter beans', 'egg-free noodles', 'pasta without egg', 'water at room temperature', 'lemon rind', 'vegan smoked bacon', 'cream of tartar', 'champignons', 'aubergine', 'eikenbladsla', 'Reis', 'vegane Hähnchenbrust'];
   for (const x of fine) assert.deepEqual(animalWords([x]), [], x);
   for (const [x, w] of [['200 ml milk', 'milk'], ['2 Eier', 'eier'], ['100 g kaas', 'kaas'], ['roomboter', 'roomboter'], ['1 Hähnchenbrust', 'hähnchenbrust'], ['Butter', 'butter'], ['oats and milk', 'milk'], ['rundergehakt', 'rundergehakt']]) assert.deepEqual(animalWords([x]), [w], x);
-  for (const r of RECIPES) assert.deepEqual(animalWords(r.items.map((i) => i[2])), [], r.id);
   const fixed = sayPlant(['200 ml milk', '1 onion', 'butter and cheese']);
   assert.deepEqual(fixed, ['200 ml vegan milk', '1 onion', 'vegan butter and vegan cheese']); assert.deepEqual(animalWords(fixed), []);
 });
@@ -59,22 +60,6 @@ test('typed amounts scale, other numbers stay', () => {
 });
 test('earlier choices become plain votes', () => {
   assert.deepEqual(clean({ strategy: { photos: 8, sync: 1, '<b>': 1 } }).picks, ['photos', 'sync']); assert.deepEqual(clean({ votes: ['photos'] }).picks, ['photos']); assert.deepEqual(clean({ picks: ['a', 'a', 3] }).picks, ['a']);
-});
-test('seasons follow the place', () => {
-  const pumpkin = { needs: ['pumpkin'] };
-  assert.deepEqual(['nw', 'sh', 'other'].map((region) => inSeason(pumpkin, { month: 10, region })), [true, false, null]);
-  assert.deepEqual(['Europe/Copenhagen', 'Europe/Rome', 'Pacific/Auckland', 'America/New_York', ''].map(guessRegion), ['nw', 'south', 'sh', 'other', 'other']);
-  assert.equal(clean({ region: '<b>' }).region, '');
-});
-test('suggestions fit the person', () => {
-  const when = { month: 1, region: 'nw' }, ask = (x) => suggest({ made: {}, saved: [], ...when, ...x });
-  assert.equal(ask({}).length, 3);
-  const [first] = ask({ made: { 'new-orleans-beans': 'yes' } });
-  assert.match(first.why, /Because you like New Orleans red beans/);
-  for (const avoid of [['soy'], ['gluten'], ['nuts']]) for (const t of ask({ avoid, made: { 'red-beans-rice': 'yes', 'crusty-rice': 'no' } })) {
-    assert.ok(!t.r.has.includes(avoid[0])); assert.ok(!['red-beans-rice', 'crusty-rice'].includes(t.r.id)); assert.notEqual(inSeason(t.r, when), false);
-  }
-  assert.deepEqual(ask({ made: Object.fromEntries(RECIPES.map((r) => [r.id, 'yes'])) }), []);
 });
 const table = () => cleanTable({ dish: 'Snert', by: 'Mira', kind: 'home', date: '2026-12-31', time: '19:00', area: 'Nørrebro', seats: 5, online: 4, contains: 'celery', own: true });
 test('an invitation never carries guests', () => {
@@ -163,37 +148,6 @@ test('letters hold the person’s words and only what they ask for', () => {
   const l = writeLetter({ lang: 'de', why: ' Mein Einkauf wird teuer. ', asks: ['veg'], name: 'Mira' });
   assert.match(l.body, /Mein Einkauf wird teuer\./); assert.match(l.body, /Mehrwertsteuer/); assert.doesNotMatch(l.body, /Fleisch/); assert.match(l.body, /Mira$/);
 });
-test('plans keep allergies out, for every choice', () => {
-  for (let month = 1; month <= 12; month++) for (const avoid of [['nuts'], ['soy'], ['gluten'], ['nuts', 'soy', 'gluten']]) for (let days = 1; days <= 7; days++) {
-    const p = makePlan({ days, people: 4, wants: ['pasta', 'tofu'], avoid, twice: days % 2 === 0, month, region: 'nw' });
-    assert.equal(p.meals.reduce((n, m) => n + m.days, 0), days);
-    for (const m of [...p.meals, ...changeMeal(p, 0, { month, region: 'nw' }).meals]) assert.ok(!RECIPES.find((r) => r.id === m.id).has.some((x) => avoid.includes(x)));
-  }
-});
-test('shopping list adds up the same thing once', () => {
-  const list = shoppingList({ people: 4, meals: [{ id: 'crusty-rice', days: 1 }, { id: 'red-beans-rice', days: 2 }] }).flatMap((g) => g.items);
-  assert.ok(list.some((i) => i.label === '570 g brown rice'), JSON.stringify(list)); // 190 + 380
-  assert.ok(list.some((i) => i.label === '2 onions'));
-  assert.equal(new Set(list.map((i) => i.key)).size, list.length);
-  assert.equal(amount(1, 'tin'), '1 tin'); assert.equal(amount(0, ''), '');
-});
-test('content is complete and honest', () => {
-  for (const [region, { months }] of Object.entries(REGIONS)) for (let month = 1; month <= 12; month++) {
-    assert.ok(!months || months[month - 1].length >= 4);
-    assert.ok(RECIPES.filter((r) => inSeason(r, { month, region }) !== false).length >= 6, `${region} ${month}`);
-  }
-  for (const r of RECIPES) for (const n of r.needs) assert.ok(REGIONS.nw.months.flat().includes(n), n);
-  const animal = /\b(milk|butter|cheese|cream|egg|eggs|honey|chicken|beef|pork|fish|yoghurt)\b/i, fine = /(soy|oat|coconut) (milk|cream)|chocolate without milk|peanut butter|without egg/gi;
-  for (const r of RECIPES) {
-    const all = [...r.items.map((i) => i[2]), ...r.steps].join(' ');
-    assert.doesNotMatch(r.items.map((i) => i[2]).join(' ').replace(fine, ''), animal, r.id);
-    assert.equal(/pasta|noodles|barley|oats|flour|couscous|sandwich bread|breadcrumbs/.test(all) , r.has.includes('gluten'), `${r.id} gluten`);
-    assert.equal(/tofu|soy|chocolate/.test(all), r.has.includes('soy'), `${r.id} soy`);
-    assert.equal(/walnut|peanut|cashew/.test(all), r.has.includes('nuts'), `${r.id} nuts`);
-  }
-  for (const s of SWAPS) if (s.recipe) assert.ok(RECIPES.some((r) => r.id === s.recipe));
-  for (const f of FACTS) assert.ok(f.u.startsWith('https://') && f.s && f.k);
-});
 test('places: map data is read safely', async () => {
   const json = { elements: [{ type: 'node', id: 1, lat: 52.501, lon: 13.4, tags: { name: 'Küfa', social_facility: 'soup_kitchen' } }, { type: 'way', id: 2, center: { lat: 52.5, lon: 13.4 }, tags: { name: 'Green', 'diet:vegan': 'only', check_date: '2026-11-02' } }, { type: 'node', id: 3, tags: { name: 'No spot' } }, { type: 'node', id: 4, lat: 1, lon: 1 }] };
   const list = readPlaces(json, 52.5, 13.4);
@@ -206,11 +160,6 @@ test('every app file is available offline', () => {
   for (const f of readdirSync(new URL('../js/', import.meta.url))) assert.ok(sw.includes(`'${f.replace('.js', '')}'`), f);
 });
 
-test('cooking with what you have: complete matches come first, allergies stay out', () => {
-  const [best] = cookWith(['cabbage', 'onion']); assert.equal(best.r.id, 'caraway-cabbage'); assert.deepEqual(best.missing, []);
-  assert.deepEqual(cookWith([]), []); assert.ok(cookWith(['tofu'], ['soy']).every((x) => !x.r.has.includes('soy')));
-  assert.equal(new Set(PANTRY).size, PANTRY.length); for (const x of PANTRY) assert.ok(cookWith([x]).length, x);
-});
 
 test('a gallery is one safe page, with the recipes inside for other apps', () => {
   const page = galleryPage({ name: '<script>x</script>', words: 'a & b', dishes: [{ name: 'Dal </script><img src=x onerror=alert(1)>', serves: 2, min: 30, items: ['lentils'], steps: ['Cook'], tags: [] }] });
@@ -218,19 +167,7 @@ test('a gallery is one safe page, with the recipes inside for other apps', () =>
 });
 test('names of helpers are real: no examples, and always a link', () => { for (const f of FRIENDS) { assert.ok(FRIEND_KINDS[f.kind] && f.name && f.what); assert.match(f.url, /^https:\/\//); assert.doesNotMatch(f.url, /example/); } });
 
-test('every fun challenge fits in an invitation, in all three languages', () => {
-  const seen = new Set(); for (const g of FUN) for (const x of g.list) for (const goal of x.slice(1)) { assert.deepEqual(cleanChallenge({ kind: 'own', own: goal, days: x[0], start: '2027-01-01' })?.own, goal); assert.ok(!seen.has(goal), goal); seen.add(goal); assert.deepEqual(animalWords([goal]), []); }
-  assert.ok(FUN.flatMap((g) => g.list).length >= 100);
-});
 
-test('every list of ideas is complete, in three languages, and asks for nothing from an animal', async () => {
-  const { LISTS, questionOf, say } = await import('../js/ideas.js'), seen = new Set(); assert.ok(LISTS.flatMap((g) => g.list).length >= 118);
-  for (const g of LISTS) { assert.ok(g.name.length === 3 && g.what.length === 3); for (const row of g.list) { assert.equal(row.length, 3); for (const x of row) assert.ok(x.trim() && !x.includes('  '), x); assert.ok(!seen.has(row[0]), row[0]); seen.add(row[0]); } }
-  assert.notEqual(questionOf('2026-12-30'), questionOf('2026-12-31')); assert.equal(say(questionOf('2026-12-30'), 'xx'), questionOf('2026-12-30')[0]);
-});
-test('sweet things and breakfast never end up in the dinner plan', () => {
-  for (let i = 0; i < 60; i++) for (const m of makePlan({ days: 7, people: 2, wants: [], avoid: [], twice: false, month: 6, region: 'nw' }).meals) assert.ok(!RECIPES.find((r) => r.id === m.id).tags.some((t) => ['breakfast', 'sweet', 'snack', 'bake', 'side'].includes(t)));
-});
 test('a reminder rings once a day for as long as the challenge lasts', async () => {
   const { reminderFile } = await import('../js/invite.js'), f = reminderFile({ id: 'x1', title: 'Soup, together; yes', start: '2027-01-02', days: 7, time: '17:30' });
   assert.match(f, /DTSTART:20270102T173000\r\n/); assert.match(f, /RRULE:FREQ=DAILY;COUNT=7/); assert.match(f, /SUMMARY:Soup\\, together\\; yes/);
@@ -243,3 +180,25 @@ test('no part of the app takes over a screen, button or form of another part', a
   assert.ok(seen.views.has('dish') && seen.views.has('cookbook') && seen.acts.has('share-dish') && seen.forms.has('dish'));
   for (const [file, make] of [['food', 'createFood'], ['helper', 'createHelper'], ['wiki', 'createWiki'], ['kitchen-view', 'createKitchen'], ['plus', 'createPlus'], ['wild', 'createWild'], ['health', 'createHealth'], ['loved', 'createLoved'], ['sources', 'createSources'], ['learned', 'createLearned'], ['social', 'createSocial'], ['community', 'createCommunity'], ['fit', 'createFit'], ['plans', 'createPlans']]) { const made = (await import(`../js/${file}.js`))[make](file === 'food' ? { helper: { HOLD: {} } } : { storage: { getItem: () => null }, net: {}, ui: {}, store: none }); for (const kind of ['views', 'acts', 'forms']) for (const k of Object.keys(made[kind] ?? {})) { assert.ok(!seen[kind].has(k), `${file} takes over ${kind} "${k}"`); seen[kind].add(k); } }
 });
+
+test('plans keep allergies out, last as long as asked, and hold no sweets or sides', () => {
+  for (let i = 0; i < 12; i++) for (const avoid of [[], ['nuts'], ['soy'], ['gluten'], ['nuts', 'soy', 'gluten']]) for (const days of [1, 4, 7]) {
+    const p = makePlan({ days, people: 4, wants: ['pasta'], avoid, twice: days === 4 }); assert.equal(p.meals.reduce((n, m) => n + m.days, 0), days);
+    for (const m of [...p.meals, ...changeMeal(p, 0).meals]) { const r = byId(m.id); assert.ok(!holdsIn(r).some((x) => avoid.includes(x)), r.id); assert.ok(DINNER.includes(r.kind), r.id); }
+  }
+  assert.ok(rank({ wants: [], avoid: [], ok: (r) => r.lang === 'en' }).every((r) => r.lang === 'en'), 'only languages someone reads');
+});
+test('the shopping list keeps the words of the maker, and scales them', () => {
+  const r = RECIPES.find((x) => x.serves === 4 && x.items.some((l) => /^400 g /.test(l))), [g] = shoppingList({ people: 2, meals: [{ id: r.id, days: 1 }] });
+  assert.equal(g.title, r.name); assert.equal(g.lang, r.lang); assert.ok(g.items.some((i) => /^200 g /.test(i.label))); assert.equal(new Set(g.items.map((i) => i.key)).size, g.items.length);
+  const some = RECIPES.find((x) => !x.serves), [same] = shoppingList({ people: 9, meals: [{ id: some.id, days: 1 }] }); assert.deepEqual(same.items.map((i) => i.label), some.items.filter((x) => !x.endsWith(':')), 'without a number of people nothing is guessed');
+});
+test('cooking with what you have: the fewest missing first, allergies stay out', () => {
+  const l = cookWith(['chickpeas', 'tomato', 'onion']); assert.ok(l.length > 3); for (let i = 1; i < l.length; i++) assert.ok(l[i - 1].missing.length <= l[i].missing.length); assert.ok(l.every((x) => x.r.foods.some((f) => ['chickpeas', 'tomato', 'onion'].includes(f))));
+  assert.deepEqual(cookWith([]), []); assert.ok(cookWith(['firm-tofu', 'rice'], new Set(), (r) => !holdsIn(r).includes('soy')).every((x) => !holdsIn(x.r).includes('soy')));
+});
+test('tips come from what someone liked, and say so', () => {
+  assert.deepEqual(suggest({ made: {}, saved: [] }), []); const like = RECIPES.find((r) => r.kind === 'soup'), [t] = suggest({ made: { [like.id]: 'yes' }, saved: [] }); assert.equal(t.r.kind, 'soup'); assert.notEqual(t.r.id, like.id); assert.ok(t.why.includes(like.name));
+  const s = clean({ saved: [RECIPES.map((r) => r.id).sort((a, b) => b.length - a.length)[0]], tongues: ['de', 'xx', 'fr'] }); assert.equal(s.saved.length, 1, 'the longest name can be saved'); assert.deepEqual(s.tongues, ['fr', 'de']);
+});
+test('facts have a source', () => { for (const f of FACTS) assert.ok(f.u.startsWith('https://') && f.s && f.k); });

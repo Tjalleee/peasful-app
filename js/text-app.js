@@ -55,14 +55,6 @@ Cook, plan and shop. Nothing else needed.
 Koken, plannen en boodschappen doen. Meer hoeft niet.
 Kochen, planen, einkaufen. Mehr brauchst du nicht.
 
-I never really cook
-Ik kook eigenlijk nooit
-Ich koche eigentlich nie
-
-Start from scratch. Every step explained.
-Begin bij het begin. Elke stap wordt uitgelegd.
-Fang ganz von vorne an. Jeder Schritt wird erklärt.
-
 You can do all of it later too. Everything stays on this phone. We hope for a world where nobody uses animals for food, and you're welcome here whatever you eat.
 Je kunt alles later ook nog doen. Alles blijft op deze telefoon. We hopen op een wereld waarin niemand dieren gebruikt voor eten, en je bent hier welkom wat je ook eet.
 Du kannst alles auch später noch machen. Alles bleibt auf diesem Handy. Wir hoffen auf eine Welt, in der niemand Tiere für Essen nutzt, und du bist hier willkommen, egal was du isst.
@@ -154,10 +146,6 @@ Plane drei Tage
 Cook once, eat twice
 Eén keer koken, twee keer eten
 Einmal kochen, zweimal essen
-
-Cook something that is in season now
-Kook iets uit het seizoen
-Koch etwas, das gerade Saison hat
 
 Bring people together
 Breng mensen samen
@@ -283,10 +271,6 @@ Another one
 Nog een
 Noch eins
 
-Ask anything: the help guide
-Vraag maar raak: de hulpgids
-Frag einfach: der Ratgeber
-
 Help decide what we build next
 Beslis mee over wat we gaan bouwen
 Entscheide mit, was wir als Nächstes bauen
@@ -307,41 +291,9 @@ A pea pod. The pea in the middle is you, and it is filled.
 Een erwtenpeul. De erwt in het midden ben jij, en hij is gevuld.
 Eine Erbsenschote. Die Erbse in der Mitte bist du, und sie ist gefüllt.
 
-What's growing now
-Wat er nu groeit
-Was gerade wächst
-
-We don't know yet what grows where you live. Your local market does.
-We weten nog niet wat er bij jou groeit. De markt bij jou in de buurt wel.
-Wir wissen noch nicht, was bei dir wächst. Dein Wochenmarkt weiß es.
-
 {}. Change this
 {}. Dit veranderen
 {}. Ändern
-
-Where do you live?
-Waar woon je?
-Wo wohnst du?
-
-We guessed this from your phone's clock. A rough guide. It stays on this phone.
-We raden dit op basis van de klok van je telefoon. Een ruwe gids. Het blijft op deze telefoon.
-Das haben wir aus der Uhr deines Handys geraten. Eine grobe Orientierung. Es bleibt auf diesem Handy.
-
-A rough guide. It stays on this phone.
-Een ruwe gids. Het blijft op deze telefoon.
-Eine grobe Orientierung. Es bleibt auf diesem Handy.
-
-North-west Europe
-Noordwest-Europa
-Nordwesteuropa
-
-Southern Europe
-Zuid-Europa
-Südeuropa
-
-Southern Australia, New Zealand and similar
-Zuid-Australië, Nieuw-Zeeland en dergelijke
-Südaustralien, Neuseeland und Ähnliches
 
 Somewhere else
 Ergens anders
@@ -350,10 +302,6 @@ Anderswo
 Plan my cooking and shopping
 Plan mijn koken en boodschappen
 Kochen und Einkaufen planen
-
-Make my dish vegan
-Maak mijn gerecht vegan
-Mein Gericht vegan machen
 
 Eat out for less
 Goedkoop uit eten
@@ -366,22 +314,6 @@ Mein Kochbuch
 Share my recipe
 Deel mijn recept
 Mein Rezept teilen
-
-New to cooking? Start here
-Nieuw in de keuken? Begin hier
-Neu am Herd? Fang hier an
-
-Five first dishes, from toast to curry. Every step explained.
-Vijf eerste gerechten, van toast tot curry. Elke stap uitgelegd.
-Fünf erste Gerichte, von Toast bis Curry. Jeder Schritt erklärt.
-
-The free recipe library
-De vrije receptenbibliotheek
-Die freie Rezeptbibliothek
-
-Hundreds of vegan recipes from all over the world, opened right here.
-Honderden vegan recepten van over de hele wereld, gewoon hier te openen.
-Hunderte vegane Rezepte aus aller Welt, direkt hier zu öffnen.
 
 Tips for you
 Tips voor jou
@@ -398,34 +330,6 @@ Alle Rezepte
 Filter recipes
 Recepten filteren
 Rezepte filtern
-
-Low cost
-Goedkoop
-Günstig
-
-Low cost, {}
-Goedkoop, {}
-Günstig, {}
-
-Medium cost, {}
-Gemiddelde prijs, {}
-Mittlerer Preis, {}
-
-all year, {}
-het hele jaar, {}
-ganzjährig, {}
-
-in season, {}
-in het seizoen, {}
-hat Saison, {}
-
-not in season, {}
-niet in het seizoen, {}
-keine Saison, {}
-
-# min, one pot
-# min, één pan
-# Min., ein Topf
 
 # min
 # min
@@ -463,26 +367,6 @@ Nothing fits all of that. Try fewer filters.
 Niets past bij dat alles. Probeer minder filters.
 Nichts passt zu allem. Versuch es mit weniger Filtern.
 
-In season now, and low cost
-Nu in het seizoen, en goedkoop
-Hat jetzt Saison und ist günstig
-
-Beans or lentils: filling, cheap and full of fibre
-Bonen of linzen: vullend, goedkoop en vol vezels
-Bohnen oder Linsen: sättigend, günstig und voller Ballaststoffe
-
-Something new, ready in # minutes or less
-Iets nieuws, klaar in # minuten of minder
-Etwas Neues, fertig in höchstens # Minuten
-
-Because you like {}: also {}
-Omdat je {} lekker vindt: ook {}
-Weil du {} magst: auch {}
-
-beans or lentils
-bonen of linzen
-Bohnen oder Linsen
-
 For # person
 Voor # persoon
 Für # Person
@@ -510,14 +394,6 @@ Das brauchst du
 Cook it step by step
 Kook het stap voor stap
 Schritt für Schritt kochen
-
-Kitchen words in this recipe
-Keukenwoorden in dit recept
-Küchenwörter in diesem Rezept
-
-<0>Allergens:</0> {} Always check the packets.
-<0>Allergenen:</0> {} Kijk altijd op de verpakking.
-<0>Allergene:</0> {} Sieh immer auf der Packung nach.
 
 Save this recipe
 Bewaar dit recept
@@ -783,14 +659,6 @@ Feeling good
 Je goed voelen
 Sich gut fühlen
 
-Make it yourself
-Zelf maken
-Selbst machen
-
-Life around the table
-Rond de tafel
-Rund um den Tisch
-
 Your question stays on this phone until you send it.
 Je vraag blijft op deze telefoon tot je hem verstuurt.
 Deine Frage bleibt auf diesem Handy, bis du sie abschickst.
@@ -826,10 +694,6 @@ Danke fürs Sagen. <0>Frag jemanden danach</0>
 People also wonder
 Anderen vragen ook
 Andere fragen auch
-
-Find the plant version of a whole dish
-Zoek de plantaardige versie van een heel gerecht
-Die pflanzliche Version eines ganzen Gerichts finden
 
 Bring Peasful to your country
 Breng Peasful naar jouw land
@@ -934,14 +798,6 @@ Du hast alles geöffnet. Deine Belohnungen ansehen
 You opened something: {}.
 Je hebt iets geopend: {}.
 Du hast etwas geöffnet: {}.
-
-Play with your food
-Speel met je eten
-Spiel mit deinem Essen
-
-Ideas to turn a plate into a canvas
-Ideeën om van een bord een schilderij te maken
-Ideen, wie ein Teller zur Leinwand wird
 
 A letter for the animals
 Een brief voor de dieren
@@ -1167,54 +1023,6 @@ Set the first table
 Dek de eerste tafel
 Den ersten Tisch decken
 
-Start from scratch
-Begin bij het begin
-Ganz von vorne anfangen
-
-You can cook. Let's start.
-Jij kunt koken. We gaan beginnen.
-Du kannst kochen. Fangen wir an.
-
-Never held a proper knife? Lived on snacks and takeaway? Good, then there is a lot of fun ahead. Take one dish, take your time, and ask anything.
-Nooit een goed mes vastgehad? Geleefd op snacks en afhaal? Mooi, dan staat je veel leuks te wachten. Neem één gerecht, neem de tijd en vraag maar raak.
-Noch nie ein richtiges Messer gehalten? Von Snacks und Lieferessen gelebt? Gut, dann liegt viel Spaß vor dir. Nimm ein Gericht, nimm dir Zeit und frag alles.
-
-Five first dishes
-Vijf eerste gerechten
-Fünf erste Gerichte
-
-First dishes
-Eerste gerechten
-Erste Gerichte
-
-Easier with someone next to you
-Makkelijker met iemand naast je
-Leichter mit jemandem neben dir
-
-Ask a friend who cooks to come over, or call them while you do it.
-Vraag een vriend die kookt om langs te komen, of bel diegene tijdens het koken.
-Lad jemanden ein, der kocht, oder ruf dabei an.
-
-Help, what now?
-Help, wat nu?
-Hilfe, was jetzt?
-
-Questions about food and your body
-Vragen over eten en je lichaam
-Fragen zu Essen und deinem Körper
-
-Another idea
-Nog een idee
-Noch eine Idee
-
-A plate is a canvas you can eat. There is no wrong way.
-Een bord is een schilderij dat je kunt opeten. Fout bestaat niet.
-Ein Teller ist eine Leinwand zum Essen. Falsch geht nicht.
-
-Start cooking
-Begin met koken
-Anfangen zu kochen
-
 Stop cooking
 Stop met koken
 Kochen beenden
@@ -1242,10 +1050,6 @@ Unsicher? Frag jemanden
 Is it supposed to look like this?
 Hoort het er zo uit te zien?
 Soll das so aussehen?
-
-No question is too small. It goes to someone you choose, with this step added. <0>Quick help</0>
-Geen vraag is te klein. Hij gaat naar iemand die jij kiest, met deze stap erbij. <0>Snelle hulp</0>
-Keine Frage ist zu klein. Sie geht an jemanden, den du auswählst, mit diesem Schritt dabei. <0>Schnelle Hilfe</0>
 
 Peasful on all your devices
 Peasful op al je apparaten
@@ -1431,10 +1235,6 @@ I mean the plant version
 Ik bedoel de plantaardige versie
 Ich meine die pflanzliche Version
 
-Or change it above. <0>Get ideas for swaps</0>
-Of verander het hierboven. <0>Bekijk ideeën om te vervangen</0>
-Oder ändere es oben. <0>Ideen zum Ersetzen</0>
-
 Save
 Opslaan
 Speichern
@@ -1603,10 +1403,6 @@ Day #. # min
 Dag #. # min
 Tag #. # Min.
 
-Days # and #, cook once. # min
-Dag # en #, één keer koken. # min
-Tag # und #, einmal kochen. # Min.
-
 Something else
 Iets anders
 Etwas anderes
@@ -1635,14 +1431,6 @@ Chilled
 Uit de koeling
 Aus dem Kühlregal
 
-Tins and dry goods
-Blik en droge waren
-Dosen und Trockenes
-
-You may have this at home
-Dit heb je misschien in huis
-Das hast du vielleicht zu Hause
-
 Copy the list
 Kopieer de lijst
 Liste kopieren
@@ -1650,26 +1438,6 @@ Liste kopieren
 Start a new plan
 Begin een nieuw plan
 Neuen Plan anfangen
-
-What dish do you love?
-Van welk gerecht houd je?
-Welches Gericht liebst du?
-
-Find a dish
-Zoek een gerecht
-Gericht suchen
-
-For example lasagne
-Bijvoorbeeld lasagne
-Zum Beispiel Lasagne
-
-We don't have that one yet. Think about what you love in it: creamy, smoky or crunchy? The dishes below show how to get each.
-Die hebben we nog niet. Bedenk wat je er lekker aan vindt: romig, rokerig of knapperig? De gerechten hieronder laten zien hoe je dat krijgt.
-Das haben wir noch nicht. Überleg, was du daran magst: cremig, rauchig oder knusprig? Die Gerichte unten zeigen, wie das geht.
-
-Contains {}. These ideas still need test-cooking.
-Bevat {}. Deze ideeën moeten nog proefgekookt worden.
-Enthält {}. Diese Ideen müssen noch probegekocht werden.
 
 Eat out
 Uit eten
@@ -1963,10 +1731,6 @@ What do you have at home?
 Wat heb je in huis?
 Was hast du zu Hause?
 
-Tap what needs eating. Oil, spices and stock don't count.
-Tik aan wat op moet. Olie, kruiden en bouillon tellen niet mee.
-Tippe an, was weg muss. Öl, Gewürze und Brühe zählen nicht.
-
 Ingredients
 Ingrediënten
 Zutaten
@@ -1974,18 +1738,6 @@ Zutaten
 The best matches first
 De beste recepten eerst
 Das Passendste zuerst
-
-No recipe uses that yet. Try the free recipe library.
-Daar is nog geen recept voor. Probeer de vrije receptenbibliotheek.
-Dafür gibt es noch kein Rezept. Versuch die freie Rezeptbibliothek.
-
-Nothing chosen yet
-Nog niets gekozen
-Noch nichts gewählt
-
-You still need: {}
-Je hebt nog nodig: {}
-Du brauchst noch: {}
 
 You have everything
 Je hebt alles

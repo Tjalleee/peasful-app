@@ -48,7 +48,7 @@ export const LEARNED = TEXT.trim().split(/\n\n+/).map((b) => { const [top, does,
 // name | who can do it | minutes | where to start.
 export const JOBS = [
   ['Read one screen in your own language', 'Anyone who grew up with it', 10, 'help'], ['Cook one dish and say what went wrong', 'Anyone with a kitchen', 60, 'cook'], ['Check one wild plant', 'Someone who knows plants well', 10, 'wild'], ['Read one health answer and its source', 'A dietitian, doctor or nurse', 15, 'health'],
-  ['Check what one ingredient may hold', 'Someone who knows allergies', 10, 'foods'], ['Use the app with a screen reader for a while', 'Someone who uses one every day', 20, 'for-everyone'], ['Say where a dish really comes from', 'Someone who grew up with it', 10, 'world'], ['Add a missing place to eat to OpenStreetMap', 'Anyone who likes to walk', 15, 'plan-map'],
+  ['Check what one ingredient may hold', 'Someone who knows allergies', 10, 'foods'], ['Use the app with a screen reader for a while', 'Someone who uses one every day', 20, 'for-everyone'], ['Cook a recipe, and write a tip under it', 'Anyone with a pan', 60, 'cook'], ['Add a missing place to eat to OpenStreetMap', 'Anyone who likes to walk', 15, 'plan-map'],
 ];
 
 export function createLearned({ h, lang }) {

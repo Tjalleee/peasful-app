@@ -39,12 +39,6 @@ Juste de bonnes recettes
 Cook, plan and shop. Nothing else needed.
 Cuisine, prévois et fais les courses. Rien d'autre à faire.
 
-I never really cook
-Je ne cuisine presque jamais
-
-Start from scratch. Every step explained.
-Pars de zéro. Chaque étape est expliquée.
-
 You can do all of it later too. Everything stays on this phone. We hope for a world where nobody uses animals for food, and you're welcome here whatever you eat.
 Tu peux aussi tout faire plus tard. Tout reste sur ce téléphone. Nous espérons un monde où personne n'utilise d'animaux pour se nourrir, et tu as ta place ici quoi que tu manges.
 
@@ -113,9 +107,6 @@ Prévois trois jours
 
 Cook once, eat twice
 Cuisine une fois, mange deux fois
-
-Cook something that is in season now
-Cuisine quelque chose de saison
 
 Bring people together
 Réunis du monde
@@ -210,9 +201,6 @@ Bon à savoir
 Another one
 Un autre
 
-Ask anything: the help guide
-Demande ce que tu veux : le guide d'aide
-
 Help decide what we build next
 Aide à décider de la suite
 
@@ -228,41 +216,14 @@ Une cosse de petits pois. Celui du milieu, c'est toi.
 A pea pod. The pea in the middle is you, and it is filled.
 Une cosse de petits pois. Celui du milieu, c'est toi, et il est rempli.
 
-What's growing now
-Ce qui pousse en ce moment
-
-We don't know yet what grows where you live. Your local market does.
-Nous ne savons pas encore ce qui pousse chez toi. Ton marché, si.
-
 {}. Change this
 {}. Changer
-
-Where do you live?
-Où habites-tu ?
-
-We guessed this from your phone's clock. A rough guide. It stays on this phone.
-Nous l'avons deviné d'après l'horloge de ton téléphone. Un guide approximatif. Cela reste sur ce téléphone.
-
-A rough guide. It stays on this phone.
-Un guide approximatif. Cela reste sur ce téléphone.
-
-North-west Europe
-Europe du Nord-Ouest
-
-Southern Europe
-Europe du Sud
-
-Southern Australia, New Zealand and similar
-Sud de l'Australie, Nouvelle-Zélande et climats proches
 
 Somewhere else
 Ailleurs
 
 Plan my cooking and shopping
 Prévoir ma cuisine et mes courses
-
-Make my dish vegan
-Rendre mon plat végane
 
 Eat out for less
 Manger dehors pour moins cher
@@ -272,18 +233,6 @@ Mon carnet de recettes
 
 Share my recipe
 Partager ma recette
-
-New to cooking? Start here
-Tu débutes en cuisine ? Commence ici
-
-Five first dishes, from toast to curry. Every step explained.
-Cinq premiers plats, de la tartine au curry. Chaque étape est expliquée.
-
-The free recipe library
-La bibliothèque libre de recettes
-
-Hundreds of vegan recipes from all over the world, opened right here.
-Des centaines de recettes véganes du monde entier, ouvertes ici même.
 
 Tips for you
 Des idées pour toi
@@ -296,27 +245,6 @@ Toutes les recettes
 
 Filter recipes
 Filtrer les recettes
-
-Low cost
-Petit prix
-
-Low cost, {}
-Petit prix, {}
-
-Medium cost, {}
-Prix moyen, {}
-
-all year, {}
-toute l'année, {}
-
-in season, {}
-de saison, {}
-
-not in season, {}
-hors saison, {}
-
-# min, one pot
-# min, une casserole
 
 # min
 # min
@@ -345,21 +273,6 @@ Cook again
 Nothing fits all of that. Try fewer filters.
 Rien ne correspond à tout cela. Essaie moins de filtres.
 
-In season now, and low cost
-De saison et pas cher
-
-Beans or lentils: filling, cheap and full of fibre
-Haricots ou lentilles : nourrissants, pas chers et pleins de fibres
-
-Something new, ready in # minutes or less
-Du nouveau, prêt en # minutes ou moins
-
-Because you like {}: also {}
-Parce que tu aimes {} : aussi {}
-
-beans or lentils
-haricots ou lentilles
-
 For # person
 Pour # personne
 
@@ -380,12 +293,6 @@ Ce qu'il te faut
 
 Cook it step by step
 Cuisiner étape par étape
-
-Kitchen words in this recipe
-Mots de cuisine de cette recette
-
-<0>Allergens:</0> {} Always check the packets.
-<0>Allergènes :</0> {} Vérifie toujours les emballages.
 
 Save this recipe
 Garder cette recette
@@ -585,12 +492,6 @@ Instead of
 Feeling good
 Se sentir bien
 
-Make it yourself
-Fait maison
-
-Life around the table
-La vie autour de la table
-
 Your question stays on this phone until you send it.
 Ta question reste sur ce téléphone jusqu'à ce que tu l'envoies.
 
@@ -617,9 +518,6 @@ Merci de le dire. <0>Demande à quelqu'un</0>
 
 People also wonder
 D'autres se demandent aussi
-
-Find the plant version of a whole dish
-Trouver la version végétale d'un plat entier
 
 Bring Peasful to your country
 Apporter Peasful dans ton pays
@@ -698,12 +596,6 @@ Tu as tout ouvert. Vois tes récompenses
 
 You opened something: {}.
 Tu as ouvert quelque chose : {}.
-
-Play with your food
-Joue avec la nourriture
-
-Ideas to turn a plate into a canvas
-Des idées pour faire d'une assiette une toile
 
 A letter for the animals
 Une lettre pour les animaux
@@ -873,42 +765,6 @@ Avant de partir, fixez la prochaine date et qui choisit le plat.
 Set the first table
 Dresse la première table
 
-Start from scratch
-Partir de zéro
-
-You can cook. Let's start.
-Tu sais cuisiner. Commençons.
-
-Never held a proper knife? Lived on snacks and takeaway? Good, then there is a lot of fun ahead. Take one dish, take your time, and ask anything.
-Jamais tenu un vrai couteau ? Tu vivais de snacks et de plats à emporter ? Tant mieux, tu vas bien t'amuser. Prends un plat, prends ton temps et demande ce que tu veux.
-
-Five first dishes
-Cinq premiers plats
-
-First dishes
-Premiers plats
-
-Easier with someone next to you
-Plus facile avec quelqu'un à côté
-
-Ask a friend who cooks to come over, or call them while you do it.
-Invite quelqu'un qui cuisine, ou appelle-le pendant que tu cuisines.
-
-Help, what now?
-Au secours, et maintenant ?
-
-Questions about food and your body
-Questions sur la nourriture et ton corps
-
-Another idea
-Une autre idée
-
-A plate is a canvas you can eat. There is no wrong way.
-Une assiette est une toile qui se mange. Il n'y a pas de mauvaise façon.
-
-Start cooking
-Commencer à cuisiner
-
 Stop cooking
 Arrêter de cuisiner
 
@@ -929,9 +785,6 @@ Un doute ? Demande à quelqu'un
 
 Is it supposed to look like this?
 C'est censé ressembler à ça ?
-
-No question is too small. It goes to someone you choose, with this step added. <0>Quick help</0>
-Aucune question n'est trop petite. Elle part chez la personne de ton choix, avec cette étape. <0>Aide rapide</0>
 
 Peasful on all your devices
 Peasful sur tous tes appareils
@@ -1071,9 +924,6 @@ Ton prénom ou surnom
 I mean the plant version
 Je parle de la version végétale
 
-Or change it above. <0>Get ideas for swaps</0>
-Ou change-le plus haut. <0>Idées de remplacement</0>
-
 Save
 Enregistrer
 
@@ -1200,9 +1050,6 @@ Ton programme pour # personnes
 Day #. # min
 Jour #. # min
 
-Days # and #, cook once. # min
-Jours # et #, tu cuisines une fois. # min
-
 Something else
 Autre chose
 
@@ -1224,32 +1071,11 @@ Fruits et légumes
 Chilled
 Rayon frais
 
-Tins and dry goods
-Conserves et produits secs
-
-You may have this at home
-Tu as peut-être déjà ça chez toi
-
 Copy the list
 Copier la liste
 
 Start a new plan
 Commencer un nouveau programme
-
-What dish do you love?
-Quel plat adores-tu ?
-
-Find a dish
-Trouver un plat
-
-For example lasagne
-Par exemple lasagnes
-
-We don't have that one yet. Think about what you love in it: creamy, smoky or crunchy? The dishes below show how to get each.
-Nous ne l'avons pas encore. Pense à ce que tu aimes dedans : crémeux, fumé ou croquant ? Les plats ci-dessous montrent comment y arriver.
-
-Contains {}. These ideas still need test-cooking.
-Contient {}. Ces idées restent à tester.
 
 Eat out
 Manger dehors
@@ -1470,23 +1296,11 @@ Cuisiner avec ce que j'ai
 What do you have at home?
 Qu'as-tu chez toi ?
 
-Tap what needs eating. Oil, spices and stock don't count.
-Touche ce qu'il faut finir. L'huile, les épices et le bouillon ne comptent pas.
-
 Ingredients
 Ingrédients
 
 The best matches first
 Les plus proches d'abord
-
-No recipe uses that yet. Try the free recipe library.
-Aucune recette ne l'utilise encore. Essaie la bibliothèque libre de recettes.
-
-Nothing chosen yet
-Rien de choisi pour l'instant
-
-You still need: {}
-Il te manque : {}
 
 You have everything
 Tu as tout
@@ -1581,9 +1395,6 @@ Sauter un jour, ce n'est pas grave. Demain est un autre jour.
 How composting works
 Comment marche le compostage
 
-See what is in season
-Voir ce qui est de saison
-
 Join a pod
 Rejoindre une cosse
 
@@ -1592,9 +1403,6 @@ Rejoindre {} ?
 
 {} is in it. {}
 {} en fait partie. {}
-
-{} are in it. {}
-{} en font partie. {}
 
 <0>{}</0>, # days, from {}.
 <0>{}</0>, # jours, à partir du {}.
@@ -3342,15 +3150,6 @@ Dis-le à la personne qui t'a montré Peasful, ou écris-nous par la page du pro
 Organisations that promised to help
 Organisations qui ont promis d'aider
 
-Fun challenges
-Défis amusants
-
-What sounds like fun?
-Qu'est-ce qui t'amuserait ?
-
-Pick one and ask someone to do it with you. They can join from your link, without an account.
-Choisis-en un et demande à quelqu'un de le faire avec toi. On peut rejoindre par ton lien, sans compte.
-
 Surprise me
 Surprends-moi
 
@@ -3362,12 +3161,6 @@ Tous
 
 Make up your own
 Invente le tien
-
-Show me fun challenges
-Montre-moi des défis amusants
-
-Around the world, make it yourself, play with colour, and more
-Le tour du monde, le fait maison, le jeu des couleurs et plus
 
 <0>New here?</0> Peasful is a free app for eating more plants together. No account needed, and you can skip any day.
 <0>Première fois ici ?</0> Peasful est une appli gratuite pour manger plus végétal ensemble. Pas besoin de compte, et tu peux sauter un jour quand tu veux.
@@ -3660,35 +3453,17 @@ Nous réparons quelque chose. Tu peux tout lire, et bientôt écrire à nouveau.
 # cm {}
 # cm {}
 
-1 tin
-1 boîte
-
-1 tin {}
-1 boîte {}
-
 # tin
 # boîte
 
 # tin {}
 # boîte {}
 
-1 stick
-1 branche
-
-1 stick {}
-1 branche {}
-
 # stick
 # branche
 
 # stick {}
 # branche {}
-
-1 slice
-1 tranche
-
-1 slice {}
-1 tranche {}
 
 # slice
 # tranche
@@ -3831,41 +3606,11 @@ paris soupe débutants
 The food guide
 Le guide de la cuisine
 
-Ingredients, meal ideas, dishes from around the world and phrases for eating out
-Ingrédients, idées de repas, plats du monde et phrases pour le restaurant
-
-Made to be corrected by everyone. Works offline.
-Fait pour être corrigé par tous. Marche hors connexion.
-
-Made with AI help. Cooks and native speakers still need to check it, so tell us what is wrong.
-Fait avec l'aide de l'IA. Des cuisiniers et des personnes dont c'est la langue doivent encore vérifier, alors dis-nous ce qui est faux.
-
 Ingredients from A to Z
 Ingrédients de A à Z
 
-What to do with them, and what they taste good with
-Qu'en faire, et avec quoi les marier
-
 What shall we eat?
 On mange quoi ?
-
-Hundreds of ideas you can filter by what you have
-Des centaines d'idées à filtrer selon ce que tu as
-
-Dishes from around the world
-Plats du monde
-
-Plant-based by tradition, or almost
-Végétaux par tradition, ou presque
-
-What to use for milk, eggs, cheese, meat and fish
-Quoi utiliser à la place du lait, des œufs, du fromage, de la viande et du poisson
-
-Say it when you eat out
-Dis-le au restaurant
-
-What you eat, in many languages
-Ce que tu manges, en beaucoup de langues
 
 Search an ingredient
 Chercher un ingrédient
@@ -3879,12 +3624,6 @@ Se marie bien avec
 Recipes with it
 Recettes avec
 
-Meal ideas with it
-Idées de repas avec
-
-Ideas, not recipes. Take the words as a start and make it yours.
-Des idées, pas des recettes. Pars des mots et fais à ta façon.
-
 No nuts
 Sans fruits à coque
 
@@ -3896,30 +3635,6 @@ Sans gluten
 
 No sesame
 Sans sésame
-
-1 idea. Always check the packets.
-1 idée. Vérifie toujours les emballages.
-
-# ideas. Always check the packets.
-# idées. Vérifie toujours les emballages.
-
-Every home makes them differently. When you eat out, always ask about butter, stock, egg and fish sauce.
-Chaque maison les fait autrement. Au restaurant, demande toujours pour le beurre, le bouillon, l'œuf et la sauce de poisson.
-
-A country, a dish or an ingredient
-Un pays, un plat ou un ingrédient
-
-What do you want to replace?
-Que veux-tu remplacer ?
-
-Pick a language and show the screen to the cook.
-Choisis une langue et montre l'écran en cuisine.
-
-Read it out
-Lire à voix haute
-
-<0>An allergy? Don't rely on this.</0> No native speaker has checked these lines yet.
-<0>Une allergie ? Ne te fie pas à ceci.</0> Personne dont c'est la langue n'a encore vérifié ces phrases.
 
 A guest for your event, {}
 Un invité pour ton événement, {}
@@ -4188,20 +3903,8 @@ Confirme que tu sais que d'autres peuvent garder une copie.
 This is an action, so we ask once more. Tick the box if it may go to the Fediverse too.
 C'est une action, donc nous demandons encore une fois. Coche la case si cela peut aussi aller sur le Fediverse.
 
-Things for the kitchen
-Les ustensiles de cuisine
-
-What each one is good for, and what works just as well
-À quoi sert chacun, et ce qui marche aussi bien
-
-Ours, and tips from everyone to make them better
-Les nôtres, et des astuces de tous pour les améliorer
-
 Check what others wrote
 Vérifier ce que d'autres ont écrit
-
-You need less than you think: a knife, a board, a pan and a pot.
-Il te faut moins que tu ne crois : un couteau, une planche, une poêle et une casserole.
 
 Add it
 L'ajouter
@@ -4223,9 +3926,6 @@ Une astuce, {}
 
 A better text, {}
 Un meilleur texte, {}
-
-Tastes good together, {}
-Bons ensemble, {}
 
 Something new, {}
 Quelque chose de nouveau, {}
@@ -4377,53 +4077,8 @@ Ce que tu ajoutes au guide est public, avec ton nom. Si tu supprimes ton compte,
 This week
 Cette semaine
 
-The whole year
-Toute l'année
-
-Pick one for me
-Choisis pour moi
-
-At home and in the shop
-À la maison et au magasin
-
-In season all year.
-De saison toute l'année.
-
-In season in north-west Europe: <0>{}</0>
-De saison en Europe du Nord-Ouest : <0>{}</0>
-
-In season now
-De saison en ce moment
-
-What comes from the field each month
-Ce qui vient des champs chaque mois
-
-Sauces and spice mixes
-Sauces et mélanges d'épices
-
-A good sauce turns anything into dinner
-Une bonne sauce fait de tout un dîner
-
-What went wrong?
-Qu'est-ce qui a raté ?
-
-Quick help when something fails in the kitchen
-Une aide rapide quand quelque chose rate en cuisine
-
-Where does it go?
-Où le ranger ?
-
-Counter, fridge, jar or a glass of water
-Plan de travail, frigo, bocal ou verre d'eau
-
 Shopping abroad
 Faire les courses à l'étranger
-
-What every ingredient is called in four more languages
-Le nom de chaque ingrédient dans quatre autres langues
-
-Sauces and spice mixes with it
-Sauces et mélanges avec
 
 Often holds: <0>{}</0>
 Contient souvent : <0>{}</0>
@@ -4437,38 +4092,8 @@ gluten
 sesame
 sésame
 
-For north-west Europe, from the field or from winter storage. A rough guide: weather and place change it.
-Pour l'Europe du Nord-Ouest, des champs ou des réserves d'hiver. Un guide approximatif : le temps et le lieu le changent.
-
 Month
 Mois
-
-The right place keeps food good for longer, so less is thrown away. The date on the packet comes first.
-Au bon endroit, la nourriture se garde plus longtemps et on jette moins. La date sur l'emballage passe d'abord.
-
-Start with the first ingredient and add the rest bit by bit. Taste as you go. Salt is up to you.
-Commence par le premier ingrédient et ajoute le reste petit à petit. Goûte au fur et à mesure. Le sel, à ton goût.
-
-Always check the packets.
-Vérifie toujours les emballages.
-
-It happens in every kitchen. Most of it can still be dinner.
-Cela arrive dans toutes les cuisines. Le plus souvent, cela fait quand même un dîner.
-
-What is the problem?
-Quel est le problème ?
-
-<0>Oil on fire?</0> Never use water. Get everyone out, close the door and call the fire brigade.
-<0>L'huile brûle ?</0> Jamais d'eau. Fais sortir tout le monde, ferme la porte et appelle les pompiers.
-
-More help for beginners
-Plus d'aide pour débuter
-
-Search everything
-Chercher partout
-
-An ingredient, dish, recipe or question
-Un ingrédient, un plat, une recette ou une question
 
 1 found
 1 résultat
@@ -4482,17 +4107,8 @@ Ingrédient
 Kitchen thing
 Ustensile
 
-Sauce or mix
-Sauce ou mélange
-
 Dish
 Plat
-
-Quick fix
-Aide rapide
-
-Cook now
-Cuisiner maintenant
 
 Shop and keep
 Acheter et ranger
@@ -4503,59 +4119,11 @@ De l'aide pendant que tu cuisines
 Look things up
 Se renseigner
 
-Meals from what I have
-Des repas avec ce que j'ai
-
-And the one thing to buy that gives you the most
-Et la chose à acheter qui t'apporte le plus
-
-Build a meal
-Composer un repas
-
-Five parts that taste good together
-Cinq éléments qui vont bien ensemble
-
-More than a thousand ideas you can filter
-Plus de mille idées à filtrer
-
-Cook with one colour
-Cuisiner d'une seule couleur
-
-Everything green, or orange, or purple
-Tout en vert, en orange ou en violet
-
 My shopping list
 Ma liste de courses
 
 In the order of the shop, for as many people as you like
 Dans l'ordre du magasin, pour autant de personnes que tu veux
-
-What every ingredient is called in eight more languages
-Le nom de chaque ingrédient dans huit autres langues
-
-What can go in the freezer?
-Que peut-on congeler ?
-
-And what better not
-Et ce qu'il vaut mieux éviter
-
-How long does it take?
-Combien de temps ça prend ?
-
-Times for boiling, steaming, frying and roasting, with a timer
-Temps pour bouillir, cuire à la vapeur, poêler et rôtir, avec un minuteur
-
-Cups, spoons and grams
-Tasses, cuillères et grammes
-
-Turn a foreign recipe into grams
-Convertis une recette étrangère en grammes
-
-What is it missing?
-Qu'est-ce qu'il manque ?
-
-Find what your dish needs
-Trouve ce dont ton plat a besoin
 
 Fruit, vegetables and herbs
 Fruits, légumes et herbes
@@ -4608,18 +4176,6 @@ Mixer
 Pickle
 Mariner au vinaigre
 
-Boil, # min
-Bouillir, # min
-
-Steam, # min
-Vapeur, # min
-
-Fry, # min
-Poêler, # min
-
-Oven, # min
-Four, # min
-
 Grill, # min
 Gril, # min
 
@@ -4632,29 +4188,11 @@ Sucré
 Sour
 Acide
 
-Deep and savoury
-Profond et savoureux
-
-Creamy or rich
-Crémeux ou riche
-
 Fresh
 Frais
 
-Crunchy
-Croquant
-
-Hot
-Piquant
-
 Bitter
 Amer
-
-Smoky
-Fumé
-
-Earthy
-Terreux
 
 Green
 Vert
@@ -4667,9 +4205,6 @@ Orange
 
 Yellow
 Jaune
-
-Purple
-Violet
 
 White
 Blanc
@@ -4695,62 +4230,11 @@ lupin
 sulphites
 sulfites
 
-Freezes well.
-Se congèle bien.
-
-Boil it briefly before you freeze it.
-À blanchir avant de congeler.
-
-Freeze it once it is cooked.
-À congeler une fois cuit.
-
-Better not in the freezer.
-Mieux vaut ne pas congeler.
-
-Firm and smooth, without soft spots.
-Ferme et lisse, sans parties molles.
-
-Heavy for its size.
-Lourd pour sa taille.
-
-Fresh leaves that stand up, not limp or yellow.
-Des feuilles fraîches et droites, ni molles ni jaunes.
-
-It gives a little when you press it softly.
-Cède un peu quand on appuie doucement.
-
-It smells good at the stem.
-Sent bon près de la queue.
-
-Dry and hard, without sprouts.
-Sec et dur, sans germes.
-
-The stems snap when you bend them.
-Les tiges cassent net quand on les plie.
-
-Tight and closed.
-Serré et fermé.
-
-A deep, even colour.
-Une couleur vive et régulière.
-
-Small ones are the most tender.
-Les petits sont les plus tendres.
-
-Look under the box too, for mould or wet spots.
-Regarde aussi sous la barquette, s'il y a de la moisissure ou de l'humidité.
-
 pieces
 pièces
 
 cups
 tasses
-
-half cups
-demi-tasses
-
-quarter cups
-quarts de tasse
 
 tablespoons
 cuillères à soupe
@@ -4770,20 +4254,11 @@ personnes
 grams
 grammes
 
-Remembered for the whole food guide. Always check the packets: we can miss things.
-Retenu pour tout le guide. Vérifie toujours les emballages : nous pouvons oublier des choses.
-
 On your shopping list.
 Sur ta liste de courses.
 
 1 person
 1 personne
-
-You have <0>{}</0>, so use that for <1>{}</1>.
-Tu as <0>{}</0>, alors utilise-le à la place de <1>{}</1>.
-
-You still need: <0>{}</0>
-Il te manque : <0>{}</0>
 
 Put it on my list
 Mettre sur ma liste
@@ -4794,32 +4269,8 @@ Sur ma liste de courses
 I have this
 J'ai ça
 
-<0>Always cook this well.</0> Raw or half cooked it can make you ill.
-<0>Toujours bien cuire.</0> Cru ou à moitié cuit, cela peut rendre malade.
-
-The time is for dried beans that soaked overnight in plenty of water. Let them boil hard for the first ten minutes, and check that they are soft. From a tin they are ready to eat.
-Le temps vaut pour des haricots secs trempés toute la nuit dans beaucoup d'eau. Fais-les bouillir fort les dix premières minutes, et vérifie qu'ils sont tendres. En boîte, ils sont prêts à manger.
-
 How long?
 Combien de temps ?
-
-Tap a time to start the timer. Then taste: size and stove make a difference.
-Touche un temps pour lancer le minuteur. Puis goûte : la taille et le feu changent tout.
-
-Don't have it?
-Tu n'en as pas ?
-
-Buying, weighing and freezing
-Acheter, peser et congeler
-
-One piece is about # g.
-Une pièce pèse environ # g.
-
-One cup is about # g.
-Une tasse fait environ # g.
-
-For one person: about # g.
-Pour une personne : environ # g.
 
 Done shopping: I have these now
 Courses finies : j'ai tout ça maintenant
@@ -4854,104 +4305,20 @@ Cela reste sur ton téléphone pour la prochaine fois. L'huile, l'oignon, l'ail 
 What you have
 Ce que tu as
 
-Buy one thing, cook more
-Achète une chose, cuisine plus
-
-<0>{}</0>: 1 more meal
-<0>{}</0> : 1 repas de plus
-
-<0>{}</0>: # more meals
-<0>{}</0> : # repas de plus
-
-You have everything for 1 meal.
-Tu as tout pour 1 repas.
-
-You have everything for # meals.
-Tu as tout pour # repas.
-
-Recipes with what I have
-Des recettes avec ce que j'ai
-
-Something filling, beans or tofu, vegetables, a sauce and something on top. Parts that taste good together find each other.
-Quelque chose de nourrissant, des haricots ou du tofu, des légumes, une sauce et une touche finale. Ce qui va bien ensemble se trouve.
-
-Cook with one colour?
-Cuisiner d'une seule couleur ?
-
-Any colour
-N'importe quelle couleur
-
-Build one
-En composer un
-
 Keep
 Garder
 
 Sauce: <0>{}</0>
 Sauce : <0>{}</0>
 
-To make it even better
-Pour que ce soit encore meilleur
-
-Put in what is in your pan. We look at which tastes are there and what could go with it.
-Indique ce qu'il y a dans ta poêle. Nous regardons quels goûts sont là et ce qui pourrait aller avec.
-
-What is in it?
-Qu'y a-t-il dedans ?
-
-Already there
-Déjà là
-
-Worth a try
-À essayer
-
-Everything is in there. Taste it, and trust your tongue.
-Tout y est. Goûte, et fais confiance à ta langue.
-
-Add a little, taste, then decide. Salt often does the most.
-Ajoute un peu, goûte, puis décide. Souvent, c'est le sel qui change le plus.
-
-How do you cook it?
-Comment le cuis-tu ?
-
-Minutes for normal pieces. Oven at 200 °C, steam and water already hot. Tap to start the timer.
-Minutes pour des morceaux normaux. Four à 200 °C, vapeur et eau déjà chaudes. Touche pour lancer le minuteur.
-
-Also possible, until it tastes good
-Possible aussi, jusqu'à ce que ce soit bon
-
 What you can use
 Ce que tu peux utiliser
-
-Dried beans: soak them overnight first, and never eat them half cooked.
-Haricots secs : fais-les tremper toute la nuit, et ne les mange jamais à moitié cuits.
 
 What?
 Quoi ?
 
-How much?
-Combien ?
-
-Of what?
-De quoi ?
-
-That is about # pieces.
-Cela fait environ # pièces.
-
-We don't know that weight yet.
-Nous ne connaissons pas encore ce poids.
-
-Choose an ingredient from the list.
-Choisis un ingrédient dans la liste.
-
-Rough kitchen weights. A cup is 240 ml. For baking, a scale is better.
-Des poids approximatifs. Une tasse fait 240 ml. Pour la pâtisserie, une balance vaut mieux.
-
 The oven
 Le four
-
-With a fan, take 20 degrees less.
-En chaleur tournante, enlève 20 degrés.
 
 Colour
 Couleur
@@ -4959,44 +4326,14 @@ Couleur
 Meal ideas
 Idées de repas
 
-Paint with food
-Peindre avec la nourriture
-
-Freeze small portions, write the date on them, and thaw them in the fridge.
-Congèle de petites portions, note la date dessus et décongèle au frigo.
-
 We don't know that one yet. Pick a word from the list.
 Nous ne le connaissons pas encore. Choisis un mot dans la liste.
-
-In season where you live: <0>{}</0>
-De saison chez toi : <0>{}</0>
 
 What it is called elsewhere
 Son nom ailleurs
 
-Dishes of the world with it
-Plats du monde avec
-
-From the field or from winter storage, for the region you chose. A rough guide: weather and place change it.
-Des champs ou des réserves d'hiver, pour la région choisie. Un guide approximatif : le temps et le lieu le changent.
-
-Change where you live
-Changer où tu habites
-
-Mostly made of
-Fait surtout de
-
-Family of this dish
-De la même famille
-
-Not a recipe, but a start. When you eat out, always ask about butter, stock, egg and fish sauce.
-Pas une recette, mais un début. Au restaurant, demande toujours pour le beurre, le bouillon, l'œuf et la sauce de poisson.
-
 The timer is running. Keep the app open.
 Le minuteur tourne. Garde l'appli ouverte.
-
-Tastes: <0>{}</0>
-Goût : <0>{}</0>
 
 Take {} off the list
 Enlever {} de la liste
@@ -5006,9 +4343,6 @@ Bon avec
 
 "May contain" warns about traces from the factory. It says nothing about the recipe itself.
 « Peut contenir » prévient de traces à l'usine. Cela ne dit rien de la recette elle-même.
-
-<0>{}</0> flour, <1>{}</1> water, <2>{}</2> salt, <3>{}</3> dry yeast.
-<0>{}</0> de farine, <1>{}</1> d'eau, <2>{}</2> de sel, <3>{}</3> de levure sèche.
 
 <0>We found nothing from animals.</0> Our word list can miss things.
 <0>Nous n'avons rien trouvé d'animal.</0> Notre liste de mots peut oublier des choses.
@@ -5028,17 +4362,11 @@ De A à Z
 A use-by date is about safety: after it, don't eat it. After a best-before date, look, smell and taste first.
 La date limite de consommation est une question de sécurité : après, ne le mange pas. Après une date de durabilité minimale, regarde, sens et goûte d'abord.
 
-A windowsill is enough to start. For north-west Europe, and a rough guide: look at the seed packet and at the weather.
-Un rebord de fenêtre suffit pour commencer. Pour l'Europe du Nord-Ouest, et approximatif : regarde le sachet de graines et la météo.
-
 Add someone
 Ajouter quelqu'un
 
 Add them all
 Tout ajouter
-
-After about # days
-Après environ # jours
 
 All ready at the same time
 Tout prêt en même temps
@@ -5049,9 +4377,6 @@ Mesures américaines
 And what they leave out
 Et ce qu'ils évitent
 
-As they come
-Comme elles viennent
-
 Balcony
 Balcon
 
@@ -5060,9 +4385,6 @@ Déjà allé
 
 Bin
 Jeté
-
-Bread dough
-Pâte à pain
 
 Breakfast, choose something
 Petit déjeuner, choisir
@@ -5106,9 +4428,6 @@ Placard
 Date (optional)
 Date (facultatif)
 
-Eat only what you know for sure. Made with AI help, and not yet checked by a grower.
-Mange seulement ce que tu connais avec certitude. Fait avec l'aide de l'IA, et pas encore vérifié par un jardinier.
-
 Eat these first
 À manger d'abord
 
@@ -5141,9 +4460,6 @@ Remplir les dîners vides pour moi
 
 Every dinner has a plan already.
 Chaque dîner a déjà un programme.
-
-First harvest
-Première récolte
 
 For an allergy, always read the packet yourself. What you paste stays on this phone.
 En cas d'allergie, lis toujours l'emballage toi-même. Ce que tu colles reste sur ce téléphone.
@@ -5178,32 +4494,11 @@ Jardin
 Grams
 Grammes
 
-Grams each
-Grammes chacun
-
-Grow your own
-Cultiver soi-même
-
 Harvest
 Récolte
 
-How many cups, dry?
-Combien de tasses, à sec ?
-
-How many grams?
-Combien de grammes ?
-
-How much for a group?
-Combien pour un groupe ?
-
 How much, or a note (optional)
 Combien, ou une note (facultatif)
-
-How to cook it
-Comment le cuisiner
-
-I am growing this
-Je fais pousser ça
 
 I am in the shop
 Je suis au magasin
@@ -5249,9 +4544,6 @@ L'éviter
 
 Leaves out
 Évite
-
-Loaves
-Pains
 
 Made once, <0>{}</0>
 Fait une fois, <0>{}</0>
@@ -5310,9 +4602,6 @@ Note, comme 2 paquets ou le bleu
 Nothing planned
 Rien de prévu
 
-Nothing to sow this month. A good moment to plan, or to rest.
-Rien à semer ce mois-ci. Un bon moment pour prévoir, ou se reposer.
-
 One thing on each line
 Une chose par ligne
 
@@ -5328,18 +4617,6 @@ Coller ou taper toute une liste
 Paste the ingredients and see what comes from animals
 Colle les ingrédients et vois ce qui est d'origine animale
 
-Perhaps ready in # days
-Peut-être prêt dans # jours
-
-Perhaps ready to pick
-Peut-être prêt à cueillir
-
-Have a look, it may be ready
-Va voir, c'est peut-être prêt
-
-Picked
-Cueilli
-
 Plan breakfast, lunch and snacks too
 Prévoir aussi petit déjeuner, déjeuner et encas
 
@@ -5354,9 +4631,6 @@ Mettre dans ma semaine
 
 Put the dates in my calendar
 Mettre les dates dans mon agenda
-
-Put the harvest days in my calendar
-Mettre les jours de récolte dans mon agenda
 
 Put the shopping on my list
 Mettre les courses sur ma liste
@@ -5375,9 +4649,6 @@ Des recettes qui vont ensemble, comme semaine, anniversaire ou pour mamie.
 
 Room
 Place
-
-# cm apart, # cm deep
-Tous les # cm, # cm de profondeur
 
 Round: only the width. Square or long: both sides, in cm.
 Rond : seulement la largeur. Carré ou long : les deux côtés, en cm.
@@ -5409,18 +4680,6 @@ La trier pour moi
 Sorted. Check it, and change what you like.
 C'est trié. Vérifie, et change ce que tu veux.
 
-Sow inside
-Semer à l'intérieur
-
-Sow or plant outside
-Semer ou planter dehors
-
-Sown or planted on
-Semé ou planté le
-
-Inside or outside
-Dedans ou dehors
-
 Inside
 Dedans
 
@@ -5433,14 +4692,8 @@ Commence ainsi
 Surprise me with a recipe
 Surprends-moi avec une recette
 
-Take <0># cups</0> of water. It gets about # times heavier.
-Prends <0># tasses</0> d'eau. Cela devient environ # fois plus lourd.
-
 Take everything <0># times</0>. A thicker cake needs longer, a thinner one shorter.
 Multiplie tout par <0>#</0>. Un gâteau plus épais cuit plus longtemps, un plus fin moins.
-
-About <0>{}</0>, as one part of the meal. With many dishes on the table, half is enough.
-Environ <0>{}</0>, comme un élément du repas. Avec beaucoup de plats sur la table, la moitié suffit.
 
 Take it off the plan
 L'enlever du programme
@@ -5472,14 +4725,8 @@ La semaine d'avant
 The whole text
 Tout le texte
 
-This one is finished
-Celle-ci est finie
-
 Tip, in percent
 Pourboire, en pourcentage
-
-To sow this month
-À semer ce mois-ci
 
 Together about <0>{}</0>
 Au total environ <0>{}</0>
@@ -5490,23 +4737,8 @@ Tape ou colle les ingrédients d'un emballage. Beaucoup de téléphones copient 
 Use it
 L'utiliser
 
-Water for rice, a group, a cake tin, bread and the bill
-Eau pour le riz, un groupe, un moule, du pain et l'addition
-
-Water for rice, grains and beans
-Eau pour le riz, les céréales et les légumes secs
-
-Water, in percent of the flour
-Eau, en pourcentage de la farine
-
 Weeks I kept
 Les semaines que j'ai gardées
-
-Well grown. It is in your kitchen now.
-Belle récolte. C'est dans ta cuisine maintenant.
-
-What I am growing
-Ce que je fais pousser
 
 What I cooked
 Ce que j'ai cuisiné
@@ -5523,9 +4755,6 @@ Ce qu'il y a dans ma cuisine
 What often ends in the bin
 Ce qui finit souvent à la poubelle
 
-What to sow now, from windowsill to garden
-Que semer maintenant, du rebord de fenêtre au jardin
-
 What we don't like
 Ce que nous n'aimons pas
 
@@ -5537,9 +4766,6 @@ Quand veux-tu manger ?
 
 When to start each dish
 Quand commencer chaque plat
-
-Where, or a note (optional)
-Où, ou une note (facultatif)
 
 Which shop?
 Quel magasin ?
@@ -5556,14 +4782,8 @@ Avec une date, tu vois à temps ce qu'il faut manger. Cela reste sur ton télép
 With dates, so you see what to eat first
 Avec des dates, pour voir quoi manger d'abord
 
-Without a blender
-Sans mixeur
-
 Without an oven
 Sans four
-
-You grew <0>{}</0> of your own food.
-Tu as fait pousser <0>{}</0> de ta propre nourriture.
 
 You often buy
 Tu achètes souvent
@@ -5643,17 +4863,11 @@ lentilles corail
 garlic
 ail
 
-ground cumin
-cumin moulu
-
 vegetable stock
 bouillon de légumes
 
 oil
 huile
-
-lemon juice and salt
-jus de citron et sel
 
 white beans
 haricots blancs
@@ -5670,15 +4884,6 @@ tomates concassées
 curry powder
 curry en poudre
 
-Cook the rice as the packet says.
-Cuis le riz comme indiqué sur le paquet.
-
-None in the basic recipe.
-Aucun dans la recette de base.
-
-lemon juice
-jus de citron
-
 brown lentils
 lentilles brunes
 
@@ -5687,9 +4892,6 @@ sauce soja
 
 firm tofu
 tofu ferme
-
-lime juice
-jus de citron vert
 
 sugar
 sucre
@@ -5700,14 +4902,8 @@ poivron rouge
 red onion
 oignon rouge
 
-dried oregano
-origan séché
-
 smoked tofu
 tofu fumé
-
-Soy.
-Soja.
 
 turmeric
 curcuma
@@ -5721,15 +4917,6 @@ eau
 pearl barley
 orge perlé
 
-green asparagus
-asperges vertes
-
-old bread
-pain rassis
-
-Wheat.
-Blé.
-
 cinnamon
 cannelle
 
@@ -5739,326 +4926,17 @@ graines de lin moulues
 Lasagne
 Lasagnes
 
-Deep, dark lentil lasagne
-Lasagnes de lentilles, sombres et profondes
-
-For the rich, meaty layer
-Pour la couche riche et charnue
-
-Brown lentils and walnuts, fried until dark
-Lentilles brunes et noix, bien revenues
-
-For the depth
-Pour la profondeur
-
-Tomato paste and a spoon of miso
-Concentré de tomate et une cuillerée de miso
-
-For the creamy top
-Pour le dessus crémeux
-
-Olive oil, flour, oat milk and nutmeg
-Huile d'olive, farine, boisson à l'avoine et muscade
-
-walnuts, soy, wheat and oats
-noix, soja, blé et avoine
-
-Carbonara
-Carbonara
-
-Silky, smoky carbonara
-Carbonara soyeuse et fumée
-
-For the silky sauce
-Pour la sauce soyeuse
-
-Silken tofu blended with hot pasta water
-Tofu soyeux mixé avec l'eau chaude des pâtes
-
-For the smoky bites
-Pour les morceaux fumés
-
-Smoked tofu, fried crisp with soy sauce
-Tofu fumé, bien grillé à la sauce soja
-
-For the cheesy, eggy taste
-Pour le goût de fromage et d'œuf
-
-Yeast flakes and a pinch of black salt
-Levure maltée et une pincée de sel noir
-
-soy and wheat
-soja et blé
-
-Schnitzel
-Schnitzel
-
-Golden, crunchy schnitzel
-Schnitzel doré et croustillant
-
-For the tender middle
-Pour le cœur tendre
-
-Thick celeriac slices, boiled until soft
-D'épaisses tranches de céleri-rave, cuites jusqu'à tendreté
-
-For the coating that sticks
-Pour que la panure tienne
-
-Flour, soy milk and mustard
-Farine, boisson au soja et moutarde
-
-For the crunch
-Pour le croustillant
-
-Breadcrumbs, shallow fried, with lemon
-Chapelure, dorée dans un peu d'huile, avec du citron
-
-celery, soy, mustard and wheat
-céleri, soja, moutarde et blé
-
-Butter chicken
-Butter chicken
-
-Creamy tomato butter curry
-Curry crémeux à la tomate et au beurre
-
-For the filling bites
-Pour les bouchées nourrissantes
-
-Torn tofu, spiced and roasted
-Tofu déchiré, épicé et rôti
-
-For the creamy sauce
-Pour la sauce crémeuse
-
-Cashews blended into the tomatoes
-Noix de cajou mixées dans les tomates
-
-For the buttery finish
-Pour la touche beurrée
-
-Vegan butter and dried fenugreek leaves
-Margarine végane et feuilles de fenugrec séchées
-
-soy and cashews
-soja et noix de cajou
-
-Spaghetti bolognese
-Spaghettis bolognaise
-
-Slow-cooked lentil bolognese
-Bolognaise de lentilles mijotée
-
-For the bite
-Pour la mâche
-
-Brown lentils, fried until they catch a little
-Lentilles brunes, revenues jusqu'à accrocher un peu
-
-For the savoury depth
-Pour la profondeur salée
-
-Soy sauce and well-browned tomato paste
-Sauce soja et concentré de tomate bien revenu
-
-For the cheese on top
-Pour le fromage du dessus
-
-Yeast flakes blended with nuts and salt
-Levure maltée mixée avec des noix et du sel
-
-wheat, soy and celery
-blé, soja et céleri
-
 Burger
 Burger
-
-Smoky black bean burger
-Burger fumé aux haricots noirs
-
-For the browned crust
-Pour la croûte dorée
-
-Black beans dried in the oven first, then fried hot
-Haricots noirs d'abord séchés au four, puis saisis à feu vif
-
-For holding together
-Pour que ça tienne
-
-Oats and ground linseed
-Flocons d'avoine et graines de lin moulues
-
-For the smoky taste
-Pour le goût fumé
-
-Smoked paprika, soy sauce and fried onion
-Paprika fumé, sauce soja et oignon frit
-
-oats, soy and wheat
-avoine, soja et blé
-
-Döner
-Döner
-
-Crispy, spiced döner
-Döner croustillant et épicé
-
-For the crispy strips
-Pour les lamelles croustillantes
-
-Seitan or oyster mushrooms, fried hard
-Seitan ou pleurotes, bien grillés
-
-For the döner taste
-Pour le goût du döner
-
-Cumin, paprika, oregano and garlic
-Cumin, paprika, origan et ail
-
-For the cool sauce
-Pour la sauce fraîche
-
-Soy yoghurt, garlic and lemon, or tahini
-Yaourt au soja, ail et citron, ou tahini
-
-soy or wheat, and sesame
-soja ou blé, et sésame
-
-Pancakes
-Pancakes
-
-Fluffy weekend pancakes
-Pancakes moelleux du week-end
-
-For the rise
-Pour qu'ils gonflent
-
-Baking powder and a spoon of vinegar
-Levure chimique et une cuillerée de vinaigre
-
-For the egg
-Pour remplacer l'œuf
-
-Soy milk and a spoon of oil
-Boisson au soja et une cuillerée d'huile
-
-For the golden edge
-Pour le bord doré
-
-Vegan butter in a medium-hot pan
-Margarine végane dans une poêle à feu moyen
-
-wheat and soy
-blé et soja
-
-Mac and cheese
-Mac and cheese
-
-Velvety mac and cheese
-Mac and cheese velouté
-
-For the velvety sauce
-Pour la sauce veloutée
-
-Boiled potato and carrot, blended with cashews
-Pomme de terre et carotte cuites, mixées avec des noix de cajou
-
-For the cheesy tang
-Pour la pointe de fromage
-
-Yeast flakes, mustard and lemon
-Levure maltée, moutarde et citron
-
-For the crust
-Pour la croûte
-
-Breadcrumbs with oil, grilled until brown
-Chapelure à l'huile, gratinée jusqu'à dorer
-
-wheat, cashews and mustard
-blé, noix de cajou et moutarde
-
-Scrambled eggs
-Œufs brouillés
-
-Soft golden scramble
-Brouillade dorée et moelleuse
-
-For the soft curds
-Pour les grains moelleux
-
-Crumbled firm tofu with a little silken tofu
-Tofu ferme émietté avec un peu de tofu soyeux
-
-For the colour
-Pour la couleur
-
-A pinch of turmeric
-Une pincée de curcuma
-
-For the eggy taste
-Pour le goût d'œuf
-
-Black salt, added at the end
-Sel noir, ajouté à la fin
 
 soy
 soja
-
-Tuna salad
-Salade de thon
-
-Seaside chickpea salad
-Salade marine de pois chiches
-
-For the flaky texture
-Pour la texture émiettée
-
-Chickpeas crushed with a fork
-Pois chiches écrasés à la fourchette
 
 For the taste of the sea
 Pour le goût de la mer
 
 Nori flakes and capers
 Paillettes de nori et câpres
-
-For the creaminess
-Pour le crémeux
-
-Vegan mayonnaise and mustard
-Mayonnaise végane et moutarde
-
-mustard, and soy if your mayonnaise has it
-moutarde, et soja si ta mayonnaise en contient
-
-Chocolate mousse
-Mousse au chocolat
-
-Dark, airy chocolate mousse
-Mousse au chocolat noire et aérienne
-
-For the airiness
-Pour la légèreté
-
-Chickpea water, whisked until stiff
-Eau de pois chiches, montée en neige ferme
-
-For the richness
-Pour l'intensité
-
-Good dark chocolate without milk
-Un bon chocolat noir sans lait
-
-For the balance
-Pour l'équilibre
-
-A pinch of salt and a little sugar
-Une pincée de sel et un peu de sucre
-
-often soy, in the chocolate
-souvent du soja, dans le chocolat
 
 Eating plants is kind to plants too. Of all the calories in the food crops we feed to animals, only about 12% come back to people as meat, milk and eggs.
 Manger des plantes, c'est aussi ménager les plantes. De toutes les calories des cultures données aux animaux, seulement 12% environ reviennent aux humains sous forme de viande, de lait et d'œufs.
@@ -6177,242 +5055,32 @@ Au moins 1,3 milliard de personnes vivent des animaux d'élevage. Un changement 
 UN estimate
 Estimation de l'ONU
 
-A pinch of sugar
-Une pincée de sucre
-
 200 g red lentils
 200 g de lentilles corail
 
 Simmer
 Mijoter
 
-Small bubbles, not wild ones. Turn the heat low once it boils.
-De petites bulles, pas de gros bouillons. Baisse le feu dès que ça bout.
-
-Sauté
-Faire sauter
-
-Fry in a little oil on medium heat, and stir now and then.
-Cuire dans un peu d'huile à feu moyen, en remuant de temps en temps.
-
 Dice
 Couper en dés
-
-Cut in small cubes, somewhere between a pea and a sugar cube.
-Couper en petits cubes, entre un petit pois et un morceau de sucre.
 
 Mince
 Hacher
 
-Cut as small as you can.
-Couper aussi petit que possible.
-
-Julienne
-Julienne
-
-Cut in thin sticks, like matches.
-Couper en fins bâtonnets, comme des allumettes.
-
-Knead
-Pétrir
-
-Push the dough away with your palm, fold it back, turn it, repeat. Until it feels smooth and springy.
-Pousse la pâte avec la paume, replie-la, tourne-la, recommence. Jusqu'à ce qu'elle soit lisse et élastique.
-
-Fold in
-Incorporer
-
-Mix gently from the bottom up with a big spoon, so the air stays in.
-Mélanger doucement de bas en haut avec une grande cuillère, pour garder l'air.
-
 Whisk
 Fouetter
-
-Beat fast with a whisk or a fork, until it is smooth.
-Battre vite au fouet ou à la fourchette, jusqu'à ce que ce soit lisse.
 
 Purée
 Réduire en purée
 
-Blend or mash until it is smooth.
-Mixer ou écraser jusqu'à ce que ce soit lisse.
-
-Marinate
-Mariner
-
-Let it lie in a sauce, so it takes on the taste.
-Laisser dans une sauce, pour que ça prenne le goût.
-
-Preheat
-Préchauffer
-
-Turn the oven on before you start, so it is hot when you need it. About 10 minutes.
-Allumer le four avant de commencer, pour qu'il soit chaud au bon moment. Environ 10 minutes.
-
-Al dente
-Al dente
-
-Cooked, with a little bite left in the middle.
-Cuit, avec un peu de fermeté au centre.
-
-Translucent
-Translucide
-
-The onion looks like cloudy glass, no longer white.
-L'oignon ressemble à du verre dépoli, il n'est plus blanc.
-
 To taste
 Selon le goût
-
-Add a little, taste, and add more if you like. You decide.
-Ajoute un peu, goûte, et remets-en si tu veux. C'est toi qui décides.
-
-A pinch
-Une pincée
-
-As much as you can hold between thumb and finger.
-Ce qui tient entre le pouce et l'index.
-
-Let it rise
-Laisser lever
-
-Leave the dough somewhere warm under a cloth, until it is about twice as big.
-Laisser la pâte dans un endroit chaud sous un torchon, jusqu'à ce qu'elle double environ.
 
 Blanch
 Blanchir
 
-A minute or two in boiling water, then straight into cold water.
-Une minute ou deux dans l'eau bouillante, puis tout de suite dans l'eau froide.
-
-Deep-fry
-Frire
-
-Cook in a lot of hot oil. Not the best first dish: hot oil can catch fire, so never leave it alone.
-Cuire dans beaucoup d'huile chaude. Pas idéal pour débuter : l'huile chaude peut prendre feu, alors ne la laisse jamais seule.
-
-Tablespoon (tbsp)
-Cuillère à soupe (c. à s.)
-
-A big soup spoon, 15 ml.
-Une grande cuillère, 15 ml.
-
-Teaspoon (tsp)
-Cuillère à café (c. à c.)
-
-A small spoon, 5 ml.
-Une petite cuillère, 5 ml.
-
 Cup
 Tasse (cup)
-
-An American measure, about 240 ml. Use the same mug for everything and you come close.
-Une mesure américaine, environ 240 ml. Prends la même tasse pour tout et tu seras proche.
-
-Degrees Fahrenheit
-Degrés Fahrenheit
-
-350 °F is about 175 °C, 400 °F is about 200 °C.
-350 °F font environ 175 °C, 400 °F font environ 200 °C.
-
-Ounce (oz)
-Once (oz)
-
-About 28 grams.
-Environ 28 grammes.
-
-Pound (lb)
-Livre (lb)
-
-About 450 grams.
-Environ 450 grammes.
-
-Too salty
-Trop salé
-
-Make more of it: add water, tomatoes, coconut milk or some cooked potato. A little lemon helps too.
-Fais-en plus : ajoute de l'eau, des tomates, du lait de coco ou de la pomme de terre cuite. Un peu de citron aide aussi.
-
-Too spicy
-Trop piquant
-
-Stir in coconut milk or plant yoghurt, or eat it with more bread or rice.
-Ajoute du lait de coco ou du yaourt végétal, ou mange-le avec plus de pain ou de riz.
-
-It tastes of nothing
-Ça n'a aucun goût
-
-Usually it needs salt. Still flat? Add something sour, like lemon or vinegar.
-Le plus souvent, il manque du sel. Toujours fade ? Ajoute de l'acide, comme du citron ou du vinaigre.
-
-Too watery
-Trop liquide
-
-Take the lid off and let it bubble a few minutes longer.
-Enlève le couvercle et laisse bouillonner quelques minutes de plus.
-
-Too thick
-Trop épais
-
-Add a small splash of water and stir. Repeat.
-Ajoute un peu d'eau et remue. Recommence.
-
-It is stuck or burnt
-C'est collé ou brûlé
-
-Turn off the heat. Move the good part to another pot and don't scrape the bottom. Taste it: often it is still fine. Soak the pan.
-Éteins le feu. Mets la bonne partie dans une autre casserole sans gratter le fond. Goûte : souvent, c'est encore bon. Laisse tremper la casserole.
-
-Still hard inside
-Encore dur à l'intérieur
-
-Add some water, put a lid on, and give it 5 more minutes. Then check again.
-Ajoute de l'eau, mets un couvercle, et laisse encore 5 minutes. Puis vérifie à nouveau.
-
-Oil is on fire
-L'huile brûle
-
-Turn off the heat if you can reach it safely. Never use water. Get everyone out, close the door and call the fire brigade.
-Éteins le feu si tu peux le faire sans danger. Jamais d'eau. Fais sortir tout le monde, ferme la porte et appelle les pompiers.
-
-I have leftovers
-J'ai des restes
-
-Let them cool and put them in the fridge soon. Rice needs more care: cool it within an hour, eat it within a day, and heat it once, until it steams.
-Laisse-les refroidir et mets-les vite au frigo. Le riz demande plus de soin : refroidis-le en moins d'une heure, mange-le dans la journée, et réchauffe-le une seule fois, jusqu'à ce qu'il fume.
-
-UK food safety advice
-Conseil de sécurité alimentaire britannique
-
-Cook with one colour. Everything on the plate is green, or orange, or purple.
-Cuisine d'une seule couleur. Tout dans l'assiette est vert, ou orange, ou violet.
-
-Paint with sauce. Put a spoonful on the plate and pull it through with the back of the spoon.
-Peins avec la sauce. Mets une cuillerée dans l'assiette et étire-la avec le dos de la cuillère.
-
-Make a landscape: mashed potato hills, a broccoli forest, a river of gravy.
-Fais un paysage : des collines de purée, une forêt de brocoli, une rivière de sauce.
-
-Put five textures on one plate: something crunchy, creamy, chewy, juicy and crisp.
-Mets cinq textures dans une assiette : du croquant, du crémeux, du moelleux, du juteux et du croustillant.
-
-Cook a memory. What did a kitchen you loved smell like? Make a plant version of that.
-Cuisine un souvenir. Que sentait une cuisine que tu aimais ? Fais-en une version végétale.
-
-Cook a song. What would it taste like: loud, soft, sour, sweet?
-Cuisine une chanson. Quel goût aurait-elle : forte, douce, acide, sucrée ?
-
-Everyone brings one ingredient. Nobody says which. Then you make one dish together.
-Chacun apporte un ingrédient. Personne ne dit lequel. Puis vous faites un plat ensemble.
-
-Make a portrait of someone at the table out of vegetables. Then they eat it.
-Fais le portrait de quelqu'un à table avec des légumes. Ensuite, il ou elle le mange.
-
-Leave empty space. Put a small dish in the middle of your biggest plate, like a painting.
-Laisse du vide. Pose un petit plat au milieu de ta plus grande assiette, comme un tableau.
-
-Make one ingredient the star. Prepare a carrot in three ways on the same plate.
-Fais d'un ingrédient la vedette. Prépare une carotte de trois façons dans la même assiette.
 
 How do I get enough protein?
 Comment avoir assez de protéines ?
@@ -6471,9 +5139,6 @@ Un doute, ou des règles abondantes ? Un médecin peut faire une prise de sang. 
 What about my bones?
 Et mes os ?
 
-This one deserves attention: vegans seem to break bones a little more often. The evidence is still weak.
-Cela mérite l'attention : les véganes semblent se casser des os un peu plus souvent. Les preuves sont encore faibles.
-
 Choose plant drinks with added calcium and shake the carton. Tofu set with calcium, tahini, broccoli and kale count too.
 Choisis des boissons végétales enrichies en calcium et secoue la brique. Le tofu au calcium, le tahini, le brocoli et le chou kale comptent aussi.
 
@@ -6504,18 +5169,6 @@ Alors les conseils généraux ne suffisent pas. Parle à un médecin ou à un di
 It is a good question to bring: "I would like to eat more plants. What should I watch for?"
 Une bonne question à poser : « J'aimerais manger plus végétal. À quoi dois-je faire attention ? »
 
-I miss the old taste
-Le goût d'avant me manque
-
-That is normal, and it says nothing about your willpower. Ask what you miss: salty, smoky, creamy, crunchy or sweet?
-C'est normal, et cela ne dit rien de ta volonté. Demande-toi ce qui te manque : salé, fumé, crémeux, croquant ou sucré ?
-
-Then go and get exactly that. Smoked tofu with soy sauce, fries with garlic mayo, chocolate without milk.
-Puis va chercher exactement ça. Du tofu fumé à la sauce soja, des frites à la mayo à l'ail, du chocolat sans lait.
-
-Still hungry after a meal? Add beans, nuts or a bigger portion.
-Encore faim après un repas ? Ajoute des haricots, des noix ou une plus grande portion.
-
 Instead of milk
 À la place du lait
 
@@ -6527,84 +5180,6 @@ Pour cuisiner et pâtisser : boisson au soja ou à l'avoine sans sucre, même qu
 
 For protein, soy and pea drinks come closest. Choose one with added calcium and B12.
 Pour les protéines, les boissons au soja et au pois sont les plus proches. Choisis-en une enrichie en calcium et B12.
-
-Instead of butter
-À la place du beurre
-
-For frying: olive, rapeseed or sunflower oil.
-Pour la poêle : huile d'olive, de colza ou de tournesol.
-
-For baking: a block of vegan butter, the same amount. In many cakes, oil works too: use about a fifth less.
-Pour la pâtisserie : une plaquette de margarine végane, même quantité. Dans beaucoup de gâteaux, l'huile marche aussi : mets-en environ un cinquième de moins.
-
-On bread: a plant spread, hummus, nut butter or mashed avocado.
-Sur le pain : une tartinade végétale, du houmous, de la purée de noix ou de l'avocat écrasé.
-
-Instead of eggs
-À la place des œufs
-
-To hold a burger or cookie together: 1 tablespoon of ground linseed with 3 tablespoons of water. Wait 10 minutes. That stands in for one egg.
-Pour lier un burger ou un biscuit : 1 cuillère à soupe de graines de lin moulues avec 3 cuillères à soupe d'eau. Attends 10 minutes. Cela remplace un œuf.
-
-For a light cake: a teaspoon of baking soda with a tablespoon of vinegar.
-Pour un gâteau léger : une cuillère à café de bicarbonate avec une cuillère à soupe de vinaigre.
-
-For foam and meringue: the water from a can of chickpeas, whisked for 5 to 10 minutes.
-Pour la mousse et la meringue : l'eau d'une boîte de pois chiches, fouettée 5 à 10 minutes.
-
-For breakfast: crumbled tofu, fried with turmeric. Black salt gives the eggy taste.
-Pour le petit déjeuner : tofu émietté, revenu avec du curcuma. Le sel noir donne le goût d'œuf.
-
-Instead of cheese
-À la place du fromage
-
-On pasta: yeast flakes, or nuts ground with salt and garlic.
-Sur les pâtes : levure maltée, ou noix moulues avec du sel et de l'ail.
-
-On pizza: a vegan cheese that melts, or a thin layer of cashew cream. Brands differ a lot, so try a few.
-Sur la pizza : un fromage végane qui fond, ou une fine couche de crème de cajou. Les marques varient beaucoup, essaies-en plusieurs.
-
-In a salad: tofu in cubes, a night in lemon, salt and oregano.
-En salade : du tofu en dés, une nuit dans du citron, du sel et de l'origan.
-
-Most vegan cheeses hold little protein. Add beans or nuts to the meal.
-La plupart des fromages véganes contiennent peu de protéines. Ajoute des haricots ou des noix au repas.
-
-Instead of cream or yoghurt
-À la place de la crème ou du yaourt
-
-In curry and soup: coconut milk.
-Dans un curry ou une soupe : lait de coco.
-
-In pasta sauce: oat or soy cream, or cashews blended with water.
-Dans une sauce pour pâtes : crème d'avoine ou de soja, ou noix de cajou mixées avec de l'eau.
-
-For something fresh on top: soy yoghurt with lemon and salt.
-Pour une touche fraîche : yaourt au soja avec citron et sel.
-
-Instead of mince or chicken
-À la place de la viande hachée ou du poulet
-
-For mince: brown lentils, fried until dark, or soy mince. Soy sauce and tomato paste bring the depth.
-Pour le haché : lentilles brunes bien revenues, ou protéines de soja. Sauce soja et concentré de tomate donnent la profondeur.
-
-For strips and chunks: torn tofu, seitan, soy chunks or oyster mushrooms. Fry them hot and season well.
-Pour des lamelles et morceaux : tofu déchiré, seitan, morceaux de soja ou pleurotes. Saisis-les à feu vif et assaisonne bien.
-
-In a stew: big beans, chickpeas, mushrooms and a spoon of miso.
-Dans un ragoût : gros haricots, pois chiches, champignons et une cuillerée de miso.
-
-Something for the grill
-Quelque chose pour le barbecue
-
-Skewers with smoked tofu, peppers and onion. Corn with lime and chilli. Thick slices of cauliflower with spices.
-Brochettes de tofu fumé, poivron et oignon. Maïs au citron vert et piment. Tranches épaisses de chou-fleur aux épices.
-
-Brush the marinade on before and after grilling. Oil keeps it from sticking.
-Badigeonne de marinade avant et après la cuisson. L'huile évite que ça colle.
-
-Bring enough for others. It tends to disappear first.
-Apportes-en assez pour les autres. C'est souvent ce qui part en premier.
 
 Instead of fish
 À la place du poisson
@@ -6620,114 +5195,6 @@ Pour un fish and chips : tofu ou fleur de bananier en pâte à frire.
 
 Fish is also a source of omega-3. See "Iodine and omega-3?"
 Le poisson est aussi une source d'oméga-3. Voir « Iode et oméga-3 ? »
-
-Instead of honey
-À la place du miel
-
-Maple, agave or date syrup. In a dressing, a spoon of jam is lovely too.
-Sirop d'érable, d'agave ou de dattes. Dans une vinaigrette, une cuillerée de confiture est délicieuse aussi.
-
-For setting a dessert: agar powder instead of gelatine. The packet says how much.
-Pour faire prendre un dessert : de l'agar-agar au lieu de la gélatine. Le paquet indique la quantité.
-
-Make oat drink
-Faire une boisson à l'avoine
-
-Blend 80 g oats with 1 litre of ice-cold water and a pinch of salt for 30 seconds. Not longer, or it gets slimy.
-Mixe 80 g de flocons d'avoine avec 1 litre d'eau glacée et une pincée de sel pendant 30 secondes. Pas plus, sinon cela devient gluant.
-
-Pour it through a clean cloth. Don't squeeze hard.
-Filtre dans un linge propre. Ne presse pas fort.
-
-Keep it in the fridge, use it within three days, and shake it first.
-Garde-la au frigo, utilise-la dans les trois jours et secoue-la d'abord.
-
-Homemade has no added calcium or B12. Get those another way.
-La version maison n'a ni calcium ni B12 ajoutés. Trouve-les autrement.
-
-Make mayonnaise
-Faire une mayonnaise
-
-Put 100 ml unsweetened soy drink in a tall cup with a teaspoon of mustard, a teaspoon of vinegar and a pinch of salt.
-Mets 100 ml de boisson au soja sans sucre dans un verre haut avec une cuillère à café de moutarde, une cuillère à café de vinaigre et une pincée de sel.
-
-Add 200 ml sunflower oil. Put a hand blender on the bottom, switch it on, and pull it up slowly.
-Ajoute 200 ml d'huile de tournesol. Pose un mixeur plongeant au fond, allume-le et remonte-le lentement.
-
-It thickens in seconds. Garlic makes it aioli. Keep it in the fridge and use it within three days.
-Elle épaissit en quelques secondes. Avec de l'ail, c'est un aïoli. Garde-la au frigo et utilise-la dans les trois jours.
-
-Make a creamy sauce from nuts
-Faire une sauce crémeuse avec des noix
-
-Pour boiling water over 100 g cashews and wait 20 minutes. Drain.
-Verse de l'eau bouillante sur 100 g de noix de cajou et attends 20 minutes. Égoutte.
-
-Blend with 120 ml fresh water, 2 tablespoons of yeast flakes, lemon juice, garlic and salt.
-Mixe avec 120 ml d'eau fraîche, 2 cuillères à soupe de levure maltée, du jus de citron, de l'ail et du sel.
-
-No cashews, or a nut allergy? Sunflower seeds work too, and cost less.
-Pas de noix de cajou, ou une allergie aux noix ? Les graines de tournesol marchent aussi, et coûtent moins.
-
-Make tofu taste of something
-Donner du goût au tofu
-
-Press it: wrap it in a cloth, put something heavy on top, 15 minutes.
-Presse-le : enveloppe-le dans un torchon, pose quelque chose de lourd dessus, 15 minutes.
-
-Tear it into chunks. Rough edges get crispy.
-Déchire-le en morceaux. Les bords irréguliers deviennent croustillants.
-
-Toss with soy sauce, then with a spoon of cornstarch. Fry in hot oil and leave it alone until it is golden underneath.
-Mélange-le à de la sauce soja, puis à une cuillerée de fécule. Fais-le dorer dans l'huile chaude et n'y touche pas avant que le dessous soit doré.
-
-Add the sauce at the very end.
-Ajoute la sauce tout à la fin.
-
-My family eats differently
-Ma famille mange autrement
-
-Cook one base for everyone, and let people add their own things: tacos, curry, pasta, bowls.
-Cuisine une base pour tous, et laisse chacun ajouter ce qu'il veut : tacos, curry, pâtes, bols.
-
-Start with dishes that were always plant-based, so nobody has to miss anything.
-Commence par des plats qui ont toujours été végétaux, pour que personne ne manque de rien.
-
-Ask them to pick the dish. People like what they chose.
-Demande-leur de choisir le plat. On aime ce qu'on a choisi.
-
-Dinners, parties and Christmas
-Dîners, fêtes et Noël
-
-Tell the host early, and offer to bring a big dish that everyone can share.
-Préviens l'hôte tôt, et propose d'apporter un grand plat à partager.
-
-Let the food do the talking. If someone asks why, one honest sentence is enough.
-Laisse parler la cuisine. Si on te demande pourquoi, une phrase sincère suffit.
-
-It didn't work out today
-Ça n'a pas marché aujourd'hui
-
-Then today was a day like other days. Nothing is lost.
-Alors c'était un jour comme les autres. Rien n'est perdu.
-
-Was there no time, no idea, or no company? Pick the one that fits and make that easier for tomorrow.
-Manque de temps, d'idée ou de compagnie ? Choisis ce qui colle, et rends-le plus facile pour demain.
-
-Tell your challenge friend. They probably know the feeling.
-Dis-le à ton binôme de défi. Il ou elle connaît sûrement ça.
-
-How do I keep it cheap?
-Comment garder un petit budget ?
-
-Build on dried beans, lentils, oats, rice, potatoes and what is in season.
-Mise sur les haricots secs, les lentilles, les flocons d'avoine, le riz, les pommes de terre et les produits de saison.
-
-Meat and cheese substitutes are often the expensive part. Use them for fun, not for every day.
-Les substituts de viande et de fromage coûtent souvent le plus. Garde-les pour le plaisir, pas pour tous les jours.
-
-Cook double and freeze half.
-Cuisine le double et congèle la moitié.
 
 flour
 farine
@@ -6756,44 +5223,14 @@ vinaigre
 mushrooms
 champignons
 
-soy cream
-crème de soja
-
-dark chocolate without milk
-chocolat noir sans lait
-
-cocoa powder
-cacao en poudre
-
-Walnuts.
-Noix.
-
 What would you like to talk about?
 De quoi aimerais-tu parler ?
-
-Ideas for every day
-Des idées pour chaque jour
-
-Questions for the table, leftovers, themes for a dinner, and small things that help
-Questions pour la table, restes, thèmes de dîner et petites choses utiles
-
-Pick a list. Tick what you did, or send one to a friend.
-Choisis une liste. Coche ce que tu as fait, ou envoie une idée à quelqu'un.
-
-All lists
-Toutes les listes
 
 Send it
 Envoyer
 
-Question of the day
-Question du jour
-
 Send it to someone
 L'envoyer à quelqu'un
-
-More questions
-Plus de questions
 
 # ideas
 # idées
@@ -6822,14 +5259,8 @@ Quelque chose de sucré
 Snacks
 Encas
 
-For the grill
-Pour le barbecue
-
 something sweet
 quelque chose de sucré
-
-something for the grill
-quelque chose pour le barbecue
 
 snacks
 encas
@@ -6921,12 +5352,6 @@ Ce sondage est fermé.
 Open until {}. You see the result after you choose.
 Ouvert jusqu'au {}. Tu vois le résultat après avoir choisi.
 
-# person joined in.
-# personne a participé.
-
-# people joined in.
-# personnes ont participé.
-
 aubergine
 aubergine
 
@@ -6938,12 +5363,6 @@ fruit rouge
 
 black bean
 haricot noir
-
-chocolate without milk
-chocolat sans lait
-
-corn tortilla
-tortilla de maïs
 
 leek
 poireau
@@ -6999,17 +5418,11 @@ poireaux
 Brussels sprouts
 choux de Bruxelles
 
-carrots
-carottes
-
 beetroot
 betterave
 
 cabbage
 chou
-
-parsnips
-panais
 
 spinach
 épinards
@@ -7017,26 +5430,11 @@ spinach
 rhubarb
 rhubarbe
 
-radishes
-radis
-
-spring onions
-oignons nouveaux
-
 asparagus
 asperges
 
-strawberries
-fraises
-
 peas
 petits pois
-
-new potatoes
-pommes de terre nouvelles
-
-courgettes
-courgettes
 
 tomatoes
 tomates
@@ -7053,20 +5451,11 @@ poivrons
 sweetcorn
 maïs
 
-plums
-prunes
-
 pumpkin
 potiron
 
 apples
 pommes
-
-oranges
-oranges
-
-artichokes
-artichauts
 
 cauliflower
 chou-fleur
@@ -7077,17 +5466,8 @@ fenouil
 broccoli
 brocoli
 
-cherries
-cerises
-
 apricots
 abricots
-
-aubergines
-aubergines
-
-melons
-melons
 
 figs
 figues
@@ -7157,9 +5537,6 @@ poivron
 
 potato
 pomme de terre
-
-potatoes
-pommes de terre
 
 rice
 riz
@@ -7242,74 +5619,14 @@ premier plat
 gluten-free
 sans gluten
 
-January: {}.
-Janvier : {}.
-
 January
 janvier
-
-February: {}.
-Février : {}.
-
-February
-février
-
-March: {}.
-Mars : {}.
-
-March
-mars
-
-April: {}.
-Avril : {}.
-
-April
-avril
-
-May: {}.
-Mai : {}.
 
 May
 mai
 
-June: {}.
-Juin : {}.
-
-June
-juin
-
-July: {}.
-Juillet : {}.
-
-July
-juillet
-
-August: {}.
-Août : {}.
-
-August
-août
-
-September: {}.
-Septembre : {}.
-
 September
 septembre
-
-October: {}.
-Octobre : {}.
-
-October
-octobre
-
-November: {}.
-Novembre : {}.
-
-November
-novembre
-
-December: {}.
-Décembre : {}.
 
 December
 décembre
@@ -7344,419 +5661,8 @@ Sauces et exhausteurs de goût
 Sweet things
 Douceurs
 
-In the fridge, in a cloth or an open bag.
-Au frigo, dans un linge ou un sac ouvert.
-
-In the fridge, wrapped in a damp cloth.
-Au frigo, enveloppé dans un linge humide.
-
-In the fridge, and eat it soon.
-Au frigo, et à manger vite.
-
-In the fridge, in a paper bag. Plastic makes them wet.
-Au frigo, dans un sac en papier. Le plastique les mouille.
-
-Cool, dark and airy. Not in the fridge.
-Au frais, dans le noir et aéré. Pas au frigo.
-
-On the counter. The fridge takes the taste away.
-Sur le plan de travail. Le frigo enlève le goût.
-
-On the counter until it is ripe, then in the fridge.
-Sur le plan de travail jusqu'à maturité, puis au frigo.
-
-Cool and dry while it is whole. Once cut, in the fridge.
-Au frais et au sec tant qu'il est entier. Une fois coupé, au frigo.
-
-In a closed jar, dry and dark.
-Dans un bocal fermé, au sec et dans le noir.
-
-In a closed jar, cool and dark. It also freezes well.
-Dans un bocal fermé, au frais et dans le noir. Se congèle bien aussi.
-
-In the cupboard. Once open, in the fridge.
-Au placard. Une fois ouvert, au frigo.
-
-In the fridge. The packet says how long.
-Au frigo. L'emballage indique combien de temps.
-
-Upright in a glass of water, like flowers.
-Debout dans un verre d'eau, comme des fleurs.
-
-In a cloth or a bread bin. Freeze what you won't eat soon.
-Dans un linge ou une boîte à pain. Congèle ce que tu ne manges pas vite.
-
-Closed, dark and not next to the stove.
-Fermé, dans le noir et loin de la cuisinière.
-
 Creamy
 Crémeuses
-
-Lemon tahini sauce
-Sauce tahini-citron
-
-Cashew cream
-Crème de cajou
-
-Garlic yoghurt
-Yaourt à l'ail
-
-Mint yoghurt
-Yaourt à la menthe
-
-Dill sauce
-Sauce à l'aneth
-
-Peanut sauce
-Sauce cacahuète
-
-Burger sauce
-Sauce burger
-
-Garlic mayonnaise
-Mayonnaise à l'ail
-
-Smoky mayonnaise
-Mayonnaise fumée
-
-Wasabi mayonnaise
-Mayonnaise au wasabi
-
-Remoulade
-Rémoulade
-
-Curry cream
-Crème au curry
-
-Mushroom cream
-Crème de champignons
-
-Pepper cream
-Crème au poivre
-
-Mustard cream
-Crème à la moutarde
-
-Avocado cream
-Crème d'avocat
-
-White bean cream
-Crème de haricots blancs
-
-Tofu ranch
-Ranch au tofu
-
-Tofu hollandaise
-Hollandaise au tofu
-
-Beetroot tahini
-Tahini à la betterave
-
-Horseradish cream
-Crème au raifort
-
-Almond white sauce
-Sauce blanche aux amandes
-
-Red pepper cashew sauce
-Sauce poivron-cajou
-
-Fresh and green
-Fraîches et vertes
-
-Classic vinaigrette
-Vinaigrette classique
-
-Balsamic dressing
-Vinaigrette balsamique
-
-Lemon and oregano
-Citron et origan
-
-Orange and fennel seed
-Orange et graines de fenouil
-
-Raspberry vinaigrette
-Vinaigrette à la framboise
-
-Maple mustard
-Érable et moutarde
-
-Pomegranate dressing
-Vinaigrette à la grenade
-
-Green herb sauce
-Sauce verte aux herbes
-
-Chimichurri
-Chimichurri
-
-Gremolata
-Gremolata
-
-Chermoula
-Chermoula
-
-Zhug
-Zhug
-
-Green chutney
-Chutney vert
-
-Wild garlic pesto
-Pesto d'ail des ours
-
-Carrot top pesto
-Pesto de fanes de carottes
-
-Kale pesto
-Pesto de chou kale
-
-Pistachio pesto
-Pesto de pistache
-
-Parsley walnut sauce
-Sauce persil-noix
-
-Mango salsa
-Salsa de mangue
-
-Pineapple salsa
-Salsa d'ananas
-
-Tomato salsa
-Salsa de tomate
-
-Sweetcorn salsa
-Salsa de maïs
-
-Cucumber relish
-Relish de concombre
-
-Tarragon dressing
-Vinaigrette à l'estragon
-
-Dark and salty
-Sombres et salées
-
-Sesame soy dip
-Sauce soja-sésame
-
-Dumpling sauce
-Sauce pour raviolis
-
-Teriyaki
-Teriyaki
-
-Miso glaze
-Glaçage au miso
-
-Miso lemon dressing
-Vinaigrette miso-citron
-
-Ginger spring onion oil
-Huile gingembre-cébette
-
-Black pepper sauce
-Sauce au poivre noir
-
-Mushroom gravy
-Sauce brune aux champignons
-
-Onion gravy
-Sauce brune à l'oignon
-
-Smoky bean gravy
-Sauce fumée aux haricots
-
-Olive tapenade
-Tapenade d'olives
-
-Sun-dried tomato tapenade
-Tapenade de tomates séchées
-
-Tamarind sauce
-Sauce au tamarin
-
-Date and tamarind chutney
-Chutney datte-tamarin
-
-Tomato, heat and sweet
-Tomate, piquant et sucré
-
-Quick tomato sauce
-Sauce tomate express
-
-Arrabbiata
-Arrabbiata
-
-Puttanesca without fish
-Puttanesca sans poisson
-
-Lentil bolognese
-Bolognaise de lentilles
-
-Smoky barbecue sauce
-Sauce barbecue fumée
-
-Coconut curry sauce
-Sauce curry-coco
-
-Coconut tomato sauce
-Sauce coco-tomate
-
-Harissa oil
-Huile à la harissa
-
-Harissa maple glaze
-Glaçage harissa-érable
-
-Sweet chilli dip
-Sauce au piment doux
-
-Sriracha lime
-Sriracha et citron vert
-
-Apple mustard sauce
-Sauce pomme-moutarde
-
-Plum sauce
-Sauce aux prunes
-
-Cranberry orange sauce
-Sauce cranberry-orange
-
-Roasted pepper and walnut
-Poivron rôti et noix
-
-Romesco
-Romesco
-
-For dessert
-Pour le dessert
-
-Chocolate sauce
-Sauce au chocolat
-
-Date caramel
-Caramel de dattes
-
-Berry sauce
-Coulis de fruits rouges
-
-Vanilla sauce
-Crème anglaise à la vanille
-
-Tahini and date syrup
-Tahini et sirop de dattes
-
-Peanut chocolate drizzle
-Filet cacahuète-chocolat
-
-Rhubarb ginger sauce
-Sauce rhubarbe-gingembre
-
-Blackberry thyme sauce
-Sauce mûre-thym
-
-Spice mixes
-Mélanges d'épices
-
-For roast vegetables
-Pour légumes rôtis
-
-For potatoes
-Pour pommes de terre
-
-For chilli
-Pour chili
-
-For tacos
-Pour tacos
-
-For lentil soup
-Pour soupe de lentilles
-
-For dal
-Pour dal
-
-For chickpeas
-Pour pois chiches
-
-For cauliflower
-Pour chou-fleur
-
-For pumpkin
-Pour potiron
-
-For beetroot
-Pour betterave
-
-For cabbage
-Pour chou
-
-For carrots
-Pour carottes
-
-For mushrooms
-Pour champignons
-
-For tofu scramble
-Pour brouillade de tofu
-
-For bean burgers
-Pour burgers aux haricots
-
-For tomato sauce
-Pour sauce tomate
-
-For a North African stew
-Pour un ragoût d'Afrique du Nord
-
-For an Ethiopian stew
-Pour un ragoût éthiopien
-
-For jerk vegetables
-Pour légumes jerk
-
-For noodle broth
-Pour bouillon de nouilles
-
-For stir-fries
-Pour poêlées au wok
-
-For flatbread
-Pour pain plat
-
-For popcorn
-Pour pop-corn
-
-For porridge
-Pour porridge
-
-For apple cake
-Pour gâteau aux pommes
-
-For hot chocolate
-Pour chocolat chaud
-
-For tea
-Pour thé
-
-For spice biscuits
-Pour biscuits aux épices
-
-For pickles
-Pour pickles
-
-For smoky dishes without meat
-Pour plats fumés sans viande
-
-Morning
-Le matin
-
-Sandwiches and wraps
-Sandwichs et wraps
 
 Bowls
 Bols
@@ -7764,83 +5670,14 @@ Bols
 Salads
 Salades
 
-Soups
-Soupes
-
-Stews and curries
-Ragoûts et currys
-
 From the oven
 Au four
 
-From the pan
-À la poêle
-
-Sweet and small
-Petites douceurs
-
-Lunchbox
-Lunchbox
-
-From the cupboard
-Du placard
-
-For guests
-Pour les invités
-
-Small bites
-Petites bouchées
-
-Outdoors and on the fire
-Dehors et au feu de bois
-
-Drinks and spoons
-À boire ou à la cuillère
-
-Slow Sunday
-Dimanche tranquille
-
 Europe
 Europe
-
-Middle East and North Africa
-Moyen-Orient et Afrique du Nord
-
-Africa south of the Sahara
-Afrique au sud du Sahara
-
-South Asia
-Asie du Sud
-
-East and Southeast Asia
-Asie de l'Est et du Sud-Est
-
-The Americas
-Les Amériques
-
-Oceania
-Océanie
-
-Milk and cream
-Lait et crème
-
-Butter and fat
-Beurre et matières grasses
-
-Eggs
-Œufs
-
-Cheese
-Fromage
 
 Meat
 Viande
-
-Fish and sea
-Poisson et mer
-
-Hidden and sweet
-Caché et sucré
 
 Cutting and grating
 Couper et râper
@@ -7977,125 +5814,8 @@ torchon
 oven gloves
 gants de cuisine
 
-In the pan
-Dans la poêle
-
-In the pot
-Dans la casserole
-
-In the oven
-Dans le four
-
-Cold and raw
-Froid et cru
-
-When it isn't the food
-Quand ce n'est pas la cuisine
-
-Questions for the table
-Questions pour la table
-
-Pick one and let everyone answer. No wrong answers, and passing is fine.
-Choisis-en une et laisse chacun répondre. Pas de mauvaise réponse, et on peut passer.
-
-Questions for your buddy
-Questions pour ton binôme
-
-For a call or a walk with the person you do a challenge with. Ask, listen, and leave the advice for later.
-Pour un appel ou une balade avec la personne de ton défi. Demande, écoute, et garde les conseils pour plus tard.
-
-Too good to throw away
-Trop bon pour être jeté
-
-Ideas for what is left. Smell and look first, and throw away what is mouldy or slimy.
-Des idées pour les restes. Sens et regarde d'abord, et jette ce qui est moisi ou gluant.
-
-Dinners with a theme
-Dîners à thème
-
-A theme makes inviting people easy. Everyone can bring something.
-Un thème facilite l'invitation. Chacun peut apporter quelque chose.
-
-Small things that change things
-De petites choses qui changent les choses
-
-Friendly, legal and doable in an hour. Pick what suits you.
-Aimables, légales et faisables en une heure. Choisis ce qui te va.
-
-Lighter on the earth
-Plus léger pour la terre
-
-Around food, and beyond it. None of it has to be perfect.
-Autour de la nourriture, et au-delà. Rien n'a à être parfait.
-
-For when the plate is your canvas.
-Quand l'assiette est ta toile.
-
-When someone asks why
-Quand on te demande pourquoi
-
-Short answers that keep it friendly. Use your own words.
-Des réponses courtes et aimables. Utilise tes propres mots.
-
-A year of weeks
-Une année de semaines
-
-One small thing for each week of the year. The seasons are those of northern Europe, so pick any week that fits where you live.
-Une petite chose pour chaque semaine de l'année. Les saisons sont celles du nord de l'Europe, alors choisis la semaine qui convient chez toi.
-
 Ask for it
 Demande-le
-
-Friendly lines for a restaurant, shop, school or council. Send one as it is, or make it your own.
-Des phrases aimables pour un restaurant, un magasin, une école ou une mairie. Envoie-la telle quelle, ou adapte-la.
-
-Do it together
-À faire ensemble
-
-Small things for you and your buddy, at one table or far apart.
-De petites choses pour toi et ton binôme, à la même table ou à distance.
-
-Tricks from the kitchen
-Astuces de cuisine
-
-One at a time. Tick what your hands know by now.
-Une à la fois. Coche ce que tes mains savent déjà.
-
-Play with colour and taste
-Joue avec la couleur et le goût
-
-Around the world
-Autour du monde
-
-Better with company
-Mieux à plusieurs
-
-From the ground
-De la terre
-
-Nothing to waste
-Rien à jeter
-
-Eat in peace
-Manger en paix
-
-Kitchen artists
-Artistes de cuisine
-
-With the family
-En famille
-
-At work or school
-Au travail ou à l'école
-
-Small kindness
-Petites gentillesses
-
-For the animals
-Pour les animaux
-
-Swap and discover
-Échange et découvre
 
 Through the year
 Au fil de l'année
@@ -8169,2001 +5889,6 @@ parfois de plumes
 from animals
 d'animaux
 
-Start small: choose one meal a day and one person to do it with.
-Commence petit : choisis un repas par jour et une personne avec qui le faire.
-
-Soup week: a different pot each time, and a bowl for a neighbour.
-Semaine des soupes : une casserole différente à chaque fois, et un bol pour le voisinage.
-
-Learn one bean dish so well that you don't need the recipe.
-Apprends si bien un plat de légumes secs que tu n'as plus besoin de la recette.
-
-Ask someone older how they ate when they were ten.
-Demande à une personne âgée ce qu'elle mangeait à dix ans.
-
-Warm breakfasts: porridge with something new on top each day.
-Petits déjeuners chauds : du porridge avec quelque chose de nouveau dessus chaque jour.
-
-Cabbage week: raw, roasted, fried and in soup.
-Semaine du chou : cru, rôti, poêlé et en soupe.
-
-Cook for someone you love, or for yourself with a candle.
-Cuisine pour quelqu'un que tu aimes, ou pour toi avec une bougie.
-
-Sow something on the windowsill: cress, basil or a chilli.
-Sème quelque chose sur le rebord de la fenêtre : cresson, basilic ou piment.
-
-Lentil week: soup, salad, sauce and burger.
-Semaine des lentilles : soupe, salade, sauce et burger.
-
-Clear the cupboard: build meals from what is already there.
-Vide le placard : fais des repas avec ce qui est déjà là.
-
-Ask one restaurant what they could make without animal products.
-Demande à un restaurant ce qu'il pourrait préparer sans produits animaux.
-
-First greens: spinach, nettle soup or wild garlic you bought or know for sure.
-Les premières verdures : épinards, soupe d'orties ou ail des ours acheté ou que tu reconnais à coup sûr.
-
-Eat outside once, even with a coat on.
-Mange dehors une fois, même en manteau.
-
-Bake something without egg and don't tell until they ask for more.
-Fais un gâteau sans œuf et ne le dis pas avant qu'on en redemande.
-
-Tofu week: crisp, scrambled, smoked and in a dessert.
-Semaine du tofu : croustillant, brouillé, fumé et en dessert.
-
-Visit an animal sanctuary, or read how one works.
-Visite un refuge pour animaux, ou lis comment il fonctionne.
-
-Swap seeds or a small plant with someone.
-Échange des graines ou une petite plante avec quelqu'un.
-
-Asparagus or rhubarb week: eat what is only here for a moment.
-Semaine de l'asperge ou de la rhubarbe : mange ce qui ne reste qu'un instant.
-
-Hold an open table: everyone brings a plant-based dish.
-Tiens table ouverte : chacun apporte un plat végétal.
-
-Learn a dish from a country you have never been to.
-Apprends un plat d'un pays où tu n'es jamais allé·e.
-
-Pick herbs into everything, from breakfast to drinks.
-Mets des herbes partout, du petit déjeuner aux boissons.
-
-Picnic week: make things that taste good at any temperature.
-Semaine pique-nique : prépare des choses bonnes à toute température.
-
-Strawberries every way: plain, with pepper, on bread, in salad.
-Des fraises de toutes les façons : nature, au poivre, sur du pain, en salade.
-
-Bring a grill dish that makes everyone curious.
-Apporte au barbecue un plat qui rend tout le monde curieux.
-
-Midsummer: eat late, long and outside with friends.
-Solstice d'été : mange tard, longtemps et dehors entre amis.
-
-Halfway the year: write your buddy what you are glad about.
-À la moitié de l'année : écris à ton binôme ce qui te rend heureux.
-
-Ice week: freeze fruit, blend it, share it on the pavement.
-Semaine glacée : congèle des fruits, mixe-les, partage-les sur le trottoir.
-
-Learn to say what you eat in the language of your holiday.
-Apprends à dire ce que tu manges dans la langue de tes vacances.
-
-Tomato week: the good ones only need salt.
-Semaine de la tomate : les bonnes n'ont besoin que de sel.
-
-Cold kitchen: five dinners without the stove.
-Cuisine froide : cinq dîners sans allumer la cuisinière.
-
-Pick berries with someone, and only the ones you know for sure.
-Cueille des baies avec quelqu'un, et seulement celles que tu reconnais à coup sûr.
-
-Eat a rainbow: a different colour every day.
-Mange un arc-en-ciel : une couleur différente chaque jour.
-
-Preserve a jar of summer with a tested recipe from a reliable source.
-Mets un peu d'été en bocal avec une recette testée d'une source fiable.
-
-Sandwich week: invent one that deserves its own name.
-Semaine du sandwich : inventes-en un qui mérite son propre nom.
-
-Make lunch for a colleague or classmate, without a speech.
-Prépare le déjeuner d'un·e collègue ou camarade, sans discours.
-
-Sweetcorn, courgette, plums: ask the grower what there is too much of.
-Maïs, courgettes, prunes : demande au producteur ce qu'il a en trop.
-
-Back to routine: cook double on Sunday and thank yourself on Tuesday.
-Retour à la routine : cuisine double le dimanche et remercie-toi le mardi.
-
-Ask school, work or your club for one good plant dish on the menu.
-Demande à l'école, au travail ou à ton club un bon plat végétal au menu.
-
-Apple week: in salad, in curry, in cake.
-Semaine de la pomme : en salade, en curry, en gâteau.
-
-Mushroom week: from the shop, or with a real expert.
-Semaine des champignons : du magasin, ou avec un vrai expert.
-
-Pumpkin week: roast one whole and eat it for days.
-Semaine du potiron : rôtis-en un entier et manges-en pendant des jours.
-
-World food day is this month: cook for a food bank, and ask first what helps.
-La Journée mondiale de l'alimentation est ce mois-ci : cuisine pour une banque alimentaire, et demande d'abord ce qui aide.
-
-Stew week: long, slow, and better the next day.
-Semaine des ragoûts : longs, lents et meilleurs le lendemain.
-
-World Vegan Day is on 1 November: invite someone new to your table.
-La Journée mondiale végane est le 1 novembre : invite une nouvelle personne à ta table.
-
-Root week: carrot, parsnip, beetroot and celeriac on one tray.
-Semaine des racines : carotte, panais, betterave et céleri-rave sur une plaque.
-
-Cook the dish of your childhood with plants only.
-Cuisine le plat de ton enfance uniquement avec des plantes.
-
-Buy nothing week: mend, borrow, and use the freezer.
-Semaine sans achats : répare, emprunte et utilise le congélateur.
-
-Try the main dish for the holidays before the holidays.
-Essaie le plat principal des fêtes avant les fêtes.
-
-Biscuit week: bake with friends and give most of them away.
-Semaine des biscuits : fais-en entre amis et offres-en la plupart.
-
-Offer a seat to someone who would eat alone.
-Offre une place à quelqu'un qui mangerait seul.
-
-Bring a dish to the holidays that everyone can eat.
-Apporte aux fêtes un plat que tout le monde peut manger.
-
-Look back with your buddy, and choose the first dish of the new year.
-Regarde en arrière avec ton binôme, et choisis le premier plat de la nouvelle année.
-
-What did the kitchen of your childhood smell like?
-Quelle odeur avait la cuisine de ton enfance ?
-
-Which dish would you eat every day for a year?
-Quel plat mangerais-tu tous les jours pendant un an ?
-
-Who taught you to cook, or who would you like to learn from?
-Qui t'a appris à cuisiner, ou de qui aimerais-tu apprendre ?
-
-What is the strangest thing you ever loved to eat?
-Quelle est la chose la plus étrange que tu as adoré manger ?
-
-If you were a vegetable, which one would you be?
-Si tu étais un légume, lequel serais-tu ?
-
-Which meal do you remember because of the people?
-De quel repas te souviens-tu à cause des gens ?
-
-What did you find disgusting as a child and love now?
-Qu'est-ce qui te dégoûtait enfant et que tu adores maintenant ?
-
-Who grew what is on your plate, do you think?
-À ton avis, qui a cultivé ce qui est dans ton assiette ?
-
-Which animal would you like to talk to for an hour?
-Avec quel animal aimerais-tu parler pendant une heure ?
-
-What would a kind world eat for breakfast?
-Que mangerait un monde bienveillant au petit déjeuner ?
-
-Which smell makes you hungry at once?
-Quelle odeur te donne faim tout de suite ?
-
-What do you cook when nobody is watching?
-Que cuisines-tu quand personne ne regarde ?
-
-Which three people, alive or not, would you invite to dinner?
-Quelles trois personnes, vivantes ou non, inviterais-tu à dîner ?
-
-What could you teach someone at this table?
-Que pourrais-tu apprendre à quelqu'un à cette table ?
-
-What made you laugh this week?
-Qu'est-ce qui t'a fait rire cette semaine ?
-
-Sweet or salty, and why are the others wrong?
-Sucré ou salé, et pourquoi les autres ont-ils tort ?
-
-Which place in the world would you like to taste?
-Quel endroit du monde aimerais-tu goûter ?
-
-What is a small thing someone did for you that you never forgot?
-Quel petit geste de quelqu'un n'as-tu jamais oublié ?
-
-What would you grow if you had a field?
-Que cultiverais-tu si tu avais un champ ?
-
-What should we eat together next time?
-Que devrions-nous manger ensemble la prochaine fois ?
-
-What is the best thing you ever ate outdoors?
-Quelle est la meilleure chose que tu as mangée dehors ?
-
-Which kitchen would you like to spend a day in?
-Dans quelle cuisine aimerais-tu passer une journée ?
-
-What do you always have at home?
-Qu'as-tu toujours à la maison ?
-
-Which food reminds you of summer?
-Quel aliment te rappelle l'été ?
-
-What went wrong in the kitchen, and is funny now?
-Qu'est-ce qui a raté en cuisine et te fait rire maintenant ?
-
-Whose cooking do you miss?
-La cuisine de qui te manque ?
-
-What would you serve a visitor from another planet?
-Que servirais-tu à quelqu'un d'une autre planète ?
-
-Which word for food do you find beautiful?
-Quel mot de cuisine trouves-tu beau ?
-
-What do you think we will eat in a hundred years?
-À ton avis, que mangerons-nous dans cent ans ?
-
-When did a stranger last share food with you?
-Quand une personne inconnue a-t-elle partagé à manger avec toi pour la dernière fois ?
-
-What did you believe about food that turned out wrong?
-Que croyais-tu sur la nourriture qui s'est révélé faux ?
-
-Which animal have you known well?
-Quel animal as-tu bien connu ?
-
-If this table had a rule, what should it be?
-Si cette table avait une règle, laquelle serait-ce ?
-
-What are you curious about right now?
-Qu'est-ce qui éveille ta curiosité en ce moment ?
-
-Which song belongs to this meal?
-Quelle chanson va avec ce repas ?
-
-What would you like more time for?
-Pour quoi aimerais-tu avoir plus de temps ?
-
-Who should have a seat here next time?
-Qui devrait avoir une place ici la prochaine fois ?
-
-What is worth waiting for?
-Qu'est-ce qui vaut la peine d'attendre ?
-
-Fry slowly until sweet, the start of almost everything.
-Fais-le revenir doucement jusqu'à ce qu'il soit doux, le début de presque tout.
-
-Slice thin and soak in vinegar for pink pickles.
-Coupe-le fin et laisse-le dans du vinaigre pour des pickles roses.
-
-Scatter over noodles, soup and rice at the end.
-Parsème-le à la fin sur nouilles, soupe et riz.
-
-Milder than onion, lovely in dressings.
-Plus douce que l'oignon, délicieuse en vinaigrette.
-
-Add late, it burns fast. Roast whole for sweetness.
-Ajoute-le tard, il brûle vite. Rôti entier, il devient doux.
-
-Wash between the layers, then melt gently in oil.
-Lave-le entre les couches, puis fais-le fondre doucement dans l'huile.
-
-Roast until the edges go dark and sweet.
-Rôtis-la jusqu'à ce que les bords soient foncés et doux.
-
-Roast like chips, with a little maple syrup.
-Rôtis-le comme des frites, avec un peu de sirop d'érable.
-
-Roast whole in the oven, the skin slips off.
-Rôtis-la entière au four, la peau glisse toute seule.
-
-Cut thick steaks and fry them golden.
-Coupe des tranches épaisses et fais-les dorer à la poêle.
-
-Chop small with onion and carrot as a base.
-Coupe-le en petits dés avec oignon et carotte comme base.
-
-Young ones are mild enough to eat raw.
-Les jeunes sont assez doux pour être mangés crus.
-
-Mash with potato and nutmeg.
-Écrase-le avec des pommes de terre et de la muscade.
-
-Eat raw with salt, or roast until mild.
-Mange-le cru avec du sel, ou rôtis-le jusqu'à ce qu'il soit doux.
-
-Grate for salads or simmer in broth.
-Râpe-le en salade ou laisse-le mijoter dans un bouillon.
-
-Floury for mash and chips, waxy for salad.
-Farineuse pour purée et frites, ferme pour la salade.
-
-Bake whole until syrup runs out.
-Fais-la cuire entière au four jusqu'à ce que le sirop coule.
-
-Roast for a nutty taste. Start small, it can cause gas.
-Rôtis-le pour un goût de noisette. Commence petit, il peut donner des gaz.
-
-Peel and always cook it well. Never eat it raw.
-Épluche-le et cuis-le toujours bien. Ne le mange jamais cru.
-
-Boil or fry like potato. Always cook it.
-Fais-la bouillir ou frire comme la pomme de terre. Cuis-la toujours.
-
-Keep out of the fridge and salt before serving.
-Garde-la hors du frigo et sale-la avant de servir.
-
-Char the skin, peel, and enjoy the smoky flesh.
-Brûle la peau, pèle-le et savoure la chair fumée.
-
-Remove seeds for less heat. Wash your hands after.
-Retire les graines pour moins de piquant. Lave-toi les mains après.
-
-Give it time and oil until it melts.
-Donne-lui du temps et de l'huile jusqu'à ce qu'elle fonde.
-
-Fry hot and quick. Very bitter? Don't eat it.
-Poêle-la vite à feu vif. Très amère ? Ne la mange pas.
-
-Smash, salt and dress with sesame oil.
-Écrase-le, sale-le et assaisonne-le d'huile de sésame.
-
-Hokkaido skin is edible, so just slice and roast.
-La peau du potimarron se mange : coupe-le et rôtis-le, c'est tout.
-
-Grill the cob and finish with lime.
-Grille l'épi et finis avec du citron vert.
-
-Roast very hot. The stem is the best part.
-Rôtis-le très chaud. La tige est la meilleure partie.
-
-Roast whole, or cut thick steaks.
-Rôtis-le entier, ou coupe des tranches épaisses.
-
-Cook like cauliflower and admire it first.
-Cuis-le comme le chou-fleur, mais admire-le d'abord.
-
-Fry wedges until charred, or make slaw.
-Poêle des quartiers jusqu'à ce qu'ils brunissent, ou fais un coleslaw.
-
-Cook with apple and vinegar to keep it red.
-Cuis-le avec pomme et vinaigre pour qu'il reste rouge.
-
-Halve, grill and brush with miso.
-Coupe-le en deux, grille-le et badigeonne-le de miso.
-
-Soft leaves, made for rolling and filling.
-Des feuilles tendres, faites pour rouler et farcir.
-
-Base for kimchi, or quick in the wok.
-La base du kimchi, ou vite fait au wok.
-
-Halve and fry cut side down until brown.
-Coupe-les en deux et poêle-les côté coupé jusqu'à ce qu'ils brunissent.
-
-Rub raw leaves with oil and salt to soften.
-Masse les feuilles crues avec huile et sel pour les attendrir.
-
-A big bag shrinks to a small bowl.
-Un grand sac se réduit à un petit bol.
-
-Cook the stems first, the leaves a minute.
-Cuis d'abord les côtes, puis les feuilles une minute.
-
-Halve, sear and add garlic and soy sauce.
-Coupe-le en deux, saisis-le, ajoute ail et sauce soja.
-
-Dress at the last moment to keep it crisp.
-Assaisonne-la au dernier moment pour qu'elle reste croquante.
-
-Peppery on pizza, after baking.
-Poivrée sur la pizza, après la cuisson.
-
-Roast halves with orange to calm the bitterness.
-Rôtis les moitiés avec de l'orange pour calmer l'amertume.
-
-Raw it is fresh, roasted it is sweet.
-Cru il est frais, rôti il est doux.
-
-Snap off the woody end, then grill.
-Casse le bout dur, puis grille-les.
-
-Pull the leaves through your teeth, keep the heart for last.
-Tire les feuilles entre tes dents, garde le cœur pour la fin.
-
-Always cook them, then toss with garlic.
-Cuis-les toujours, puis mélange-les avec de l'ail.
-
-Frozen ones are sweet all year.
-Surgelés, ils sont sucrés toute l'année.
-
-One minute in the wok is enough.
-Une minute au wok suffit.
-
-Young ones taste best with mint and lemon.
-Les jeunes sont meilleures avec menthe et citron.
-
-Fry hot and dry to keep it crisp.
-Poêle-le très chaud et sec pour qu'il reste croquant.
-
-Cook briefly and eat them soon.
-Cuis-les brièvement et mange-les vite.
-
-Cook the stalks with sugar. Never eat the leaves.
-Cuis les tiges avec du sucre. Ne mange jamais les feuilles.
-
-Peel, slice and eat raw with salt.
-Épluche-le, tranche-le et mange-le cru avec du sel.
-
-Fry ripe black ones until caramel brown.
-Fais frire les bien mûres, noires, jusqu'à un brun caramel.
-
-Pick with gloves. Heat takes the sting away.
-Cueille-la avec des gants. La chaleur enlève le piquant.
-
-Juicy and a little sour, raw in salads.
-Juteux et un peu acide, cru en salade.
-
-Mild winter leaves that love beetroot.
-Des feuilles d'hiver douces qui adorent la betterave.
-
-Stir raw through hot mashed potato.
-Mélange-la crue à une purée de pommes de terre chaude.
-
-Peel under water, then cook soft and nutty.
-Épluche-les sous l'eau, puis cuis-les, tendres au goût de noisette.
-
-Fry in a hot pan without salt until brown.
-Poêle-le à feu vif sans sel jusqu'à ce qu'il brunisse.
-
-Tear into strips and press while frying.
-Déchire-le en lanières et presse-le pendant la cuisson.
-
-Dried ones make a deep stock. Cook them well.
-Séchés, ils font un bouillon profond. Cuis-les bien.
-
-Slice the stem like scallops and sear.
-Tranche le pied comme des noix de Saint-Jacques et saisis-le.
-
-A few dried ones perfume a whole risotto.
-Quelques-uns, séchés, parfument tout un risotto.
-
-Brush clean and fry with shallot and thyme.
-Brosse-les et poêle-les avec échalote et thym.
-
-Add to hot soup and cook through.
-Ajoute-les à la soupe chaude et cuis-les bien.
-
-Toast briefly and crumble over rice.
-Toaste-la brièvement et émiette-la sur du riz.
-
-Soak and add to miso soup or cucumber.
-Fais-la tremper et ajoute-la à une soupe miso ou au concombre.
-
-For stock, small pieces only. It holds a lot of iodine.
-Pour le bouillon, de petits morceaux seulement. Elle contient beaucoup d'iode.
-
-Salty and crunchy. One minute in the pan.
-Salée et croquante. Une minute à la poêle.
-
-Bake with cinnamon, or slice into red cabbage.
-Au four avec de la cannelle, ou tranchée dans le chou rouge.
-
-Poach in spiced juice until it glows.
-Poche-la dans un jus épicé jusqu'à ce qu'elle brille.
-
-Freeze ripe ones and blend into ice cream.
-Congèle les bien mûres et mixe-les en glace.
-
-Grate the zest first, then peel.
-Râpe d'abord le zeste, puis épluche.
-
-When a dish tastes flat, this is often missing.
-Quand un plat est fade, c'est souvent ce qui manque.
-
-Squeeze over curry, corn and mango.
-Presse-le sur curry, maïs et mangue.
-
-Good with avocado. Ask a pharmacist if you take medicine.
-Bon avec de l'avocat. Si tu prends des médicaments, demande à la pharmacie.
-
-Room temperature brings out the taste.
-À température ambiante, le goût ressort.
-
-Don't wash until just before eating.
-Ne les lave que juste avant de les manger.
-
-Warm in a pan until they burst.
-Chauffe-les à la poêle jusqu'à ce qu'elles éclatent.
-
-Free along many paths in late summer.
-Gratuites au bord de beaucoup de chemins en fin d'été.
-
-Tart and bright on porridge or salad.
-Acidulée et vive sur du porridge ou une salade.
-
-Cook with sugar for crumble.
-Cuis-la avec du sucre pour un crumble.
-
-Only eat them cooked, as syrup or jam.
-Ne les mange que cuites, en sirop ou en confiture.
-
-Stone them over a bowl to catch the juice.
-Dénoyaute-les au-dessus d'un bol pour garder le jus.
-
-Roast halves with star anise.
-Rôtis les moitiés avec de l'anis étoilé.
-
-Grill the halves until they caramelise.
-Grille les moitiés jusqu'à ce qu'elles caramélisent.
-
-Dried ones sweeten a stew.
-Séchés, ils adoucissent un ragoût.
-
-Roast with rosemary for a surprise.
-Rôtis-le avec du romarin, pour la surprise.
-
-Tear open and eat with walnuts.
-Ouvre-la et mange-la avec des noix.
-
-Fill with peanut butter: instant sweet.
-Garnis-la de beurre de cacahuète : douceur immédiate.
-
-Soak in warm tea before baking.
-Fais-les tremper dans du thé chaud avant la cuisson.
-
-Cook with orange until they pop.
-Cuis-les avec de l'orange jusqu'à ce qu'elles éclatent.
-
-Cut into cubes with chilli and lime.
-Coupe-la en dés avec piment et citron vert.
-
-Grill slices until striped and sweet.
-Grille des tranches jusqu'à ce qu'elles soient rayées et sucrées.
-
-Green for salad, orange for breakfast.
-Verte en salade, orange au petit déjeuner.
-
-Cut in half and spoon it out.
-Coupe-le en deux et mange-le à la cuillère.
-
-Break it under water, then the seeds sink.
-Ouvre-la sous l'eau, les graines tombent au fond.
-
-Ripen next to a banana.
-Fais-le mûrir à côté d'une banane.
-
-Cold with mint, salt and lime.
-Froide avec menthe, sel et citron vert.
-
-Smell the end: sweet means ripe.
-Sens le bout : une odeur sucrée, il est mûr.
-
-Toast flakes for curry and cake.
-Toaste les copeaux pour curry et gâteau.
-
-Young, from a tin, it pulls apart in strands.
-Jeune, en conserve, il s'effiloche.
-
-Hard and sour raw, pink and fragrant when cooked.
-Dur et acide cru, rose et parfumé une fois cuit.
-
-Eat soft like jam, or firm if it is a sharon.
-Mange-le mou comme une confiture, ou ferme si c'est un sharon.
-
-Wrinkled skin means it is ready.
-La peau ridée veut dire qu'il est prêt.
-
-Crush to remove the stone in a second.
-Écrase-la pour retirer le noyau en une seconde.
-
-Small sweet surprise in couscous.
-Petite surprise sucrée dans le couscous.
-
-Roast dry until crunchy, or blend into hummus.
-Rôtis-les à sec jusqu'à ce qu'ils croquent, ou mixe-les en houmous.
-
-Cook soft in 15 minutes, no soaking.
-Tendres en 15 minutes, sans trempage.
-
-Fry dark as mince for sauce.
-Fais-les bien brunir comme un haché pour la sauce.
-
-Keep their shape, so good for salad.
-Elles gardent leur forme, idéales en salade.
-
-Shiny little pearls for warm salads.
-Petites perles brillantes pour salades tièdes.
-
-Blend for a creamy soup without cream.
-Mixe-les pour une soupe crémeuse sans crème.
-
-With cumin and lime in tacos.
-Avec cumin et citron vert dans des tacos.
-
-Dried: soak, throw the water away, then boil hard for 10 minutes before simmering.
-Secs : fais tremper, jette l'eau, puis fais bouillir à gros bouillons 10 minutes avant de laisser mijoter.
-
-Mash and fry for burritos.
-Écrase-les et poêle-les pour des burritos.
-
-Big and soft. Bake in tomato sauce.
-Gros et tendres. Au four dans une sauce tomate.
-
-Cook with rice, ginger and turmeric.
-Cuis-les avec riz, gingembre et curcuma.
-
-Quick to cook, good with greens.
-Vite cuits, bons avec des légumes verts.
-
-For thick winter soup that sticks to the spoon.
-Pour une soupe d'hiver épaisse qui colle à la cuillère.
-
-Boil, salt and pop from the pod.
-Fais bouillir, sale et fais-les sauter de la cosse.
-
-Buy them ready to eat. Lupin can cause allergies.
-Achète-les prêts à manger. Le lupin peut provoquer des allergies.
-
-Press, tear, fry and only then add sauce.
-Presse, déchire, poêle, et seulement après ajoute la sauce.
-
-Blend into sauce, mousse or cheesecake.
-Mixe-le en sauce, mousse ou cheesecake.
-
-Straight from the packet, also in sandwiches.
-Directement du paquet, aussi en sandwich.
-
-Steam first, then marinate and fry crisp.
-D'abord à la vapeur, puis mariné et poêlé croustillant.
-
-Chewy, for stews and kebab. It is wheat.
-Ferme sous la dent, pour ragoûts et kebab. C'est du blé.
-
-Soak in stock, squeeze, and fry hard.
-Fais tremper dans du bouillon, presse, et poêle à feu vif.
-
-Soak in strong stock before the stew.
-Fais-les tremper dans un bouillon corsé avant le ragoût.
-
-Fry, bake or crumble over salad.
-Frits, au four ou émiettés sur une salade.
-
-Spread, dip, or thin it into a dressing.
-À tartiner, à tremper, ou allongé en vinaigrette.
-
-Rinse first. Cool leftovers within an hour.
-Rince-le d'abord. Refroidis les restes en moins d'une heure.
-
-Takes longer and tastes nutty.
-Plus long à cuire, au goût de noisette.
-
-Let it rest five minutes under the lid.
-Laisse-le reposer cinq minutes sous le couvercle.
-
-Season warm with rice vinegar and sugar.
-Assaisonne-le tiède avec vinaigre de riz et sucre.
-
-Add hot stock a ladle at a time.
-Ajoute le bouillon chaud louche après louche.
-
-Toast in a dry pan before making porridge.
-Toaste-les à sec avant de faire un porridge.
-
-Makes a creamy risotto from the north.
-Donne un risotto crémeux venu du nord.
-
-Only needs hot water and ten minutes.
-N'a besoin que d'eau chaude et de dix minutes.
-
-Ready in five minutes under a lid.
-Prêt en cinq minutes sous un couvercle.
-
-Rinse well, or it tastes bitter.
-Rince-le bien, sinon il est amer.
-
-Without gluten, good for pancakes.
-Sans gluten, bon pour des crêpes.
-
-Fluffy like couscous, or soft like porridge.
-Léger comme du couscous, ou doux comme un porridge.
-
-A wheat with a nutty bite.
-Un blé au goût de noisette.
-
-Let it set, slice and fry crisp.
-Laisse-la prendre, tranche-la et poêle-la croustillante.
-
-Finish the last minute in the sauce.
-Finis la dernière minute dans la sauce.
-
-Made for thick sauce and oven dishes.
-Faites pour une sauce épaisse et les gratins.
-
-Fry straight from the packet until crisp.
-Poêle-les directement du paquet jusqu'à ce qu'ils croustillent.
-
-Thick and bouncy, in soup or stir-fry.
-Épaisses et élastiques, en soupe ou au wok.
-
-Buckwheat noodles, also good cold.
-Nouilles de sarrasin, bonnes froides aussi.
-
-Soak in hot water instead of boiling.
-Fais-les tremper dans l'eau chaude au lieu de les bouillir.
-
-Old bread is an ingredient, not waste.
-Le pain rassis est un ingrédient, pas un déchet.
-
-Warm it over a flame and fold.
-Réchauffe-le sur une flamme et plie-le.
-
-Warm in a dry pan so it bends.
-Réchauffe-la dans une poêle sèche pour qu'elle se plie.
-
-Dip briefly in water, fill and roll.
-Trempe-la brièvement dans l'eau, garnis et roule.
-
-Many brands use oil, so check the packet.
-Beaucoup de marques utilisent de l'huile, vérifie l'emballage.
-
-With hummus and something pickled.
-Avec du houmous et quelque chose de mariné.
-
-Don't eat it raw, also not in dough.
-Ne la mange pas crue, même dans une pâte.
-
-Stir into cold water first, then into hot sauce.
-D'abord dans de l'eau froide, puis dans la sauce chaude.
-
-For omelettes, batter and pancakes. Cook it through.
-Pour omelettes, pâte à frire et crêpes. Cuis-la bien.
-
-Likes it lukewarm. Hot water kills it.
-Elle aime le tiède. L'eau chaude la tue.
-
-Bake the batter soon after mixing.
-Enfourne la pâte vite après le mélange.
-
-With yeast flakes and smoked paprika.
-Avec levure maltée et paprika fumé.
-
-Toast lightly and keep in the fridge.
-Toaste-la légèrement et garde-la au frigo.
-
-Chop and toast for crunch on anything.
-Hachée et toastée, du croquant sur tout.
-
-Soak and blend into silky cream.
-Fais-la tremper et mixe-la en crème soyeuse.
-
-Rub off the skins in a towel after roasting.
-Frotte les peaux dans un torchon après le four.
-
-Crush over noodles, curry and salad.
-Écrase-la sur nouilles, curry et salade.
-
-Green and lovely on orange things.
-Verte et superbe sur les choses orange.
-
-Made for maple syrup and pumpkin.
-Faite pour le sirop d'érable et le potiron.
-
-Toast with your eyes on them, they burn fast.
-Toaste-les sans les quitter des yeux, ils brûlent vite.
-
-Cut a cross before roasting, or they burst.
-Entaille-les en croix avant de les rôtir, sinon elles éclatent.
-
-Toast until it smells and starts to jump.
-Toaste-le jusqu'à ce qu'il sente bon et commence à sauter.
-
-Cheap, and good in pesto instead of nuts.
-Pas chères, et bonnes dans un pesto à la place des noix.
-
-Toast with soy sauce for a snack.
-Toaste-les avec de la sauce soja pour grignoter.
-
-Grind it, whole seeds pass right through.
-Mouds-les, entières elles ne font que passer.
-
-Always let them swell in liquid first.
-Laisse-les toujours gonfler d'abord dans un liquide.
-
-Soft and nutty, straight on salad.
-Tendres, au goût de noisette, directement sur la salade.
-
-With lemon in cake or on noodles.
-Avec du citron dans un gâteau ou sur des nouilles.
-
-Tear and add at the end, never cook long.
-Déchire-le et ajoute-le à la fin, sans longue cuisson.
-
-Use the stems too, chopped small.
-Utilise aussi les tiges, hachées fin.
-
-Stems in the paste, leaves on top.
-Les tiges dans la pâte, les feuilles dessus.
-
-Fresh with peas, cucumber and watermelon.
-Fraîche avec petits pois, concombre et pastèque.
-
-For cucumber, potato and beetroot.
-Pour concombre, pomme de terre et betterave.
-
-Cut with scissors over soup and potatoes.
-Coupe-la aux ciseaux sur soupe et pommes de terre.
-
-Whole sprigs in stews, pull out later.
-Des brins entiers dans les ragoûts, à retirer après.
-
-Strong. One sprig with potatoes is enough.
-Fort. Un brin avec des pommes de terre suffit.
-
-Fry the leaves crisp in olive oil.
-Fais frire les feuilles dans l'huile d'olive jusqu'à ce qu'elles croustillent.
-
-One of the few that is great dried.
-L'une des rares qui est excellente séchée.
-
-One leaf in beans or stock. Take it out.
-Une feuille dans les haricots ou le bouillon. Retire-la après.
-
-Soft aniseed taste with mushrooms and mustard.
-Goût doux d'anis avec champignons et moutarde.
-
-Bruise and simmer in coconut soup.
-Écrase-la et laisse-la mijoter dans une soupe coco.
-
-Fry in hot oil until they crackle.
-Fais-les frire dans l'huile chaude jusqu'à ce qu'elles crépitent.
-
-For pesto. Only pick it if you are sure, some lookalikes are poisonous.
-Pour un pesto. Ne le cueille que si tu en es sûr, certaines plantes ressemblantes sont toxiques.
-
-Sweeter than oregano, good in potato soup.
-Plus douce que l'origan, bonne dans une soupe de pommes de terre.
-
-Only ones grown for eating, never from a florist.
-Seulement celles cultivées pour être mangées, jamais de chez le fleuriste.
-
-Grind fresh, that is half the difference.
-Mouds-le au moment, c'est la moitié de la différence.
-
-Warm the seeds in oil first.
-Chauffe d'abord les graines dans l'huile.
-
-Toast and crush. Tastes of orange.
-Toaste et écrase. Il a un goût d'orange.
-
-A pinch makes tofu golden. It stains.
-Une pincée rend le tofu doré. Il tache.
-
-Sweet or hot, in oil but never burnt.
-Doux ou fort, dans l'huile mais jamais brûlé.
-
-The quickest way to a barbecue taste.
-Le chemin le plus court vers le goût du barbecue.
-
-Also in tomato sauce and stews.
-Aussi dans la sauce tomate et les ragoûts.
-
-A little grating, never more.
-Un peu râpée, jamais plus.
-
-One or two is plenty.
-Un ou deux suffisent largement.
-
-Crush the pods for rice, coffee and buns.
-Écrase les gousses pour riz, café et brioches.
-
-One star perfumes a whole broth.
-Une étoile parfume tout un bouillon.
-
-Gives plant sausages their classic taste.
-Donne aux saucisses végétales leur goût classique.
-
-Pop in hot oil under a lid.
-Fais-les sauter dans l'huile chaude, sous un couvercle.
-
-The scent of curry. A little is enough.
-Le parfum du curry. Un peu suffit.
-
-Stir in at the very end.
-Ajoute-le tout à la fin.
-
-Fry briefly in oil to wake it up.
-Fais-le revenir brièvement dans l'huile pour le réveiller.
-
-Soak a few threads in warm water.
-Fais tremper quelques filaments dans de l'eau tiède.
-
-Sour red dust for salad and flatbread.
-Poudre rouge acidulée pour salade et pain plat.
-
-Mix with olive oil and spread on bread.
-Mélange-le à de l'huile d'olive et étale-le sur du pain.
-
-It tingles. Toast and grind.
-Il picote. Toaste et mouds-le.
-
-Tastes of egg. Add after cooking.
-Il a un goût d'œuf. Ajoute-le après la cuisson.
-
-Scrape the pod, keep it in sugar.
-Gratte la gousse et garde-la dans du sucre.
-
-For cabbage, rye bread and potatoes.
-Pour chou, pain de seigle et pommes de terre.
-
-Like clove, cinnamon and pepper in one.
-Comme girofle, cannelle et poivre en un.
-
-Scrape the skin off with a spoon.
-Gratte la peau avec une cuillère.
-
-Grate fresh over beetroot. Open a window.
-Râpe-le frais sur de la betterave. Ouvre une fenêtre.
-
-A dot in soy sauce wakes everyone up.
-Une pointe dans la sauce soja réveille tout le monde.
-
-A good one goes on last, raw.
-Une bonne s'ajoute à la fin, crue.
-
-For taste, not for frying. A few drops.
-Pour le goût, pas pour frire. Quelques gouttes.
-
-Also deepens tomato sauce and gravy.
-Donne aussi de la profondeur aux sauces tomate et brunes.
-
-Soy sauce that is often without wheat. Check.
-Une sauce soja souvent sans blé. Vérifie.
-
-Stir in off the heat.
-Ajoute-le hors du feu.
-
-Whisk with lemon and water until pale.
-Fouette-le avec citron et eau jusqu'à ce qu'il pâlisse.
-
-Hot water turns it into sauce.
-L'eau chaude le transforme en sauce.
-
-Cheesy taste for pasta and popcorn.
-Un goût de fromage pour pâtes et pop-corn.
-
-Fry it dark before adding liquid.
-Fais-le brunir avant d'ajouter du liquide.
-
-Always one tin in the cupboard.
-Toujours une boîte au placard.
-
-Blend into pesto or slice over pasta.
-Mixe-la en pesto ou tranche-la sur des pâtes.
-
-Shake the tin. The thick part whips.
-Secoue la boîte. La partie épaisse se fouette.
-
-A splash at the end wakes up stews.
-Un trait à la fin réveille les ragoûts.
-
-Reduce to a syrup for tomatoes and figs.
-Réduis-le en sirop pour tomates et figues.
-
-Mild, for cucumber and sushi.
-Doux, pour concombre et sushi.
-
-Binds a dressing and lifts creamy sauce.
-Lie une vinaigrette et relève une sauce crémeuse.
-
-Fry until they open like flowers.
-Fais-les frire jusqu'à ce qu'elles s'ouvrent comme des fleurs.
-
-Raw on a sandwich, or warm with apple.
-Crue dans un sandwich, ou tiède avec de la pomme.
-
-Often made with fish sauce, so ask or check.
-Souvent fait avec de la sauce de poisson, demande ou vérifie.
-
-Chop into potato salad and burgers.
-Coupe-le dans la salade de pommes de terre et les burgers.
-
-Hot and smoky, stirred into soup.
-Forte et fumée, mélangée dans la soupe.
-
-Some hold shrimp paste. Read the jar.
-Certains contiennent de la pâte de crevettes. Lis le pot.
-
-Stir into vegan mayonnaise.
-Mélange-la à de la mayonnaise végane.
-
-Many hold cheese. Homemade takes five minutes.
-Beaucoup contiennent du fromage. Fait maison, cinq minutes.
-
-Sweet and dark on mushrooms.
-Sucrée et sombre sur des champignons.
-
-Sour and fruity in curry and noodles.
-Acide et fruité dans curry et nouilles.
-
-Two drops, not three.
-Deux gouttes, pas trois.
-
-Save clean peels in the freezer for it.
-Garde des épluchures propres au congélateur pour en faire.
-
-Mix with chilli, garlic or mustard.
-Mélange-la avec piment, ail ou moutarde.
-
-Unsweetened for sauces, with garlic and lemon.
-Sans sucre pour les sauces, avec ail et citron.
-
-Warm gently, don't let it boil hard.
-Réchauffe-la doucement, sans gros bouillons.
-
-Creamy in coffee, porridge and sauce.
-Crémeuse dans café, porridge et sauce.
-
-Best for baking, with a spoon of vinegar.
-La meilleure en pâtisserie, avec une cuillère de vinaigre.
-
-Neutral, for frying and mayonnaise.
-Neutre, pour la poêle et la mayonnaise.
-
-Hard when cold, handy in no-bake sweets.
-Dure à froid, pratique pour les douceurs sans cuisson.
-
-Chop tomato, onion, chilli and lime.
-Hache tomate, oignon, piment et citron vert.
-
-A square in chilli makes it deep.
-Un carré dans un chili lui donne de la profondeur.
-
-Bloom in hot water before baking.
-Délaye-le dans de l'eau chaude avant la cuisson.
-
-Glaze carrots, tofu and nuts.
-Glace carottes, tofu et noix.
-
-Dissolves in cold drinks.
-Se dissout dans les boissons froides.
-
-Lovely with tahini on bread.
-Délicieux avec du tahini sur du pain.
-
-Tastes of caramel in cookies.
-Un goût de caramel dans les cookies.
-
-Often vegan, but read the label.
-Souvent végane, mais lis l'étiquette.
-
-Replaces an egg in cake.
-Remplace un œuf dans un gâteau.
-
-A spoon in dressing or porridge.
-Une cuillère dans une vinaigrette ou un porridge.
-
-Boil briefly, it sets when it cools.
-Fais-le bouillir brièvement, il prend en refroidissant.
-
-One good one does almost everything. A sharp knife slips less than a blunt one.
-Un bon fait presque tout. Un couteau aiguisé glisse moins qu'un couteau émoussé.
-
-For small things: garlic, strawberries, potato eyes.
-Pour les petites choses : ail, fraises, yeux de pomme de terre.
-
-Also great for tomatoes and big pumpkins. Saw, don't press.
-Aussi très bien pour tomates et gros potirons. Scie, n'appuie pas.
-
-Put a damp cloth under it, then it stays still.
-Mets un linge humide dessous, elle ne bouge plus.
-
-Makes ribbons of carrot and courgette too.
-Fait aussi des rubans de carotte et de courgette.
-
-Stop before the last bit, your fingers are close.
-Arrête avant le dernier bout, tes doigts sont tout près.
-
-For lemon zest, ginger, nutmeg and garlic.
-Pour zeste de citron, gingembre, muscade et ail.
-
-Cut herbs, pizza and dried mushrooms straight into the pan.
-Coupe herbes, pizza et champignons séchés directement dans la poêle.
-
-A few minutes each month keeps a knife good for years.
-Quelques minutes par mois gardent un couteau bon pendant des années.
-
-Heat the pan first, then the oil, then the food.
-Chauffe d'abord la poêle, puis l'huile, puis les aliments.
-
-Dry it well and rub in a drop of oil. It gets better with age.
-Sèche-la bien et frotte-la d'une goutte d'huile. Elle se bonifie avec l'âge.
-
-For porridge, sauce and one portion of rice.
-Pour porridge, sauce et une portion de riz.
-
-Cook double and invite someone, or freeze half.
-Cuisine double et invite quelqu'un, ou congèle la moitié.
-
-Very hot, small amounts, keep it moving.
-Très chaud, petites quantités, et remue sans cesse.
-
-Starts on the stove and finishes slowly in the oven.
-Commence sur le feu et finit lentement au four.
-
-Fits in a pan with a little water. Good for dumplings and broccoli.
-Tient dans une casserole avec un peu d'eau. Bon pour raviolis et brocoli.
-
-Beans in a fraction of the time. Let the pressure out before you open it, as its manual says.
-Des légumes secs en une fraction du temps. Laisse sortir la pression avant d'ouvrir, comme l'indique son mode d'emploi.
-
-Also cooks lentils, barley and porridge while you do something else.
-Cuit aussi lentilles, orge et porridge pendant que tu fais autre chose.
-
-Give vegetables room. Crowded ones steam and stay soft.
-Laisse de la place aux légumes. Serrés, ils cuisent à la vapeur et restent mous.
-
-For lasagne and crumble. Put it on something heatproof when it comes out.
-Pour lasagnes et crumble. À la sortie du four, pose-le sur quelque chose qui résiste à la chaleur.
-
-Boil water in it for pasta. It is quicker than a cold pan.
-Fais-y bouillir l'eau des pâtes. C'est plus rapide qu'une casserole froide.
-
-Soup in the pan, mayonnaise in a tall cup. Unplug it before you clean it.
-Soupe dans la casserole, mayonnaise dans un verre haut. Débranche-le avant de le nettoyer.
-
-Leave the lid ajar with a cloth over it when the soup is hot, or it bursts out.
-Quand la soupe est chaude, laisse le couvercle entrouvert avec un linge dessus, sinon elle jaillit.
-
-Hummus, pesto, burgers and grated carrot in seconds.
-Houmous, pesto, burgers et carottes râpées en quelques secondes.
-
-For smooth sauce and pancakes. A fork works too.
-Pour sauce lisse et crêpes. Une fourchette marche aussi.
-
-Crush toasted spices in it. The smell is half the fun.
-Écrases-y des épices toastées. L'odeur est la moitié du plaisir.
-
-Also for beans in burgers and avocado on bread.
-Aussi pour les haricots des burgers et l'avocat sur du pain.
-
-Kind to your pans and to your ears.
-Douce pour tes poêles et tes oreilles.
-
-Gets the last spoon of batter out of the bowl.
-Récupère la dernière cuillerée de pâte du bol.
-
-A clean bottle does the same job.
-Une bouteille propre fait le même travail.
-
-The easiest way to make bread and cake work twice.
-Le moyen le plus simple de réussir pain et gâteau deux fois.
-
-Put it on the table and look at eye height.
-Pose-le sur la table et regarde à hauteur des yeux.
-
-A tablespoon is 15 ml, a teaspoon 5 ml.
-Une cuillère à soupe fait 15 ml, une cuillère à café 5 ml.
-
-Rinse lentils and rice in it, or sift flour.
-Rinces-y lentilles et riz, ou tamise la farine.
-
-Set it in the sink and pour away from you. Steam burns.
-Pose-la dans l'évier et verse en t'éloignant de toi. La vapeur brûle.
-
-Dry leaves hold dressing better.
-Les feuilles sèches retiennent mieux la vinaigrette.
-
-Handy, but two plates and a heavy book do it too.
-Pratique, mais deux assiettes et un livre lourd font aussi l'affaire.
-
-For oat drink. A clean thin cloth works as well.
-Pour la boisson à l'avoine. Un linge fin et propre marche aussi.
-
-For rice, sprouts of ideas and shaken dressing. Leave room at the top if you freeze it.
-Pour riz, restes, idées et vinaigrettes secouées. Laisse de la place en haut si tu le congèles.
-
-Dries tofu, covers dough and holds hot things. Only when it is dry.
-Sèche le tofu, couvre la pâte et tient les choses chaudes. Seulement quand il est sec.
-
-Hang them where you see them.
-Accroche-les là où tu les vois.
-
-Peppers and tomato, baked soft. Tofu takes the place of the cheese.
-Poivrons et tomate, fondants au four. Le tofu prend la place du fromage.
-
-Cabbage or vine leaves filled with beans, lentils and grains.
-Feuilles de chou ou de vigne farcies de haricots, lentilles et céréales.
-
-Potato goulash with lots of paprika. Ask for no sausage.
-Goulasch de pommes de terre avec beaucoup de paprika. Demande sans saucisse.
-
-Thin bread folded around fresh herbs. Ask for oil instead of butter.
-Pain fin plié autour d'herbes fraîches. Demande de l'huile à la place du beurre.
-
-Chicory with poached pear, bitter and sweet.
-Endive et poire pochée, amer et sucré.
-
-Thick pepper and tomato relish for bread.
-Relish épais de poivron et tomate pour le pain.
-
-Grated potato, fried in one big golden cake. Ask for oil instead of butter.
-Pommes de terre râpées, poêlées en une grande galette dorée. Demande de l'huile à la place du beurre.
-
-Black-eyed beans and chard with lemon.
-Haricots à œil noir et blettes au citron.
-
-Barley baked with dried mushrooms, garlic and marjoram.
-Orge au four avec champignons séchés, ail et marjolaine.
-
-Potato cakes with apple sauce. Ask if there is egg in them.
-Galettes de pommes de terre et compote de pommes. Demande s'il y a de l'œuf.
-
-Lentil stew with a splash of vinegar.
-Ragoût de lentilles avec un trait de vinaigre.
-
-Seven fresh herbs in a cold sauce. With plant yoghurt instead of cream.
-Sept herbes fraîches dans une sauce froide. Avec du yaourt végétal à la place de la crème.
-
-Finger-shaped potato noodles fried with sauerkraut. Ask about egg.
-Nouilles de pomme de terre en forme de doigt, poêlées avec de la choucroute. Demande pour l'œuf.
-
-Mash with fried onions. Use smoked tofu for the bacon.
-Purée aux oignons frits. Du tofu fumé à la place du lard.
-
-Creamy kale for Christmas, easy with oat cream.
-Chou kale crémeux de Noël, facile avec de la crème d'avoine.
-
-Thick red berry pudding. With oat cream on top.
-Dessert épais aux fruits rouges. Avec de la crème d'avoine dessus.
-
-Potato and barley porridge with fried onion. Leave out the bacon.
-Bouillie de pommes de terre et d'orge aux oignons frits. Sans le lard.
-
-Cold tomato soup you can drink from a glass.
-Soupe froide de tomate qui se boit au verre.
-
-Toast rubbed with garlic and ripe tomato.
-Pain grillé frotté d'ail et de tomate mûre.
-
-Fried potatoes with a spicy red sauce.
-Pommes de terre frites avec une sauce rouge épicée.
-
-Pepper and aubergine, blackened and peeled.
-Poivron et aubergine, noircis et pelés.
-
-Spinach and chickpeas with cumin and paprika.
-Épinards et pois chiches au cumin et paprika.
-
-Cold white soup of almonds, bread and garlic.
-Soupe blanche froide d'amandes, pain et ail.
-
-Courgette, pepper and tomato, cooked down until sweet.
-Courgette, poivron et tomate, mijotés jusqu'à être doux.
-
-Small green peppers from a hot pan with salt. Some are spicy.
-Petits piments verts à la poêle, avec du sel. Certains piquent.
-
-Small potatoes boiled in salty water, with red or green sauce.
-Petites pommes de terre cuites à l'eau très salée, sauce rouge ou verte.
-
-Charred spring onions dipped in nut and pepper sauce.
-Oignons nouveaux grillés trempés dans une sauce aux noix et poivron.
-
-Rye pastry with rice. Make it with oat drink.
-Pâte de seigle garnie de riz. Fais-la avec de la boisson à l'avoine.
-
-Summer vegetables, each cooked with patience.
-Légumes d'été, chacun cuit avec patience.
-
-Chickpea pancake from the market in Nice.
-Galette de pois chiches du marché de Nice.
-
-Vegetable soup with basil sauce. Ask for no cheese.
-Soupe de légumes à la sauce au basilic. Demande sans fromage.
-
-Warm green lentils with mustard dressing.
-Lentilles vertes tièdes, vinaigrette à la moutarde.
-
-Olives, capers and garlic on bread. Ask for it without anchovy.
-Olives, câpres et ail sur du pain. Demande sans anchois.
-
-Mushrooms in lemon, coriander seed and olive oil, served cold.
-Champignons au citron, graines de coriandre et huile d'olive, servis froids.
-
-Five minutes, one pan, great comfort.
-Cinq minutes, une poêle, un grand réconfort.
-
-Roast roots under a crunchy oat top.
-Racines rôties sous un crumble d'avoine croquant.
-
-Balls of spinach or beetroot with walnut.
-Boulettes d'épinards ou de betterave aux noix.
-
-Warm beans with coriander and walnut.
-Haricots tièdes à la coriandre et aux noix.
-
-Bean soup with tomato and plenty of olive oil.
-Soupe de haricots à la tomate et beaucoup d'huile d'olive.
-
-Giant beans baked in tomato sauce.
-Haricots géants au four dans une sauce tomate.
-
-Vine leaves filled with rice, dill and mint.
-Feuilles de vigne farcies de riz, aneth et menthe.
-
-Potato, courgette and tomato, slowly roasted.
-Pomme de terre, courgette et tomate, rôties lentement.
-
-Creamy yellow split peas with raw onion.
-Pois cassés jaunes crémeux avec oignon cru.
-
-Rice with a lot of spinach, dill and lemon.
-Riz avec beaucoup d'épinards, aneth et citron.
-
-Boiled wild greens with olive oil and lemon.
-Herbes sauvages bouillies, huile d'olive et citron.
-
-Tomatoes and peppers filled with rice and herbs.
-Tomates et poivrons farcis de riz et d'herbes.
-
-Thick garlic dip of potato or bread.
-Sauce épaisse à l'ail, à base de pomme de terre ou de pain.
-
-Chard with potato, garlic and olive oil.
-Blettes aux pommes de terre, ail et huile d'olive.
-
-Peppers, tomato and paprika, eaten with bread.
-Poivrons, tomate et paprika, avec du pain.
-
-Mash with cabbage and spring onion, with plant butter.
-Purée au chou et oignon nouveau, avec du beurre végétal.
-
-Dark, sweet rye bread, baked very slowly. Some recipes use milk.
-Pain de seigle sombre et doux, cuit très lentement. Certaines recettes contiennent du lait.
-
-Pasta and chickpeas in a thick rosemary broth.
-Pâtes et pois chiches dans un bouillon épais au romarin.
-
-Old bread that drinks up tomato, onion and basil.
-Du pain rassis qui boit tomate, oignon et basilic.
-
-Sweet and sour aubergine with capers and olives.
-Aubergine aigre-douce aux câpres et olives.
-
-Thin chickpea pancake from a very hot oven.
-Fine galette de pois chiches d'un four très chaud.
-
-Spaghetti with garlic, oil and chilli at midnight.
-Spaghettis à l'ail, huile et piment à minuit.
-
-Tomato, garlic and oregano. It never had cheese.
-Tomate, ail et origan. Elle n'a jamais eu de fromage.
-
-Kale, beans and bread, cooked again the next day.
-Chou kale, haricots et pain, recuits le lendemain.
-
-Pasta with fried aubergine, tomato and basil. Leave the ricotta off.
-Pâtes à l'aubergine frite, tomate et basilic. Sans la ricotta.
-
-Peppers stewed slowly with onion and tomato.
-Poivrons mijotés doucement avec oignon et tomate.
-
-Smooth broad bean mash with bitter greens, from Puglia.
-Purée lisse de fèves et légumes verts amers, des Pouilles.
-
-Flat bread full of olive oil, with rosemary or tomato.
-Pain plat gorgé d'huile d'olive, au romarin ou à la tomate.
-
-Fried chickpea slices in a bun, from Palermo.
-Tranches de pois chiches frites dans un petit pain, de Palerme.
-
-Pasta and beans, somewhere between soup and stew.
-Pâtes et haricots, entre soupe et ragoût.
-
-Crisp potato pancakes, best with mushroom sauce. Ask about egg.
-Galettes de pommes de terre croustillantes, meilleures avec une sauce aux champignons. Demande pour l'œuf.
-
-Large grey peas with fried onion. Ask for it without bacon.
-Gros pois gris aux oignons frits. Demande sans lard.
-
-Beans baked in a clay dish with paprika.
-Haricots au four dans un plat en terre, au paprika.
-
-Maltese cousin of caponata, with capers and tomato.
-Cousine maltaise de la caponata, aux câpres et tomate.
-
-Thick pea soup. With smoked tofu it stands up too.
-Soupe épaisse aux pois. Avec du tofu fumé, elle tient aussi debout.
-
-Mash of carrot, onion and potato.
-Purée de carotte, oignon et pomme de terre.
-
-Potato and apple mashed together, sweet and salty.
-Pomme de terre et pomme en purée, sucré et salé.
-
-Brown beans with apple, onion and syrup.
-Haricots bruns avec pomme, oignon et sirop.
-
-Soft thin potato flatbread. Ask about butter and milk.
-Fin pain plat de pomme de terre, tendre. Demande pour le beurre et le lait.
-
-Dumplings with sauerkraut and mushrooms. Ask about butter and egg.
-Raviolis à la choucroute et aux champignons. Demande pour le beurre et l'œuf.
-
-Clear beetroot soup, drunk from a mug at Christmas.
-Bouillon clair de betterave, bu dans une tasse à Noël.
-
-Green beans in crispy batter. Check for egg.
-Haricots verts en beignets croustillants. Vérifie s'il y a de l'œuf.
-
-Potato soup with thin kale. Ask for it without sausage.
-Soupe de pommes de terre au chou finement coupé. Demande sans saucisse.
-
-Loose, juicy rice with tomato and garlic.
-Riz souple et juteux à la tomate et à l'ail.
-
-Old bread fried with garlic, greens and beans.
-Pain rassis poêlé avec ail, légumes verts et haricots.
-
-Autumn spread of roast aubergine and pepper.
-Tartinade d'automne à l'aubergine et au poivron rôtis.
-
-White beans baked with a mountain of onions and paprika.
-Haricots blancs au four avec une montagne d'oignons et du paprika.
-
-Yellow pea soup for Thursdays. Ask for no pork.
-Soupe aux pois jaunes du jeudi. Demande sans porc.
-
-Sour soup of beans, potato and sauerkraut. Ask for it without meat.
-Soupe acide aux haricots, pommes de terre et choucroute. Demande sans viande.
-
-Red lentil soup with lemon. Some use butter.
-Soupe de lentilles corail au citron. Certaines contiennent du beurre.
-
-Spicy bulgur in lettuce, without meat in most shops now.
-Boulgour épicé dans une feuille de laitue, sans viande dans la plupart des boutiques aujourd'hui.
-
-Aubergine filled with onion and tomato, in olive oil.
-Aubergine farcie d'oignon et de tomate, à l'huile d'olive.
-
-Red bulgur salad with pomegranate syrup.
-Salade rouge de boulgour au sirop de grenade.
-
-Green beans, soft and cool, in olive oil.
-Haricots verts, tendres et frais, à l'huile d'olive.
-
-Red lentil and bulgur soup with mint and red pepper.
-Soupe de lentilles corail et boulgour à la menthe et au poivron rouge.
-
-Beans in olive oil with tomato and carrot, eaten cold.
-Haricots à l'huile d'olive avec tomate et carotte, servis froids.
-
-Vine leaves rolled around rice, currants and pine nuts.
-Feuilles de vigne roulées autour de riz, raisins de Corinthe et pignons.
-
-Beetroot soup that often comes without meat in Lent.
-Soupe de betterave souvent servie sans viande pendant le carême.
-
-Steamed couscous with vegetables and chickpeas.
-Couscous à la vapeur, légumes et pois chiches.
-
-Rice, lentils, pasta, chickpeas and crispy onion.
-Riz, lentilles, pâtes, pois chiches et oignons croustillants.
-
-Slow-cooked broad beans with cumin and lemon.
-Fèves mijotées au cumin et citron.
-
-Falafel of broad beans, green inside.
-Falafel de fèves, vert à l'intérieur.
-
-Fried aubergine and pepper in tomato with garlic.
-Aubergine et poivron frits dans la tomate à l'ail.
-
-Pita with fried aubergine. Ask for it without egg.
-Pita à l'aubergine frite. Demande sans œuf.
-
-Bread soaked in a spiced chickpea broth.
-Pain imbibé d'un bouillon épicé de pois chiches.
-
-Rice with lentils, raisins and saffron.
-Riz aux lentilles, raisins secs et safran.
-
-Tiny cubes of cucumber and tomato with dried mint.
-Tout petits dés de concombre et tomate à la menthe séchée.
-
-Aubergine stew with split peas and dried lime.
-Ragoût d'aubergine aux pois cassés et citron vert séché.
-
-Tomatoes fried with garlic and chilli until they turn to jam.
-Tomates poêlées avec ail et piment jusqu'à devenir confites.
-
-A parsley salad with a little bulgur, not the reverse.
-Une salade de persil avec un peu de boulgour, pas l'inverse.
-
-Lentils and rice under dark fried onions.
-Lentilles et riz sous des oignons frits bien bruns.
-
-Smoky aubergine with tahini and lemon.
-Aubergine fumée au tahini et citron.
-
-Crunchy salad with fried flatbread and sumac.
-Salade croquante avec pain plat frit et sumac.
-
-Flatbread with thyme and sesame for breakfast.
-Pain plat au thym et sésame pour le petit déjeuner.
-
-Aubergine, chickpeas and tomato, eaten cold with bread.
-Aubergine, pois chiches et tomate, froids avec du pain.
-
-Green beans cooked soft in tomato and olive oil.
-Haricots verts fondants à la tomate et huile d'olive.
-
-Pasta cooked straight in a spicy tomato broth.
-Pâtes cuites directement dans un bouillon de tomate épicé.
-
-Tomato, lentils and chickpeas. Ask about meat stock.
-Tomate, lentilles et pois chiches. Demande pour le bouillon de viande.
-
-Soft aubergine and tomato, scooped with bread.
-Aubergine et tomate fondantes, à saucer avec du pain.
-
-Thick broad bean soup with olive oil.
-Soupe épaisse de fèves à l'huile d'olive.
-
-Roasted green peppers and tomato, cooked into a dip.
-Poivrons verts et tomate grillés, cuits en sauce à tremper.
-
-White beans in tomato with cumin and paprika.
-Haricots blancs à la tomate, cumin et paprika.
-
-Warm chickpeas, half whole, in tahini.
-Pois chiches tièdes, à moitié entiers, au tahini.
-
-Aubergine and lentils in sour pomegranate juice.
-Aubergine et lentilles au jus acide de grenade.
-
-Red dip of pepper, walnut and pomegranate.
-Tartinade rouge de poivron, noix et grenade.
-
-Lentils and pasta with tamarind, coriander and crisp onion.
-Lentilles et pâtes au tamarin, coriandre et oignons croustillants.
-
-Chickpea soup over old bread with harissa.
-Soupe de pois chiches sur pain rassis à la harissa.
-
-Grilled pepper and tomato salad, chopped by hand.
-Salade de poivron et tomate grillés, hachée à la main.
-
-Green chilli and coriander sauce for everything.
-Sauce au piment vert et à la coriandre, pour tout.
-
-Light, sour cassava grains with tomato and onion.
-Semoule de manioc légère et acidulée, tomate et oignon.
-
-Bean cake steamed in banana leaf.
-Gâteau de haricots à la vapeur en feuille de bananier.
-
-Red lentils in deep berbere spice.
-Lentilles corail au mélange d'épices berbéré.
-
-Silky stew of ground chickpeas.
-Ragoût soyeux de pois chiches moulus.
-
-Greens with garlic and ginger. Ask for oil, not butter.
-Légumes verts à l'ail et gingembre. Demande de l'huile, pas du beurre.
-
-One big flatbread with many small fasting dishes.
-Un grand pain plat avec beaucoup de petits plats de jeûne.
-
-Mild yellow split peas with turmeric.
-Pois cassés jaunes doux au curcuma.
-
-Green beans and carrots, fried slowly with onion.
-Haricots verts et carottes, revenus lentement avec de l'oignon.
-
-Cold lentil salad with mustard and lime.
-Salade froide de lentilles, moutarde et citron vert.
-
-Black-eyed beans in palm oil with fried plantain.
-Haricots à œil noir à l'huile de palme et banane plantain frite.
-
-Plantain cubes with ginger and chilli.
-Dés de banane plantain au gingembre et piment.
-
-Rice and beans, coloured by sorghum leaves.
-Riz et haricots, colorés par des feuilles de sorgho.
-
-Maize and beans from one pot.
-Maïs et haricots dans une seule casserole.
-
-Greens with onion and tomato, to stretch the week.
-Légumes verts à l'oignon et tomate, pour tenir la semaine.
-
-Mash of potato, peas and maize.
-Purée de pommes de terre, petits pois et maïs.
-
-Fresh tomato and spring onion relish with rice.
-Relish frais de tomate et cébette, avec du riz.
-
-Soft flatbread filled with ground split peas.
-Pain plat tendre farci de pois cassés moulus.
-
-Cassava leaves in coconut and peanut. Ask for it without prawns.
-Feuilles de manioc au coco et à la cacahuète. Demande sans crevettes.
-
-Red rice with tomato and pepper. Ask about the stock.
-Riz rouge à la tomate et au poivron. Demande pour le bouillon.
-
-Crispy fritters of black-eyed beans.
-Beignets croustillants de haricots à œil noir.
-
-Steamed bean pudding. Often with egg or fish, so ask.
-Pudding de haricots à la vapeur. Souvent avec œuf ou poisson, alors demande.
-
-Soft mashed beans with a dark, smoky pepper sauce.
-Haricots écrasés avec une sauce sombre et fumée au poivron.
-
-Cassava leaves stewed with peanut. Always cooked for a long time.
-Feuilles de manioc mijotées à la cacahuète. Toujours cuites longtemps.
-
-Aubergine and peanut butter dip.
-Tartinade d'aubergine et beurre de cacahuète.
-
-Peanut stew. Make it with sweet potato and cabbage.
-Ragoût à la cacahuète. Fais-le avec patate douce et chou.
-
-Beans in coconut milk.
-Haricots au lait de coco.
-
-Firm maize porridge you eat with your hands.
-Pâte ferme de maïs qui se mange avec les mains.
-
-Rolled chapati. Ask for beans and avocado, no egg.
-Chapati roulé. Demande haricots et avocat, sans œuf.
-
-Spicy relish of beans, carrot and pepper.
-Relish épicé de haricots, carotte et poivron.
-
-Broken maize and beans, cooked for hours.
-Maïs concassé et haricots, cuits pendant des heures.
-
-Leafy greens in ground peanut sauce.
-Légumes verts dans une sauce à la cacahuète moulue.
-
-Stiff maize porridge with greens, eaten by hand.
-Pâte de maïs ferme et légumes verts, mangée à la main.
-
-Flatbread filled with potato or leek, fried crisp.
-Pain plat farci de pomme de terre ou poireau, frit croustillant.
-
-Aubergine slices fried with turmeric.
-Tranches d'aubergine poêlées au curcuma.
-
-Aubergine in sharp mustard sauce.
-Aubergine dans une sauce relevée à la moutarde.
-
-Chickpeas in tangy tomato and spices.
-Pois chiches à la tomate acidulée et aux épices.
-
-Potato and cauliflower, golden with turmeric.
-Pomme de terre et chou-fleur, dorés au curcuma.
-
-Crisp rice and lentil pancake with potato. Ask for no ghee.
-Crêpe croustillante de riz et lentilles à la pomme de terre. Demande sans ghee.
-
-Steamed rice cakes in lentil soup.
-Gâteaux de riz à la vapeur dans une soupe de lentilles.
-
-Kidney beans in ginger and tomato, with rice.
-Haricots rouges au gingembre et tomate, avec du riz.
-
-Fire-roasted aubergine, mashed with spices.
-Aubergine grillée au feu, écrasée avec des épices.
-
-Okra fried dry with onion.
-Gombo poêlé à sec avec de l'oignon.
-
-Flattened rice with peanuts and lemon for breakfast.
-Riz aplati aux cacahuètes et citron pour le petit déjeuner.
-
-Soft rice and lentils for tired days. Ask for no ghee.
-Riz et lentilles tendres pour jours fatigués. Demande sans ghee.
-
-Potato fritter in a bun with garlic chutney.
-Beignet de pomme de terre dans un petit pain, chutney à l'ail.
-
-Crispy shells filled with spicy water.
-Coques croustillantes remplies d'eau épicée.
-
-Pastry triangles with potato and peas.
-Triangles de pâte aux pommes de terre et petits pois.
-
-Spiced mashed vegetables with soft rolls. Ask for oil instead of butter.
-Purée de légumes épicée et petits pains. Demande de l'huile à la place du beurre.
-
-Steamed, spongy chickpea cake with mustard seed. Ask about yoghurt.
-Gâteau moelleux de pois chiches à la vapeur, graines de moutarde. Demande pour le yaourt.
-
-Winter vegetables cooked slowly with coconut and green spices.
-Légumes d'hiver mijotés au coco et aux épices vertes.
-
-Sour lentil and vegetable stew with tamarind.
-Ragoût acide de lentilles et légumes au tamarin.
-
-Crisp green pancake of ground mung beans.
-Crêpe verte croustillante de haricots mungo moulus.
-
-Mixed vegetables in coconut and curry leaves.
-Légumes variés au coco et feuilles de curry.
-
-Creamy coconut lentils.
-Lentilles crémeuses au coco.
-
-Young jackfruit in dark roasted spices.
-Jeune jacquier aux épices torréfiées.
-
-Fresh coconut with chilli and lime. Ask about dried fish.
-Coco frais au piment et citron vert. Demande pour le poisson séché.
-
-Chopped flatbread fried with vegetables and spices. Ask for no egg.
-Pain plat haché, sauté avec légumes et épices. Demande sans œuf.
-
-Lentils, rice, greens and pickle, with refills.
-Lentilles, riz, légumes verts et pickles, à volonté.
-
-Steamed dumplings with cabbage and carrot, and tomato chutney.
-Raviolis à la vapeur au chou et carotte, chutney de tomate.
-
-Lentils over rice, dinner in countless homes.
-Lentilles sur du riz, le dîner d'innombrables foyers.
-
-Potato, aubergine and pepper, glossy and savoury.
-Pomme de terre, aubergine et poivron, brillants et savoureux.
-
-Smashed cucumber with garlic and vinegar.
-Concombre écrasé à l'ail et au vinaigre.
-
-Silky tofu in numbing chilli. Ask for mushrooms, not meat.
-Tofu soyeux au piment qui engourdit. Demande des champignons, pas de viande.
-
-Buddhist stew of many vegetables and tofu.
-Ragoût bouddhiste de nombreux légumes et tofu.
-
-Soft rice porridge with ginger and peanuts.
-Bouillie de riz douce au gingembre et cacahuètes.
-
-Flaky pancake with spring onion.
-Galette feuilletée à la cébette.
-
-Aubergine braised soft in soy sauce and garlic.
-Aubergine braisée fondante, sauce soja et ail.
-
-Thin potato strips, quickly fried, sour and hot.
-Fines lanières de pomme de terre, vite sautées, acides et piquantes.
-
-Warm soy milk with a long fried dough stick.
-Boisson au soja chaude avec un long beignet.
-
-Vegetables and tofu in peanut sauce. Ask for no egg.
-Légumes et tofu, sauce cacahuète. Demande sans œuf.
-
-Sweet and sticky tempeh with chilli.
-Tempeh sucré et collant au piment.
-
-Vegetables in coconut milk. Ask about shrimp paste.
-Légumes au lait de coco. Demande pour la pâte de crevettes.
-
-Steamed vegetables with spicy peanut sauce. Ask about shrimp paste.
-Légumes vapeur, sauce cacahuète épicée. Demande pour la pâte de crevettes.
-
-Fried tofu in broth. The broth is often fish, so ask.
-Tofu frit dans un bouillon. Le bouillon est souvent au poisson, alors demande.
-
-Quiet temple food, plant-based for centuries.
-Cuisine paisible des temples, végétale depuis des siècles.
-
-Aubergine under a sweet miso glaze.
-Aubergine sous un glaçage sucré au miso.
-
-Cucumber rolls, always there on the menu.
-Rouleaux de concombre, toujours à la carte.
-
-Cold buckwheat noodles. Ask about fish in the dip.
-Nouilles de sarrasin froides. Demande s'il y a du poisson dans la sauce.
-
-Rice ball with sour plum, wrapped in seaweed.
-Boule de riz à la prune acide, enveloppée d'algue.
-
-Clear temple soup with root vegetables and tofu.
-Soupe claire des temples aux racines et tofu.
-
-Cold silken tofu with ginger, spring onion and soy sauce.
-Tofu soyeux froid, gingembre, cébette et sauce soja.
-
-Rice with many vegetables. Ask for no egg or beef.
-Riz avec beaucoup de légumes. Demande sans œuf ni bœuf.
-
-Cold noodles in fresh soy milk.
-Nouilles froides dans une boisson au soja fraîche.
-
-Glass noodles with spinach and mushroom.
-Vermicelles transparents aux épinards et champignons.
-
-Chewy rice cakes in red chilli sauce. Ask about fish stock.
-Gâteaux de riz élastiques, sauce rouge au piment. Demande pour le bouillon de poisson.
-
-Pounded green papaya with lime and chilli.
-Papaye verte pilée au citron vert et piment.
-
-Salad of chickpea tofu with lime.
-Salade de tofu de pois chiches au citron vert.
-
-Flat fried pastry pockets, here with mushroom and cabbage.
-Chaussons plats frits, ici aux champignons et chou.
-
-Fruit and vegetables in dark, sweet and spicy sauce.
-Fruits et légumes dans une sauce sombre, sucrée et épicée.
-
-Young jackfruit in coconut milk.
-Jeune jacquier au lait de coco.
-
-Green papaya salad without fish sauce.
-Salade de papaye verte sans sauce de poisson.
-
-Mixed vegetables from the wok. Say "jay" for no fish sauce.
-Légumes variés au wok. Dis "jay" pour éviter la sauce de poisson.
-
-Mango with sticky rice and coconut.
-Mangue, riz gluant et coco.
-
-Rice noodles with tofu, tamarind and peanut, without egg or fish sauce.
-Nouilles de riz au tofu, tamarin et cacahuète, sans œuf ni sauce de poisson.
-
-Dark braised mushrooms over rice.
-Champignons braisés bien sombres sur du riz.
-
-Fresh rice paper rolls with tofu and herbs.
-Rouleaux frais de galette de riz au tofu et aux herbes.
-
-Noodle soup with star anise, the vegetarian way.
-Soupe de nouilles à l'anis étoilé, version végétarienne.
-
-Crisp baguette with tofu and pickles.
-Baguette croustillante au tofu et pickles.
-
-Fried tofu in fresh tomato sauce.
-Tofu frit dans une sauce tomate fraîche.
-
-Grilled vegetables with a sharp herb sauce.
-Légumes grillés avec une sauce aux herbes relevée.
-
-Creamy peanut soup with potato. Ask about stock.
-Soupe crémeuse à la cacahuète et pommes de terre. Demande pour le bouillon.
-
-Black bean stew with smoky vegetables.
-Ragoût de haricots noirs aux légumes fumés.
-
-Frozen purple berries with banana.
-Baies violettes surgelées avec de la banane.
-
-Plantain in coconut milk and pepper.
-Banane plantain au lait de coco et poivron.
-
-Fries with gravy and pieces of soft tofu.
-Frites, sauce brune et morceaux de tofu tendre.
-
-Fresh beans with pumpkin, corn and basil.
-Haricots frais au potiron, maïs et basilic.
-
-Plantain, smashed and fried twice.
-Banane plantain, écrasée et frite deux fois.
-
-Rice and beans fried together for breakfast.
-Riz et haricots poêlés ensemble pour le petit déjeuner.
-
-Black beans and rice in one pot. Ask about pork.
-Haricots noirs et riz dans une casserole. Demande pour le porc.
-
-Fried potato cakes with peanut sauce.
-Galettes de pommes de terre poêlées, sauce cacahuète.
-
-Stew thickened with roasted pumpkin and sesame seeds.
-Ragoût épaissi aux graines de courge et sésame grillées.
-
-Black rice, coloured by dried mushrooms.
-Riz noir, coloré par des champignons séchés.
-
-Rastafari stew with coconut, beans and yam.
-Ragoût rastafari au coco, haricots et igname.
-
-Rice with beans, coconut and thyme.
-Riz aux haricots, coco et thym.
-
-Tacos with mushrooms, onion and salsa.
-Tacos aux champignons, oignon et salsa.
-
-Avocado, lime, chilli and salt. That is all.
-Avocat, citron vert, piment et sel. C'est tout.
-
-Beans from the pot with their own broth.
-Haricots à la casserole dans leur bouillon.
-
-Oval maize cakes filled with beans.
-Galettes de maïs ovales farcies de haricots.
-
-Warm corn with lime and chilli. Ask for no cheese or mayo.
-Maïs chaud au citron vert et piment. Demande sans fromage ni mayonnaise.
-
-Tortilla pieces softened in green or red salsa.
-Morceaux de tortilla ramollis dans une salsa verte ou rouge.
-
-Dark sauce of chillies, nuts, spices and a little chocolate. Ask about stock.
-Sauce sombre de piments, noix, épices et un peu de chocolat. Demande pour le bouillon.
-
-Cold mashed potato with lime, filled with avocado.
-Purée froide de pommes de terre au citron vert, farcie d'avocat.
-
-Yesterday's beans and rice, fried crisp.
-Les haricots et le riz d'hier, poêlés croustillants.
-
-Boiled cassava, soft inside, with a fresh hot sauce.
-Manioc bouilli, tendre à cœur, avec une sauce piquante fraîche.
-
-Thick maize cakes with beans and cabbage slaw.
-Galettes de maïs épaisses, haricots et salade de chou.
-
-Soft bread with curried chickpeas, eaten in the street.
-Pain moelleux aux pois chiches au curry, mangé dans la rue.
-
-Maize, beans and squash, which also grow well together.
-Maïs, haricots et courge, qui poussent aussi bien ensemble.
-
-Black-eyed beans and rice for New Year. Ask for no pork.
-Haricots à œil noir et riz pour le Nouvel An. Demande sans porc.
-
-Slow greens with garlic and smoke, without the ham.
-Légumes verts mijotés, ail et fumé, sans le jambon.
-
-Maize bread, split and filled with black beans.
-Pain de maïs ouvert et garni de haricots noirs.
-
-Simple bread from the campfire, without milk.
-Pain tout simple du feu de camp, sans lait.
-
-Taro leaves in coconut milk, always cooked long.
-Feuilles de taro au lait de coco, toujours cuites longtemps.
-
-Sweet potato chips with a creamy dip.
-Frites de patate douce avec une sauce crémeuse.
-
-Sour bread raised with a potato starter.
-Pain acide levé avec un levain de pomme de terre.
-
-Leafy greens and sweet potato cooked soft in coconut milk.
-Légumes verts et patate douce, fondants au lait de coco.
-
-Soft dumplings in warm coconut caramel.
-Boulettes tendres dans un caramel de coco chaud.
-
-Green bananas in coconut cream.
-Bananes vertes à la crème de coco.
-
-A dish to discover
-Un plat à découvrir
-
-A quiet meal
-Un repas au calme
-
 A quiet minute
 Une minute de calme
 
@@ -10173,23 +5898,14 @@ Une minute de calme avant de manger
 About # minutes
 Environ # minutes
 
-An allergy? Don't rely on this.
-Une allergie ? Ne t'y fie pas.
-
 <0>{}</0> No native speaker has checked these words yet.
 <0>{}</0> Aucun locuteur natif n'a encore vérifié ces mots.
-
-Another clue
-Un autre indice
 
 Back one dish
 Revenir d'un plat
 
 Back to how it was
 Remettre comme avant
-
-Bread and pancakes
-Pains et crêpes
 
 Checklists
 Listes à cocher
@@ -10200,41 +5916,20 @@ Choisir ensemble
 Choose what you see here
 Choisis ce que tu vois ici
 
-Cook the world
-Cuisine le monde
-
-# dishes with amounts and steps, all without animals.
-# plats avec quantités et étapes, tous sans animaux.
-
-# dishes from # countries, with amounts and steps
-# plats de # pays, avec quantités et étapes
-
 Dish # of #
 Plat # sur #
 
 Dishes
 Plats
 
-1 dish
-1 plat
-
 # dishes
 # plats
-
-All dishes
-Tous les plats
 
 For you
 Pour toi
 
-Because you liked <0>{}</0>
-Parce que tu as aimé <0>{}</0>
-
 Everyone says yes or no, and you see what you all want
 Chacun dit oui ou non, et vous voyez ce que vous voulez tous
-
-Filter dishes
-Filtrer les plats
 
 Forget this list
 Oublier cette liste
@@ -10242,38 +5937,8 @@ Oublier cette liste
 Go on with step #
 Reprendre à l'étape #
 
-Hear it
-Écouter
-
-I have almost everything
-J'ai presque tout
-
-I knew it
-Je le savais
-
-Is it this?
-C'est ça ?
-
 It has # letters
 Il a # lettres
-
-It starts with: <0>{}</0>
-Il commence par : <0>{}</0>
-
-It tastes: <0>{}</0>
-Son goût : <0>{}</0>
-
-Its colour: <0>{}</0>
-Sa couleur : <0>{}</0>
-
-In season in north-western Europe: <0>{}</0>
-De saison en Europe du Nord-Ouest : <0>{}</0>
-
-You find it in: <0>{}</0>
-Tu le trouves dans : <0>{}</0>
-
-Not: <0>{}</0>
-Pas : <0>{}</0>
 
 Keep this
 Garder ceci
@@ -10287,15 +5952,6 @@ Gardé. Tu le trouves dans Cuisiner.
 Taken off.
 Retiré.
 
-Learn what your food is called somewhere else
-Apprends comment ta nourriture s'appelle ailleurs
-
-Learn what your food is called somewhere else. What you know comes back later, what you don't comes back soon.
-Apprends comment ta nourriture s'appelle ailleurs. Ce que tu sais revient plus tard, le reste revient vite.
-
-Let someone else guess
-Fais deviner quelqu'un d'autre
-
 Looked at lately
 Vu récemment
 
@@ -10307,9 +5963,6 @@ Mon premier écran
 
 No, I'm done
 Non, j'ai fini
-
-Not this one. Here is another clue.
-Pas celui-ci. Voici un autre indice.
 
 Nothing to achieve here. Stop whenever you like.
 Rien à réussir ici. Arrête quand tu veux.
@@ -10338,26 +5991,11 @@ Passe le téléphone à la personne suivante
 Rice and grains
 Riz et céréales
 
-See what you can do with it
-Vois ce que tu peux en faire
-
 Send what we chose
 Envoyer ce qu'on a choisi
 
-Show the word
-Montrer le mot
-
 Sit down. Look at your plate. Let your shoulders drop. Breathe the way it feels easy. Someone grew this, someone carried it, and now it is here.
 Assieds-toi. Regarde ton assiette. Laisse tomber tes épaules. Respire comme c'est facile. Quelqu'un a cultivé ceci, quelqu'un l'a porté, et maintenant c'est ici.
-
-Small bites and wraps
-Petites bouchées et wraps
-
-So you can stop trying to remember it all.
-Pour ne plus devoir tout retenir.
-
-Solved. See you tomorrow, or not.
-Résolu. À demain, ou pas.
 
 Start choosing
 Commencer à choisir
@@ -10365,41 +6003,17 @@ Commencer à choisir
 Start one minute
 Lancer une minute
 
-Start this list again
-Recommencer cette liste
-
 Still cooking?
 Toujours en cuisine ?
-
-Tell me
-Dis-le-moi
-
-Tell us first what you have at home. <0>Cook with what I have</0>
-Dis-nous d'abord ce que tu as chez toi. <0>Cuisiner avec ce que j'ai</0>
 
 Ten dishes. Everyone says yes or no, and you see what you all want. No more endless "I don't mind".
 Dix plats. Chacun dit oui ou non, et vous voyez ce que vous voulez tous. Fini les "ça m'est égal" sans fin.
 
-Ten new dishes
-Dix nouveaux plats
-
 That is all for today.
 C'est tout pour aujourd'hui.
 
-<0>{}</0> Come back whenever you like.
-<0>{}</0> Reviens quand tu veux.
-
 That was a minute. Enjoy your food.
 C'était une minute. Bon appétit.
-
-The riddle of the day
-La devinette du jour
-
-The same riddle for everyone today. Take all the time you like.
-La même devinette pour tout le monde aujourd'hui. Prends ton temps.
-
-Tomorrow there is a new one. Missing a day costs nothing.
-Demain, il y en a une nouvelle. Manquer un jour ne coûte rien.
 
 Too few dishes fit what you leave out.
 Trop peu de plats vont avec ce que tu évites.
@@ -10407,14 +6021,8 @@ Trop peu de plats vont avec ce que tu évites.
 Twelve people is the most for one link.
 Douze personnes au maximum par lien.
 
-Vegetables and dips
-Légumes et tartinades
-
 What I kept
 Ce que j'ai gardé
-
-Nothing yet. Press "Keep this" under a dish, an ingredient or a sauce.
-Rien encore. Appuie sur "Garder ceci" sous un plat, un ingrédient ou une sauce.
 
 What shall we eat? Choose together
 On mange quoi ? Choisissez ensemble
@@ -10428,20 +6036,8 @@ Voici ce qu'on aimerait manger :
 What you and the people at your table leave out is already gone from the list. Your answers travel in the link you send. Nothing goes through a server.
 Ce que toi et les gens à ta table évitez est déjà hors de la liste. Tes réponses voyagent dans le lien que tu envoies. Rien ne passe par un serveur.
 
-Nobody said yes to anything. Try ten new dishes.
-Personne n'a dit oui. Essayez dix nouveaux plats.
-
 Closest to what everyone wants
 Le plus proche de ce que tout le monde veut
-
-Which ingredient is this?
-Quel est cet ingrédient ?
-
-Words for the market
-Des mots pour le marché
-
-# words seen, # of them you know well
-# mots vus, # que tu connais bien
 
 Yes, please
 Oui, volontiers
@@ -10452,27 +6048,6 @@ Vous êtes d'accord !
 You have chosen
 Tu as choisi
 
-You needed # clues
-Il t'a fallu # indices
-
-You needed one clue
-Il t'a fallu un indice
-
-I needed one clue.
-Il m'a fallu un indice.
-
-I needed # clues.
-Il m'a fallu # indices.
-
-Guess the ingredient of the day with me on Peasful.
-Devine avec moi l'ingrédient du jour sur Peasful.
-
-We don't know that one. Try another word.
-On ne connaît pas celui-là. Essaie un autre mot.
-
-Your guess
-Ta réponse
-
 # of # done
 # sur # faits
 
@@ -10481,9 +6056,6 @@ Le dîner, et ce qu'il faut manger d'abord
 
 Your cooking plan
 Ton plan de cuisine
-
-An idea for this week
-Une idée pour cette semaine
 
 Move up
 Monter
@@ -11469,12 +7041,6 @@ Les burgers végétaux et substituts de viande sont-ils sains ?
 Beans and lentils weighed after cooking. Rounded, and brands differ. No need to count: it only shows how quickly it adds up.
 Légumes secs pesés après cuisson. Arrondi, et les marques diffèrent. Pas besoin de compter : cela montre juste que ça va vite.
 
-Before you cook
-Avant de cuisiner
-
-Best of all: cook for them. A full, happy belly explains more than numbers.
-Le mieux : cuisine pour eux. Un ventre plein et content en dit plus que des chiffres.
-
 Blackberries still warm from the sun, soup of young nettles, chestnuts from the forest floor. We chose eight plants that are hard to mistake.
 Des mûres encore chaudes de soleil, une soupe de jeunes orties, des châtaignes ramassées en forêt. Nous avons choisi huit plantes difficiles à confondre.
 
@@ -11487,23 +7053,11 @@ Choisis ce qu'il faut laisser de côté
 Did you find a mistake that can hurt someone? Tell us right away. That goes before everything else.
 Tu as trouvé une erreur qui peut nuire à quelqu'un ? Dis-le-nous tout de suite. Cela passe avant tout le reste.
 
-Did you pick it yourself? Then only use what you are completely sure of. If not, buy it.
-Cueilli par toi ? N'utilise que ce dont tu es complètement sûr·e. Sinon, achète-le.
-
-Dishes with plenty of it
-Des plats qui en contiennent beaucoup
-
-Do they have a point? Then say so, and look it up together. Every health answer here has its source.
-Ont-ils raison sur un point ? Dis-le, et cherchez ensemble. Ici, chaque réponse sur la santé a sa source.
-
 Do you take medicine for your thyroid, or do you have a soy allergy? Ask your doctor.
 Tu prends un traitement pour la thyroïde, ou tu es allergique au soja ? Demande à ton médecin.
 
 Eating only plants? Then take vitamin B12. Always.
 Tu manges seulement des plantes ? Alors prends de la vitamine B12. Toujours.
-
-Eight plants that are hard to mistake, and ten dishes
-Huit plantes difficiles à confondre, et dix plats
 
 Eight rules before you pick
 Huit règles avant de cueillir
@@ -11601,17 +7155,11 @@ Lis chaque emballage, à chaque fois. Les fabricants changent les recettes.
 Read the label: look for enough protein, not too much salt, and added iron and B12.
 Lis l'étiquette : assez de protéines, pas trop de sel, et du fer et de la B12 ajoutés.
 
-Show what you eat on a normal day, and tell them that you take B12.
-Montre ce que tu manges un jour normal, et dis que tu prends de la B12.
-
 So don't just leave the meat out. Put beans, tofu or soy in every meal, breakfast too, and use your muscles.
 N'enlève donc pas seulement la viande. Mets haricots, tofu ou soja à chaque repas, au petit-déjeuner aussi, et fais travailler tes muscles.
 
 Some of this research was done by people who work with the soy industry. That is good to know.
 Une partie de ces études vient de personnes qui travaillent avec l'industrie du soja. C'est bon à savoir.
-
-Someone worries about my health
-Quelqu'un s'inquiète pour ma santé
 
 Such a study can't prove that the food was the cause. And chips with cola are plants too.
 Une telle étude ne peut pas prouver que la nourriture en est la cause. Et des frites avec un cola, c'est végétal aussi.
@@ -11627,12 +7175,6 @@ C'étaient de petites études avec des jeunes en bonne santé. Pour le sport de 
 
 They differ a lot. In studies of up to eight weeks, people who swapped meat for them had lower cholesterol. Longer studies are missing, and some were paid for by makers.
 Ils sont très différents. Dans des études de huit semaines au plus, les personnes qui remplaçaient la viande avaient moins de cholestérol. Il manque des études plus longues, et certaines ont été payées par des fabricants.
-
-They worry because they care. Start there, and thank them.
-Ils s'inquiètent parce qu'ils tiennent à toi. Commence par là, et remercie-les.
-
-Two American cancer organisations say that women with breast cancer can eat soy foods safely.
-Deux organisations américaines contre le cancer disent que les femmes ayant un cancer du sein peuvent manger du soja sans danger.
 
 Vegan doesn't mean safe with a milk, egg or fish allergy. Traces can still be in there.
 Végane ne veut pas dire sûr en cas d'allergie au lait, à l'œuf ou au poisson. Il peut rester des traces.
@@ -11666,9 +7208,6 @@ Ce qui lui ressemble
 
 What people ask most
 Ce qu'on demande le plus
-
-What to cook with it
-Que cuisiner avec
 
 What we can't do
 Ce que nous ne pouvons pas faire
@@ -11727,9 +7266,6 @@ Cela mérite l'attention. Dans une grande étude britannique, les véganes se ca
 A large American cancer institute says that soy foods are safe, also after breast cancer.
 Un grand institut américain contre le cancer dit que le soja est sans danger, même après un cancer du sein.
 
-The time is for dried beans that soaked overnight. Throw that water away. Boil them in fresh water for at least 30 minutes, also when they are soft sooner. From a tin they are ready to eat.
-Le temps vaut pour des haricots secs trempés toute la nuit. Jette cette eau. Fais-les bouillir dans de l'eau propre au moins 30 minutes, même s'ils sont tendres avant. En boîte, ils sont prêts à manger.
-
 Based on: <0>{}</0>, <1>{}</1>.
 D'après : <0>{}</0>, <1>{}</1>.
 
@@ -11750,18 +7286,6 @@ Enceinte ? Le centre de nutrition néerlandais dit : au plus trois petits verres
 
 Where this comes from
 D'où ça vient
-
-Every source, and what we wrote ourselves
-Chaque source, et ce que nous avons écrit nous-mêmes
-
-What we take from others gets their name. What has no name next to it, we wrote ourselves.
-Ce que nous prenons aux autres porte leur nom. Ce qui n'a pas de nom, nous l'avons écrit nous-mêmes.
-
-Written by us, with AI help
-Écrit par nous, avec l'aide d'une IA
-
-Recipes, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
-Recettes, plats du monde et leur origine, ingrédients, temps de cuisson, saisons, conservation, culture, phrases et traductions. Cela vient de connaissances générales, pas d'une source que nous pouvons nommer, et personne n'a encore tout vérifié. Prends-les comme un début.
 
 From others, free to share
 Des autres, libre de partage
@@ -11798,9 +7322,6 @@ Quelque chose est faux, ou un nom manque ?
 
 Tell us. We put it right, and we thank you by name if you like.
 Dis-le-nous. Nous corrigeons, et nous te remercions par ton nom si tu veux.
-
-The free recipe library: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
-La bibliothèque libre de recettes : <0>Wikibooks Cookbook</0>, par ses bénévoles, <1>CC BY-SA 4.0</1>
 
 Places to eat: © <0>OpenStreetMap contributors</0>, ODbL
 Où manger : © <0>contributeurs d'OpenStreetMap</0>, ODbL
@@ -11898,326 +7419,17 @@ Ajoute à OpenStreetMap un endroit où manger qui manque
 Anyone who likes to walk
 Toute personne qui aime marcher
 
-Spring vegetables from the pan
-Légumes de printemps à la poêle
-
-small new potatoes
-petites pommes de terre nouvelles
-
-sugar snap peas
-pois gourmands
-
-a pinch of dried dill, salt and pepper
-une pincée d’aneth séché, sel et poivre
-
-Cut the potatoes and carrots small, and the asparagus and radishes into bites. Slice the onion.
-Coupe les pommes de terre et les carottes en petits morceaux, les asperges et les radis en bouchées. Émince l’oignon.
-
-Fry the onion in the oil for 2 minutes. Add the chopped garlic for 1 minute more.
-Fais revenir l’oignon 2 minutes dans l’huile. Ajoute l’ail haché pour 1 minute de plus.
-
-Add the potatoes and carrots. Put the lid on, turn the heat down and cook until almost tender. Small pieces need about 4 minutes. Is it getting brown? Add a spoonful of water.
-Ajoute les pommes de terre et les carottes. Couvre, baisse le feu et cuis jusqu’à ce qu’elles soient presque tendres. Les petits morceaux demandent environ 4 minutes. Ça brunit ? Ajoute une cuillerée d’eau.
-
-Add the asparagus, sugar snaps, radishes, dill, salt and pepper. Stir often for about 4 minutes, until everything is just tender. Eat right away.
-Ajoute les asperges, les pois gourmands, les radis, l’aneth, le sel et le poivre. Remue souvent pendant environ 4 minutes, jusqu’à ce que tout soit juste tendre. Mange tout de suite.
-
-New Orleans red beans
-Haricots rouges de La Nouvelle-Orléans
-
-Celery.
-Céleri.
-
-We added the soaking and the hard boil, because that is safer.
-Nous avons ajouté le trempage et la forte ébullition, car c’est plus sûr.
-
-dried red kidney beans
-haricots rouges secs
-
 bay leaf
 feuille de laurier
-
-green pepper
-poivron vert
-
-chopped parsley
-persil haché
-
-dried thyme
-thym séché
-
-salt and pepper
-sel et poivre
-
-cooked rice, to serve
-riz cuit, pour servir
-
-Soak the beans overnight in plenty of water. Throw that water away and rinse them.
-Fais tremper les haricots toute la nuit dans beaucoup d’eau. Jette cette eau et rince-les.
-
-Bring the beans to the boil in the fresh water and let them boil hard for 30 minutes. Never skip this: beans that are not cooked through can make you ill.
-Porte les haricots à ébullition dans l’eau fraîche et laisse-les bouillir fort 30 minutes. Ne saute jamais cette étape : des haricots mal cuits peuvent rendre malade.
-
-Add the chopped onion and celery and the bay leaf. Simmer with the lid on for 1 to 1.5 hours, until the beans are completely soft. Add water when it gets dry.
-Ajoute l’oignon et le céleri hachés et la feuille de laurier. Laisse mijoter à couvert de 1 à 1,5 heure, jusqu’à ce que les haricots soient tout à fait tendres. Ajoute de l’eau si ça sèche.
-
-Crush some of the beans against the side of the pan.
-Écrase une partie des haricots contre la paroi de la casserole.
-
-Stir in the chopped green pepper, garlic, parsley, thyme, salt and pepper. Simmer without the lid for 30 minutes, until creamy. Take out the bay leaf and serve with rice.
-Incorpore le poivron vert haché, l’ail, le persil, le thym, le sel et le poivre. Laisse mijoter 30 minutes sans couvercle, jusqu’à ce que ce soit crémeux. Retire le laurier et sers avec du riz.
-
-Soft cabbage with onion and caraway
-Chou fondant à l’oignon et au carvi
-
-caraway seeds
-graines de carvi
-
-Slice the onion and the cabbage.
-Émince l’oignon et le chou.
-
-Fry the onion in the oil on medium heat for 5 to 6 minutes, until light brown.
-Fais revenir l’oignon dans l’huile à feu moyen 5 à 6 minutes, jusqu’à ce qu’il blondisse.
-
-Add the cabbage, caraway, salt and pepper. Cook for 30 minutes and stir now and then, until soft and sweet. Add a spoonful of water if it sticks.
-Ajoute le chou, le carvi, le sel et le poivre. Cuis 30 minutes en remuant de temps en temps, jusqu’à ce qu’il soit fondant et doux. Si ça colle, ajoute une cuillerée d’eau.
-
-Curtido, cabbage salad from El Salvador
-Curtido, salade de chou du Salvador
-
-a pinch of dried oregano, sugar and salt
-une pincée d’origan séché, de sucre et de sel
-
-chilli flakes, if you like
-flocons de piment, si tu veux
-
-Chop the cabbage. Pour boiling water over it, wait 1 minute and drain it well.
-Hache le chou. Verse de l’eau bouillante dessus, attends 1 minute et égoutte-le bien.
-
-Grate the carrot and slice the onion thinly.
-Râpe la carotte et émince finement l’oignon.
-
-Mix everything with the vinegar, water, oil, oregano, sugar, salt and chilli.
-Mélange le tout avec le vinaigre, l’eau, l’huile, l’origan, le sucre, le sel et le piment.
-
-Leave it in the fridge for at least 2 hours. It gets better with time.
-Laisse au frigo au moins 2 heures. C’est meilleur avec le temps.
-
-Mushrooms stuffed with chickpeas and herbs
-Champignons farcis aux pois chiches et aux herbes
-
-Breadcrumbs (wheat, and some hold milk). Dried tomatoes can hold sulphites.
-Chapelure (blé, et parfois du lait). Les tomates séchées peuvent contenir des sulfites.
-
-large mushrooms
-gros champignons
-
-mixed dried herbs: parsley, sage, rosemary, thyme
-herbes séchées mélangées : persil, sauge, romarin, thym
-
-vegan breadcrumbs
-chapelure végane
-
-dried tomatoes
-tomates séchées
-
-cooked chickpeas
-pois chiches cuits
-
-Heat the oven to 190 °C. Wipe the mushrooms and take out the stems. Put the caps in the oven for 10 minutes, open side down.
-Chauffe le four à 190 °C. Essuie les champignons et retire les pieds. Mets les chapeaux au four 10 minutes, côté creux vers le bas.
-
-Chop the garlic, onion, stems and dried tomatoes small.
-Hache finement l’ail, l’oignon, les pieds et les tomates séchées.
-
-Fry the garlic and onion in a third of the oil until soft. Add the herbs for the last minute.
-Fais fondre l’ail et l’oignon dans un tiers de l’huile. Ajoute les herbes pour la dernière minute.
-
-Mash the stems and chickpeas in a bowl. Mix in everything else.
-Écrase les pieds et les pois chiches dans un bol. Mélange avec tout le reste.
-
-Fill the caps and bake them for 15 to 18 minutes, until golden brown.
-Garnis les chapeaux et enfourne 15 à 18 minutes, jusqu’à ce qu’ils soient dorés.
-
-Crusty rice with tofu and vegetables
-Riz croustillant au tofu et aux légumes
-
-We say to cool the rice quickly, because warm rice that stands around can make you ill.
-Nous précisons de refroidir vite le riz, car du riz tiède qui traîne peut rendre malade.
 
 brown rice
 riz complet
 
-frozen sweetcorn
-maïs surgelé
-
-frozen peas
-petits pois surgelés
-
-a few basil leaves
-quelques feuilles de basilic
-
-Cook the rice as the packet says. Spread it on a plate so it cools quickly and dries a little.
-Cuis le riz comme indiqué sur le paquet. Étale-le sur une assiette pour qu’il refroidisse vite et sèche un peu.
-
-Crumble the tofu. Slice the spring onions, white and green, and grate the carrot.
-Émiette le tofu. Émince les oignons nouveaux, blanc et vert, et râpe la carotte.
-
-Mix the tofu with the vegetables, the basil and some salt. Then mix in the cold rice.
-Mélange le tofu avec les légumes, le basilic et un peu de sel. Ajoute ensuite le riz froid.
-
-Heat the oil in a wide pan. Press the rice flat in it, put the lid on and cook on low heat for 10 minutes.
-Chauffe l’huile dans une grande poêle. Tasse le riz dedans, couvre et cuis 10 minutes à feu doux.
-
-Press again, then turn the rice over in pieces. Cook for up to 20 minutes more, until you have crisp golden chunks and everything is hot.
-Tasse encore, puis retourne le riz par morceaux. Cuis jusqu’à 20 minutes de plus, pour avoir des morceaux dorés et croustillants et que tout soit bien chaud.
-
-Lemon potatoes from the oven
-Pommes de terre au citron au four
-
-Heat the oven to 190 °C. Peel the potatoes and cut them into cubes of 2 to 3 cm.
-Chauffe le four à 190 °C. Épluche les pommes de terre et coupe-les en cubes de 2 à 3 cm.
-
-Mix the lemon juice, chopped garlic and oil. Keep half a spoonful apart.
-Mélange le jus de citron, l’ail haché et l’huile. Mets une demi-cuillerée de côté.
-
-Toss the potatoes in it in an oven dish. Bake for about 30 minutes, until tender.
-Enrobe les pommes de terre dans un plat à four. Enfourne environ 30 minutes, jusqu’à ce qu’elles soient tendres.
-
-Brush them with the rest of the lemon oil. Eat them warm.
-Badigeonne-les du reste d’huile au citron. Mange-les chaudes.
-
-Red beans and rice with avocado
-Haricots rouges et riz à l’avocat
-
 kidney beans
 haricots rouges
 
-a pinch of ground cumin and salt
-une pincée de cumin moulu et de sel
-
-fresh coriander, if you like
-coriandre fraîche, si tu veux
-
-Cook the rice as the packet says. Brown rice often needs 30 to 45 minutes.
-Cuis le riz comme indiqué sur le paquet. Le riz complet demande souvent 30 à 45 minutes.
-
-Fry the chopped garlic, onion and pepper in the oil with a spoonful of water for about 10 minutes, until golden.
-Fais revenir l’ail, l’oignon et le poivron hachés dans l’huile avec une cuillerée d’eau environ 10 minutes, jusqu’à ce qu’ils soient dorés.
-
-Add the chopped tomato, drained beans, cumin, salt and water. Simmer for 20 to 30 minutes, until the beans are very soft.
-Ajoute la tomate hachée, les haricots égouttés, le cumin, le sel et l’eau. Laisse mijoter 20 à 30 minutes, jusqu’à ce que les haricots soient très tendres.
-
-Spoon it over the rice. Top with avocado and coriander.
-Verse sur le riz. Ajoute l’avocat et la coriandre par-dessus.
-
-Julia's garlicky greens
-Les feuilles vertes à l’ail de Julia
-
-collard greens or spring greens
-chou cavalier ou chou de printemps
-
-a pinch of chilli flakes
-une pincée de flocons de piment
-
-a pinch of dried herbs
-une pincée d’herbes séchées
-
-Cut off the thick stems. Wash the leaves, cut them into bites and let them drip dry. A little water may stay on them.
-Retire les grosses tiges. Lave les feuilles, coupe-les en bouchées et laisse-les égoutter. Un peu d’eau peut rester dessus.
-
-Heat the oil in a wide pan on high heat. Turn the leaves in it for 1 minute.
-Chauffe l’huile dans une grande poêle à feu vif. Retourne les feuilles dedans pendant 1 minute.
-
-Add the chopped garlic, chilli and herbs. Put the lid on until the leaves are half as high.
-Ajoute l’ail haché, le piment et les herbes. Couvre jusqu’à ce que les feuilles aient réduit de moitié.
-
-Turn the heat down and let them steam until tender.
-Baisse le feu et laisse-les cuire à la vapeur jusqu’à ce qu’elles soient tendres.
-
-Potato cakes from leftover mash
-Galettes de pommes de terre avec un reste de purée
-
-Wheat. Mash from a packet can hold milk or sulphites.
-Blé. La purée en sachet peut contenir du lait ou des sulfites.
-
-plain cold mashed potato
-purée de pommes de terre froide, nature
-
-Chop the onion very small. Mix it with the mash and the flour.
-Hache l’oignon très finement. Mélange-le à la purée et à la farine.
-
-Pat it out on a floured board, about 1 cm thick. Cut out rounds with a glass.
-Étale la pâte sur une planche farinée, sur 1 cm d’épaisseur. Découpe des ronds avec un verre.
-
-Fry them in the oil on medium heat until both sides are brown. Eat them hot.
-Fais-les dorer des deux côtés dans l’huile à feu moyen. Mange-les bien chaudes.
-
-Chickpeas with spinach and tomato
-Pois chiches aux épinards et à la tomate
-
-frozen spinach
-épinards surgelés
-
-Chop the onion, garlic, celery and carrot. Fry them in the oil for about 15 minutes, until soft and lightly browned.
-Hache l’oignon, l’ail, le céleri et la carotte. Fais-les revenir dans l’huile environ 15 minutes, jusqu’à ce qu’ils soient tendres et légèrement dorés.
-
-Turn up the heat. Add the tomatoes, drained chickpeas and water, and cook for 5 minutes.
-Monte le feu. Ajoute les tomates, les pois chiches égouttés et l’eau, et cuis 5 minutes.
-
-Turn the heat down and lay the spinach on top. Lid on for 10 minutes, until it is thawed and hot.
-Baisse le feu et pose les épinards dessus. Couvre 10 minutes, jusqu’à ce qu’ils soient décongelés et chauds.
-
-Stir in the lemon juice and chilli. Good with rice or quinoa.
-Incorpore le jus de citron et le piment. Très bon avec du riz ou du quinoa.
-
-Apple and cranberry salad with walnuts
-Salade de pomme et cranberries aux noix
-
-Walnuts. A bought dressing can hold mustard, sulphites or honey.
-Noix. Une sauce du commerce peut contenir de la moutarde, des sulfites ou du miel.
-
 lettuce
 laitue
-
-dried cranberries
-cranberries séchées
-
-dressing of oil and vinegar
-vinaigrette simple, huile et vinaigre
-
-Tear the lettuce. Slice the apple and the spring onion, and chop the walnuts.
-Déchire la laitue. Émince la pomme et l’oignon nouveau, et hache les noix.
-
-Mix it all in a big bowl with the cranberries.
-Mélange le tout dans un grand saladier avec les cranberries.
-
-Toss with the dressing and eat right away.
-Mélange avec la sauce et mange tout de suite.
-
-Autumn succotash with corn and beans
-Succotash d’automne au maïs et aux haricots
-
-frozen lima beans, or large white beans from a tin
-haricots de Lima surgelés, ou gros haricots blancs en boîte
-
-dried sage
-sauge séchée
-
-Cut all the vegetables into small cubes.
-Coupe tous les légumes en petits cubes.
-
-Fry the onion in the oil for 2 minutes, until glassy.
-Fais revenir l’oignon 2 minutes dans l’huile, jusqu’à ce qu’il soit translucide.
-
-Add the garlic, pepper, courgette, beans and corn. Cook for at least 10 minutes and stir often, until tender. Frozen beans need as long as their packet says.
-Ajoute l’ail, le poivron, la courgette, les haricots et le maïs. Cuis au moins 10 minutes en remuant souvent, jusqu’à ce que ce soit tendre. Les haricots surgelés demandent le temps indiqué sur le paquet.
-
-Stir in the sage, salt and pepper.
-Incorpore la sauge, le sel et le poivre.
-
-Side dishes
-Accompagnements
 
 {} out of 5, {} ratings
 {} sur 5, {} avis
@@ -12227,9 +7439,6 @@ Aimées de tous
 
 Loved by many cooks
 Aimées de beaucoup de cuisiniers
-
-Recipes with the best ratings we could find
-Les recettes les mieux notées que nous ayons trouvées
 
 Recipes that people really made, and rated very highly.
 Des recettes que des gens ont vraiment faites, et très bien notées.
@@ -12258,36 +7467,6 @@ Ces recettes appartiennent à ceux qui les ont créées, donc nous ne les copion
 Ratings read on 31 December 2026. They change, and people who like a recipe rate it more often. We have not cooked these ourselves. Check the ingredients for your allergies.
 Notes relevées le 31 décembre 2026. Elles changent, et ceux qui aiment une recette la notent plus souvent. Nous ne les avons pas cuisinées nous-mêmes. Vérifie les ingrédients si tu as des allergies.
 
-Free to use, right here
-Libres d’usage, ici même
-
-Made by the American government and rated by visitors of their site. Their ratings are lower: 3.6 to 4.2 out of 5.
-Créées par le gouvernement américain et notées par les visiteurs de son site. Les notes sont plus basses : de 3,6 à 4,2 sur 5.
-
-Rated by people first
-D’abord celles notées par des gens
-
-Made by <0>{}</0>, part of the American government. Its recipes are free for everyone.
-Créée par <0>{}</0>, qui fait partie du gouvernement américain. Ses recettes sont libres pour tous.
-
-Visitors rated it on MyPlate Kitchen, the government's recipe site, until that closed in January 2026.
-Les visiteurs l’ont notée sur MyPlate Kitchen, le site de recettes du gouvernement, jusqu’à sa fermeture en janvier 2026.
-
-We changed cups to grams, made it for two and wrote the steps in our own words. We have not cooked it ourselves yet.
-Nous avons converti les tasses en grammes, adapté pour deux et réécrit les étapes avec nos mots. Nous ne l’avons pas encore cuisinée nous-mêmes.
-
-See the original on MyPlate.food
-Voir l’original sur MyPlate.food
-
-Recipes without a rating, the dishes from around the world and where they come from, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
-Les recettes sans note, les plats du monde et leur origine, les ingrédients, temps de cuisson, saisons, conservation, culture, phrases et traductions. Ils viennent de connaissances générales, pas d’une source que nous pouvons nommer, et personne ne les a encore tous vérifiés. Prends-les comme un début.
-
-Recipes with a rating: made by the American government (USDA, NIH and CDC), public domain. Ratings from MyPlate Kitchen, read on MyPlate.food
-Recettes notées : créées par le gouvernement américain (USDA, NIH et CDC), domaine public. Notes de MyPlate Kitchen, lues sur MyPlate.food
-
-Recipes with a rating, free to use
-Recettes notées, libres d’usage
-
 Loved recipes on other sites, only linked
 Recettes aimées sur d’autres sites, seulement en lien
 
@@ -12300,17 +7479,8 @@ Trouver une recette
 Nothing found. Try one word, like beans or soup.
 Rien trouvé. Essaie un seul mot, comme haricots ou soupe.
 
-Rated by people
-Notées par des gens
-
 Rated highest, on other sites
 Les mieux notées, sur d’autres sites
-
-There are more dishes. Add a word to find yours.
-Il y a d’autres plats. Ajoute un mot pour trouver le tien.
-
-Look in the free library too
-Chercher aussi dans la bibliothèque libre
 
 Your word then goes to Wikibooks. Everything else is searched on this phone.
 Ton mot part alors chez Wikibooks. Tout le reste est cherché sur ce téléphone.
@@ -12399,38 +7569,8 @@ Pain à la banane
 We can't filter other sites. Check there for your allergies.
 Nous ne pouvons pas filtrer les autres sites. Vérifie tes allergies là-bas.
 
-How do you make it?
-Comment ça se prépare ?
-
-We don't have a recipe for this that people made and liked.
-Nous n’avons pas encore de recette que des gens ont faite et aimée.
-
 Look for a recipe in the free library
 Chercher une recette dans la bibliothèque libre
-
-Its name then goes to Wikibooks.
-Son nom part alors chez Wikibooks.
-
-Do you make this at home? Share your recipe
-Tu fais ça chez toi ? Partage ta recette
-
-Recipes that people made and rated. Easiest first.
-Des recettes que des gens ont faites et notées. La plus facile d’abord.
-
-No stove. You learn to cut and to mix.
-Sans feu. Tu apprends à couper et à mélanger.
-
-One pan. You learn to fry gently.
-Une poêle. Tu apprends à cuire en douceur.
-
-You learn to shape and to turn.
-Tu apprends à former et à retourner.
-
-One dish. You learn to use the oven.
-Un plat. Tu apprends à utiliser le four.
-
-One pot. You learn to build up flavour.
-Une casserole. Tu apprends à construire le goût.
 
 Dishes with beans or tofu
 Plats aux légumineuses ou au tofu
@@ -12444,15 +7584,171 @@ Personne n’a dit oui. Essayez d’autres plats.
 Other dishes
 D’autres plats
 
-Rated highest first
-Les mieux notées d’abord
-
-Contains {}. Ideas, not recipes. Written with AI help and not yet tried by a cook.
-Contient {}. Des idées, pas des recettes. Écrites avec l’aide de l’IA et pas encore essayées par un cuisinier.
-
-What dishes from around the world are and where they come from, sauces and meal ideas, ingredients, cooking times, seasons, storing, growing, phrases and translations. They come from general knowledge, not from one source we can name, and nobody has checked them all yet. Take them as a start.
-Ce que sont les plats du monde et d’où ils viennent, sauces et idées de repas, ingrédients, temps de cuisson, saisons, conservation, culture, phrases et traductions. Ils viennent de connaissances générales, pas d’une source que nous pouvons nommer, et personne ne les a encore tous vérifiés. Prends-les comme un début.
-
 Eight plants that are hard to mistake
 Huit plantes difficiles à confondre
+
+What shall we cook?
+Qu'est-ce qu'on cuisine ?
+
+# recipes that people made and gave to everyone.
+# recettes que des gens ont créées et offertes à tout le monde.
+
+In French
+En français
+
+Vegetables and sides
+Légumes et accompagnements
+
+Sauces and spreads
+Sauces et tartinades
+
+Bread and pizza
+Pain et pizza
+
+1 vote
+1 vote
+
+The recipes could not be opened. Check your connection and open the app again.
+Impossible d'ouvrir les recettes. Vérifie ta connexion et rouvre l'appli.
+
+Opening the recipes…
+Ouverture des recettes…
+
+Which languages can you cook from?
+De quelles langues peux-tu cuisiner ?
+
+They are in the language of the person who wrote them. Which can you cook from?
+Elles sont dans la langue de la personne qui les a écrites. De lesquelles peux-tu cuisiner ?
+
+The best rated recipes on other sites
+Les recettes les mieux notées sur d'autres sites
+
+Look on Wikibooks
+Chercher sur Wikibooks
+
+Look on Wikibooks too
+Chercher aussi sur Wikibooks
+
+More free recipes in English. Opens right here.
+D'autres recettes libres en anglais. S'ouvre ici même.
+
+Kitchen helpers
+Coups de main en cuisine
+
+Best liked first
+Les plus appréciées d'abord
+
+Votes come from visitors of Cuisine Libre, the site these recipes were made for. The other makers don't count votes.
+Les votes viennent des visiteurs de Cuisine Libre, le site pour lequel ces recettes ont été faites. Les autres ne comptent pas de votes.
+
+The main ingredients:
+Les ingrédients principaux :
+
+The maker doesn't say for how many people.
+La recette ne dit pas pour combien de personnes.
+
+<0>Cooking dried beans?</0> Soak them for 6 to 12 hours, throw that water away, and boil them for at least 30 minutes in fresh water. Raw or half-cooked beans can make you ill.
+<0>Tu cuis des haricots secs ?</0> Fais-les tremper de 6 à 12 heures, jette cette eau et fais-les bouillir au moins 30 minutes dans une eau fraîche. Crus ou à moitié cuits, ils peuvent rendre malade.
+
+Allergies
+Allergies
+
+May hold:
+Peut contenir :
+
+We found none of the allergens we look for.
+Nous n'avons trouvé aucun des allergènes que nous cherchons.
+
+A computer read the ingredients, and it can miss something. Always check the packets yourself.
+Un ordinateur a lu les ingrédients, et il peut en oublier. Vérifie toujours toi-même les emballages.
+
+By <0>{}</0>, from <1>{}</1>. Free to share under <2>{}</2>.
+Par <0>{}</0>, sur <1>{}</1>. À partager librement sous <2>{}</2>.
+
+From <0>{}</0>. Free to share under <1>{}</1>.
+Tiré de <0>{}</0>. À partager librement sous <1>{}</1>.
+
+We changed nothing in the recipe, only how it looks. The amounts change when you choose for how many. We have not cooked it ourselves.
+Nous n'avons rien changé à la recette, seulement son apparence. Les quantités changent quand tu choisis pour combien. Nous ne l'avons pas cuisinée nous-mêmes.
+
+See the original page
+Voir la page d'origine
+
+Their own site is being repaired, so this opens the copy in the Internet Archive.
+Leur site est en réparation, donc ceci ouvre la copie d'Internet Archive.
+
+Or change it above.
+Ou change-le ci-dessus.
+
+Recipes with the fewest things missing
+Les recettes où il manque le moins
+
+A different cake tin, and sharing the bill
+Un autre moule, et partager l'addition
+
+Recipes with it, and tips from people
+Des recettes avec, et des conseils des gens
+
+Every source and every maker
+Chaque source et chaque auteur
+
+Oil, onion, garlic and the usual spices don't count as missing.
+L'huile, l'oignon, l'ail et les épices courantes ne comptent pas.
+
+Remembered everywhere. Always check the packets: we can miss things.
+Retenu partout. Vérifie toujours les emballages : nous pouvons oublier des choses.
+
+Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
+Appuie sur « Garder cette recette » sous une recette, ou « Garder ceci » sous un ingrédient.
+
+Free recipes, right here
+Recettes libres, ici même
+
+The recipes
+Les recettes
+
+All # recipes were written by people, and they gave them to everyone. Under each recipe you find who made it, the licence and the page it came from.
+Les # recettes ont été écrites par des gens, qui les ont offertes à tout le monde. Sous chacune, tu trouves l'auteur, la licence et la page d'origine.
+
+The site of Cuisine Libre is being repaired. CipherBliss saved its recipes as open data, under the Open Database License 1.0. We took the vegan ones from there.
+Le site de Cuisine Libre est en réparation. CipherBliss a sauvé ses recettes en données ouvertes, sous l'Open Database License 1.0. Nous y avons pris les recettes véganes.
+
+Made with AI help
+Fait avec l'aide de l'IA
+
+The app itself: its code, its buttons and short texts, and the translations. Also the names of ingredients, and the lists that guess allergens and shelves. Nobody has checked all of those yet. Recipes and cooking advice are never written by AI.
+L'appli elle-même : son code, ses boutons, ses petits textes et les traductions. Aussi les noms des ingrédients, et les listes qui devinent les allergènes et les rayons. Personne ne les a encore toutes vérifiées. Les recettes et les conseils de cuisine ne sont jamais écrits par une IA.
+
+What we take from others gets their name.
+Ce que nous prenons aux autres porte leur nom.
+
+More recipes, when you search there: <0>Wikibooks Cookbook</0>, by its volunteers, <1>CC BY-SA 4.0</1>
+D'autres recettes, si tu y cherches : <0>Wikibooks Cookbook</0>, par ses bénévoles, <1>CC BY-SA 4.0</1>
+
+Check-ins, how you feel, plans, week, kitchen, notes
+Suivi, comment tu te sens, plans, semaine, cuisine, notes
+
+Tips and corrections about food
+Conseils et corrections sur la nourriture
+
+Cook with what you already have
+Cuisine avec ce que tu as déjà
+
+Cook a recipe, and write a tip under it
+Cuisine une recette et écris un conseil dessous
+
+Anyone with a pan
+Toute personne avec une casserole
+
+Because you like {}
+Parce que tu aimes {}
+
+Days # and #, cook once
+Jours # et #, tu cuisines une fois
+
+No question is too small. It goes to someone you choose, with this step added.
+Aucune question n'est trop petite. Elle va à la personne que tu choisis, avec cette étape.
+
+Nothing yet. Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
+Encore rien. Appuie sur « Garder cette recette » sous une recette, ou « Garder ceci » sous un ingrédient.
 `;

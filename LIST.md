@@ -527,8 +527,12 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [ ] 424. Translations on Weblate, so native speakers can check them easily
 - [ ] 425. Export a recipe for Mealie, Tandoor and Cooklang
 - [ ] 426. **Person:** Talk with the first partners
-- [x] 427. Recipes that people made and rated: 13 free ones in the app, 25 loved ones as a link
+- [x] 427. Top rated recipes on other sites, 25 of them, as a link (13 American ones were in the app until 0.41.0)
 - [ ] 428. **Person:** Bring and test-cook new recipes
 - [x] 429. One search for every recipe, in your own language, on the phone
 - [ ] 430. **Person:** Ask makers of top-rated recipes if their recipes may be in the app in full
 - [x] 431. No recipes written by AI: 39 of our own, 254 from around the world, 10 wild ones and 5 first dishes are out
+- [x] 432. 576 free recipes in the app, written by people: French, English and German, with maker, licence and page
+- [x] 433. Everything about cooking that AI wrote is out: meal ideas, sauces, swaps, dishes of the world, seasons, storage, growing, cooking times, beginner lessons, riddles, lists and fun challenges
+- [ ] 434. More free recipes in Dutch and Spanish, and the rest of Vegan Taste Week that is free to share
+- [ ] 435. **Person:** Cook recipes, and write tips under them

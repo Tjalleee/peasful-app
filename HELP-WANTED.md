@@ -21,12 +21,12 @@ There is always a person behind a contribution. Agents don't open pull requests 
 | Task | Files | Good for | Done when |
 | --- | --- | --- | --- |
 | **Check Dutch or German.** Every line is there with the English above it | `js/text-app.js`, `js/text-people.js` | A native speaker, no code needed | You read every line and changed what sounded wrong |
-| **Recipes in Dutch and German.** Also the facts, guide answers and first dishes | `js/content.js`, `js/guide.js`, `js/learn.js` | Any good language model, plus a native speaker | Amounts and allergens are the same in every language |
+| **Facts and guide answers in Dutch and German** | `js/content.js`, `js/guide.js` | Any good language model, plus a native speaker | Amounts and allergens are the same in every language |
 | **Your language.** Any other one, from right to left too | `js/languages.js`, `js/text-*.js` | Same | Every line is there, and nothing is cut off on a small screen |
 | **Test-cook.** Cook a first dish and time each step | `js/learn.js` | People with a kitchen | You say what you changed, and that you cooked it |
 | **Food words.** Extend the check for animal ingredients to French, Spanish, Turkish, Hindi and more | `js/cookbook.js`, `tests/` | Small models are fine | 20 words that must be caught and 20 that must not, per language |
 | **Seasons.** Add a region to the season guide | `js/season.js`, `js/content.js` | Anyone who knows a market | Two public sources, checked by someone who lives there |
-| **More free recipes.** Read other openly licensed cookbooks, in other languages | `js/library.js` | A coding agent | Licence and source on the screen, animal check works, tests with made-up pages |
+| **More free recipes.** Read other openly licensed cookbooks, in other languages | `js/recipes-*.js` | A coding agent | Written by people, licence and source on the screen, animal check works, tests with made-up pages |
 | **Products in shops.** Look up a packet in Open Food Facts | new file | A coding agent | Only after the person presses a button, privacy screen updated, wrong or missing data handled |
 | **Screen readers.** Use the app with VoiceOver, TalkBack or NVDA and report barriers | all | People who use one | Each barrier has steps to repeat it |
 | **Second look.** Search for privacy and security mistakes with a different model than the author's | all | Any strong model | Findings with steps to repeat them. Sensitive ones go through [SECURITY.md](SECURITY.md) |

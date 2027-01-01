@@ -5,9 +5,11 @@ import { animalWords, cleanDish } from '../js/cookbook.js';
 import { cleanChallenge } from '../js/challenge.js';
 
 import { builtIn, cleanLine } from '../js/wiki.js';
+import { loadRecipes } from '../js/recipes.js';
 import { postText } from '../js/signed.js';
 import { AWAY } from './fediverse.mjs';
 import { HOSTS } from './push.mjs';
+await loadRecipes(); // tips may be about a recipe
 
 const DAY = 86400000;
 // What people can choose to hear about. In the app everything is on except votes, on the phone everything is off.

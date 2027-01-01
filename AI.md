@@ -18,7 +18,6 @@ Most of the first version was written with Claude, by Anthropic. Peasful must be
 | Small fixes and tests | A cheaper or open model, also on your own computer | A maintainer |
 | A second look at a change | A different model than the one that wrote it | A maintainer |
 | First translations | Any good language model | A native speaker |
-| Recipe ideas | Any model | Someone who cooks it |
 | Health texts | People first. AI can find sources | A dietitian |
 | Privacy and security | AI can look for mistakes | An outside expert |
 

@@ -1,8 +1,8 @@
 // The food guide belongs to everyone. People add a tip, a better text, a combination or something new, and others say if it is right.
 // What was taken in is kept on the phone, so the guide also works offline.
-import { ALL, COMBOS, GROUPS, TOOLS, TOOL_GROUPS } from './food.js';
+import { ALL, GROUPS, TOOLS, TOOL_GROUPS } from './food.js';
 import { inLang } from './words.js';
-import { RECIPES } from './content.js';
+import { byId } from './recipes.js';
 
 const SAVED = 'peasful.guide.v1', LANGS = ['en', 'nl', 'de', 'es', 'fr'];
 const words = (v, max) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, max) : ''), isId = (v) => typeof v === 'string' && /^[a-f0-9]{16}$/.test(v);
@@ -18,9 +18,9 @@ export function createWiki({ net, storage, h, press, ui, render, toast, go, lang
   const all = () => Object.values(book.lines), pick = (row) => inLang(row, lang()), cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), tongue = (code) => { try { return cap(new Intl.DisplayNames([locale()], { type: 'language' }).of(code)); } catch { return code; } };
   // Something new gets its own page. In every language it has the name its maker gave it, until someone translates it.
   const items = (kind) => all().filter((l) => l.kind === 'new' && l.about === `${kind}:new`).map((l) => ({ id: `x-${l.id}`, group: l.more[0], name: [l.name, l.name, l.name], tip: [l.body, l.body, l.body], line: l }));
-  const find = (about) => { const [kind, id] = about.split(':'); return kind === 'recipe' ? RECIPES.find((r) => r.id === id) : (kind === 'food' ? ALL : TOOLS).find((x) => x.id === id) ?? items(kind).find((x) => x.id === id); };
+  const find = (about) => { const [kind, id] = about.split(':'); return kind === 'recipe' ? byId(id) : (kind === 'food' ? ALL : TOOLS).find((x) => x.id === id) ?? items(kind).find((x) => x.id === id); };
   const nameOf = (about) => { const x = find(about); return !x ? about.split(':')[1] : Array.isArray(x.name) ? pick(x.name) : x.name; }, foodName = (id) => nameOf(`food:${id}`);
-  const where = (about) => { const [kind, id] = about.split(':'); return id === 'new' ? '#lines' : `#${kind}-${id}`; };
+  const where = (about) => { const [kind, id] = about.split(':'); return id === 'new' || kind === 'tool' ? '#lines' : `#${kind}-${id}`; };
   const by = (l) => (l.by ? `<a href="#person-${l.by.id}" translate="no">${h(l.by.name)}</a>` : 'someone who left');
 
   async function sync() {
@@ -50,14 +50,14 @@ export function createWiki({ net, storage, h, press, ui, render, toast, go, lang
   };
   const views = {
     lines() {
-      const top = '<a class="back" href="#food-guide">The food guide</a><h1 tabindex="-1">Is this right?</h1>';
+      const top = '<a class="back" href="#food-guide">Kitchen helpers</a><h1 tabindex="-1">Is this right?</h1>';
       if (!net.open()) return ['Is this right?', `${top}<p>Soon everyone can add to the food guide and check what others wrote. It opens together with the community.</p>${RULES}`, 'cook'];
       if (!open) { loadOpen(); return ['Is this right?', `${top}<p role="status">Getting it…</p>`, 'cook']; }
       const list = open.filter((l) => !(ui.skipLines ?? []).includes(l.id));
       return ['Is this right?', `${top}<p>Say yes only if you know it from your own kitchen or a good source.</p>${wrong ? `<p class="alert" role="alert">${h(wrong)}</p>` : ''}<div class="stack wide">${list.map(row).join('') || '<section class="good"><p><b>All checked.</b> Do you know something that is missing?</p></section>'}</div><button class="main" data-act="line-new" data-v="new|food:new">Add something new</button>${RULES}`, 'cook'];
     },
     'add-line'() {
-      const top = '<a class="back" href="#food-guide">The food guide</a>'; if (!net.open()) return views.lines();
+      const top = '<a class="back" href="#food-guide">Kitchen helpers</a>'; if (!net.open()) return views.lines();
       const { kind, about } = ui.line ?? { kind: 'new', about: 'food:new' }, d = ui.lineDraft ?? {}, tool = about === 'tool:new', groups = tool ? TOOL_GROUPS : GROUPS, title = { tip: 'Add a tip', fix: 'Make this text better', pair: 'What does it taste good with?', new: 'Add something new' }[kind], x = find(about);
       return [title, `${top}<h1 tabindex="-1">${title}</h1>${x ? `<p class="title" translate="no">${h(cap(nameOf(about)))}</p>` : ''}${kind === 'new' ? `<div class="chips" role="group" aria-label="Kind">${press('line-new', 'new|food:new', 'An ingredient', !tool)}${press('line-new', 'new|tool:new', 'Something for the kitchen', tool)}</div>` : ''}
         <form class="card" data-form="line">${kind === 'new' ? `<div class="field"><label for="lname">What is it called?</label><input id="lname" name="name" required maxlength="40" value="${h(d.name)}"></div><div class="field"><label for="lgroup">Where does it belong?</label><select id="lgroup" name="group" translate="no">${groups.map((g) => `<option value="${g.id}" ${d.group === g.id ? 'selected' : ''}>${h(pick(g.name))}</option>`).join('')}</select></div>` : ''}
@@ -87,4 +87,4 @@ export function createWiki({ net, storage, h, press, ui, render, toast, go, lang
   };
   return { ...api, views, acts, forms, reset: () => { open = null; } };
 }
-export const builtIn = { food: new Set(ALL.map((f) => f.id)), tool: new Set(TOOLS.map((f) => f.id)), recipe: new Set(RECIPES.map((r) => r.id)), names: { food: new Set(ALL.flatMap((f) => f.name.map((n) => n.toLowerCase()))), tool: new Set(TOOLS.flatMap((f) => f.name.map((n) => n.toLowerCase()))) }, groups: { food: new Set(GROUPS.map((g) => g.id)), tool: new Set(TOOL_GROUPS.map((g) => g.id)) }, pairs: new Set(COMBOS.map((c) => c.map((f) => f.id).sort().join())) };
+export const builtIn = { food: new Set(ALL.map((f) => f.id)), tool: new Set(TOOLS.map((f) => f.id)), recipe: { has: (id) => !!byId(id) }, names: { food: new Set(ALL.flatMap((f) => f.name.map((n) => n.toLowerCase()))), tool: new Set(TOOLS.flatMap((f) => f.name.map((n) => n.toLowerCase()))) }, groups: { food: new Set(GROUPS.map((g) => g.id)), tool: new Set(TOOL_GROUPS.map((g) => g.id)) }, pairs: new Set() };

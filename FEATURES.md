@@ -8,6 +8,8 @@ We only looked at what the apps can do. No text, picture or design was copied. W
 
 ## 60 functions Peasful had already
 
+Since 0.42.0 some of these are out again, because AI wrote their content: kitchen words, seasons, swaps, the meal builder, meal ideas, where to keep food, freezing, cooking times, cups to grams, quick fixes, sauces, dishes of the world and phrases.
+
 - Recipes with steps
 - People and amounts that adjust
 - Step by step cooking with a screen that stays on

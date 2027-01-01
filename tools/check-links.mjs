@@ -40,7 +40,7 @@ async function visit(url) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const folder = new URL('../js/', import.meta.url);
-  const all = [...new Set(readdirSync(folder).filter((f) => f.endsWith('.js')).flatMap((f) => linksIn(readFileSync(new URL(f, folder), 'utf8'))))].sort();
+  const all = [...new Set(readdirSync(folder).filter((f) => f.endsWith('.js') && !f.startsWith('recipes-')).flatMap((f) => linksIn(readFileSync(new URL(f, folder), 'utf8'))))].sort();
   let broken = 0;
   try {
     const list = await findRecipes('', polite), beans = await findRecipes('beans', polite), one = await openRecipe('Red Lentil Soup', polite);

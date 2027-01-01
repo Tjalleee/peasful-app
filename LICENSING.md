@@ -5,9 +5,10 @@ Copyright © 2026 Gala Apps and the Peasful contributors.
 | What | Licence | In short |
 | --- | --- | --- |
 | The code | [GNU AGPL 3.0 or later](LICENSE) | Use, change and share it. If you run a changed version for others, share your changes too |
-| Recipes, swaps, texts and documents | [CC BY-SA 4.0](LICENSE-CONTENT) | Copy and change them with credit, under the same licence. Wikipedia uses this licence too |
+| Our own texts and documents | [CC BY-SA 4.0](LICENSE-CONTENT) | Copy and change them with credit, under the same licence. Wikipedia uses this licence too |
 | Fonts | SIL Open Font License 1.1 | See `fonts/` |
-| Recipes in the free library | CC BY-SA 4.0 | Written by Wikibooks contributors. Opened from Wikibooks, not stored in this repository |
+| The recipes in `js/recipes-fr.js`, `js/recipes-en.js` and `js/recipes-de.js` | The licence named in each line: CC BY-SA 3.0 or 4.0, CC BY 3.0 or 4.0, CC0 or public domain | From Cuisine Libre, Wikilivres, the Wikibooks Cookbook and the Albert Schweitzer Stiftung für unsere Mitwelt. Keep the maker, the licence and the page with a recipe when you share it. The French collection was saved by CipherBliss as open data under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/), so the collection in `js/recipes-fr.js` is under that licence too |
+| Recipes you open from Wikibooks | CC BY-SA 4.0 | Written by Wikibooks contributors. Opened from Wikibooks, not stored in this repository |
 | Place data shown in the app | Open Database License | © OpenStreetMap contributors |
 
 Content means `js/content.js`, the wording of the app and the `.md` files. Everything else is code.

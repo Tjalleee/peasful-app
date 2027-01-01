@@ -58,11 +58,11 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 
 | Task | Who | Status |
 | --- | --- | --- |
-| Test-cook the 13 rated recipes | Founder, Others | Next |
-| Grow to 50 loved recipes, written by people or free to reuse | Founder, Others | Next |
-| Full recipes for every dish swap | Others | To do |
-| What is in season by region, and tips based on what you like | AI | Done |
-| Check the season guide with growers, and add more regions | Others | To do |
+| Cook the recipes, and write tips under them | Founder, Others | Next |
+| 576 free recipes written by people, inside the app | AI | Done |
+| More free recipes, also in Dutch and Spanish | AI, Others | Next |
+| Tips based on what you like | AI | Done |
+| A season guide from a source, or from growers | Others | To do |
 | Suggestions from your own and friends' recipes too | AI | To do |
 | Breakfast, lunch and snacks in the planner | AI | Next |
 | Cook with what I have | AI | Done |
@@ -258,7 +258,7 @@ The proposal is in [GOVERNANCE.md](GOVERNANCE.md).
 ## Next up for AI tools
 
 1. Recipes, facts and guide answers in Dutch and German.
-2. The next 40 recipes, and an import of openly licensed ones with credit.
+2. More openly licensed recipes, with credit.
 3. Photos with recipes.
 4. A test with Cookifed, if they are open to it.
 5. Breakfasts and "use up what I have" in the planner.

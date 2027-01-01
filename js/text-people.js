@@ -116,10 +116,6 @@ How composting works
 Zo werkt composteren
 So geht Kompostieren
 
-See what is in season
-Kijk wat er in het seizoen is
-Schau, was gerade Saison hat
-
 Join a pod
 Meedoen met een peul
 Bei einer Schote mitmachen
@@ -131,10 +127,6 @@ Bei {} mitmachen?
 {} is in it. {}
 {} doet mee. {}
 {} ist dabei. {}
-
-{} are in it. {}
-{} doen mee. {}
-{} sind dabei. {}
 
 <0>{}</0>, # days, from {}.
 <0>{}</0>, # dagen, vanaf {}.

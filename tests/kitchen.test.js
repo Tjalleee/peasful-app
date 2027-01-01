@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import * as k from '../js/kitchen.js';
 import { eventsFile } from '../js/invite.js';
 import { clean } from '../js/store.js';
-import { food } from '../js/food.js';
 
 test('a week: planning, moving, keeping and using again never loses a meal', () => {
   assert.equal(k.monday('2026-12-31'), '2026-12-28'); assert.equal(k.monday('2027-01-03'), '2026-12-28'); assert.equal(k.addDays('2026-12-31', 1), '2027-01-01'); assert.equal(k.between('2027-03-27', '2027-03-29'), 2, 'summer time changes nothing');
@@ -30,9 +29,8 @@ test('labels: what comes from animals, what is unsure, and traces kept apart', (
   for (const t of ['coconut milk', 'cocoa butter', 'cacaoboter', 'Kokosmilch', 'haverdrink', 'peanut butter', 'butter beans', 'butternut squash', 'Kan sporen van melk bevatten.', 'E300, E330', 'soy milk', 'oyster mushrooms']) assert.ok(!has(t), t);
   assert.deepEqual(k.readLabel('Sojaöl, Weizenstärke, Selleriesaat').has, ['gluten', 'soy', 'celery']); assert.deepEqual(k.readLabel('nutmeg, maltodextrin, coconut').has, []);
 });
-test('dates, garden and sums', () => {
+test('dates and sums', () => {
   const s = k.soon([{ name: 'a', by: '2027-01-02', place: 'f' }, { name: 'b', by: '2026-12-30', place: 'f' }, { name: 'c', by: '2026-12-01', place: 'z' }, { name: 'd', by: '', place: 'c' }], '2026-12-31'); assert.deepEqual(s.map((x) => [x.name, x.left]), [['b', -1], ['a', 2]]); assert.deepEqual(k.lostMost([{ name: 'a', lost: true }, { name: 'a', lost: true }, { name: 'b', lost: false }]).map((x) => [x.name, x.n]), [['a', 2]]);
-  for (const c of k.CROPS) { assert.ok(food(c.id), c.id); assert.ok((c.ins || c.out) && c.harvest && c.days > 20 && c.days < 260 && c.where, c.id); } for (const id of k.GRAINS.keys()) assert.ok(food(id), id); assert.ok(k.sowNow(4).length > 15); assert.deepEqual(k.sowNow(1), []); assert.equal(k.ready({ crop: 'radish', on: '2027-04-01' }), '2027-04-29');
-  assert.equal(k.tinFactor({ d: 20 }, { d: 26 }), 1.69); assert.equal(k.tinFactor({ d: 0 }, { d: 26 }), null); assert.deepEqual(k.split(50, 3, 10), { all: 55, each: 18.34 }); assert.equal(k.split(50, 0, 10), null); const b = k.dough(1, 800, 70); assert.ok(Math.abs(b.flour + b.water + b.salt + b.yeast - 800) < 3); assert.deepEqual(k.startTimes('00:20', [{ name: 'a', min: 30 }, { name: 'b', min: 10 }]).map((x) => x.start), ['23:50', '00:10']); assert.deepEqual(k.startTimes('x', []), []);
+  assert.equal(k.tinFactor({ d: 20 }, { d: 26 }), 1.69); assert.equal(k.tinFactor({ d: 0 }, { d: 26 }), null); assert.deepEqual(k.split(50, 3, 10), { all: 55, each: 18.34 }); assert.equal(k.split(50, 0, 10), null); assert.deepEqual(k.startTimes('00:20', [{ name: 'a', min: 30 }, { name: 'b', min: 10 }]).map((x) => x.start), ['23:50', '00:10']); assert.deepEqual(k.startTimes('x', []), []);
   assert.equal(k.toUS('200 g flour at 180 °C'), '7.1 oz flour at 356 °F'); const f = eventsFile([{ id: 'x', date: '2027-01-02', title: 'Kale, first' }, { id: 'y', date: '2027-01-02', time: '18:30', title: 'Soup' }]); assert.match(f, /DTSTART;VALUE=DATE:20270102\r\n/); assert.match(f, /DTSTART:20270102T183000\r\n/); assert.match(f, /Kale\\, first/);
 });
