@@ -5475,4 +5475,32 @@ Aus <0>FoodKeeper</0>, vom Dienst für Lebensmittelsicherheit des amerikanischen
 In season, and how long food keeps
 In het seizoen, en hoe lang eten goed blijft
 In Saison, und wie lange Essen sich hält
+
+Fun challenges
+Leuke uitdagingen
+Lustige Aufgaben
+
+Show me fun challenges
+Laat leuke uitdagingen zien
+Zeig mir lustige Aufgaben
+
+Pick one and ask someone
+Kies er een en vraag iemand mee
+Such eine aus und frag jemanden
+
+You can change everything, and skip any day.
+Je kunt alles aanpassen en elke dag overslaan.
+Du kannst alles ändern und jeden Tag auslassen.
+
+Do you know a better one?
+Weet jij een betere?
+Kennst du eine bessere?
+
+The next ones come from people. Share yours in the community with the tag <0>#challenge</0>.
+De volgende komen van mensen. Deel die van jou in de community met de tag <0>#challenge</0>.
+Die nächsten kommen von Menschen. Teil deine in der Community mit dem Tag <0>#challenge</0>.
+
+See challenges from others
+Bekijk uitdagingen van anderen
+Aufgaben von anderen ansehen
 `;

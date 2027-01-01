@@ -539,3 +539,5 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [x] 436. Make my dish vegan: type a dish and get recipes from the app that come close
 - [x] 437. In season now, from the European Commission, with recipes
 - [x] 438. How long food keeps, from FoodKeeper (USDA)
+- [x] 439. Twenty fun challenges, chosen from the old list. New ones come from people, with the tag #challenge
+- [ ] 440. Growing your own food, from a good source

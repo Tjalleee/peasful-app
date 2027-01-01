@@ -31,6 +31,7 @@ import { createPlans } from './plans.js';
 import { createWild, line } from './wild.js';
 import { CLIMATES, createSeason, guessClimate } from './season.js';
 import { DISHES as KNOWN, closest } from './swap.js';
+import { FUN, goalOf } from './fun.js';
 import { createHealth } from './health.js';
 import { createLoved } from './loved.js';
 import { createSources } from './sources.js';
@@ -332,10 +333,16 @@ const views = {
       <section class="card"><h2>My own places</h2>${own.map((p) => `<div class="person"><div><b>${h(p.name)}</b>${p.note ? `<p class="small">${h(p.note)}</p>` : ''}${press('place-been', p.id, 'Been there', p.been)}</div><button class="link" data-act="drop-place" data-v="${p.id}" aria-label="Remove ${h(p.name)}">Remove</button></div>`).join('')}
       <form class="list" data-form="place"><div class="field"><label for="pname">Name</label><input id="pname" name="name" required maxlength="60"></div><div class="field"><label for="pnote">What's good there?</label><input id="pnote" name="note" maxlength="160"></div><button class="plain">Keep this place</button></form><p class="small">Only you can see these.</p></section>`, 'cook'];
   },
+  fun() {
+    const l = store.get().lang || 'en';
+    return ['Fun challenges', `<a class="back" href="#together">Together</a><h1 tabindex="-1">Pick one and ask someone</h1><p>You can change everything, and skip any day.</p><button class="main" data-act="fun-any">Surprise me</button>
+      ${FUN.map((g, i) => `<h2 translate="no">${h(inLang(g.name, l))}</h2><div class="list">${g.list.map((x, n) => `<button class="door" data-act="fun" data-v="${i}:${n}"><b translate="no">${h(goalOf(x, l))}</b><span>${x.days} days</span></button>`).join('')}</div>`).join('')}
+      <section class="card"><h2>Do you know a better one?</h2><p>The next ones come from people. Share yours in the community with the tag <b translate="no">#challenge</b>.</p><button class="dark" data-act="fun-more">See challenges from others</button></section>`, 'together'];
+  },
   buddy() {
     const f = ui.buddy;
     if (store.get().pod) return views.together();
-    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
+    return ['Do it with someone', `<a class="back" href="#together">Together</a><h1 tabindex="-1">What will you two try?</h1><a class="dark" href="#fun">Show me fun challenges</a><p>Small is fine. Doing it with someone you know makes it easier to keep going, and more fun.</p>
       <form class="card" data-form="buddy"><fieldset><legend>Our goal</legend>${Object.entries(KINDS).map(([k, l]) => `<label class="check"><input type="radio" name="kind" id="kind-${k}" value="${k}" data-act="kind" data-v="${k}" ${f.kind === k ? 'checked' : ''}>${l}</label>`).join('')}</fieldset>
       ${f.kind === 'own' ? `<div class="field"><label for="own">What is it?</label><input id="own" name="own" required maxlength="60" value="${h(f.own)}" data-in="buddyOwn" placeholder="For example no alcohol, or ten minutes of quiet"></div>` : ''}
       <div class="stack" role="group" aria-label="For how long?"><b>For how long?</b><div class="chips">${LENGTHS.map((n) => press('length', n, `${n} days`, f.days === n)).join('')}</div></div>
@@ -350,7 +357,7 @@ const views = {
     const who = `<div class="field"><label for="me">Your first name or nickname</label><input id="me" name="me" required maxlength="24" value="${h(s.me.name)}" autocomplete="given-name"></div>`;
     const paste = `<form class="card" data-form="paste"><h2>${pod ? 'Got an update from a friend?' : 'Got an invite?'}</h2><div class="field"><label for="code">Paste their message</label><textarea id="code" name="code" rows="2" required></textarea></div><button class="plain">Open it</button></form>`;
     if (ui.invite) return ['Join a pod', `<h1 tabindex="-1">Join ${h(ui.invite.name)}?</h1><p>${Object.values(ui.invite.members).map((m) => h(m.name)).join(', ')} ${Object.keys(ui.invite.members).length === 1 ? 'is' : 'are'} in it. ${ui.invite.challenge ? `<b>${h(goalText(ui.invite.challenge))}</b>, ${ui.invite.challenge.days} days, from ${shortDate(ui.invite.challenge.start)}.` : `The goal is ${ui.invite.goal} plant-based meals together.`}</p>${store.get().start || pod ? '' : '<section class="good"><p><b>New here?</b> Peasful is a free app for eating more plants together. No account needed, and you can skip any day.</p></section>'}${pod ? `<p><b>You can be in one pod at a time.</b> Joining means leaving ${h(pod.name)}.</p>` : ''}<form class="card" data-form="join">${who}<button class="main">Join the pod</button></form><button class="link" data-act="no-join">Not now</button>`, 'together'];
-    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1>${talk()}<a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#events">Events: come, or start one</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
+    if (!pod) return ['Together', `<h1 tabindex="-1">Better with friends</h1>${talk()}<a class="main" href="#buddy">Take on a challenge with someone</a><a class="dark" href="#fun">Show me fun challenges</a><a class="dark" href="#community">Community: ask, share and decide</a><a class="dark" href="#events">Events: come, or start one</a><a class="dark" href="#tables">Eat together: open tables</a><p>In one study, people encouraged to bring a friend kept up the change longer. A pod is you and anyone you like, whatever they eat today.</p>
       <form class="card" data-form="pod"><h2>Or collect meals with a group</h2>${who}<div class="field"><label for="podname">Name of your pod</label><input id="podname" name="name" required maxlength="40" placeholder="Sunday Soup Club"></div><div class="field"><label for="goal">Plant-based meals to reach together</label><input id="goal" name="goal" type="number" inputmode="numeric" min="1" max="9999" value="50" required></div><button class="main">Start</button></form>${paste}<a class="back" href="#statement">See our statement</a>`, 'together'];
     if (pod.challenge) {
       const c = pod.challenge, d = dayOf(c), alone = Object.keys(pod.members).length === 1, all = Object.values(pod.members).reduce((n, m) => n + m.done.length, 0);
@@ -616,7 +623,7 @@ const addMeals = (n) => store.update((s) => { const m = s.pod.members[s.me.id]; 
 const step = (obj, key, by, max) => { obj[key] = Math.min(max, Math.max(1, obj[key] + Number(by))); };
 
 // Screens that were written by AI, and are gone. An old link opens the recipes.
-const GONE = new Set('grow garden sauce sauces world tool tools say lists learn fun pantry meals rescue abroad instead ripe find build taste times colours freezer riddle practice checks'.split(' '));
+const GONE = new Set('grow garden sauce sauces world tool tools say lists learn pantry meals rescue abroad instead ripe find build taste times colours freezer riddle practice checks'.split(' '));
 const ALLERGEN = { nuts: 'nuts or peanuts', soy: 'soy', gluten: 'gluten', sesame: 'sesame', mustard: 'mustard', celery: 'celery', lupin: 'lupin', sulphites: 'sulphites' };
 const acts = {
   'swap-to': (v) => { ui.swapText = v ?? ''; if (route()[0] !== 'swap') go('swap'); }, 'swap-search': () => { ui.cookText = ui.swapText; go('cook'); }, climate: (v) => store.update((s) => { s.region = v; }),
@@ -722,7 +729,9 @@ const acts = {
   'table-yes': (v) => { store.update((s) => { s.tables = s.tables.filter((t) => t.id !== v); }); ui.drop = ''; go('tables'); },
   
   
-  'fun-kind': (v) => { ui.funKind = v; },
+  fun: (v) => { const [g, i] = v.split(':'), x = FUN[g].list[i]; if (store.get().pod) { toast('Nice idea. You can start it when this challenge is done.'); return; } Object.assign(ui.buddy, { kind: 'own', own: goalOf(x, store.get().lang || 'en'), days: x.days }); go('buddy'); },
+  'fun-any': () => { const g = Math.floor(Math.random() * FUN.length); acts.fun(`${g}:${Math.floor(Math.random() * FUN[g].list.length)}`); },
+  'fun-more': () => acts['club-tag']('challenge'),
   kind: (v) => { ui.buddy.kind = v; }, length: (v) => { ui.buddy.days = Number(v); },
   done: () => {
     const before = store.get().peas;

@@ -51,7 +51,7 @@ test('every recipe is made by people, free to share, and from plants', async () 
   const { LOVED, KINDS } = await import('../js/loved-data.js'); for (const [name, by, stars, votes, url, lang, kind] of LOVED) { assert.ok(name && by && KINDS[kind] && ALL_SOURCES.has(url), name); assert.ok(stars >= 4.9 && stars <= 5 && votes >= (lang === 'en' ? 100 : 30), name); }
 });
 test('nothing that AI wrote about cooking comes back', () => {
-  const files = readdirSync(new URL('../js/', import.meta.url)); for (const f of ['cook-data', 'world-cook', 'more-data', 'meals-data', 'ideas', 'ideas-more', 'checks-data', 'fun', 'learn']) assert.ok(!files.includes(`${f}.js`), f);
+  const files = readdirSync(new URL('../js/', import.meta.url)); for (const f of ['cook-data', 'world-cook', 'more-data', 'meals-data', 'ideas', 'ideas-more', 'checks-data', 'learn']) assert.ok(!files.includes(`${f}.js`), f);
 });
 test('one search finds recipes in every language by the names you know, and leaves allergies out', async () => {
   const { createLoved } = await import('../js/loved.js'), { loadRecipes } = await import('../js/recipes.js'), { food, holdsIn, words } = await import('../js/food.js'); await loadRecipes(); const id = (x) => x, nl = { 'Lentil soup': 'Linzensoep' }; let avoid = [];
@@ -74,4 +74,9 @@ test('a dish someone loves leads to real recipes, in five languages', async () =
   for (const [q, id] of [['lasagne met gehakt', 'fr-lasagnes-au-tofu'], ['Roerei met spek', 'en-tofu-scramble-ii'], ['ei', 'en-tofu-scramble-ii'], ['Hähnchen', 'de-schnelles-pilz-frikassee'], ['wafels', 'de-waffeln']]) assert.equal(first(q), id, q);
   assert.ok(closest('kip met kikkererwten', names).some((r) => r.foods.includes('chickpeas'))); assert.deepEqual(closest('zzzz', names), []); assert.deepEqual(closest('', names), []); assert.ok(!closest('reis', names).some((r) => r.id === 'en-tofu-scramble-ii'), 'rice is not an egg');
   assert.ok(closest('burger', names, (r) => !holdsIn(r).includes('soy')).every((r) => !holdsIn(r).includes('soy')));
+});
+
+test('the twenty challenges fit in an invitation, in five languages', async () => {
+  const { FUN, goalOf } = await import('../js/fun.js'), { LENGTHS, cleanChallenge } = await import('../js/challenge.js'), all = FUN.flatMap((g) => g.list); assert.equal(all.length, 20);
+  for (const g of FUN) for (const l of ['en', 'nl', 'de', 'es', 'fr']) { assert.ok(goalOf({ goal: g.name }, l)); for (const x of g.list) { const own = goalOf(x, l); assert.ok(own && own.length <= 60, own); assert.ok(LENGTHS.includes(x.days)); assert.equal(cleanChallenge({ kind: 'own', own, days: x.days, start: '2027-01-02' })?.own, own); } }
 });

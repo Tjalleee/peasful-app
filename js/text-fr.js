@@ -7865,4 +7865,25 @@ Tiré de <0>FoodKeeper</0>, du service de sécurité alimentaire du ministère a
 
 In season, and how long food keeps
 De saison, et combien de temps ça se garde
+
+Fun challenges
+Défis amusants
+
+Show me fun challenges
+Voir des défis amusants
+
+Pick one and ask someone
+Choisis-en un et invite quelqu'un
+
+You can change everything, and skip any day.
+Tu peux tout changer et sauter n'importe quel jour.
+
+Do you know a better one?
+Tu en connais un meilleur ?
+
+The next ones come from people. Share yours in the community with the tag <0>#challenge</0>.
+Les prochains viendront des gens. Partage le tien dans la communauté avec le tag <0>#challenge</0>.
+
+See challenges from others
+Voir les défis des autres
 `;

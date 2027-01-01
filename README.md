@@ -50,6 +50,7 @@ There is nothing to install or build. To put it online, serve this folder over H
 | --- | --- |
 | `js/app.js` | Screens and actions |
 | `js/content.js` | Facts, things to try and ideas to vote for |
+| `js/fun.js` | Twenty challenges to do with someone. New ones come from people |
 | `js/swap.js` | Make my dish vegan: from a dish you love to a recipe in the app |
 | `js/season.js`, `js/season-data.js` | What is in season (European Commission) and how long food keeps (USDA FoodKeeper) |
 | `js/recipes.js`, `js/recipes-*.js` | The recipes, with maker, licence, page and votes |
