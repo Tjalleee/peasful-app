@@ -536,3 +536,6 @@ Learned from 500 food apps, see [FEATURES.md](FEATURES.md).
 - [x] 433. Everything about cooking that AI wrote is out: meal ideas, sauces, swaps, dishes of the world, seasons, storage, growing, cooking times, beginner lessons, riddles, lists and fun challenges
 - [ ] 434. More free recipes in Dutch and Spanish, and the rest of Vegan Taste Week that is free to share
 - [ ] 435. **Person:** Cook recipes, and write tips under them
+- [x] 436. Make my dish vegan: type a dish and get recipes from the app that come close
+- [x] 437. In season now, from the European Commission, with recipes
+- [x] 438. How long food keeps, from FoodKeeper (USDA)

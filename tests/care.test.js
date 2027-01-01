@@ -51,11 +51,27 @@ test('every recipe is made by people, free to share, and from plants', async () 
   const { LOVED, KINDS } = await import('../js/loved-data.js'); for (const [name, by, stars, votes, url, lang, kind] of LOVED) { assert.ok(name && by && KINDS[kind] && ALL_SOURCES.has(url), name); assert.ok(stars >= 4.9 && stars <= 5 && votes >= (lang === 'en' ? 100 : 30), name); }
 });
 test('nothing that AI wrote about cooking comes back', () => {
-  const files = readdirSync(new URL('../js/', import.meta.url)); for (const f of ['cook-data', 'world-cook', 'more-data', 'meals-data', 'ideas', 'ideas-more', 'checks-data', 'fun', 'learn', 'season']) assert.ok(!files.includes(`${f}.js`), f);
+  const files = readdirSync(new URL('../js/', import.meta.url)); for (const f of ['cook-data', 'world-cook', 'more-data', 'meals-data', 'ideas', 'ideas-more', 'checks-data', 'fun', 'learn']) assert.ok(!files.includes(`${f}.js`), f);
 });
 test('one search finds recipes in every language by the names you know, and leaves allergies out', async () => {
   const { createLoved } = await import('../js/loved.js'), { loadRecipes } = await import('../js/recipes.js'), { food, holdsIn, words } = await import('../js/food.js'); await loadRecipes(); const id = (x) => x, nl = { 'Lentil soup': 'Linzensoep' }; let avoid = [];
   const { find } = createLoved({ h: id, press: id, ui: {}, locale: () => 'nl', tr: (x) => nl[x] ?? x, recipeCard: id, fits: (r) => !holdsIn(r).some((x) => avoid.includes(x)), names: (l) => l.flatMap((x) => words(food(x))) });
   assert.ok(find('linzensoep').liked.some((x) => x[0] === 'Best Lentil Soup')); const l = find('linzen').own; assert.ok(l.some((r) => r.lang === 'fr') && l.some((r) => r.lang === 'en') && l.some((r) => r.lang === 'de'), 'a Dutch word finds all three'); assert.ok(find('puree').own.length && find('purée').own.length === find('puree').own.length);
   avoid = ['soy']; assert.ok(find('tofu').own.every((r) => !holdsIn(r).includes('soy'))); const none = find('zzzz'); assert.equal(none.own.length + none.liked.length, 0);
+});
+
+test('seasons and storage come from a source, and only speak of things we know', async () => {
+  const { CALENDAR, CLIMATES, KEEPS, guessClimate, inSeason, seasonOf, seasonRecipes, timeOf } = await import('../js/season.js'), { food } = await import('../js/food.js'), { loadRecipes } = await import('../js/recipes.js'); await loadRecipes();
+  assert.equal(CALENDAR.size, 12); for (const l of CALENDAR.values()) { assert.ok(l.length > 3); for (const x of l) assert.ok(food(x), x); } assert.deepEqual([12, 2, 3, 6, 11].map(seasonOf), ['winter', 'winter', 'spring', 'summer', 'autumn']);
+  for (const [id, k] of KEEPS) { assert.ok(food(id), id); assert.ok(Object.values(k).some(Boolean), id); for (const v of Object.values(k)) assert.ok(!v || v === 'ripe' || v === 'no' || timeOf(v, 'en-GB'), `${id} ${v}`); }
+  assert.equal(timeOf('1-2w', 'nl-NL'), '1-2 weken'); assert.equal(timeOf('1m', 'en-GB'), '1 month'); assert.equal(KEEPS.get('potato').cold, 'no');
+  assert.deepEqual(['Europe/Copenhagen', 'Europe/Berlin', 'Europe/Rome', 'Asia/Tokyo'].map(guessClimate), ['sea', 'land', 'south', '']); assert.ok(inSeason('sea', 1).includes('kale')); assert.deepEqual(inSeason('', 1), []);
+  for (const c of Object.keys(CLIMATES)) for (const m of [1, 4, 7, 10]) assert.ok(seasonRecipes(inSeason(c, m)).length >= 6, `${c} ${m}`);
+});
+test('a dish someone loves leads to real recipes, in five languages', async () => {
+  const { DISHES, closest } = await import('../js/swap.js'), { byId, loadRecipes } = await import('../js/recipes.js'), { food, holdsIn, words } = await import('../js/food.js'); await loadRecipes(); const names = (l) => l.flatMap((x) => words(food(x))), first = (q) => closest(q, names)[0]?.id;
+  for (const d of DISHES) { for (const id of d.ids) assert.ok(byId(id), id); for (const n of [...d.name, d.name.es, d.name.fr]) assert.ok(n && closest(n, names).some((r) => d.ids.includes(r.id)), n); }
+  for (const [q, id] of [['lasagne met gehakt', 'fr-lasagnes-au-tofu'], ['Roerei met spek', 'en-tofu-scramble-ii'], ['ei', 'en-tofu-scramble-ii'], ['Hähnchen', 'de-schnelles-pilz-frikassee'], ['wafels', 'de-waffeln']]) assert.equal(first(q), id, q);
+  assert.ok(closest('kip met kikkererwten', names).some((r) => r.foods.includes('chickpeas'))); assert.deepEqual(closest('zzzz', names), []); assert.deepEqual(closest('', names), []); assert.ok(!closest('reis', names).some((r) => r.id === 'en-tofu-scramble-ii'), 'rice is not an egg');
+  assert.ok(closest('burger', names, (r) => !holdsIn(r).includes('soy')).every((r) => !holdsIn(r).includes('soy')));
 });

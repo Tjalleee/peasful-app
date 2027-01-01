@@ -62,7 +62,7 @@ The goal: make eating vegan easy, cheap, healthy, tasty and social, and turn tha
 | 576 free recipes written by people, inside the app | AI | Done |
 | More free recipes, also in Dutch and Spanish | AI, Others | Next |
 | Tips based on what you like | AI | Done |
-| A season guide from a source, or from growers | Others | To do |
+| A season guide and storage times from official sources | AI | Done |
 | Suggestions from your own and friends' recipes too | AI | To do |
 | Breakfast, lunch and snacks in the planner | AI | Next |
 | Cook with what I have | AI | Done |

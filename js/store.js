@@ -113,7 +113,7 @@ export function clean(raw) {
   if (['light', 'dark'].includes(r.look)) s.look = r.look;
   s.big = r.big === true; s.town = text(r.town, 60); s.tags = [...new Set((Array.isArray(r.tags) ? r.tags : []).filter((x) => typeof x === 'string' && /^[\p{L}\p{N}-]{2,30}$/u.test(x)))].slice(0, 100); s.airy = r.airy === true;
   s.picks = slugs(Array.isArray(r.picks) ? r.picks : r.strategy ? Object.keys(plain(r.strategy)) : r.votes, 50);
-  if (['nw', 'south', 'sh', 'other'].includes(r.region)) s.region = r.region;
+  if (['sea', 'land', 'south'].includes(r.region)) s.region = r.region;
   if (Array.isArray(r.tongues)) s.tongues = ['fr', 'en', 'de'].filter((x) => r.tongues.includes(x));
   for (const [id, v] of Object.entries(plain(r.made))) if (/^[a-z0-9-]{1,60}$/.test(id) && ['yes', 'tweak', 'no'].includes(v)) s.made[id] = v;
   return s;

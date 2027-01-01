@@ -3812,10 +3812,6 @@ Small things that help
 Kleine dingen die helpen
 Kleine Dinge, die helfen
 
-What to say when people ask
-Wat je kunt zeggen als mensen ernaar vragen
-Was du sagen kannst, wenn Leute fragen
-
 My plans
 Mijn plannen
 Meine Pläne
@@ -4856,10 +4852,6 @@ Someone who uses one every day
 Iemand die er elke dag een gebruikt
 Jemand, der täglich einen nutzt
 
-Say where a dish really comes from
-Zeg waar een gerecht echt vandaan komt
-Sag, woher ein Gericht wirklich kommt
-
 Someone who grew up with it
 Iemand die ermee opgroeide
 Jemand, der damit aufgewachsen ist
@@ -5315,4 +5307,172 @@ Keine Frage ist zu klein. Sie geht an jemanden, den du auswählst, mit diesem Sc
 Nothing yet. Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
 Nog niets. Druk op "Bewaar dit recept" onder een recept, of op "Bewaar dit" onder een ingrediënt.
 Noch nichts. Tipp unter einem Rezept auf „Dieses Rezept speichern“ oder unter einer Zutat auf „Das behalten“.
+
+Type a dish you love, and get recipes that come close
+Typ een gerecht waar je van houdt, en krijg recepten die in de buurt komen
+Tipp ein Lieblingsgericht ein und bekomm Rezepte, die nah dran sind
+
+Make my dish vegan
+Maak mijn gerecht vegan
+Mach mein Gericht vegan
+
+What dish do you love?
+Van welk gerecht hou je?
+Welches Gericht liebst du?
+
+Type a dish, or what is in it
+Typ een gerecht, of wat erin zit
+Tipp ein Gericht ein, oder was drin ist
+
+For example lasagne
+Bijvoorbeeld lasagne
+Zum Beispiel Lasagne
+
+These come closest
+Deze komen het dichtst in de buurt
+Diese kommen am nächsten
+
+We don't have a recipe for that yet.
+Daar hebben we nog geen recept voor.
+Dafür haben wir noch kein Rezept.
+
+Search on other sites too
+Zoek ook op andere sites
+Auch auf anderen Seiten suchen
+
+The app matches words, and shows recipes that people wrote. They are not always the same dish.
+De app vergelijkt woorden en laat recepten zien die mensen schreven. Het is niet altijd hetzelfde gerecht.
+Die App vergleicht Wörter und zeigt Rezepte, die Menschen geschrieben haben. Es ist nicht immer dasselbe Gericht.
+
+Find a recipe that comes close
+Zoek een recept dat in de buurt komt
+Ein Rezept finden, das nah dran ist
+
+Recipes that come close to a dish you love
+Recepten die lijken op een gerecht waar je van houdt
+Rezepte, die einem Lieblingsgericht nahekommen
+
+Cook something that is in season now
+Kook iets dat nu in het seizoen is
+Koch etwas, das gerade Saison hat
+
+In season now
+Nu in het seizoen
+Jetzt in Saison
+
+What is in season now
+Wat nu in het seizoen is
+Was jetzt Saison hat
+
+And what you can cook with it
+En wat je ermee kunt koken
+Und was du damit kochen kannst
+
+Where do you live?
+Waar woon je?
+Wo wohnst du?
+
+Netherlands, Belgium, Ireland, Denmark and around
+Nederland, België, Ierland, Denemarken en omgeving
+Niederlande, Belgien, Irland, Dänemark und Umgebung
+
+France, Germany, Austria, Poland and around
+Frankrijk, Duitsland, Oostenrijk, Polen en omgeving
+Frankreich, Deutschland, Österreich, Polen und Umgebung
+
+Spain, Italy, Greece, Portugal and around
+Spanje, Italië, Griekenland, Portugal en omgeving
+Spanien, Italien, Griechenland, Portugal und Umgebung
+
+Spring
+Lente
+Frühling
+
+Summer
+Zomer
+Sommer
+
+Autumn
+Herfst
+Herbst
+
+Winter
+Winter
+Winter
+
+Choose where you live. For other places we have no calendar yet. Your local market knows.
+Kies waar je woont. Voor andere plekken hebben we nog geen kalender. De markt bij jou weet het wel.
+Wähl, wo du wohnst. Für andere Orte haben wir noch keinen Kalender. Dein Markt weiß es.
+
+Per season, not per month, and not complete. From the <0>calendar of the European Commission</0>, CC BY 4.0. We took what we have a page for, and translated the names.
+Per seizoen, niet per maand, en niet volledig. Uit de <0>kalender van de Europese Commissie</0>, CC BY 4.0. We namen wat we in de app kennen en vertaalden de namen.
+Pro Jahreszeit, nicht pro Monat, und nicht vollständig. Aus dem <0>Kalender der Europäischen Kommission</0>, CC BY 4.0. Wir haben genommen, was die App kennt, und die Namen übersetzt.
+
+How long does it keep?
+Hoe lang blijft het goed?
+Wie lange hält es sich?
+
+In the cupboard, the fridge and the freezer
+In de kast, de koelkast en de vriezer
+Im Schrank, im Kühlschrank und im Gefrierfach
+
+On the counter until it is ripe
+Op het aanrecht tot het rijp is
+Auf der Arbeitsfläche, bis es reif ist
+
+In the cupboard or on the counter: <0>{}</0>
+In de kast of op het aanrecht: <0>{}</0>
+Im Schrank oder auf der Arbeitsfläche: <0>{}</0>
+
+Better not in the fridge
+Liever niet in de koelkast
+Lieber nicht in den Kühlschrank
+
+In the fridge: <0>{}</0>
+In de koelkast: <0>{}</0>
+Im Kühlschrank: <0>{}</0>
+
+Ripe, in the fridge: <0>{}</0>
+Rijp, in de koelkast: <0>{}</0>
+Reif, im Kühlschrank: <0>{}</0>
+
+Open, in the cupboard: <0>{}</0>
+Open, in de kast: <0>{}</0>
+Offen, im Schrank: <0>{}</0>
+
+Open, in the fridge: <0>{}</0>
+Open, in de koelkast: <0>{}</0>
+Offen, im Kühlschrank: <0>{}</0>
+
+Better not in the freezer
+Liever niet in de vriezer
+Lieber nicht einfrieren
+
+In the freezer: <0>{}</0>
+In de vriezer: <0>{}</0>
+Im Gefrierfach: <0>{}</0>
+
+Cooked, in the freezer: <0>{}</0>
+Gekookt, in de vriezer: <0>{}</0>
+Gekocht, im Gefrierfach: <0>{}</0>
+
+In pieces, in the freezer: <0>{}</0>
+In stukjes, in de vriezer: <0>{}</0>
+In Stücken, im Gefrierfach: <0>{}</0>
+
+For the best taste. Look and smell too, and the date on the packet comes first.
+Voor de beste smaak. Kijk en ruik ook, en de datum op de verpakking gaat voor.
+Für den besten Geschmack. Schau und riech auch, und das Datum auf der Packung geht vor.
+
+A guide for the best taste. Look and smell too, and the date on the packet comes first. From <0>FoodKeeper, USDA</0>.
+Een richtlijn voor de beste smaak. Kijk en ruik ook, en de datum op de verpakking gaat voor. Uit <0>FoodKeeper, USDA</0>.
+Ein Richtwert für den besten Geschmack. Schau und riech auch, und das Datum auf der Packung geht vor. Aus <0>FoodKeeper, USDA</0>.
+
+From <0>FoodKeeper</0>, by the food safety service of the American ministry of agriculture (USDA), free for everyone (CC0). Kitchens differ, so take it as a guide.
+Uit <0>FoodKeeper</0>, van de voedselveiligheidsdienst van het Amerikaanse ministerie van landbouw (USDA), vrij voor iedereen (CC0). Elke keuken is anders, dus zie het als richtlijn.
+Aus <0>FoodKeeper</0>, vom Dienst für Lebensmittelsicherheit des amerikanischen Landwirtschaftsministeriums (USDA), frei für alle (CC0). Jede Küche ist anders, nimm es als Richtwert.
+
+In season, and how long food keeps
+In het seizoen, en hoe lang eten goed blijft
+In Saison, und wie lange Essen sich hält
 `;

@@ -10,7 +10,6 @@ export const FACTS = [
   { t: 'Well-planned vegan diets can meet the nutritional needs of adults.', s: 'Academy of Nutrition and Dietetics, 2025', u: 'https://pubmed.ncbi.nlm.nih.gov/39923894/', k: 'Expert position' },
   { t: 'People asked to bring a friend along still ate clearly less meat three months after a 30-day challenge.', s: 'Faunalytics, on a 2024 study', u: 'https://faunalytics.org/?p=86157', k: 'Trial with 1,213 people' },
   { t: 'Only about one in five new vegans and vegetarians switched overnight. Most took it step by step.', s: 'Faunalytics', u: 'https://faunalytics.org/?p=53787', k: 'Study of 222 people' },
-  { t: 'Vegan diets may come with weaker bones and more fractures. The evidence is still weak, but calcium and vitamin D deserve attention.', s: 'German Nutrition Society, 2024', u: 'https://ernaehrungs-umschau.de/fileadmin/Ernaehrungs-Umschau/pdfs/pdf_2024/07_24/EU07_2024_M382_M386.pdf', k: 'Low certainty' },
   { t: 'Dropping VAT on fruit and vegetables and raising it on meat and milk could prevent about 20,000 deaths in Germany.', s: 'Thünen Institute, 2025', u: 'https://idw-online.de/en/news845476', k: 'Modelling study' },
   { t: 'In a study of 55,504 people in the UK, vegan diets caused about 75% less greenhouse gas than diets with a lot of meat.', s: 'University of Oxford, 2023', u: 'https://pubmed.ncbi.nlm.nih.gov/37474804/', k: 'Real diets combined with farm data' },
   { t: 'Vegan diets put about 66% less pressure on wildlife, and used about 54% less water, than diets with a lot of meat.', s: 'University of Oxford, 2023', u: 'https://pubmed.ncbi.nlm.nih.gov/37474804/', k: 'Same study, with a wide margin of uncertainty' },
@@ -33,10 +32,10 @@ export const IDEAS = [
 // Small things to try, in any order, without a deadline. [id, what, where it leads]
 export const CHALLENGES = [
   { id: 'firsts', name: 'Five tasty firsts', intro: 'For anyone who is curious. No rules about the rest of your day.', steps: [
-    ['first-soup', 'Cook one pot of something warm', 'loved'], ['first-swap', 'Find the plant version of a dish you love', 'cook'],
+    ['first-soup', 'Cook one pot of something warm', 'loved'], ['first-swap', 'Find the plant version of a dish you love', 'swap'],
     ['first-milk', 'Try a plant milk in your coffee, tea or porridge', ''], ['first-out', 'Order something with plants when you eat out', 'eat-out'], ['first-share', 'Let someone else have a taste', '']] },
   { id: 'budget', name: 'Good food, small budget', intro: 'Three days of cooking with one shopping list.', steps: [
-    ['budget-plan', 'Plan three days', 'plan'], ['budget-twice', 'Cook once, eat twice', 'plan'], ['budget-have', 'Cook with what you already have', 'home']] },
+    ['budget-plan', 'Plan three days', 'plan'], ['budget-twice', 'Cook once, eat twice', 'plan'], ['budget-season', 'Cook something that is in season now', 'season']] },
   { id: 'table', name: 'Bring people together', intro: 'Food tastes better with company.', steps: [
     ['table-recipe', 'Send a friend a recipe', 'cookbook'], ['table-pod', 'Start a pod', 'together'], ['table-open', 'Set a table, big or small', 'new-table']] },
 ];

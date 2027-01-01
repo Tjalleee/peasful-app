@@ -4989,12 +4989,6 @@ Solo una de cada cinco personas nuevas en lo vegano o vegetariano cambió de un 
 Study of 222 people
 Estudio con 222 personas
 
-Vegan diets may come with weaker bones and more fractures. The evidence is still weak, but calcium and vitamin D deserve attention.
-Las dietas veganas podrían ir unidas a huesos más débiles y más fracturas. Las pruebas aún son flojas, pero el calcio y la vitamina D merecen atención.
-
-Low certainty
-Poca certeza
-
 Dropping VAT on fruit and vegetables and raising it on meat and milk could prevent about 20,000 deaths in Germany.
 Quitar el IVA a la fruta y verdura y subirlo a la carne y la leche podría evitar unas 20.000 muertes en Alemania.
 
@@ -6627,9 +6621,6 @@ Escribe a quien decide
 Small things that help
 Pequeñas cosas que ayudan
 
-What to say when people ask
-Qué decir cuando preguntan
-
 My plans
 Mis planes
 
@@ -7407,9 +7398,6 @@ Usa la app un rato con un lector de pantalla
 Someone who uses one every day
 Alguien que usa uno a diario
 
-Say where a dish really comes from
-Di de dónde viene de verdad un plato
-
 Someone who grew up with it
 Alguien que creció con él
 
@@ -7751,4 +7739,130 @@ Ninguna pregunta es demasiado pequeña. Va a quien tú elijas, con este paso inc
 
 Nothing yet. Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
 Todavía nada. Pulsa "Guardar esta receta" debajo de una receta, o "Guardar esto" debajo de un ingrediente.
+
+Type a dish you love, and get recipes that come close
+Escribe un plato que te encanta y verás recetas que se parecen
+
+Make my dish vegan
+Haz vegano mi plato
+
+What dish do you love?
+¿Qué plato te encanta?
+
+Type a dish, or what is in it
+Escribe un plato, o lo que lleva
+
+For example lasagne
+Por ejemplo lasaña
+
+These come closest
+Estas son las más parecidas
+
+We don't have a recipe for that yet.
+Todavía no tenemos una receta para eso.
+
+Search on other sites too
+Buscar también en otros sitios
+
+The app matches words, and shows recipes that people wrote. They are not always the same dish.
+La app compara palabras y muestra recetas que escribió la gente. No siempre es el mismo plato.
+
+Find a recipe that comes close
+Buscar una receta parecida
+
+Recipes that come close to a dish you love
+Recetas parecidas a un plato que te encanta
+
+Cook something that is in season now
+Cocina algo que esté de temporada
+
+In season now
+De temporada ahora
+
+What is in season now
+Qué está de temporada ahora
+
+And what you can cook with it
+Y qué puedes cocinar con ello
+
+Where do you live?
+¿Dónde vives?
+
+Netherlands, Belgium, Ireland, Denmark and around
+Países Bajos, Bélgica, Irlanda, Dinamarca y alrededores
+
+France, Germany, Austria, Poland and around
+Francia, Alemania, Austria, Polonia y alrededores
+
+Spain, Italy, Greece, Portugal and around
+España, Italia, Grecia, Portugal y alrededores
+
+Spring
+Primavera
+
+Summer
+Verano
+
+Autumn
+Otoño
+
+Winter
+Invierno
+
+Choose where you live. For other places we have no calendar yet. Your local market knows.
+Elige dónde vives. Para otros lugares aún no tenemos calendario. En tu mercado lo saben.
+
+Per season, not per month, and not complete. From the <0>calendar of the European Commission</0>, CC BY 4.0. We took what we have a page for, and translated the names.
+Por estación, no por mes, y no completo. Del <0>calendario de la Comisión Europea</0>, CC BY 4.0. Tomamos lo que la app conoce y tradujimos los nombres.
+
+How long does it keep?
+¿Cuánto se conserva?
+
+In the cupboard, the fridge and the freezer
+En la despensa, la nevera y el congelador
+
+On the counter until it is ripe
+En la encimera hasta que madure
+
+In the cupboard or on the counter: <0>{}</0>
+En la despensa o la encimera: <0>{}</0>
+
+Better not in the fridge
+Mejor no en la nevera
+
+In the fridge: <0>{}</0>
+En la nevera: <0>{}</0>
+
+Ripe, in the fridge: <0>{}</0>
+Maduro, en la nevera: <0>{}</0>
+
+Open, in the cupboard: <0>{}</0>
+Abierto, en la despensa: <0>{}</0>
+
+Open, in the fridge: <0>{}</0>
+Abierto, en la nevera: <0>{}</0>
+
+Better not in the freezer
+Mejor no congelar
+
+In the freezer: <0>{}</0>
+En el congelador: <0>{}</0>
+
+Cooked, in the freezer: <0>{}</0>
+Cocido, en el congelador: <0>{}</0>
+
+In pieces, in the freezer: <0>{}</0>
+En trozos, en el congelador: <0>{}</0>
+
+For the best taste. Look and smell too, and the date on the packet comes first.
+Para el mejor sabor. Mira y huele también, y la fecha del envase manda.
+
+A guide for the best taste. Look and smell too, and the date on the packet comes first. From <0>FoodKeeper, USDA</0>.
+Una guía para el mejor sabor. Mira y huele también, y la fecha del envase manda. De <0>FoodKeeper, USDA</0>.
+
+From <0>FoodKeeper</0>, by the food safety service of the American ministry of agriculture (USDA), free for everyone (CC0). Kitchens differ, so take it as a guide.
+De <0>FoodKeeper</0>, del servicio de seguridad alimentaria del ministerio de agricultura estadounidense (USDA), libre para todos (CC0). Cada cocina es distinta, tómalo como guía.
+
+In season, and how long food keeps
+De temporada, y cuánto se conserva la comida
 `;

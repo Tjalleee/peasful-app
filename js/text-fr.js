@@ -4989,12 +4989,6 @@ Seule une personne sur cinq environ est devenue végane ou végétarienne du jou
 Study of 222 people
 Étude sur 222 personnes
 
-Vegan diets may come with weaker bones and more fractures. The evidence is still weak, but calcium and vitamin D deserve attention.
-Les régimes véganes pourraient aller de pair avec des os plus fragiles et plus de fractures. Les preuves sont encore faibles, mais le calcium et la vitamine D méritent l'attention.
-
-Low certainty
-Faible certitude
-
 Dropping VAT on fruit and vegetables and raising it on meat and milk could prevent about 20,000 deaths in Germany.
 Supprimer la TVA sur les fruits et légumes et l'augmenter sur la viande et le lait pourrait éviter environ 20 000 décès en Allemagne.
 
@@ -6627,9 +6621,6 @@ Write to someone who decides
 Small things that help
 De petites choses qui aident
 
-What to say when people ask
-Que dire quand on te demande
-
 My plans
 Mes plans
 
@@ -7407,9 +7398,6 @@ Utilise l'app un moment avec un lecteur d'écran
 Someone who uses one every day
 Quelqu'un qui en utilise un chaque jour
 
-Say where a dish really comes from
-Dis d'où vient vraiment un plat
-
 Someone who grew up with it
 Quelqu'un qui a grandi avec
 
@@ -7751,4 +7739,130 @@ Aucune question n'est trop petite. Elle va à la personne que tu choisis, avec c
 
 Nothing yet. Press "Save this recipe" under a recipe, or "Keep this" under an ingredient.
 Encore rien. Appuie sur « Garder cette recette » sous une recette, ou « Garder ceci » sous un ingrédient.
+
+Type a dish you love, and get recipes that come close
+Écris un plat que tu aimes et trouve des recettes qui s'en approchent
+
+Make my dish vegan
+Rends mon plat végane
+
+What dish do you love?
+Quel plat aimes-tu ?
+
+Type a dish, or what is in it
+Écris un plat, ou ce qu'il contient
+
+For example lasagne
+Par exemple lasagnes
+
+These come closest
+Celles-ci s'en approchent le plus
+
+We don't have a recipe for that yet.
+Nous n'avons pas encore de recette pour ça.
+
+Search on other sites too
+Chercher aussi sur d'autres sites
+
+The app matches words, and shows recipes that people wrote. They are not always the same dish.
+L'appli compare des mots et montre des recettes écrites par des gens. Ce n'est pas toujours le même plat.
+
+Find a recipe that comes close
+Trouver une recette qui s'en approche
+
+Recipes that come close to a dish you love
+Des recettes proches d'un plat que tu aimes
+
+Cook something that is in season now
+Cuisine quelque chose de saison
+
+In season now
+De saison en ce moment
+
+What is in season now
+Ce qui est de saison
+
+And what you can cook with it
+Et ce que tu peux cuisiner avec
+
+Where do you live?
+Où habites-tu ?
+
+Netherlands, Belgium, Ireland, Denmark and around
+Pays-Bas, Belgique, Irlande, Danemark et alentours
+
+France, Germany, Austria, Poland and around
+France, Allemagne, Autriche, Pologne et alentours
+
+Spain, Italy, Greece, Portugal and around
+Espagne, Italie, Grèce, Portugal et alentours
+
+Spring
+Printemps
+
+Summer
+Été
+
+Autumn
+Automne
+
+Winter
+Hiver
+
+Choose where you live. For other places we have no calendar yet. Your local market knows.
+Choisis où tu habites. Pour d'autres endroits, nous n'avons pas encore de calendrier. Ton marché le sait.
+
+Per season, not per month, and not complete. From the <0>calendar of the European Commission</0>, CC BY 4.0. We took what we have a page for, and translated the names.
+Par saison, pas par mois, et pas complet. Tiré du <0>calendrier de la Commission européenne</0>, CC BY 4.0. Nous avons pris ce que l'appli connaît et traduit les noms.
+
+How long does it keep?
+Combien de temps ça se garde ?
+
+In the cupboard, the fridge and the freezer
+Au placard, au frigo et au congélateur
+
+On the counter until it is ripe
+Sur le plan de travail jusqu'à maturité
+
+In the cupboard or on the counter: <0>{}</0>
+Au placard ou sur le plan de travail : <0>{}</0>
+
+Better not in the fridge
+Plutôt pas au frigo
+
+In the fridge: <0>{}</0>
+Au frigo : <0>{}</0>
+
+Ripe, in the fridge: <0>{}</0>
+Mûr, au frigo : <0>{}</0>
+
+Open, in the cupboard: <0>{}</0>
+Ouvert, au placard : <0>{}</0>
+
+Open, in the fridge: <0>{}</0>
+Ouvert, au frigo : <0>{}</0>
+
+Better not in the freezer
+Plutôt pas au congélateur
+
+In the freezer: <0>{}</0>
+Au congélateur : <0>{}</0>
+
+Cooked, in the freezer: <0>{}</0>
+Cuit, au congélateur : <0>{}</0>
+
+In pieces, in the freezer: <0>{}</0>
+En morceaux, au congélateur : <0>{}</0>
+
+For the best taste. Look and smell too, and the date on the packet comes first.
+Pour le meilleur goût. Regarde et sens aussi, et la date sur l'emballage passe avant.
+
+A guide for the best taste. Look and smell too, and the date on the packet comes first. From <0>FoodKeeper, USDA</0>.
+Un repère pour le meilleur goût. Regarde et sens aussi, et la date sur l'emballage passe avant. Tiré de <0>FoodKeeper, USDA</0>.
+
+From <0>FoodKeeper</0>, by the food safety service of the American ministry of agriculture (USDA), free for everyone (CC0). Kitchens differ, so take it as a guide.
+Tiré de <0>FoodKeeper</0>, du service de sécurité alimentaire du ministère américain de l'agriculture (USDA), libre pour tous (CC0). Chaque cuisine est différente, prends-le comme un repère.
+
+In season, and how long food keeps
+De saison, et combien de temps ça se garde
 `;

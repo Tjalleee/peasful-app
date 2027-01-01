@@ -177,14 +177,6 @@ Study of 222 people
 Onderzoek onder 222 mensen
 Studie mit 222 Menschen
 
-Vegan diets may come with weaker bones and more fractures. The evidence is still weak, but calcium and vitamin D deserve attention.
-Vegan eten gaat mogelijk samen met zwakkere botten en meer botbreuken. Het bewijs is nog zwak, maar calcium en vitamine D verdienen aandacht.
-Vegane Ernährung geht möglicherweise mit schwächeren Knochen und mehr Brüchen einher. Die Belege sind noch schwach, aber Calcium und Vitamin D verdienen Aufmerksamkeit.
-
-Low certainty
-Weinig zekerheid
-Geringe Sicherheit
-
 Dropping VAT on fruit and vegetables and raising it on meat and milk could prevent about 20,000 deaths in Germany.
 Geen btw op groente en fruit en meer btw op vlees en melk zou in Duitsland ongeveer 20.000 sterfgevallen kunnen voorkomen.
 Keine Mehrwertsteuer auf Obst und Gemüse und eine höhere auf Fleisch und Milch könnten in Deutschland etwa 20.000 Todesfälle verhindern.

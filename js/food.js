@@ -39,13 +39,13 @@ export const holdsIn = (r) => { const known = holds(r.foods.map(food).filter(Boo
 // True when a list holds something to leave out: an allergen, or one ingredient someone doesn't like.
 export const blocked = (list, avoid) => avoid.length > 0 && (list.some((f) => avoid.includes(f.id)) || holds(list).some((x) => avoid.includes(x)));
 
-export function createFood({ h, ui, lang, locale, tr, recipeCard, wiki, helper, fits }) {
+export function createFood({ keeps, h, ui, lang, locale, tr, recipeCard, wiki, helper, fits }) {
   const say = (row) => inLang(row, lang()), cap = (s) => s.charAt(0).toUpperCase() + s.slice(1), named = (code) => { try { return cap(new Intl.DisplayNames([locale()], { type: 'language' }).of(code)); } catch { return code; } };
   const SECTIONS = [
-    ['Shop and keep', [['home', 'Cook with what I have', 'Recipes with the fewest things missing'], ['week', 'My week', 'Plan meals, and get the shopping list'], ['basket', 'My shopping list', 'In the order of the shop, for as many people as you like'], ['stock', 'What is in my kitchen', 'With dates, so you see what to eat first'], ['label', 'Read a label', 'Paste the ingredients and see what comes from animals']]],
+    ['Shop and keep', [['home', 'Cook with what I have', 'Recipes with the fewest things missing'], ['week', 'My week', 'Plan meals, and get the shopping list'], ['basket', 'My shopping list', 'In the order of the shop, for as many people as you like'], ['stock', 'What is in my kitchen', 'With dates, so you see what to eat first'], ['keep', 'How long does it keep?', 'In the cupboard, the fridge and the freezer'], ['label', 'Read a label', 'Paste the ingredients and see what comes from animals']]],
     ['Help while you cook', [['ready', 'All ready at the same time', 'When to start each dish'], ['sums', 'Small sums', 'A different cake tin, and sharing the bill']]],
     ['For me', [['at-my-table', 'Who eats with me', 'And what they leave out'], ['cooked', 'What I cooked', 'Your own diary of dishes'], ['books', 'My collections', 'Recipes that belong together'], ['paste', 'Paste a recipe', 'From a message, a note or a website']]],
-    ['Look things up', [['foods', 'Ingredients from A to Z', 'Recipes with it, and tips from people'], ['health', 'Health and protein', 'What is true, and what to watch'], ['wild', 'Wild food', 'Eight plants that are hard to mistake'], ['safety', 'Allergies and safety', 'What we check, and what we can\'t'], ['sources', 'Where this comes from', 'Every source and every maker']]],
+    ['Look things up', [['foods', 'Ingredients from A to Z', 'Recipes with it, and tips from people'], ['season', 'In season now', 'And what you can cook with it'], ['swap', 'Make my dish vegan', 'Recipes that come close to a dish you love'], ['health', 'Health and protein', 'What is true, and what to watch'], ['wild', 'Wild food', 'Eight plants that are hard to mistake'], ['safety', 'Allergies and safety', 'What we check, and what we can\'t'], ['sources', 'Where this comes from', 'Every source and every maker']]],
   ];
   const views = {
     'food-guide'() { return ['Kitchen helpers', `<a class="back" href="#cook">Cook</a><h1 tabindex="-1">Kitchen helpers</h1>${SECTIONS.map(([title, list]) => `<h2>${title}</h2><div class="list">${list.map(([to, a, b]) => `<a class="door" href="#${to}"><b>${a}</b><span>${b}</span></a>`).join('')}</div>`).join('')}<a class="back" href="#lines">Check what others wrote</a>`, 'cook']; },
@@ -56,7 +56,7 @@ export function createFood({ h, ui, lang, locale, tr, recipeCard, wiki, helper, 
     },
     food(id) {
       const f = food(id) ?? wiki.items('food').find((x) => x.id === id); if (!f) return views.foods(); const shop = SHELVES.get(f.id)?.shop, tip = wiki.tip(`food:${f.id}`, f.line ? say(f.tip) : ''), pairs = wiki.pairs(id), l = RECIPES.filter((r) => r.foods.includes(id) && fits(r));
-      return [cap(say(f.name)), `<a class="back" href="#foods">Ingredients from A to Z</a><h1 tabindex="-1" translate="no">${h(cap(say(f.name)))}</h1>${tip ? `<section class="good"><p translate="no">${h(tip)}</p></section>` : ''}${f.line ? '' : helper.card(f)}
+      return [cap(say(f.name)), `<a class="back" href="#foods">Ingredients from A to Z</a><h1 tabindex="-1" translate="no">${h(cap(say(f.name)))}</h1>${tip ? `<section class="good"><p translate="no">${h(tip)}</p></section>` : ''}${f.line ? '' : helper.card(f) + keeps(f)}
         ${l.length ? `<h2>Recipes with it</h2><div class="list">${l.slice(0, 12).map((r) => recipeCard(r)).join('')}</div>` : ''}${pairs.length ? `<section class="card"><h2>Tastes good with</h2>${pairs.map((c) => `<p>${c.map(wiki.link).join(', ')}</p>`).join('')}</section>` : ''}${wiki.extra(`food:${f.id}`)}
         ${shop ? `<details class="card"><summary>What it is called elsewhere</summary><dl>${ALL_SHOP.map((x) => `<dt class="small" translate="no">${h(named(x))}</dt><dd translate="no" lang="${x}">${h(shop[x])}</dd>`).join('')}</dl><p class="small">No native speaker has checked these words yet. With an allergy, don't rely on them.</p></details>` : ''}`, 'cook'];
     },
