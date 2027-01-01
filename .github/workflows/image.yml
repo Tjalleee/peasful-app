@@ -24,3 +24,6 @@ jobs:
         run: |
           echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
           docker push ghcr.io/tjalleee/peasful-app:${{ github.sha }}
+          V=$(node -p "require('./package.json').version")
+          docker tag ghcr.io/tjalleee/peasful-app:${{ github.sha }} ghcr.io/tjalleee/peasful-app:$V
+          docker push ghcr.io/tjalleee/peasful-app:$V
